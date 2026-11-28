@@ -335,13 +335,61 @@ def test_inbox_from_browser(tmp_path):
     assert all(j.get("baseline") for j in jobs)            # first send = baseline
     assert not list(inbox.glob("*.json"))                   # merged files are removed
     health = json.loads((data / "health.json").read_text())
-    assert health["sources"]["olympia"]["status"] == "ok" and "browser" in health["sources"]["olympia"]["message"]
+    assert health["sources"]["olympia"]["status"] == "ok" and "computer" in health["sources"]["olympia"]["message"]
 
     send(["https://www.olympia.nl/vacature/b", "https://www.olympia.nl/vacature/c"], "olympia-2.json")
     assert cli(["--sources", str(sp), "--data", str(data), "--only", "inbox"]) == 0
     latest = json.loads((data / "latest.json").read_text())
     assert latest["counts"]["new"] == 1 and latest["new"][0]["url"].endswith("/c")
     assert latest["counts"]["gone"] == 1 and latest["gone"][0]["url"].endswith("/a")
+
+
+def test_inbox_v2_from_desktop_app(tmp_path):
+    # the desktop app sends every source in one gzipped file; it merges with what GitHub finds
+    import gzip
+    conf = {"sources": [
+        {"id": "olympia", "name": "Olympia", "mode": "pages", "optional": True, "no_details": True,
+         "url_template": "https://www.olympia.nl/zoeken?page={page}", "include": ["olympia\\.nl/vacature/"]},
+        {"id": "saw", "name": "Science at Work", "mode": "pages", "partial": True, "max_pages": 1,
+         "url_template": "https://www.scienceatwork.nl/vacatures?page={page}", "include": ["scienceatwork\\.nl/job/"]},
+        {"id": "rabo", "name": "Rabobank", "mode": "single", "url": "https://rabobank.jobs/x", "include": ["rabobank"]}]}
+    sp = tmp_path / "sources.json"
+    sp.write_text(json.dumps(conf))
+    data = tmp_path / "data"
+    inbox = data / "inbox"
+    inbox.mkdir(parents=True)
+    ad = "Je beheerst de Nederlandse taal in woord en geschrift. " * 5
+
+    def send(name, oly, saw, rabo_status="ok"):
+        payload = {"v": 2, "device": "desktop-app", "collected_at": "2026-11-28T19:15:00Z", "sources": {
+            "olympia": {"status": "ok", "complete": True, "pages": 3,
+                        "items": [{"url": f"https://www.olympia.nl/vacature/{x}", "title": f"Operator {x}",
+                                   "text": "Zwolle € 3.100 per maand", "detail": ad} for x in oly]},
+            "saw": {"status": "ok", "complete": True, "pages": 6,
+                    "items": [{"url": f"https://www.scienceatwork.nl/job/{x}", "title": f"Analist {x}", "text": "Lab"} for x in saw]},
+            "rabo": {"status": rabo_status, "complete": rabo_status == "ok", "pages": 0, "message": "HTTP 403", "items": []}}}
+        (inbox / name).write_bytes(gzip.compress(json.dumps(payload).encode()))
+
+    send("device-1.json.gz", ["a", "b"], ["s1", "s2"], rabo_status="blocked")
+    assert cli(["--sources", str(sp), "--data", str(data), "--only", "inbox"]) == 0
+    jobs = {j["url"].rsplit("/", 1)[1]: j for j in json.loads((data / "jobs.json").read_text())["jobs"]}
+    assert set(jobs) == {"a", "b", "s1", "s2"}
+    assert jobs["a"]["detail"] and (data / "details" / f"{jobs['a']['id']}.txt").exists()   # ad text from the app
+    assert jobs["a"]["hints"].get("dutch_required") is True
+    health = json.loads((data / "health.json").read_text())
+    assert health["sources"]["rabo"]["status"] == "blocked"
+    assert any("Rabobank" in p for p in health["problems"])
+    assert not list(inbox.iterdir())
+
+    # second send: s1 is gone - a complete read on his computer may say so even for a "partial" source
+    send("device-2.json.gz", ["a", "b", "c"], ["s2"])
+    assert cli(["--sources", str(sp), "--data", str(data), "--only", "inbox"]) == 0
+    latest = json.loads((data / "latest.json").read_text())
+    assert {g["url"].rsplit("/", 1)[1] for g in latest["gone"]} == {"s1"}
+    assert [n["url"].rsplit("/", 1)[1] for n in latest["new"]] == ["c"]
+    assert latest["new"][0].get("detail_excerpt")                     # the review sees the ad text
+    health = json.loads((data / "health.json").read_text())
+    assert health["sources"]["rabo"]["status"] == "ok" and not health["problems"]
 
 
 # --- pure functions -----------------------------------------------------------
