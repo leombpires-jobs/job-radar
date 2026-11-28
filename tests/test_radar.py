@@ -102,6 +102,12 @@ class Handler(http.server.BaseHTTPRequestHandler):
                     'document.getElementById(\'cc\').remove()">Alles weigeren</button><button>Accepteren</button></div>'
                     + "<ul>" + jobs_html("ck", 2) + "</ul>")
             return self.send(page(body))
+        if p == "/flaky":
+            # first visit fails like an overloaded server, the retry works
+            STATE["flaky_hits"] = STATE.get("flaky_hits", 0) + 1
+            if STATE["flaky_hits"] == 1:
+                return self.send("bad gateway", status=502)
+            return self.send(page("<ul>" + jobs_html("fl", 2) + "</ul>"))
         if p == "/blocked":
             return self.send(page("checking your browser", title="Just a moment..."))
         if p == "/private":
@@ -227,6 +233,15 @@ def test_blocked_and_robots(site, browser):
     assert res["status"] == "blocked"
     res, _ = run(browser, {"id": "t", "mode": "single", "url": site + "/private", "include": ["/job/"]})
     assert res["status"] == "skipped"
+
+
+def test_retry_after_502(site, browser, monkeypatch):
+    monkeypatch.setattr(radar.time, "sleep", lambda s: None)
+    STATE["flaky_hits"] = 0
+    res, items = run(browser, {"id": "t", "mode": "single", "url": site + "/flaky", "include": ["/job/"],
+                               "wait_first_ms": 3000})
+    assert res["status"] == "ok" and len(items) == 2
+    assert STATE["flaky_hits"] == 2
 
 
 def test_empty_page_is_reported(site, browser):
