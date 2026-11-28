@@ -6,7 +6,9 @@
     "optional: true = an unverified or often-empty page; an empty result is shown but not reported as a problem.",
     "Check a source by hand: python scraper/radar.py --only <id> --dry-run --no-details -v",
     "note: why a source is set up the way it is. optional sources don't count as problems when empty, skipped or blocked.",
-    "partial: true = only part of the list is read (e.g. page 1); its jobs are marked gone only after 30 days unseen."
+    "partial: true = only part of the list is read (e.g. page 1); its jobs are marked gone only after 30 days unseen.",
+    "no_details: true = don't try to save the ad text (the ad pages are blocked too).",
+    "Jobs sent from your browser land in docs/data/inbox/ and are merged by a run with only=inbox."
   ],
   "defaults": {
     "max_pages": 40
@@ -49,7 +51,8 @@
       ],
       "max_pages": 45,
       "optional": true,
-      "note": "Vercel bot checkpoint blocks GitHub's servers (28 Nov) - kept in case it lifts; use Olympia's own email alert"
+      "note": "blocks GitHub's servers and Claude's web reader (28 Nov). Filled from your own browser with the 'Send to radar' bookmark (docs/send-to-radar.js); the GitHub attempt stays in case the block lifts",
+      "no_details": true
     },
     {
       "id": "youngcapital",

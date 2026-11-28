@@ -840,6 +840,29 @@ def write_outputs(data_dir, jobs, sources, run, new_ids, gone_ids, back_ids):
     save_json(data_dir / "runs.json", runs[-90:])
 
 
+def load_inbox(inbox_dir, by_id):
+    """Jobs sent from his own browser with the 'Send to radar' bookmark (one json file per send).
+    Only links that match the source's include patterns are taken."""
+    out, meta, files = {}, {}, []
+    for f in sorted(Path(inbox_dir).glob("*.json")):
+        files.append(f)
+        data = load_json(f, None)
+        if not isinstance(data, dict) or data.get("source") not in by_id:
+            continue
+        src = by_id[data["source"]]
+        inc = [re.compile(r, re.I) for r in src.get("include", [])]
+        items = [it for it in data.get("items") or [] if isinstance(it, dict) and isinstance(it.get("url"), str)
+                 and (not inc or any(r.search(it["url"]) for r in inc))]
+        col = Collector(src.get("keep_query", False))
+        col.add(items)
+        out.setdefault(data["source"], {}).update(col.items)
+        m = meta.setdefault(data["source"], {"complete": False, "pages": 0, "at": ""})
+        m["complete"] = m["complete"] or bool(data.get("complete"))
+        m["pages"] = max(m["pages"], int(data.get("pages") or 0))
+        m["at"] = max(m["at"], str(data.get("collected_at") or ""))
+    return {k: list(v.values()) for k, v in out.items()}, meta, files
+
+
 # ---------------------------------------------------------------------------
 
 def main(argv=None):
@@ -866,26 +889,36 @@ def main(argv=None):
         for s in sources:
             log(f"{s['id']:<24} {s.get('mode', 'single'):<9} {s.get('kind', ''):<8} {first_url(s)}")
         return 0
-    only = set(args.only.split(",")) if args.only else None
-    todo = [s for s in sources if not only or s["id"] in only]
-    if not todo:
+    inbox_only = args.only == "inbox"          # "inbox" = just merge what his browser sent
+    only = set(args.only.split(",")) if args.only and not inbox_only else None
+    todo = [] if inbox_only else [s for s in sources if not only or s["id"] in only]
+    if not todo and not inbox_only:
         sys.exit("no sources selected")
 
     data_dir = Path(args.data)
+    by_id = sources_by_id(sources)
+    imported, imeta, inbox_files = load_inbox(data_dir / "inbox", by_id)
+    if inbox_only and not inbox_files:
+        log("inbox is empty - nothing to merge")
+        return 0
     state = load_json(data_dir / "jobs.json", {"jobs": []})
     prev_jobs = {j["id"]: j for j in state.get("jobs", [])}
     health = load_json(data_dir / "health.json", {"history": {}, "sources": {}})
     run_at = now_iso()
     t0 = time.time()
 
-    from playwright.sync_api import sync_playwright
     results, report = {}, {}
-    with sync_playwright() as pw:
+    want_details = not (args.no_details or args.dry_run or inbox_only)
+    pw = browser = None
+    if todo or want_details:
+        from playwright.sync_api import sync_playwright
+        pw = sync_playwright().start()
         launch = {"headless": True}
         if args.chrome:
             launch["executable_path"] = args.chrome
         browser = pw.chromium.launch(**launch)
-        robots = Robots()
+    robots = Robots()
+    try:
         for src in todo:
             log(f"[{src['id']}] {src.get('mode', 'single')} {first_url(src)}")
             res, items = run_source(browser, src, cfg, robots)
@@ -897,6 +930,18 @@ def main(argv=None):
                 for it in items[:200]:
                     log(f"      {it['title'][:70]:<70} {it['url']}")
 
+        # what his browser sent counts like a run of that source
+        for sid, items in imported.items():
+            merged = {it["url"]: it for it in results.get(sid, [])}
+            for it in items:
+                merged.setdefault(it["url"], it)
+            results[sid] = list(merged.values())
+            m = imeta[sid]
+            res = {"status": "ok" if m["complete"] else "partial", "count": len(results[sid]), "pages": m["pages"],
+                   "duration_s": 0, "message": f"sent from your browser {m['at'][:16].replace('T', ' ')}"}
+            report[sid] = judge_health(sid, res, health, cfg)
+            log(f"[{sid}] from browser -> {res['status']} {res['count']} jobs")
+
         trusted = {sid for sid, r in report.items() if r["status"] == "ok"}
         known = {s["id"] for s in sources}
         # a source's first run that finds anything is the baseline: index it, don't call it all "new"
@@ -906,16 +951,17 @@ def main(argv=None):
         jobs, new_ids, gone_ids, back_ids = merge(prev_jobs, results, trusted, known, run_at, first_run, partial)
 
         n_details = 0
-        if not args.no_details and not args.dry_run:
-            n_details = fetch_details(browser, jobs, detail_order(jobs, new_ids, cfg), cfg, data_dir, robots,
-                                      args.verbose)
-        browser.close()
+        if want_details:
+            skip = {s["id"] for s in sources if s.get("no_details")}
+            order = [j for j in detail_order(jobs, new_ids, cfg) if jobs[j]["source"] not in skip]
+            n_details = fetch_details(browser, jobs, order, cfg, data_dir, robots, args.verbose)
+    finally:
+        if browser:
+            browser.close()
+        if pw:
+            pw.stop()
 
-    by_id = sources_by_id(sources)
-    # optional pages are allowed to be empty; anything else not "ok" is worth a look
-    problems = [f"{by_id[sid].get('name', sid)}: {r['status']} - {r['message']}"
-                for sid, r in report.items()
-                if r["status"] != "ok" and not (by_id[sid].get("optional") and r["status"] in ("empty", "skipped", "blocked"))]
+    problems = find_problems(report, by_id)
     baseline = sum(1 for j in jobs.values() if j.get("baseline") and j["first_seen"] == run_at)
     run = {"run_at": run_at, "duration_s": round(time.time() - t0), "problems": problems, "baseline": baseline,
            "details_fetched": n_details}
@@ -934,15 +980,27 @@ def main(argv=None):
     health["sources"] = {s["id"]: {"name": s.get("name", s["id"]), "kind": s.get("kind", ""), "url": first_url(s),
                                    **(report.get(s["id"]) or health.get("sources", {}).get(s["id"], {}))}
                          for s in sources}
+    # problems = every source's latest state, so a quick inbox run doesn't hide the daily run's findings
+    run["problems"] = problems = find_problems({k: v for k, v in health["sources"].items() if v.get("status")}, by_id)
     health["run_at"], health["problems"] = run_at, problems
     save_json(data_dir / "health.json", health)
     write_outputs(data_dir, jobs, sources, run, new_ids, gone_ids, back_ids)
+    for f in inbox_files:          # merged: the sends are done
+        f.unlink()
     # all sources broken at once is worth a red run in GitHub
     return 1 if report and all(r["status"] != "ok" for r in report.values()) else 0
 
 
 def sources_by_id(sources):
     return {s["id"]: s for s in sources}
+
+
+def find_problems(report, by_id):
+    # optional pages may be empty/blocked/partial; anything else that isn't "ok" is worth a look
+    return [f"{by_id[sid].get('name', sid)}: {r['status']} - {r.get('message', '')}"
+            for sid, r in report.items()
+            if sid in by_id and r.get("status") != "ok"
+            and not (by_id[sid].get("optional") and r.get("status") in ("empty", "skipped", "blocked", "partial"))]
 
 
 if __name__ == "__main__":
