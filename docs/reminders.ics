@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//job-radar//reminders//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:job-radar-olympia-morning@leombpires-jobs.github.io
+DTSTAMP:20261128T130000Z
+DTSTART;TZID=Europe/Amsterdam:20261129T081500
+DURATION:PT10M
+RRULE:FREQ=DAILY
+SUMMARY:Job radar: send Olympia
+DESCRIPTION:Open Olympia and tap your 'Send to radar' bookmark (about 20 se
+ conds)\, then tap Save on the radar page.\n\nOlympia: https://www.olympia.
+ nl/zoeken?lat=52.5167747&lon=6.083021899999999&range=50&loc=Zwolle&page=1\
+ nRadar: https://leombpires-jobs.github.io/job-radar/
+URL:https://www.olympia.nl/zoeken?lat=52.5167747&lon=6.083021899999999&rang
+ e=50&loc=Zwolle&page=1
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Job radar: send Olympia
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:job-radar-olympia-evening@leombpires-jobs.github.io
+DTSTAMP:20261128T130000Z
+DTSTART;TZID=Europe/Amsterdam:20261129T191500
+DURATION:PT10M
+RRULE:FREQ=DAILY
+SUMMARY:Job radar: send Olympia
+DESCRIPTION:Open Olympia and tap your 'Send to radar' bookmark (about 20 se
+ conds)\, then tap Save on the radar page.\n\nOlympia: https://www.olympia.
+ nl/zoeken?lat=52.5167747&lon=6.083021899999999&range=50&loc=Zwolle&page=1\
+ nRadar: https://leombpires-jobs.github.io/job-radar/
+URL:https://www.olympia.nl/zoeken?lat=52.5167747&lon=6.083021899999999&rang
+ e=50&loc=Zwolle&page=1
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Job radar: send Olympia
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

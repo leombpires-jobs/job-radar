@@ -79,3 +79,6 @@ dialog h2 { margin-top: 0; font-size: 1.1rem; }
 dialog label { display: grid; gap: .25rem; margin: .5rem 0; font-size: .9rem; }
 dialog input { width: 100%; }
 dialog .row { margin-top: .8rem; }
+
+.importbox { margin: .6rem .9rem 0; padding: .7rem .8rem; border-radius: .7rem; background: var(--card); border: 2px solid var(--acc); }
+.importbox .row { margin-top: .5rem; }

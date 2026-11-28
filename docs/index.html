@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#0f172a">
 <title>Job radar</title>
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <header class="top">
@@ -70,6 +70,7 @@
     <summary>Sources</summary>
     <table id="sourcesTable"></table>
   </details>
+  <p class="small"><a href="bookmark.html">Olympia: “Send to radar” bookmark and reminders</a></p>
   <p class="small">Hints (pay, language, shifts) are guesses from the ad text: always open the ad.</p>
 </footer>
 
@@ -80,7 +81,8 @@
       It is stored only in this browser.</p>
     <ol class="small">
       <li>GitHub → Settings → Developer settings → Fine-grained tokens → Generate new token.</li>
-      <li>Repository access: only this repo. Permissions: <b>Actions: Read and write</b>.</li>
+      <li>Repository access: only this repo. Permissions: <b>Actions</b> and <b>Contents</b>: Read and write
+        (Contents is for jobs you send from your browser).</li>
       <li>Paste it here.</li>
     </ol>
     <label>Token <input id="token" type="password" autocomplete="off" placeholder="github_pat_…"></label>
@@ -93,6 +95,6 @@
   </form>
 </dialog>
 
-<script src="app.js?v=2"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>

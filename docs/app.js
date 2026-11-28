@@ -210,6 +210,7 @@ async function gh(path, opts = {}) {
   const token = store.get('token', '');
   const headers = { Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', ...(opts.headers || {}) };
   if (token) headers.Authorization = `Bearer ${token}`;
+  if (opts.body) headers['Content-Type'] = 'application/json';
   return fetch(`https://api.github.com/repos/${repoSlug()}${path}`, { ...opts, headers });
 }
 
@@ -281,6 +282,11 @@ $('#settings').addEventListener('close', () => {
     store.set('token', $('#token').value.trim());
     store.set('repo', $('#repo').value.trim());
     updateLinks();
+    const pending = sessionStorage.getItem('jr.pending');
+    if (pending && store.get('token', '')) {
+      sessionStorage.removeItem('jr.pending');
+      saveImport(JSON.parse(pending));
+    }
   } else if (v === 'clear') {
     store.set('token', '');
   }
@@ -292,5 +298,74 @@ function updateLinks() {
   $('#actionsLink').href = slug ? `https://github.com/${slug}/actions/workflows/${WORKFLOW}` : 'https://github.com';
 }
 
+// --- jobs sent from my own browser with the "Send to radar" bookmark (#import=...) ---
+// only these sites may send, and every link has to be on that site
+const IMPORT_HOSTS = { olympia: 'www.olympia.nl' };
+
+async function readImport() {
+  const m = location.hash.match(/^#import=([A-Za-z0-9_-]+)$/);
+  if (!m) return null;
+  history.replaceState(null, '', location.pathname + location.search);
+  try {
+    const b64 = m[1].replace(/-/g, '+').replace(/_/g, '/');
+    const bin = atob(b64 + '='.repeat((4 - (b64.length % 4)) % 4));
+    const bytes = Uint8Array.from(bin, (c) => c.charCodeAt(0));
+    const text = await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+    const p = JSON.parse(text);
+    const host = IMPORT_HOSTS[p.source];
+    if (!host || !Array.isArray(p.items)) throw new Error('unknown source');
+    p.items = p.items.filter((it) => {
+      try { return new URL(it.url).host === host; } catch (e) { return false; }
+    }).slice(0, 3000).map((it) => ({ url: String(it.url), title: String(it.title || '').slice(0, 200), text: String(it.text || '').slice(0, 600) }));
+    return p.items.length ? p : null;
+  } catch (e) {
+    setRunState('That link did not contain readable jobs.');
+    return null;
+  }
+}
+
+function askSave(p) {
+  const box = document.createElement('div');
+  box.className = 'importbox';
+  box.innerHTML = `<b>${esc(p.items.length)} ${esc(p.source)} jobs</b> read in your browser${p.complete ? '' : ' (not every page)'}.
+    Save them to the radar?<div class="row"><button class="primary" data-a="save">Save</button>
+    <button data-a="no">Cancel</button></div>`;
+  document.querySelector('.top').after(box);
+  box.addEventListener('click', (e) => {
+    const a = e.target.dataset && e.target.dataset.a;
+    if (!a) return;
+    box.remove();
+    if (a === 'save') saveImport(p);
+  });
+}
+
+async function saveImport(p) {
+  if (!repoSlug()) { openSettings(); return; }
+  if (!store.get('token', '')) {
+    sessionStorage.setItem('jr.pending', JSON.stringify(p));
+    setRunState('To save, add your GitHub token in ⚙ (Contents + Actions: read and write). The jobs wait here until you do.');
+    openSettings();
+    return;
+  }
+  setRunState(`Saving ${p.items.length} ${p.source} jobs…`);
+  const content = btoa(unescape(encodeURIComponent(JSON.stringify(p))));
+  const path = `docs/data/inbox/${encodeURIComponent(p.source)}-${Date.now()}.json`;
+  const r = await gh(`/contents/${path}`, { method: 'PUT', body: JSON.stringify({ message: `inbox: ${p.items.length} ${p.source} jobs from the browser`, content }) });
+  if (r.status !== 201) {
+    sessionStorage.setItem('jr.pending', JSON.stringify(p));
+    setRunState(`GitHub said ${r.status} when saving. The token needs Contents: read and write (⚙).`);
+    return;
+  }
+  const startedAt = new Date(Date.now() - 60e3).toISOString();
+  const d = await gh(`/actions/workflows/${WORKFLOW}/dispatches`, { method: 'POST', body: JSON.stringify({ ref: 'main', inputs: { only: 'inbox' } }) });
+  if (d.status !== 204) {
+    setRunState(`Saved. They'll be merged by the next daily run (couldn't start a merge now: ${d.status}).`);
+    return;
+  }
+  setRunState('Saved. Merging into the radar (1–2 minutes)…');
+  $('#searchNow').disabled = true;
+  pollRun(startedAt);
+}
+
 updateLinks();
-load();
+load().then(readImport).then((p) => { if (p) askSave(p); });
