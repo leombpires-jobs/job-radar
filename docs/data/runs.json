@@ -14,5 +14,17 @@
   "gone": 0,
   "back": 0,
   "baseline": 1988
+ },
+ {
+  "run_at": "2026-11-28T12:33:41+00:00",
+  "duration_s": 1569,
+  "problems": [
+   "Science at Work (lab / life sciences): blocked - blocked/challenge page (Even geduld...)"
+  ],
+  "active": 2286,
+  "new": 148,
+  "gone": 3,
+  "back": 0,
+  "baseline": 153
  }
 ]
