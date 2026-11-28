@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       only:
-        description: "Only these source ids (comma separated, empty = all)"
+        description: "Only these source ids (comma separated, empty = all, inbox = just merge jobs sent from the browser)"
         required: false
         default: ""
 
@@ -38,9 +38,12 @@ jobs:
           cache-dependency-path: scraper/requirements.txt
 
       - name: Install
+        env:
+          ONLY: ${{ github.event.inputs.only }}
         run: |
           pip install -r scraper/requirements.txt
-          python -m playwright install --with-deps chromium
+          # a merge of jobs sent from the browser (only=inbox) needs no browser here
+          if [ "$ONLY" != "inbox" ]; then python -m playwright install --with-deps chromium; fi
 
       - name: Search
         env:
