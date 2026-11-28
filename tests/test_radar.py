@@ -336,6 +336,17 @@ def test_merge_new_and_back():
     assert "gone_since" not in jobs[jid]
 
 
+def test_partial_source_keeps_jobs_until_expiry():
+    prev = {"a": {"id": "a", "source": "p", "url": "u1", "title": "A", "text": "", "status": "active",
+                  "first_seen": "2026-11-01T05:00:00+00:00", "last_seen": "2026-11-27T05:00:00+00:00"},
+            "b": {"id": "b", "source": "p", "url": "u2", "title": "B", "text": "", "status": "active",
+                  "first_seen": "2026-10-01T05:00:00+00:00", "last_seen": "2026-10-20T05:00:00+00:00"}}
+    jobs, new, gone, back = radar.merge(prev, {"p": []}, trusted={"p"}, known_sources={"p"},
+                                        now="2026-11-28T05:00:00+00:00", partial_sources={"p"})
+    assert jobs["a"]["status"] == "active"          # just not on page 1 today
+    assert gone == ["b"]                            # unseen for over 30 days
+
+
 def test_normalize_url():
     assert radar.normalize_url("https://A.nl/vacature/1?location=Zwolle&page=2#top") == "https://a.nl/vacature/1"
     assert radar.normalize_url("https://A.nl/job?utm_source=x&id=5#top", keep_query=True) == "https://a.nl/job?id=5"
