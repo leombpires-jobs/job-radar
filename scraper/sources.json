@@ -4,7 +4,8 @@
     "include/exclude are regexes tested against each link's full URL; only matching links count as jobs.",
     "kind: agency (step-up mostly), company (a lead's own site), board (job board/aggregator).",
     "optional: true = an unverified or often-empty page; an empty result is shown but not reported as a problem.",
-    "Check a source by hand: python scraper/radar.py --only <id> --dry-run --no-details -v"
+    "Check a source by hand: python scraper/radar.py --only <id> --dry-run --no-details -v",
+    "note: why a source is set up the way it is. optional sources don't count as problems when empty, skipped or blocked."
   ],
   "defaults": {
     "max_pages": 40
@@ -16,7 +17,9 @@
       "kind": "agency",
       "mode": "loadmore",
       "url": "https://www.randstad.nl/vacatures?locatie=Zwolle&afstand=50&vakgebied=Logistiek&vakgebied=Industrieel%20%2F%20Productie&vakgebied=Techniek&vakgebied=ICT&vakgebied=Engineering&vakgebied=Overig&vakgebied=Schoonmaak&vakgebied=Supply%20chain%20%26%20procurement",
-      "include": ["randstad\\.nl/vacatures/\\d+/"],
+      "include": [
+        "randstad\\.nl/vacatures/\\d+/"
+      ],
       "loadmore_text": "^toon volgende",
       "max_clicks": 20
     },
@@ -26,7 +29,9 @@
       "kind": "agency",
       "mode": "scroll",
       "url": "https://www.tempo-team.nl/vacatures?locatie=Zwolle&afstand=50",
-      "include": ["tempo-team\\.nl/vacatures/\\d+"],
+      "include": [
+        "tempo-team\\.nl/vacatures/\\d+"
+      ],
       "max_scrolls": 40
     },
     {
@@ -35,9 +40,15 @@
       "kind": "agency",
       "mode": "pages",
       "url_template": "https://www.olympia.nl/zoeken?lat=52.5167747&lon=6.083021899999999&range=50&loc=Zwolle&page={page}",
-      "include": ["olympia\\.nl/vacature/"],
-      "exclude": ["/sollicitatie"],
-      "max_pages": 45
+      "include": [
+        "olympia\\.nl/vacature/"
+      ],
+      "exclude": [
+        "/sollicitatie"
+      ],
+      "max_pages": 45,
+      "optional": true,
+      "note": "Vercel bot checkpoint blocks GitHub's servers (28 Nov) - kept in case it lifts; use Olympia's own email alert"
     },
     {
       "id": "youngcapital",
@@ -46,7 +57,9 @@
       "mode": "pages",
       "url": "https://www.youngcapital.nl/vacatures-in/zwolle",
       "url_template": "https://www.youngcapital.nl/vacatures-in/zwolle/{page}",
-      "include": ["youngcapital\\.nl/vacatures/\\d+-"],
+      "include": [
+        "youngcapital\\.nl/vacatures/\\d+-"
+      ],
       "max_pages": 20
     },
     {
@@ -55,7 +68,9 @@
       "kind": "agency",
       "mode": "pages",
       "url_template": "https://www.startpeople.nl/vacatures?page={page}&location=Zwolle&radius=50000",
-      "include": ["startpeople\\.nl/vacatures/[a-z0-9-]+-\\d{6,}(?:[?#/]|$)"],
+      "include": [
+        "startpeople\\.nl/vacatures/[a-z0-9-]+-\\d{6,}(?:[?#/]|$)"
+      ],
       "max_pages": 35
     },
     {
@@ -70,8 +85,20 @@
         "items": "jobs",
         "link": "https://www.adecco.com/nl-nl/vacature/{slug:jobTitle}-{slug:cityName}/{lower:jobId}",
         "title": "jobTitle",
-        "pay": {"min": "minsalary", "max": "maxsalary", "unit": "salaryTimeScale"},
-        "text": ["cityName", "workMinHours", "workMaxHours", "contractTypeTitle", "educationLevelTitle", "shiftTitles", "postedDate"]
+        "pay": {
+          "min": "minsalary",
+          "max": "maxsalary",
+          "unit": "salaryTimeScale"
+        },
+        "text": [
+          "cityName",
+          "workMinHours",
+          "workMaxHours",
+          "contractTypeTitle",
+          "educationLevelTitle",
+          "shiftTitles",
+          "postedDate"
+        ]
       },
       "max_pages": 15
     },
@@ -81,7 +108,9 @@
       "kind": "agency",
       "mode": "pages",
       "url_template": "https://www.manpower.nl/nl/zoek-vacatures?page={page}&latitude=52.5167747&longitude=6.083021899999999&place=Zwolle%2C+Netherlands&selectedDistance=50&ids=%7BselectedDistance%3A%5B0-50+km%5D%7D&sf=radius",
-      "include": ["manpower\\.nl/nl/vacatures/\\d+/"],
+      "include": [
+        "manpower\\.nl/nl/vacatures/\\d+/"
+      ],
       "max_pages": 35
     },
     {
@@ -90,7 +119,9 @@
       "kind": "agency",
       "mode": "single",
       "url": "https://www.ottoworkforce.eu/en/jobs?country=Netherlands&city=Zwolle&citySelected=1&distance=50&page=1&results=50",
-      "include": ["ottoworkforce\\.eu/en/jobs/\\d+-"]
+      "include": [
+        "ottoworkforce\\.eu/en/jobs/\\d+-"
+      ]
     },
     {
       "id": "randstad-scania",
@@ -98,7 +129,9 @@
       "kind": "company",
       "mode": "single",
       "url": "https://www.randstad.nl/werken-bij/scania",
-      "include": ["randstad\\.nl/vacatures/\\d+/"]
+      "include": [
+        "randstad\\.nl/vacatures/\\d+/"
+      ]
     },
     {
       "id": "randstad-fokker",
@@ -106,7 +139,9 @@
       "kind": "company",
       "mode": "loadmore",
       "url": "https://www.randstad.nl/vacatures?zoekterm=fokker",
-      "include": ["randstad\\.nl/vacatures/\\d+/"],
+      "include": [
+        "randstad\\.nl/vacatures/\\d+/"
+      ],
       "loadmore_text": "^toon volgende",
       "max_clicks": 5,
       "optional": true
@@ -118,7 +153,9 @@
       "mode": "pages",
       "url": "https://www.werkenbijtopicus.nl/vacatures",
       "url_template": "https://www.werkenbijtopicus.nl/vacatures/page/{page}",
-      "include": ["werkenbijtopicus\\.nl/vacature/\\d+/"],
+      "include": [
+        "werkenbijtopicus\\.nl/vacature/\\d+/"
+      ],
       "max_pages": 12
     },
     {
@@ -127,7 +164,9 @@
       "kind": "company",
       "mode": "single",
       "url": "https://careers.sqills.com/vacancies",
-      "include": ["careers\\.sqills\\.com/o/"]
+      "include": [
+        "careers\\.sqills\\.com/o/"
+      ]
     },
     {
       "id": "careervalue",
@@ -141,8 +180,12 @@
         "/jm-ajax/get_listings/?per_page=100&page={page}&search_keywords=trainee"
       ],
       "json_field": "html",
-      "include": ["careervalue\\.nl/vacatures/[^/]+/[^/]+"],
-      "max_pages": 4
+      "include": [
+        "careervalue\\.nl/vacatures/[^/]+/[^/]+"
+      ],
+      "max_pages": 4,
+      "optional": true,
+      "note": "Cloudflare 'Even geduld' page blocks GitHub's servers (28 Nov) - kept in case it lifts"
     },
     {
       "id": "trainee-company",
@@ -150,7 +193,9 @@
       "kind": "company",
       "mode": "single",
       "url": "https://www.thetraineecompany.nl/vacatures",
-      "include": ["thetraineecompany\\.nl/vacatures/[a-z0-9-]+(?:[?#]|/?$)"]
+      "include": [
+        "thetraineecompany\\.nl/vacatures/[a-z0-9-]+(?:[?#]|/?$)"
+      ]
     },
     {
       "id": "trinamics",
@@ -158,7 +203,9 @@
       "kind": "agency",
       "mode": "pages",
       "url_template": "https://www.trinamics.nl/nl/technische-vacatures?page={page}",
-      "include": ["trinamics\\.nl/nl/vacancies/"],
+      "include": [
+        "trinamics\\.nl/nl/vacancies/"
+      ],
       "max_pages": 25
     },
     {
@@ -167,8 +214,11 @@
       "kind": "company",
       "mode": "single",
       "url": "https://rabobank.jobs/nl/vacatures/?job_type[]=starters",
-      "include": ["rabobank\\.jobs/nl/vacature/"],
-      "optional": true
+      "include": [
+        "rabobank\\.jobs/nl/vacature/"
+      ],
+      "optional": true,
+      "note": "rabobank.jobs answers 403 to GitHub's servers (28 Nov) - kept in case it lifts"
     },
     {
       "id": "science-at-work",
@@ -176,8 +226,15 @@
       "kind": "agency",
       "mode": "pages",
       "url_template": "https://www.scienceatwork.nl/vacatures?page={page}",
-      "include": ["scienceatwork\\.nl/job/"],
-      "max_pages": 12
+      "include": [
+        "scienceatwork\\.nl/job/"
+      ],
+      "max_pages": 12,
+      "polite_ms": [
+        6000,
+        9000
+      ],
+      "note": "Cloudflare challenged page 2 at normal speed (28 Nov) - goes slower"
     },
     {
       "id": "picnic-nl",
@@ -185,7 +242,9 @@
       "kind": "company",
       "mode": "loadmore",
       "url": "https://jobs.picnic.app/en/vacancies",
-      "include": ["jobs\\.picnic\\.app/en/vacancies/[A-Z0-9]{6,}/.+/netherlands(?:[?#]|/?$)"],
+      "include": [
+        "jobs\\.picnic\\.app/en/vacancies/[A-Z0-9]{6,}/.+/netherlands(?:[?#]|/?$)"
+      ],
       "loadmore_text": "^show (10 )?more$",
       "max_clicks": 40
     },
@@ -195,7 +254,9 @@
       "kind": "company",
       "mode": "single",
       "url": "https://magnet.me/nl-NL/bedrijf/demcon/vacatures?tags=job",
-      "include": ["magnet\\.me/nl-NL/vacature/\\d+/"],
+      "include": [
+        "magnet\\.me/nl-NL/vacature/\\d+/"
+      ],
       "scrolls": 4,
       "optional": true
     },
@@ -205,7 +266,9 @@
       "kind": "company",
       "mode": "single",
       "url": "https://magnet.me/nl-NL/bedrijf/mploy-associates/vacatures?tags=job",
-      "include": ["magnet\\.me/nl-NL/vacature/\\d+/"],
+      "include": [
+        "magnet\\.me/nl-NL/vacature/\\d+/"
+      ],
       "scrolls": 4,
       "optional": true
     },
@@ -215,7 +278,9 @@
       "kind": "company",
       "mode": "single",
       "url": "https://jobs.jobvite.com/laborie/jobs",
-      "include": ["jobs\\.jobvite\\.com/laborie/job/"],
+      "include": [
+        "jobs\\.jobvite\\.com/laborie/job/"
+      ],
       "optional": true
     },
     {
@@ -224,9 +289,14 @@
       "kind": "company",
       "mode": "single",
       "url": "https://jobs.ats-global.com/",
-      "include": ["jobs\\.ats-global\\.com/.+/.+"],
-      "exclude": ["/(login|register|privacy|cookie|contact|candidate)"],
-      "optional": true
+      "include": [
+        "jobs\\.ats-global\\.com/.+/.+"
+      ],
+      "exclude": [
+        "/(login|register|privacy|cookie|contact|candidate)"
+      ],
+      "optional": true,
+      "note": "found 1 link on 28 Nov - check it's a job"
     },
     {
       "id": "nedfinity",
@@ -234,7 +304,9 @@
       "kind": "company",
       "mode": "single",
       "url": "https://www.nedfinity.com/careers",
-      "include": ["nedfinity\\.com/.*(vacature|vacancies|vacancy|jobs?|careers)/.+"],
+      "include": [
+        "nedfinity\\.com/.*(vacature|vacancies|vacancy|jobs?|careers)/.+"
+      ],
       "optional": true
     }
   ]

@@ -366,6 +366,13 @@ def check_blocked(page, status):
 def open_page(page, url, cfg):
     resp = page.goto(url, wait_until="domcontentloaded", timeout=cfg["timeout_ms"])
     status = resp.status if resp else 0
+    for wait_s in (8, 20):
+        # Manpower & co. throw the odd 502/503; give the server a moment and try again
+        if status < 500:
+            break
+        time.sleep(wait_s)
+        resp = page.goto(url, wait_until="domcontentloaded", timeout=cfg["timeout_ms"])
+        status = resp.status if resp else 0
     page.wait_for_timeout(400)
     if dismiss_cookies(page):
         page.wait_for_timeout(400)
@@ -613,6 +620,8 @@ def run_source(browser, src, cfg, robots):
     t0 = time.time()
     res = {"status": "ok", "count": 0, "pages": 0, "message": ""}
     col = Collector(src.get("keep_query", False))
+    # a source can ask for its own pace (polite_ms) or settle time (wait_ms)
+    cfg = cfg | {k: src[k] for k in ("polite_ms", "wait_ms", "timeout_ms") if k in src}
     ctx = new_context(browser)
     page = ctx.new_page()
     try:
@@ -893,7 +902,7 @@ def main(argv=None):
     # optional pages are allowed to be empty; anything else not "ok" is worth a look
     problems = [f"{by_id[sid].get('name', sid)}: {r['status']} - {r['message']}"
                 for sid, r in report.items()
-                if r["status"] != "ok" and not (by_id[sid].get("optional") and r["status"] in ("empty", "skipped"))]
+                if r["status"] != "ok" and not (by_id[sid].get("optional") and r["status"] in ("empty", "skipped", "blocked"))]
     baseline = sum(1 for j in jobs.values() if j.get("baseline") and j["first_seen"] == run_at)
     run = {"run_at": run_at, "duration_s": round(time.time() - t0), "problems": problems, "baseline": baseline,
            "details_fetched": n_details}
