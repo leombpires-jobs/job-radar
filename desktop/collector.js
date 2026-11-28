@@ -405,8 +405,10 @@ export class Tab {
 //                     messages between its stdin/stdout and the socket (PowerShell on Windows)
 // portFile + readFile: Chrome also writes its port into <profile>/DevToolsActivePort; reading it
 // covers a browser that keeps its stderr to itself. Delete the old file before calling.
+// the cache stays small (64 MB): this browser only ever visits the same two dozen job sites
 export const BROWSER_ARGS = ['--no-first-run', '--no-default-browser-check', '--disable-background-networking',
-  '--disable-sync', '--disable-gpu', '--window-size=1366,900', '--lang=nl-NL'];
+  '--disable-sync', '--disable-gpu', '--window-size=1366,900', '--lang=nl-NL',
+  '--disk-cache-size=67108864', '--disable-gpu-shader-disk-cache'];
 
 export async function launchBrowser(spawn, browserPath, profileDir, opts = {}) {
   const { headless = true, via = 'websocket', relay, portFile, readFile, timeoutMs = 30000 } = opts;
