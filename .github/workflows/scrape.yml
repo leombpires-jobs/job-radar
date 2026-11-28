@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       only:
-        description: "Only these source ids (comma separated, empty = all, inbox = just merge jobs sent from the browser)"
+        description: "Only these source ids (comma separated, empty = all, inbox = just merge what the desktop app sent)"
         required: false
         default: ""
 
@@ -29,7 +29,11 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
+      # the branch as it is when this run starts, not when it was queued: a run that waited
+      # behind another must not merge into old data
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v5
         with:
@@ -42,7 +46,7 @@ jobs:
           ONLY: ${{ github.event.inputs.only }}
         run: |
           pip install -r scraper/requirements.txt
-          # a merge of jobs sent from the browser (only=inbox) needs no browser here
+          # a merge of what the desktop app sent (only=inbox) needs no browser here
           if [ "$ONLY" != "inbox" ]; then python -m playwright install --with-deps chromium; fi
 
       - name: Search

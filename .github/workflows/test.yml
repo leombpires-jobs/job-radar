@@ -2,7 +2,7 @@ name: test
 
 on:
   push:
-    paths: ["scraper/**", "tests/**", ".github/workflows/test.yml"]
+    paths: ["scraper/**", "tests/**", "desktop/**", ".github/workflows/test.yml"]
   pull_request:
   workflow_dispatch:
 
@@ -19,3 +19,8 @@ jobs:
           pip install -r scraper/requirements.txt pytest
           python -m playwright install --with-deps chromium
       - run: python -m pytest -q tests
+      # the desktop app's collector with a real Chrome (ubuntu runners have one)
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: CHROME_PATH="$(command -v google-chrome)" node desktop/test_collector.mjs
