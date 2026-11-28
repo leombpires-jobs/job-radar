@@ -13,7 +13,8 @@ a { color: var(--acc); }
 .wrap { flex-wrap: wrap; }
 .small { font-size: .82rem; color: var(--mute); }
 
-.top { position: sticky; top: 0; z-index: 5; background: var(--ink); color: #fff; padding: .7rem .9rem .6rem; }
+.top { position: sticky; top: 0; z-index: 5; background: #0f172a; color: #fff; padding: .7rem .9rem .6rem; }
+@media (prefers-color-scheme: dark) { .top { background: #16203a; border-bottom: 1px solid var(--line); } }
 .top h1 { font-size: 1.1rem; margin: 0; flex: 1; }
 .status { font-size: .8rem; opacity: .85; }
 .status::before { content: "●"; margin-right: .3rem; color: var(--ok); }
