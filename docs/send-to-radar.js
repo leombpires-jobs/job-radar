@@ -79,5 +79,6 @@
   let bin = '';
   for (let i = 0; i < bytes.length; i++) { bin += String.fromCharCode(bytes[i]); }
   const b64 = btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
-  location.href = RADAR + '#import=' + b64;
+  /* ?t= makes the browser load a fresh radar page instead of a cached one */
+  location.href = RADAR + '?t=' + Date.now() + '#import=' + b64;
 })();

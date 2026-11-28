@@ -305,7 +305,7 @@ const IMPORT_HOSTS = { olympia: 'www.olympia.nl' };
 async function readImport() {
   const m = location.hash.match(/^#import=([A-Za-z0-9_-]+)$/);
   if (!m) return null;
-  history.replaceState(null, '', location.pathname + location.search);
+  history.replaceState(null, '', location.pathname);
   try {
     const b64 = m[1].replace(/-/g, '+').replace(/_/g, '/');
     const bin = atob(b64 + '='.repeat((4 - (b64.length % 4)) % 4));
