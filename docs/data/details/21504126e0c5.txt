@@ -1,0 +1,7 @@
+Je werkt over de hele software delivery chain en krijgt veel ruimte om bestaande werkwijzen kritisch te bekijken en te verbeteren. Daarbij combineer je automation, AI en slimme tooling om onze software steeds slimmer, veiliger en betrouwbaarder van code naar productie te brengen.
+Je gaat onder andere:
+Onze CI/CD- en deploymentprocessen verder automatiseren en professionaliseren, waaronder dagelijkse deployments naar OTAP-omgevingen en de verdere ontwikkeling van onze deployment tooling, zoals de vervanging van Jenkins en Vagrant door Ansible.
+Werken aan het bouwen, deployen en beheren van containerized applicaties en het verder professionaliseren van onze containerinfrastructuur, containerstrategie en deploymentarchitectuur.
+AI en automation inzetten binnen development, CI/CD, deployment, troubleshooting, observability en operations. Je herkent repetitieve werkzaamheden, automatiseert deze en experimenteert actief met nieuwe technologie om te bepalen waar deze daadwerkelijk waarde toevoegt.
+Monitoring, logging en observability verder professionaliseren en developmentteams helpen om sneller en betrouwbaarder software van code naar productie te brengen. Als bestaande tooling niet voldoet, ontwikkel je zelf tools en oplossingen.
+Klanten ondersteunen bij softwaredeployment en technische vraagstukken en werken met technologieën als Git, Ansible, Chef, Linux, Docker, OpenStack, Elasticsearch, Logstash en Grafana.

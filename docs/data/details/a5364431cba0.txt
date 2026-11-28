@@ -1,0 +1,7 @@
+/jouwimpact
+De impact die je gaat maken als Java Developer
+Team Toegang bouwt het platform waarmee duizenden zorgprofessionals veilig inloggen. Ze komen precies bij de gegevens die ze nodig hebben. De software bepaalt wie toegang krijgt, tot wat en wanneer. In de zorg heeft een verkeerde autorisatie direct gevolgen voor de patiëntveiligheid. Dat maakt het werk verantwoordelijk, en technisch uitdagend.
+Je komt in een compact team van zeven collega's, waaronder drie developers. Jullie werken aan een Identity & Access Management-oplossing (IAM) in Java en Spring Boot, met Keycloak als kern. Je hoeft geen IAM-specialist te zijn als je begint. Het domein leer je van collega's die er al jaren in zitten, via code reviews, sparren en korte lijnen.
+De komende periode bouwen jullie een nieuwe Self Service Beheerapplicatie. Daarmee beheren zorgorganisaties zelf hun gebruikers, rollen en toegangsrechten, zonder tussenkomst van support. Je bent er vanaf de eerste sprint bij en denkt mee over ontwerp en architectuur. Een nieuwe applicatie bouwen op een platform dat al in productie draait: die kans krijg je niet vaak.
+Het werk is voor ongeveer tachtig procent backend. De frontend in Angular werkt met gestandaardiseerde componenten. Daar draag je af en toe aan bij.
+Toon meer

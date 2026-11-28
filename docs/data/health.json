@@ -1,0 +1,428 @@
+{
+ "history": {
+  "randstad": [
+   {
+    "at": "2026-11-28T12:02:55+00:00",
+    "status": "ok",
+    "count": 254
+   }
+  ],
+  "tempo-team": [
+   {
+    "at": "2026-11-28T12:02:55+00:00",
+    "status": "ok",
+    "count": 309
+   }
+  ],
+  "olympia": [
+   {
+    "at": "2026-11-28T12:02:55+00:00",
+    "status": "blocked",
+    "count": 0
+   }
+  ],
+  "youngcapital": [
+   {
+    "at": "2026-11-28T12:02:55+00:00",
+    "status": "ok",
+    "count": 214
+   }
+  ],
+  "startpeople": [
+   {
+    "at": "2026-11-28T12:02:55+00:00",
+    "status": "ok",
+    "count": 248
+   }
+  ],
+  "adecco": [
+   {
+    "at": "2026-11-28T12:02:55+00:00",
+    "status": "ok",
+    "count": 102
+   }
+  ],
+  "manpower": [
+   {
+    "at": "2026-11-28T12:02:55+00:00",
+    "status": "fail",
+    "count": 150
+   }
+  ],
+  "otto": [
+   {
+    "at": "2026-11-28T12:02:55+00:00",
+    "status": "ok",
+    "count": 6
+   }
+  ],
+  "randstad-scania": [
+   {
+    "at": "2026-11-28T12:02:55+00:00",
+    "status": "ok",
+    "count": 3
+   }
+  ],
+  "randstad-fokker": [
+   {
+    "at": "2026-11-28T12:02:55+00:00",
+    "status": "ok",
+    "count": 22
+   }
+  ],
+  "topicus": [
+   {
+    "at": "2026-11-28T12:02:55+00:00",
+    "status": "ok",
+    "count": 59
+   }
+  ],
+  "sqills": [
+   {
+    "at": "2026-11-28T12:02:55+00:00",
+    "status": "ok",
+    "count": 12
+   }
+  ],
+  "careervalue": [
+   {
+    "at": "2026-11-28T12:02:55+00:00",
+    "status": "blocked",
+    "count": 0
+   }
+  ],
+  "trainee-company": [
+   {
+    "at": "2026-11-28T12:02:55+00:00",
+    "status": "ok",
+    "count": 5
+   }
+  ],
+  "trinamics": [
+   {
+    "at": "2026-11-28T12:02:55+00:00",
+    "status": "ok",
+    "count": 428
+   }
+  ],
+  "rabobank-starters": [
+   {
+    "at": "2026-11-28T12:02:55+00:00",
+    "status": "blocked",
+    "count": 0
+   }
+  ],
+  "science-at-work": [
+   {
+    "at": "2026-11-28T12:02:55+00:00",
+    "status": "blocked",
+    "count": 12
+   }
+  ],
+  "picnic-nl": [
+   {
+    "at": "2026-11-28T12:02:55+00:00",
+    "status": "ok",
+    "count": 91
+   }
+  ],
+  "demcon": [
+   {
+    "at": "2026-11-28T12:02:55+00:00",
+    "status": "ok",
+    "count": 20
+   }
+  ],
+  "mploy": [
+   {
+    "at": "2026-11-28T12:02:55+00:00",
+    "status": "ok",
+    "count": 4
+   }
+  ],
+  "laborie": [
+   {
+    "at": "2026-11-28T12:02:55+00:00",
+    "status": "ok",
+    "count": 65
+   }
+  ],
+  "ats-global": [
+   {
+    "at": "2026-11-28T12:02:55+00:00",
+    "status": "ok",
+    "count": 1
+   }
+  ],
+  "nedfinity": [
+   {
+    "at": "2026-11-28T12:02:55+00:00",
+    "status": "empty",
+    "count": 0
+   }
+  ]
+ },
+ "sources": {
+  "randstad": {
+   "name": "Randstad (50 km, logistiek/productie/techniek/ICT...)",
+   "kind": "agency",
+   "url": "https://www.randstad.nl/vacatures?locatie=Zwolle&afstand=50&vakgebied=Logistiek&vakgebied=Industrieel%20%2F%20Productie&vakgebied=Techniek&vakgebied=ICT&vakgebied=Engineering&vakgebied=Overig&vakgebied=Schoonmaak&vakgebied=Supply%20chain%20%26%20procurement",
+   "status": "ok",
+   "count": 254,
+   "pages": 9,
+   "message": "",
+   "duration_s": 25.0,
+   "usual": null
+  },
+  "tempo-team": {
+   "name": "Tempo-Team (50 km)",
+   "kind": "agency",
+   "url": "https://www.tempo-team.nl/vacatures?locatie=Zwolle&afstand=50",
+   "status": "ok",
+   "count": 309,
+   "pages": 24,
+   "message": "",
+   "duration_s": 79.8,
+   "usual": null
+  },
+  "olympia": {
+   "name": "Olympia (50 km)",
+   "kind": "agency",
+   "url": "https://www.olympia.nl/zoeken?lat=52.5167747&lon=6.083021899999999&range=50&loc=Zwolle&page=1",
+   "status": "blocked",
+   "count": 0,
+   "pages": 0,
+   "message": "blocked/challenge page (Vercel Security Checkpoint)",
+   "duration_s": 0.7,
+   "usual": null
+  },
+  "youngcapital": {
+   "name": "YoungCapital (Zwolle area)",
+   "kind": "agency",
+   "url": "https://www.youngcapital.nl/vacatures-in/zwolle",
+   "status": "ok",
+   "count": 214,
+   "pages": 9,
+   "message": "",
+   "duration_s": 43.7,
+   "usual": null
+  },
+  "startpeople": {
+   "name": "Start People (50 km)",
+   "kind": "agency",
+   "url": "https://www.startpeople.nl/vacatures?page=1&location=Zwolle&radius=50000",
+   "status": "ok",
+   "count": 248,
+   "pages": 26,
+   "message": "",
+   "duration_s": 102.6,
+   "usual": null
+  },
+  "adecco": {
+   "name": "Adecco (50 km)",
+   "kind": "agency",
+   "url": "https://www.adecco.com/nl-nl/vacatures?jobLocation=Zwolle%2C+Netherlands&radius=50&pg=1",
+   "status": "ok",
+   "count": 102,
+   "pages": 12,
+   "message": "",
+   "duration_s": 53.1,
+   "usual": null
+  },
+  "manpower": {
+   "name": "Manpower (50 km)",
+   "kind": "agency",
+   "url": "https://www.manpower.nl/nl/zoek-vacatures?page=1&latitude=52.5167747&longitude=6.083021899999999&place=Zwolle%2C+Netherlands&selectedDistance=50&ids=%7BselectedDistance%3A%5B0-50+km%5D%7D&sf=radius",
+   "status": "fail",
+   "count": 150,
+   "pages": 15,
+   "message": "RuntimeError: HTTP 502 on https://www.manpower.nl/nl/zoek-vacatures?page=16&latitude=52.5167747&longitude=6.083021899999999&place=Zwolle%2C+Netherlands&selectedDistance=50&ids=%7BselectedDistance%3A%5B0-50+km%5D%7D&sf=radius",
+   "duration_s": 70.0,
+   "usual": null
+  },
+  "otto": {
+   "name": "OTTO Work Force (50 km)",
+   "kind": "agency",
+   "url": "https://www.ottoworkforce.eu/en/jobs?country=Netherlands&city=Zwolle&citySelected=1&distance=50&page=1&results=50",
+   "status": "ok",
+   "count": 6,
+   "pages": 1,
+   "message": "",
+   "duration_s": 7.2,
+   "usual": null
+  },
+  "randstad-scania": {
+   "name": "Scania via Randstad",
+   "kind": "company",
+   "url": "https://www.randstad.nl/werken-bij/scania",
+   "status": "ok",
+   "count": 3,
+   "pages": 1,
+   "message": "",
+   "duration_s": 5.2,
+   "usual": null
+  },
+  "randstad-fokker": {
+   "name": "GKN Fokker via Randstad (search 'fokker')",
+   "kind": "company",
+   "url": "https://www.randstad.nl/vacatures?zoekterm=fokker",
+   "status": "ok",
+   "count": 22,
+   "pages": 1,
+   "message": "",
+   "duration_s": 3.5,
+   "usual": null
+  },
+  "topicus": {
+   "name": "Topicus (werkenbijtopicus.nl)",
+   "kind": "company",
+   "url": "https://www.werkenbijtopicus.nl/vacatures",
+   "status": "ok",
+   "count": 59,
+   "pages": 7,
+   "message": "",
+   "duration_s": 32.0,
+   "usual": null
+  },
+  "sqills": {
+   "name": "Sqills careers",
+   "kind": "company",
+   "url": "https://careers.sqills.com/vacancies",
+   "status": "ok",
+   "count": 12,
+   "pages": 1,
+   "message": "",
+   "duration_s": 5.6,
+   "usual": null
+  },
+  "careervalue": {
+   "name": "Career Value (junior / starter / trainee)",
+   "kind": "board",
+   "url": "https://www.careervalue.nl/vacatures/",
+   "status": "blocked",
+   "count": 0,
+   "pages": 0,
+   "message": "blocked/challenge page (Even geduld…)",
+   "duration_s": 1.3,
+   "usual": null
+  },
+  "trainee-company": {
+   "name": "The Trainee Company",
+   "kind": "company",
+   "url": "https://www.thetraineecompany.nl/vacatures",
+   "status": "ok",
+   "count": 5,
+   "pages": 1,
+   "message": "",
+   "duration_s": 7.9,
+   "usual": null
+  },
+  "trinamics": {
+   "name": "Trinamics (technical, NL-wide)",
+   "kind": "agency",
+   "url": "https://www.trinamics.nl/nl/technische-vacatures?page=1",
+   "status": "ok",
+   "count": 428,
+   "pages": 19,
+   "message": "",
+   "duration_s": 97.5,
+   "usual": null
+  },
+  "rabobank-starters": {
+   "name": "Rabobank starters / Early Career",
+   "kind": "company",
+   "url": "https://rabobank.jobs/nl/vacatures/?job_type[]=starters",
+   "status": "blocked",
+   "count": 0,
+   "pages": 0,
+   "message": "HTTP 403",
+   "duration_s": 1.3,
+   "usual": null
+  },
+  "science-at-work": {
+   "name": "Science at Work (lab / life sciences)",
+   "kind": "agency",
+   "url": "https://www.scienceatwork.nl/vacatures?page=1",
+   "status": "blocked",
+   "count": 12,
+   "pages": 1,
+   "message": "blocked/challenge page (Even geduld...)",
+   "duration_s": 7.0,
+   "usual": null
+  },
+  "picnic-nl": {
+   "name": "Picnic (NL jobs)",
+   "kind": "company",
+   "url": "https://jobs.picnic.app/en/vacancies",
+   "status": "ok",
+   "count": 91,
+   "pages": 37,
+   "message": "",
+   "duration_s": 205.6,
+   "usual": null
+  },
+  "demcon": {
+   "name": "Demcon (via Magnet.me)",
+   "kind": "company",
+   "url": "https://magnet.me/nl-NL/bedrijf/demcon/vacatures?tags=job",
+   "status": "ok",
+   "count": 20,
+   "pages": 1,
+   "message": "",
+   "duration_s": 7.3,
+   "usual": null
+  },
+  "mploy": {
+   "name": "Mploy Associates (via Magnet.me)",
+   "kind": "company",
+   "url": "https://magnet.me/nl-NL/bedrijf/mploy-associates/vacatures?tags=job",
+   "status": "ok",
+   "count": 4,
+   "pages": 1,
+   "message": "",
+   "duration_s": 7.0,
+   "usual": null
+  },
+  "laborie": {
+   "name": "Laborie (Jobvite)",
+   "kind": "company",
+   "url": "https://jobs.jobvite.com/laborie/jobs",
+   "status": "ok",
+   "count": 65,
+   "pages": 1,
+   "message": "robots.txt status 404",
+   "duration_s": 5.4,
+   "usual": null
+  },
+  "ats-global": {
+   "name": "ATS Global careers",
+   "kind": "company",
+   "url": "https://jobs.ats-global.com/",
+   "status": "ok",
+   "count": 1,
+   "pages": 1,
+   "message": "",
+   "duration_s": 5.0,
+   "usual": null
+  },
+  "nedfinity": {
+   "name": "Nedfinity careers",
+   "kind": "company",
+   "url": "https://www.nedfinity.com/careers",
+   "status": "empty",
+   "count": 0,
+   "pages": 1,
+   "message": "no job links found - page layout may have changed",
+   "duration_s": 21.3,
+   "usual": null
+  }
+ },
+ "run_at": "2026-11-28T12:02:55+00:00",
+ "problems": [
+  "Olympia (50 km): blocked - blocked/challenge page (Vercel Security Checkpoint)",
+  "Manpower (50 km): fail - RuntimeError: HTTP 502 on https://www.manpower.nl/nl/zoek-vacatures?page=16&latitude=52.5167747&longitude=6.083021899999999&place=Zwolle%2C+Netherlands&selectedDistance=50&ids=%7BselectedDistance%3A%5B0-50+km%5D%7D&sf=radius",
+  "Career Value (junior / starter / trainee): blocked - blocked/challenge page (Even geduld…)",
+  "Rabobank starters / Early Career: blocked - HTTP 403",
+  "Science at Work (lab / life sciences): blocked - blocked/challenge page (Even geduld...)"
+ ]
+}

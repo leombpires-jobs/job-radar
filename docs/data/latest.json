@@ -1,0 +1,21 @@
+{
+ "run_at": "2026-11-28T12:02:55+00:00",
+ "duration_s": 1391,
+ "counts": {
+  "active": 1988,
+  "new": 0,
+  "gone": 0,
+  "back": 0,
+  "baseline": 1988
+ },
+ "problems": [
+  "Olympia (50 km): blocked - blocked/challenge page (Vercel Security Checkpoint)",
+  "Manpower (50 km): fail - RuntimeError: HTTP 502 on https://www.manpower.nl/nl/zoek-vacatures?page=16&latitude=52.5167747&longitude=6.083021899999999&place=Zwolle%2C+Netherlands&selectedDistance=50&ids=%7BselectedDistance%3A%5B0-50+km%5D%7D&sf=radius",
+  "Career Value (junior / starter / trainee): blocked - blocked/challenge page (Even geduld…)",
+  "Rabobank starters / Early Career: blocked - HTTP 403",
+  "Science at Work (lab / life sciences): blocked - blocked/challenge page (Even geduld...)"
+ ],
+ "new": [],
+ "back": [],
+ "gone": []
+}
