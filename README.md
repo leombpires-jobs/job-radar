@@ -55,6 +55,15 @@ pip install -r scraper/requirements.txt && python -m playwright install chromium
 python scraper/radar.py --only randstad --dry-run --no-details -v
 ```
 
+## Olympia: "Send to radar" bookmark
+
+Olympia blocks the GitHub servers, so it's filled from your own browser instead:
+open `docs/bookmark.html` on the phone page (link at the bottom), install the bookmark,
+then open Olympia and tap it. It reads Olympia's list in your browser, hands it to the
+phone page, and after you tap **Save** the page commits it to `docs/data/inbox/` and starts
+a quick merge run (`only=inbox`, ~1-2 min, no Claude involved). Two calendar reminders a
+day: `docs/reminders.ics`.
+
 ## What "needs a look" means
 
 | status | meaning | jobs marked gone? |
