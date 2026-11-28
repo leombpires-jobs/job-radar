@@ -309,11 +309,12 @@
       "name": "Nedfinity careers",
       "kind": "company",
       "mode": "single",
-      "url": "https://www.nedfinity.com/careers",
+      "url": "https://www.nedfinity.com/werken-bij",
       "include": [
-        "nedfinity\\.com/.*(vacature|vacancies|vacancy|jobs?|careers)/.+"
+        "nedfinity\\.com/.*(vacature|vacancies|vacancy|jobs?|careers|werken-bij)/.+"
       ],
-      "optional": true
+      "optional": true,
+      "note": "careers page moved from /careers to /werken-bij (28 Nov); it listed no openings then, only an open application"
     }
   ]
 }
