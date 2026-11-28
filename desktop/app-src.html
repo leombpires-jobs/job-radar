@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job radar</title>
+<script type="application/json" id="claude-artifacts-manifest">{"permissions": ["full-access", "notifications", "menu-bar"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a calm instrument for a daily habit; plain words, one job per control
+   IDEA: a survey chart of the job market around Zwolle, with a sweep that reads it
+   PICTURE: the scope - contour rings, every job site a survey point, the count of finds at its heart
+   COLOUR and TYPE: land paper, sea disc, contour brown, ink; magenta only for what is new or moving; Overpass
+   LAYOUT: scope left, controls and the key on the right like a map legend; results, settings, log below */
+:root{color-scheme:light dark;
+  --bg:light-dark(#fbfbf2,#0d1c24);--ink:light-dark(#13242e,#e4edef);--soft:light-dark(#4f5f67,#9db1b9);
+  --sea:light-dark(#bfe3ee,#123447);--sea-2:light-dark(#a5d4e3,#184560);--brown:light-dark(#a8551b,#d88d52);
+  --hot:light-dark(#d6127e,#ff5aac);--panel:light-dark(#ffffff,#112631);--line:light-dark(#dcdfd2,#23404f);
+  --mute:light-dark(#b2bcb8,#4a6370);--btn:light-dark(#13242e,#e4edef);--btn-ink:light-dark(#fbfbf2,#0d1c24)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Overpass,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:3px}
+h1,h2{font-family:Overpass,system-ui,sans-serif;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,4.4vw,46px)}
+h2{font-size:22px;margin-bottom:12px}
+button,input{font:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.band{padding:clamp(22px,3.4vw,44px) max(4vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.top{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"head head" "scope side";gap:clamp(14px,2.6vw,34px);align-items:start}
+.head{grid-area:head;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px}
+.head p{margin:0;color:var(--soft)}
+.scope{grid-area:scope;position:relative;aspect-ratio:1;width:100%;max-width:560px;justify-self:center}
+.scope svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.heart{position:absolute;inset:34%;display:grid;place-content:center;text-align:center;pointer-events:none}
+.heart b{display:block;font:800 clamp(40px,8vw,70px)/1 Overpass,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.heart span{display:block;font-size:14px;line-height:1.3;color:var(--soft);margin-top:4px}
+.side{grid-area:side;display:grid;gap:14px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.go{font:800 20px/1 Overpass,system-ui,sans-serif;min-height:56px;padding:0 28px;border:0;border-radius:999px;background:var(--btn);color:var(--btn-ink)}
+.go[disabled]{opacity:.45;cursor:default}
+.quiet{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink)}
+.status{margin:0;min-height:3.1em;color:var(--ink)}
+.bar{height:6px;border-radius:3px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--hot);transition:width .4s}
+.key{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px 10px}
+.key h2{font-size:17px;margin-bottom:8px;display:flex;justify-content:space-between;gap:10px}
+.key h2 span{font:400 14px/1.6 Overpass,system-ui,sans-serif;color:var(--soft)}
+.key ol{list-style:none;margin:0;padding:0;columns:2 210px;column-gap:20px}
+.key li{display:flex;gap:8px;align-items:baseline;break-inside:avoid;padding:2px 0;font-size:14px;line-height:1.35}
+.key .nm{flex:1}
+.key .ct{font-variant-numeric:tabular-nums;color:var(--soft);white-space:nowrap}
+.key .why{display:block;font-size:13px;color:var(--brown)}
+.dot{width:10px;height:10px;border-radius:50%;flex:none;transform:translateY(1px);background:var(--mute)}
+.s-running{background:var(--hot)}.s-ok{background:var(--ink)}
+.s-empty,.s-skipped,.s-stopped{background:transparent;box-shadow:inset 0 0 0 2px var(--brown)}
+.s-blocked,.s-fail{background:var(--brown)}
+.legend-note{display:flex;flex-wrap:wrap;gap:4px 14px;margin:8px 0 0;padding:8px 0 0;border-top:1px solid var(--line);font-size:13px;color:var(--soft)}
+.legend-note span{display:inline-flex;gap:6px;align-items:center}
+.gate{background:var(--panel);border:1.5px solid var(--hot);border-radius:10px;padding:16px}
+.gate p{margin:0 0 12px}
+.results{border-top:1px solid var(--line)}
+.cols{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(18px,3vw,40px)}
+.newlist{list-style:none;margin:0;padding:0}
+.newlist li{padding:10px 0;border-bottom:1px solid var(--line)}
+.newlist a,.newlist .t{font-weight:600}
+.newlist .meta{display:block;font-size:14px;color:var(--soft)}
+.newlist .empty{color:var(--soft)}
+.problems{margin:0;padding-left:18px;color:var(--soft);font-size:15px}
+.settings{border-top:1px solid var(--line)}
+form{max-width:640px;display:grid;gap:16px}
+label{display:grid;gap:4px;font-weight:600}
+label small,.help{font-weight:400;font-size:14px;color:var(--soft)}
+input[type=text],input[type=password],input[type=time]{min-height:44px;font-size:16px;padding:8px 12px;border-radius:8px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);width:100%}
+input[type=time]{width:9em}
+.check{display:flex;gap:10px;align-items:center;font-weight:400}
+.check input{width:22px;height:22px;accent-color:var(--ink)}
+.times{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.saved{color:var(--soft);font-size:14px;min-height:1.4em;margin:0}
+details{border-top:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+pre{overflow-x:auto;white-space:pre-wrap;font-size:13px;line-height:1.5;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px;max-height:360px}
+footer{color:var(--soft);font-size:14px}
+footer p{margin:0}
+.pt{fill:var(--mute);stroke:var(--bg);stroke-width:2}
+.pt.s-running{fill:var(--hot);animation:pulse .9s ease-in-out infinite alternate}
+.pt.s-ok{fill:var(--ink)}
+.pt.s-empty,.pt.s-skipped,.pt.s-stopped{fill:var(--sea);stroke:var(--brown);stroke-width:2.5}
+.pt.s-blocked,.pt.s-fail{fill:var(--brown)}
+.sweep{transform-box:view-box;transform-origin:200px 200px;opacity:0;transition:opacity .4s}
+.running .sweep{opacity:1;animation:spin 3.6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{to{r:10px}}
+@media(prefers-reduced-motion:reduce){.running .sweep{animation:none}.pt.s-running{animation:none}}
+@media(max-width:760px){.top{grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "scope" "side"}.scope{max-width:420px}.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<main>
+  <section class="band">
+    <div class="wrap top" id="top">
+      <div class="head">
+        <h1>Job radar</h1>
+        <p id="sub">Reads your job sites on this computer and sends the finds to your radar.</p>
+      </div>
+      <div class="scope" aria-hidden="true">
+        <svg id="scope" viewBox="0 0 400 400"></svg>
+        <div class="heart"><b id="big">–</b><span id="cap">no search yet</span></div>
+      </div>
+      <div class="side">
+        <div class="gate" id="gate" hidden>
+          <p id="gate-text"></p>
+          <button class="go" id="gate-btn" type="button" hidden></button>
+        </div>
+        <div class="controls">
+          <button class="go" id="go" type="button" disabled>Search now</button>
+          <button class="quiet" id="stop" type="button" hidden>Stop</button>
+        </div>
+        <p class="status" id="status" role="status" aria-live="polite">Loading…</p>
+        <div class="bar"><i id="bar"></i></div>
+        <div class="key">
+          <h2>Sites <span id="key-sum"></span></h2>
+          <ol id="legend"></ol>
+          <p class="legend-note">
+            <span><i class="dot"></i>waiting</span><span><i class="dot s-running"></i>reading</span>
+            <span><i class="dot s-ok"></i>read</span><span><i class="dot s-empty"></i>nothing found</span>
+            <span><i class="dot s-blocked"></i>blocked or failed</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band results">
+    <div class="wrap cols">
+      <div>
+        <h2 id="new-title">New jobs</h2>
+        <ul class="newlist" id="newlist"><li class="empty">Your new finds show up here after a search.</li></ul>
+      </div>
+      <div>
+        <h2>Needs a look</h2>
+        <ul class="problems" id="problems"><li>Nothing yet.</li></ul>
+        <p class="help">The agent reviews the new jobs at 08:45 and 19:45, puts the good ones in your shortlist and sends you a notification.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band settings" id="settings">
+    <div class="wrap">
+      <h2>Settings</h2>
+      <form id="form" autocomplete="off">
+        <label for="f-token">GitHub token
+          <small id="token-state">Lets the app send its results to your radar. The same token as on your phone page works.
+            Make one at <a href="https://github.com/settings/personal-access-tokens/new">github.com/settings/personal-access-tokens/new</a>:
+            only the job-radar repository, with Contents and Actions set to "Read and write". It stays on this computer.</small>
+          <input type="password" id="f-token" spellcheck="false" placeholder="github_pat_…">
+        </label>
+        <label for="f-repo">Repository
+          <input type="text" id="f-repo" spellcheck="false">
+        </label>
+        <div>
+          <label class="check"><input type="checkbox" id="f-remind"> Remind me to search at</label>
+          <div class="times"><input type="time" id="f-r1" aria-label="first reminder"><span>and</span><input type="time" id="f-r2" aria-label="second reminder"></div>
+          <p class="help">Reminders come while the app is open (it can sit minimised). Your phone calendar has the same two reminders.</p>
+        </div>
+        <label class="check"><input type="checkbox" id="f-show"> Show the browser window while searching</label>
+        <label for="f-browser">Browser
+          <small>Found by itself. Only fill this in if you want another Chrome or Edge.</small>
+          <input type="text" id="f-browser" spellcheck="false">
+        </label>
+        <div class="controls"><button class="go" type="submit">Save</button><p class="saved" id="saved"></p></div>
+      </form>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <details id="logbox">
+        <summary>What happened (log)</summary>
+        <pre id="log">Nothing yet.</pre>
+        <div class="controls"><button class="quiet" id="open-log" type="button">Open the log file</button><button class="quiet" id="open-folder" type="button">Show the app's folder</button></div>
+      </details>
+    </div>
+  </section>
+
+  <footer class="band">
+    <div class="wrap">
+      <p>All jobs: <a href="https://leombpires-jobs.github.io/job-radar/">your radar page</a> · Shortlist: <a href="https://claude.ai/artifact/FJyH9YuxZeaqeK6GRfyWy8">your job sheet</a></p>
+    </div>
+  </footer>
+</main>
+
+<script type="application/json" id="embedded"><!--@EMBED@--></script>
+<script type="module">
+/*@COLLECTOR@*/
+
+// ------------------------------------------------------------------------------------------
+// The app: everything above is collector.js (same code as the tests run). Below: the window,
+// settings, the browser start-up, GitHub, reminders.
+{
+const EMBED = JSON.parse(document.getElementById('embedded').textContent);
+const $ = (id) => document.getElementById(id);
+const pad = (n) => String(n).padStart(2, '0');
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const isHttps = (u) => typeof u === 'string' && u.startsWith('https://');
+class Problem extends Error {}   // something he can fix himself: shown as it is
+
+const DEFAULT_CFG = {
+  token: '', repo: 'leombpires-jobs/job-radar', apiBase: 'https://api.github.com',
+  headless: true, browserPath: '', via: '',
+  reminders: ['08:15', '19:15'], remindersOn: true, last: null,
+};
+const S = {
+  desktop: null, platform: '', home: '', sep: '/', full: false, cfg: { ...DEFAULT_CFG },
+  running: false, abort: null, merging: false,
+  conf: EMBED.sources, sources: (EMBED.sources.sources || []).filter((s) => !s.disabled),
+  states: {}, logLines: [], fired: new Set(), done: 0,
+};
+try { for (const k of JSON.parse(localStorage.getItem('jr-fired') || '[]')) S.fired.add(k); } catch (e) { /* no storage: reminders may repeat after a reload */ }
+
+const P = (...parts) => [S.home, '.job-radar', ...parts].join(S.sep);
+
+// --- small UI helpers
+function log(msg) {
+  const d = new Date();
+  S.logLines.push(`${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}  ${msg}`);
+  if (S.logLines.length > 500) S.logLines.splice(0, S.logLines.length - 500);
+  $('log').textContent = S.logLines.join('\n');
+}
+const setStatus = (t) => { $('status').textContent = t; };
+const setProgress = (f) => { $('bar').style.width = `${Math.round(Math.max(0, Math.min(1, f)) * 100)}%`; };
+function setHeart(n, caption) { $('big').textContent = n === null || n === undefined ? '–' : String(n); $('cap').textContent = caption; }
+function fmtWhen(iso) {
+  const d = new Date(iso);
+  if (isNaN(d)) return '';
+  const today = new Date().toDateString() === d.toDateString();
+  return (today ? 'today ' : d.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' }) + ' ') + `${pad(d.getHours())}:${pad(d.getMinutes())}`;
+}
+const sourceName = (id) => (S.sources.find((s) => s.id === id) || {}).name || id;
+
+// --- the scope and the key
+const STATE_WORD = { wait: 'waiting', running: 'reading', ok: 'read', empty: 'nothing found', skipped: 'robots.txt says no',
+  blocked: 'blocked', fail: 'failed', stopped: 'stopped', later: 'left to GitHub' };
+
+function renderScope() {
+  const inner = S.sources.filter((s) => s.kind === 'agency');
+  const outer = S.sources.filter((s) => s.kind !== 'agency');
+  const pos = {};
+  const place = (arr, r, off) => arr.forEach((s, i) => {
+    const a = ((-90 + off + (i * 360) / arr.length) * Math.PI) / 180;
+    pos[s.id] = [200 + r * Math.cos(a), 200 + r * Math.sin(a)];
+  });
+  place(inner, 112, 0);
+  place(outer, 166, 180 / Math.max(outer.length, 1));
+  // the sweep starts outside the middle, so it never runs over the number there
+  const at = (r, deg) => `${(200 + r * Math.cos(deg * Math.PI / 180)).toFixed(1)} ${(200 + r * Math.sin(deg * Math.PI / 180)).toFixed(1)}`;
+  const rings = [56, 112, 166, 190].map((r, i) =>
+    `<circle cx="200" cy="200" r="${r}" fill="none" stroke="var(--brown)" stroke-width="${i === 3 ? 2 : 1}" stroke-opacity="${i === 3 ? 0.9 : 0.55}" ${i === 3 ? '' : 'stroke-dasharray="2 5"'}/>`).join('');
+  $('scope').innerHTML = `
+    <defs><linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="var(--hot)" stop-opacity="0"/><stop offset="1" stop-color="var(--hot)" stop-opacity=".28"/></linearGradient></defs>
+    <circle cx="200" cy="200" r="190" fill="var(--sea)"/>
+    <circle cx="200" cy="200" r="150" fill="var(--sea-2)" fill-opacity=".45"/>
+    <circle cx="200" cy="200" r="84" fill="var(--sea)"/>
+    ${rings}
+    <path d="M200 10V390M10 200H390" stroke="var(--brown)" stroke-opacity=".35" stroke-width="1"/>
+    <g class="sweep"><path d="M${at(86, -90)}L${at(190, -90)}A190 190 0 0 1 ${at(190, -44)}L${at(86, -44)}A86 86 0 0 0 ${at(86, -90)}Z" fill="url(#sw)"/>
+      <path d="M${at(86, -44)}L${at(190, -44)}" stroke="var(--hot)" stroke-width="2"/></g>
+    ${S.sources.map((s) => `<circle class="pt s-${esc(stateOf(s.id))}" data-id="${esc(s.id)}" cx="${pos[s.id][0].toFixed(1)}" cy="${pos[s.id][1].toFixed(1)}" r="7"><title>${esc(s.name || s.id)}</title></circle>`).join('')}`;
+}
+
+const stateOf = (id) => (S.states[id] && S.states[id].state) || 'wait';
+
+function renderLegend() {
+  const ol = $('legend');
+  ol.textContent = '';
+  for (const s of S.sources) {
+    const st = S.states[s.id] || { state: 'wait' };
+    const li = document.createElement('li');
+    li.dataset.id = s.id;
+    const dot = document.createElement('i');
+    dot.className = `dot s-${st.state}`;
+    dot.title = STATE_WORD[st.state] || st.state;
+    const nm = document.createElement('span');
+    nm.className = 'nm';
+    nm.textContent = s.name || s.id;
+    if (['blocked', 'fail', 'skipped', 'empty', 'later'].includes(st.state) && st.message) {
+      const why = document.createElement('span');
+      why.className = 'why';
+      why.textContent = `${STATE_WORD[st.state] || st.state}: ${st.message}`.slice(0, 120);
+      nm.append(why);
+    }
+    const ct = document.createElement('span');
+    ct.className = 'ct';
+    ct.textContent = st.state === 'wait' ? '' : st.count === undefined ? '' : `${st.count}`;
+    li.append(dot, nm, ct);
+    ol.append(li);
+  }
+  const done = Object.values(S.states).filter((x) => !['wait', 'running'].includes(x.state)).length;
+  $('key-sum').textContent = S.running ? `${done} of ${S.sources.length} done` : `${S.sources.length} sites`;
+}
+
+function onSource(id, p) {
+  S.states[id] = { ...(S.states[id] || {}), ...p };
+  const pt = document.querySelector(`#scope .pt[data-id="${CSS.escape(id)}"]`);
+  if (pt) pt.setAttribute('class', `pt s-${p.state}`);
+  renderLegend();
+  const all = Object.values(S.states);
+  const done = all.filter((x) => !['wait', 'running'].includes(x.state)).length;
+  const links = all.reduce((n, x) => n + (x.count || 0), 0);
+  setHeart(links, 'job links found so far');
+  setProgress(0.06 + 0.72 * (done / Math.max(1, S.sources.length)));
+  const reading = S.sources.filter((s) => stateOf(s.id) === 'running').map((s) => s.name || s.id);
+  if (reading.length) setStatus(`Reading ${reading.join(', ')}…`);
+}
+
+function setRunning(on) {
+  S.running = on;
+  $('top').classList.toggle('running', on);
+  $('go').disabled = on || !S.full;
+  $('go').textContent = on ? 'Searching…' : 'Search now';
+  $('stop').hidden = !on;
+  $('stop').disabled = false;
+  $('stop').textContent = 'Stop';
+  setTray();
+}
+
+// --- new jobs and problems from the radar's latest.json
+function payText(h) {
+  if (!h || !h.pay_month_min) return '';
+  const f = (n) => Math.round(n).toLocaleString('en-GB');
+  return h.pay_month_max && h.pay_month_max !== h.pay_month_min ? `€${f(h.pay_month_min)}–${f(h.pay_month_max)} a month` : `€${f(h.pay_month_min)} a month`;
+}
+function flagsText(h) {
+  if (!h) return '';
+  const out = [];
+  if (h.track === 'dev') out.push('developer');
+  else if (h.track === 'stepup') out.push('step-up');
+  else if (h.track === 'both') out.push('step-up / developer');
+  if (h.dutch_required) out.push('Dutch asked');
+  if (h.heavy) out.push('lifting?');
+  return out.join(' · ');
+}
+function renderNew(list, title) {
+  $('new-title').textContent = title;
+  const ul = $('newlist');
+  ul.textContent = '';
+  if (!list.length) {
+    const li = document.createElement('li');
+    li.className = 'empty';
+    li.textContent = 'Nothing new this time.';
+    ul.append(li);
+    return;
+  }
+  for (const j of list.slice(0, 40)) {
+    const li = document.createElement('li');
+    const t = document.createElement(isHttps(j.url) ? 'a' : 'span');
+    t.className = 't';
+    if (isHttps(j.url)) { t.href = j.url; t.rel = 'noopener'; }
+    t.textContent = j.title || j.url || '(no title)';
+    const meta = document.createElement('span');
+    meta.className = 'meta';
+    meta.textContent = [sourceName(j.source), payText(j.hints), flagsText(j.hints)].filter(Boolean).join(' · ');
+    li.append(t, meta);
+    ul.append(li);
+  }
+  if (list.length > 40) {
+    const li = document.createElement('li');
+    li.className = 'empty';
+    li.textContent = `…and ${list.length - 40} more on your radar page.`;
+    ul.append(li);
+  }
+}
+function renderProblems(list) {
+  const ul = $('problems');
+  ul.textContent = '';
+  for (const p of (list && list.length ? list : ['Nothing - every site was read.']).slice(0, 12)) {
+    const li = document.createElement('li');
+    li.textContent = String(p).slice(0, 200);
+    ul.append(li);
+  }
+}
+// what each site did, kept with the last result so the scope shows it when the app opens
+const keepStates = () => Object.fromEntries(Object.entries(S.states).map(([id, x]) =>
+  [id, { state: x.state, count: x.count || 0, message: String(x.message || '').slice(0, 120) }]));
+
+function showLast() {
+  const l = S.cfg.last;
+  if (!l) { setHeart(null, 'no search yet'); return; }
+  if (l.states && !S.running) { S.states = { ...l.states }; renderScope(); renderLegend(); }
+  setHeart(l.new ?? null, `new jobs, ${fmtWhen(l.at)}`);
+  renderNew(l.top || [], `New jobs (${fmtWhen(l.at)})`);
+  renderProblems(l.problems);
+}
+
+// --- icons, drawn here so the app has its own
+function drawIcon(size = 256) {
+  const c = document.createElement('canvas');
+  c.width = c.height = size;
+  const g = c.getContext('2d');
+  const cx = size / 2, cy = size / 2, R = size * 0.37;
+  g.fillStyle = '#13242e';
+  g.beginPath(); g.roundRect(0, 0, size, size, size * 0.22); g.fill();
+  g.fillStyle = '#1f5873';
+  g.beginPath(); g.arc(cx, cy, R, 0, Math.PI * 2); g.fill();
+  g.strokeStyle = '#bfe3ee';
+  g.lineWidth = size * 0.012;
+  for (const k of [0.36, 0.7]) { g.globalAlpha = 0.5; g.beginPath(); g.arc(cx, cy, R * k, 0, Math.PI * 2); g.stroke(); }
+  g.globalAlpha = 1;
+  g.lineWidth = size * 0.02;
+  g.beginPath(); g.arc(cx, cy, R, 0, Math.PI * 2); g.stroke();
+  const a = -Math.PI / 2 + 0.95;
+  g.fillStyle = 'rgba(214,18,126,0.32)';
+  g.beginPath(); g.moveTo(cx, cy); g.arc(cx, cy, R, -Math.PI / 2, a); g.closePath(); g.fill();
+  g.strokeStyle = '#ff5aac';
+  g.beginPath(); g.moveTo(cx, cy); g.lineTo(cx + R * Math.cos(a), cy + R * Math.sin(a)); g.stroke();
+  const dot = (ang, r, col, rad) => { g.fillStyle = col; g.beginPath(); g.arc(cx + R * r * Math.cos(ang), cy + R * r * Math.sin(ang), size * rad, 0, Math.PI * 2); g.fill(); };
+  dot(-Math.PI / 2 + 0.6, 0.62, '#d6127e', 0.05);
+  dot(Math.PI * 0.75, 0.5, '#fbfbf2', 0.03);
+  dot(Math.PI * 0.15, 0.82, '#fbfbf2', 0.03);
+  return c.toDataURL('image/png');
+}
+function drawTrayIcon(size = 44) {
+  const c = document.createElement('canvas');
+  c.width = c.height = size;
+  const g = c.getContext('2d');
+  const cx = size / 2, cy = size / 2, R = size * 0.42;
+  g.strokeStyle = '#000';
+  g.fillStyle = '#000';
+  g.lineWidth = size * 0.09;
+  g.beginPath(); g.arc(cx, cy, R, 0, Math.PI * 2); g.stroke();
+  const a = -Math.PI / 2 + 0.95;
+  g.beginPath(); g.moveTo(cx, cy); g.lineTo(cx + R * Math.cos(a), cy + R * Math.sin(a)); g.stroke();
+  g.beginPath(); g.arc(cx - R * 0.35, cy + R * 0.2, size * 0.09, 0, Math.PI * 2); g.fill();
+  return c.toDataURL('image/png');
+}
+
+async function setTray() {
+  const d = S.desktop;
+  if (!d || !d.tray || !S.full) return;
+  try {
+    if ((await d.permissions.state('menu-bar')) !== 'granted') return;
+    const l = S.cfg.last;
+    const lastLine = l ? `Last search ${fmtWhen(l.at)}: ${l.new ?? '?'} new` : 'No search yet';
+    await d.tray.set({
+      icon: drawTrayIcon(),
+      toolTip: S.running ? 'Searching…' : lastLine,
+      menu: [
+        { label: S.running ? 'Searching…' : 'Search now', enabled: !S.running, click: () => { search(); } },
+        { label: 'Show Job radar', click: () => { d.window.show().catch(() => {}); } },
+        { type: 'separator' },
+        { label: lastLine, enabled: false },
+      ],
+    });
+  } catch (e) { log('menu bar item: ' + e.message); }
+}
+
+async function notify(body) {
+  const d = S.desktop;
+  try {
+    if (d && d.notification && (await d.permissions.state('notifications')) === 'granted') await d.notification.show({ body: body.slice(0, 300) });
+  } catch (e) { log('notification: ' + e.message); }
+}
+
+// --- settings file (~/.job-radar/config.json)
+async function loadConfig() {
+  try {
+    const raw = await S.desktop.fs.readFile(P('config.json'), 'utf8');
+    S.cfg = { ...DEFAULT_CFG, ...JSON.parse(raw) };
+  } catch (e) {
+    if (!String(e.message).startsWith('ENOENT')) log("couldn't read the settings: " + e.message);
+    S.cfg = { ...DEFAULT_CFG };
+  }
+}
+async function saveConfig() {
+  await S.desktop.fs.mkdir(P(), { recursive: true }).catch(() => {});
+  await S.desktop.fs.writeFile(P('config.json'), JSON.stringify(S.cfg, null, 2), 'utf8');
+}
+function fillForm() {
+  $('f-token').value = '';
+  $('f-token').placeholder = S.cfg.token ? 'saved - paste a new one to replace it' : 'github_pat_…';
+  $('f-repo').value = S.cfg.repo;
+  $('f-remind').checked = !!S.cfg.remindersOn;
+  $('f-r1').value = S.cfg.reminders[0] || '';
+  $('f-r2').value = S.cfg.reminders[1] || '';
+  $('f-show').checked = !S.cfg.headless;
+  $('f-browser').value = S.cfg.browserPath || '';
+}
+$('form').addEventListener('submit', async (ev) => {
+  ev.preventDefault();
+  if (!S.full) { $('saved').textContent = 'Allow the app first (button at the top).'; return; }
+  const tok = $('f-token').value.trim();
+  if (tok && !/^(github_pat_|ghp_)[A-Za-z0-9_]{20,}$/.test(tok)) { $('saved').textContent = "That doesn't look like a GitHub token (they start with github_pat_)."; return; }
+  if (tok) S.cfg.token = tok;
+  S.cfg.repo = $('f-repo').value.trim() || DEFAULT_CFG.repo;
+  S.cfg.remindersOn = $('f-remind').checked;
+  S.cfg.reminders = [$('f-r1').value, $('f-r2').value].filter((t) => /^\d\d:\d\d$/.test(t));
+  S.cfg.headless = !$('f-show').checked;
+  const bp = $('f-browser').value.trim();
+  if (bp && !(await S.desktop.fs.exists(bp).catch(() => false))) { $('saved').textContent = 'There is no browser at that path.'; return; }
+  S.cfg.browserPath = bp;
+  try {
+    await saveConfig();
+    fillForm();
+    $('saved').textContent = 'Saved.';
+    if (!S.running) setStatus(readyLine());
+  } catch (e) { $('saved').textContent = "Couldn't save: " + e.message; }
+});
+
+// --- processes: the desktop API's ChildProcess, shaped the way collector.js wants it
+function spawnProc(cmd, args) {
+  const p = S.desktop.childProcess.spawn(cmd, args);
+  const exits = [];
+  let done = false, code = null, why = '';
+  const exited = (c, w) => {
+    if (done) return;
+    done = true; code = c; why = w || '';
+    for (const cb of exits.splice(0)) { try { cb(code, why); } catch (e) { /* keep going */ } }
+  };
+  p.on('close', (c) => exited(c));
+  // 'close' waits for the last output; 'exit' is only the back-up
+  p.on('exit', (c) => setTimeout(() => exited(c), 1000));
+  p.on('error', (e) => exited(-1, e && e.message));
+  return {
+    onStdout: (cb) => p.stdout.on('data', (chunk) => cb(String(chunk))),
+    onStderr: (cb) => p.stderr.on('data', (chunk) => cb(String(chunk))),
+    onExit: (cb) => { if (done) cb(code, why); else exits.push(cb); },
+    write: (text) => p.stdin.write(text),
+    end: () => p.stdin.end(),
+    kill: () => p.kill(),
+  };
+}
+function runProc(cmd, args, input) {
+  return new Promise((resolve) => {
+    const p = spawnProc(cmd, args);
+    let out = '', err = '';
+    p.onStdout((c) => { out += c; });
+    p.onStderr((c) => { err += c; });
+    p.onExit((code, why) => resolve({ code, stdout: out, stderr: err || why }));
+    const w = input == null ? Promise.resolve() : Promise.resolve(p.write(input));
+    w.then(() => p.end()).catch(() => {});
+  });
+}
+
+// --- finding and starting the browser
+async function findBrowser() {
+  const h = S.home;
+  const list = S.platform === 'win32' ? [
+    'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
+    'C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe',
+    `${h}\\AppData\\Local\\Google\\Chrome\\Application\\chrome.exe`,
+    'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe',
+    'C:\\Program Files\\Microsoft\\Edge\\Application\\msedge.exe',
+    'C:\\Program Files\\BraveSoftware\\Brave-Browser\\Application\\brave.exe',
+  ] : S.platform === 'darwin' ? [
+    '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+    `${h}/Applications/Google Chrome.app/Contents/MacOS/Google Chrome`,
+    '/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge',
+    '/Applications/Chromium.app/Contents/MacOS/Chromium',
+    '/Applications/Brave Browser.app/Contents/MacOS/Brave Browser',
+  ] : ['/usr/bin/google-chrome', '/usr/bin/google-chrome-stable', '/usr/bin/chromium', '/usr/bin/chromium-browser',
+    '/snap/bin/chromium', '/usr/bin/microsoft-edge', '/usr/bin/brave-browser'];
+  for (const f of list) if (await S.desktop.fs.exists(f).catch(() => false)) return f;
+  return '';
+}
+
+// Tries the ways to reach the browser, the one that worked last time first. Returns null when
+// none works: then the plain page lists are read one page at a time (collectSimple).
+async function connectBrowser(path) {
+  const order = S.platform === 'win32' ? ['relay', 'websocket'] : ['pipe', 'websocket'];
+  if (order.includes(S.cfg.via)) order.sort((a, b) => (b === S.cfg.via) - (a === S.cfg.via));
+  if (S.platform === 'win32') await S.desktop.fs.writeFile(P('relay.ps1'), EMBED.relay, 'utf8');
+  for (const via of order) {
+    if (S.abort.signal.aborted) return null;
+    // one profile folder per way, so a browser that is still closing can't get in the next one's way
+    const profile = P(`browser-${via}`);
+    const portFile = profile + S.sep + 'DevToolsActivePort';
+    await S.desktop.fs.mkdir(profile, { recursive: true }).catch(() => {});
+    await S.desktop.fs.rm(portFile, { force: true }).catch(() => {});
+    try {
+      const b = await launchBrowser(spawnProc, path, profile, {
+        headless: S.cfg.headless, via, portFile, timeoutMs: 30000,
+        readFile: (f) => S.desktop.fs.readFile(f, 'utf8'),
+        relay: (wsUrl) => ['powershell.exe', ['-NoLogo', '-NoProfile', '-NonInteractive', '-WindowStyle', 'Hidden',
+          '-ExecutionPolicy', 'Bypass', '-File', P('relay.ps1'), '-Url', wsUrl]],
+      });
+      log(`browser: ${b.product} (connected via ${via})`);
+      if (S.cfg.via !== via) { S.cfg.via = via; await saveConfig().catch(() => {}); }
+      return b;
+    } catch (e) {
+      log(`browser via ${via} didn't work: ${e.message}`);
+    }
+  }
+  return null;
+}
+
+function dumper(path) {
+  const profile = P('browser-dump');
+  return (url) => new Promise((resolve) => {
+    const p = spawnProc(path, [`--user-data-dir=${profile}`, ...BROWSER_ARGS, '--headless=new', '--dump-dom', '--virtual-time-budget=6000', url]);
+    let out = '';
+    p.onStdout((c) => { out += c; });
+    p.onExit(() => resolve(out));
+    Promise.resolve(p.end()).catch(() => {});
+  });
+}
+
+// --- GitHub: through the running browser, or curl when there's no browser connection
+const FETCH_JS = `async ([method, url, headers, body]) => {
+  const r = await fetch(url, { method, headers, body: body == null ? undefined : body, cache: 'no-store' });
+  return { status: r.status, text: await r.text() };
+}`;
+
+async function githubViaBrowser(browser) {
+  const tab = await Tab.open(browser.cdp);
+  // from GitHub's own page the calls are same-origin: no CORS questions
+  try { await tab.goto(S.cfg.apiBase.replace(/\/$/, '') + '/', 30000); } catch (e) { log('GitHub page: ' + e.message); }
+  return async (method, url, headers, body) => {
+    try { return await tab.evaluate(FETCH_JS, [method, url, headers, body]); } catch (e) {
+      throw new Problem(/Failed to fetch|NetworkError|ERR_/i.test(e.message) ? "Couldn't reach GitHub - is the internet on?" : e.message);
+    }
+  };
+}
+
+async function githubViaCurl() {
+  const curl = S.platform === 'win32' ? 'curl.exe' : 'curl';
+  const v = await runProc(curl, ['--version']);
+  if (v.code !== 0) return null;
+  return async (method, url, headers, body) => {
+    // the token goes in through stdin (-K -), never on the command line
+    const args = ['-sS', '-X', method, '--max-time', '180', '-K', '-', '-w', '\\n#status=%{http_code}', url];
+    if (body != null) {
+      await S.desktop.fs.writeFile(P('request.json'), body, 'utf8');
+      args.push('--data-binary', '@' + P('request.json'));
+    }
+    const conf = Object.entries(headers).map(([k, val]) => `header = "${k}: ${val}"`).join('\n') + '\n';
+    const r = await runProc(curl, args, conf);
+    const m = r.stdout.match(/\n#status=(\d{3})\s*$/);
+    if (!m || m[1] === '000') throw new Problem("Couldn't reach GitHub - is the internet on? " + String(r.stderr || '').trim().slice(0, 160));
+    return { status: +m[1], text: r.stdout.slice(0, m.index) };
+  };
+}
+
+class GitHub {
+  constructor(request) {
+    this.request = request;
+    this.base = S.cfg.apiBase.replace(/\/$/, '');
+    this.repo = S.cfg.repo;
+  }
+
+  async call(method, path, { body = null, raw = false } = {}) {
+    const headers = { Authorization: `Bearer ${S.cfg.token}`, 'X-GitHub-Api-Version': '2022-11-28',
+      Accept: raw ? 'application/vnd.github.raw+json' : 'application/vnd.github+json' };
+    if (body != null) headers['Content-Type'] = 'application/json';
+    const r = await this.request(method, this.base + path, headers, body == null ? null : JSON.stringify(body));
+    if (r.status === 401) throw new Problem("GitHub didn't accept the token - it may have expired. Make a new one and paste it in Settings.");
+    if (r.status === 403 && /not accessible|permission/i.test(r.text)) {
+      throw new Problem('The token is missing a permission: it needs Contents and Actions, both "Read and write", for job-radar.');
+    }
+    return r;
+  }
+
+  async file(path) {
+    const r = await this.call('GET', `/repos/${this.repo}/contents/${path}?ref=main`, { raw: true });
+    if (r.status === 404) return null;
+    if (r.status !== 200) throw new Error(`reading ${path} from GitHub gave ${r.status}`);
+    return r.text;
+  }
+
+  async create(path, b64, message) {
+    const r = await this.call('PUT', `/repos/${this.repo}/contents/${path}`, { body: { message, content: b64, branch: 'main' } });
+    if (r.status === 200 || r.status === 201) return;
+    // already there: an earlier try got through after all
+    if (r.status === 422 && /sha/i.test(r.text)) return;
+    if (r.status === 404) throw new Problem(`GitHub can't find ${this.repo} with this token. Check the repository in Settings, and that the token includes it.`);
+    throw new Error(`saving to GitHub gave ${r.status}: ${r.text.slice(0, 160)}`);
+  }
+
+  async dispatchMerge() {
+    const r = await this.call('POST', `/repos/${this.repo}/actions/workflows/scrape.yml/dispatches`, { body: { ref: 'main', inputs: { only: 'inbox' } } });
+    if (r.status !== 204 && r.status !== 200) throw new Error(`starting the merge gave ${r.status}: ${r.text.slice(0, 160)}`);
+  }
+
+  async mergeRun(since) {
+    const r = await this.call('GET', `/repos/${this.repo}/actions/workflows/scrape.yml/runs?event=workflow_dispatch&per_page=5`);
+    if (r.status !== 200) return null;
+    const runs = (JSON.parse(r.text).workflow_runs || []).filter((x) => Date.parse(x.created_at) >= since - 120000);
+    return runs.sort((a, b) => Date.parse(b.created_at) - Date.parse(a.created_at))[0] || null;
+  }
+}
+
+// --- results waiting to be sent (~/.job-radar/outbox), so a failed upload loses nothing
+async function saveOutbox(payload) {
+  const b64 = await gzipBase64(JSON.stringify(payload));
+  const name = `device-${payload.collected_at.replace(/[:.]/g, '-')}.json.gz`;
+  await S.desktop.fs.mkdir(P('outbox'), { recursive: true });
+  await S.desktop.fs.writeFile(P('outbox', name + '.b64'), b64, 'utf8');
+  log(`results saved on this computer: ${name} (${Math.round(b64.length / 1024)} KB)`);
+  return name;
+}
+async function waitingFiles() {
+  const list = await S.desktop.fs.readdir(P('outbox')).catch(() => []);
+  return list.filter((e) => e.isFile && e.name.endsWith('.json.gz.b64')).map((e) => e.name).sort();
+}
+async function sendOutbox(gh) {
+  let sent = 0;
+  for (const f of await waitingFiles()) {
+    const b64 = await S.desktop.fs.readFile(P('outbox', f), 'utf8');
+    await gh.create(`docs/data/inbox/${f.replace(/\.b64$/, '')}`, b64, 'radar: jobs read on my computer');
+    await S.desktop.fs.mkdir(P('sent'), { recursive: true });
+    await S.desktop.fs.rename(P('outbox', f), P('sent', f));
+    log(`sent to GitHub: ${f.replace(/\.b64$/, '')}`);
+    sent++;
+  }
+  // keep the last 10 sent files, for checking back
+  const old = (await S.desktop.fs.readdir(P('sent')).catch(() => [])).filter((e) => e.isFile).map((e) => e.name).sort();
+  for (const f of old.slice(0, Math.max(0, old.length - 10))) await S.desktop.fs.rm(P('sent', f), { force: true }).catch(() => {});
+  return sent;
+}
+
+// --- the search
+const stripLead = (js) => {
+  const lines = js.split('\n');
+  let i = 0;
+  while (i < lines.length && (!lines[i].trim() || lines[i].trim().startsWith('//'))) i++;
+  return lines.slice(i).join('\n');
+};
+
+async function siteList(gh) {
+  let conf = EMBED.sources, extractJs = EMBED.extract, from = 'the copy inside the app';
+  try {
+    const [sj, ej] = [await gh.file('scraper/sources.json'), await gh.file('scraper/extract.js')];
+    if (sj) conf = JSON.parse(sj);
+    if (ej) extractJs = stripLead(ej);
+    if (sj && ej) from = 'GitHub';
+  } catch (e) {
+    if (e instanceof Problem) throw e;
+    log("couldn't get the list of sites from GitHub, using the app's own copy: " + e.message);
+  }
+  let known = new Set();
+  try {
+    const jj = await gh.file('docs/data/jobs.json');
+    if (jj) known = new Set((JSON.parse(jj).jobs || []).map((j) => j.url));
+  } catch (e) {
+    if (e instanceof Problem) throw e;
+    log("couldn't read the radar's job list (ad texts get fetched for everything): " + e.message);
+  }
+  log(`list of sites from ${from}; the radar knows ${known.size} jobs`);
+  return { conf, extractJs, known };
+}
+
+async function search() {
+  if (S.running) return;
+  if (!S.full) { setStatus('Allow the app first - the button is at the top.'); return; }
+  if (!S.cfg.token) {
+    setStatus('Paste your GitHub token in Settings first: it lets the app send the jobs to your radar.');
+    $('settings').scrollIntoView({ behavior: 'smooth' });
+    $('f-token').focus();
+    return;
+  }
+  // notifications and the menu bar item are asked once, from this press, if they haven't been yet
+  const ps = await S.desktop.permissions.state().catch(() => ({}));
+  const ask = ['notifications', 'menu-bar'].filter((k) => ps[k] === 'prompt');
+  if (ask.length) await S.desktop.permissions.request(ask).catch(() => {});
+  S.abort = new AbortController();
+  S.states = {};
+  S.logLines = [];
+  setRunning(true);
+  setProgress(0.01);
+  renderScope();
+  renderLegend();
+  log(`search started (${S.platform})`);
+  let browser = null, payload = null;
+  try {
+    const path = S.cfg.browserPath || (await findBrowser());
+    if (!path) throw new Problem('No Chrome or Edge found on this computer. Install Google Chrome, or put the path to your browser in Settings.');
+    log('browser program: ' + path);
+    setStatus('Starting the browser in the background…');
+    browser = await connectBrowser(path);
+    let request = browser ? await githubViaBrowser(browser) : await githubViaCurl();
+    if (!request) throw new Problem("The browser didn't connect and there's no other way to reach GitHub here. The log below says what happened.");
+    const gh = new GitHub(request);
+
+    setStatus('Getting the list of sites…');
+    setProgress(0.03);
+    const site = await siteList(gh);
+    S.conf = site.conf;
+    S.sources = (site.conf.sources || []).filter((s) => !s.disabled);
+    renderScope();
+    renderLegend();
+
+    const waiting = await waitingFiles();
+    if (waiting.length) {
+      setStatus('Sending results from an earlier search first…');
+      await sendOutbox(gh).catch((e) => { if (e instanceof Problem) throw e; log('earlier results: ' + e.message); });
+    }
+
+    setStatus('Reading the sites…');
+    setProgress(0.06);
+    const common = { sources: S.sources, cfg: S.conf.defaults || {}, onProgress: onSource, signal: S.abort.signal };
+    if (browser) {
+      payload = await collect({ ...common, browser, extractJs: site.extractJs, knownUrls: site.known,
+        onDetail: (n, of) => { setStatus(`Saving the ad texts of new jobs: ${n} of ${of}…`); setProgress(0.78 + 0.08 * (n / Math.max(1, of))); } });
+    } else {
+      log('no live connection to the browser: reading the plain page lists one page at a time; the rest stays with the GitHub run');
+      payload = await collectSimple({ ...common, dump: dumper(path) });
+    }
+    // a site stopped before it found anything says nothing about the site: leave it out
+    for (const [id, x] of Object.entries(payload.sources)) if (x.status === 'stopped' && !x.items.length) delete payload.sources[id];
+    const parts = Object.values(payload.sources);
+    const links = parts.reduce((n, x) => n + x.items.length, 0);
+    const ok = parts.filter((x) => x.status === 'ok').length;
+    log(`read ${ok} of ${S.sources.length} sites, ${links} job links`);
+    if (!links) throw new Problem(S.abort.signal.aborted ? 'Stopped before anything was found.' : "Couldn't read any site - is the internet on? The log below has the details.");
+
+    await saveOutbox(payload);
+    setStatus('Sending the results to GitHub…');
+    setProgress(0.88);
+    await sendOutbox(gh);
+    await mergeAndShow(gh, payload);
+  } catch (e) {
+    const msg = e instanceof Problem ? e.message : `Something went wrong: ${e.message}`;
+    log('stopped: ' + (e.stack || e.message));
+    setStatus(msg + ((await waitingFiles().catch(() => [])).length ? ' The jobs that were read are kept and go with the next search.' : ''));
+    setProgress(0);
+    if (payload) notify('Job radar: the search stopped before the end - open the app to see why.');
+  } finally {
+    if (browser) await browser.close().catch(() => {});
+    setRunning(false);
+    renderLegend();
+    await S.desktop.fs.writeFile(P('last-run.log'), S.logLines.join('\n') + '\n', 'utf8').catch(() => {});
+  }
+}
+
+async function mergeAndShow(gh, payload) {
+  const parts = Object.values(payload.sources);
+  const ok = parts.filter((x) => x.status === 'ok').length;
+  const total = S.sources.length;
+  const since = Date.now();
+  try {
+    await gh.dispatchMerge();
+  } catch (e) {
+    log('merge: ' + e.message);
+    finishWithout(`Sent. GitHub didn't start the merge (${e.message}) - your jobs are safe there and the 05:17 run merges them.`, ok, total);
+    return;
+  }
+  S.merging = true;
+  $('stop').textContent = "Don't wait";
+  let run = null;
+  const end = Date.now() + 12 * 60000;
+  while (Date.now() < end && !S.abort.signal.aborted) {
+    await sleep(run ? 8000 : 5000);
+    run = await gh.mergeRun(since).catch(() => run);
+    const mins = Math.max(1, Math.round((Date.now() - since) / 60000));
+    setStatus(run ? `Merging on GitHub (${run.status.replace('_', ' ')}, ${mins} min)…` : 'Waiting for GitHub to start the merge…');
+    setProgress(Math.min(0.99, 0.9 + (Date.now() - since) / (25 * 60000)));
+    if (run && run.status === 'completed') break;
+    if (!run && Date.now() - since > 4 * 60000) break;
+  }
+  S.merging = false;
+  if (!run || run.status !== 'completed') {
+    finishWithout('Sent. GitHub is still merging - the new jobs show up on your radar page in a few minutes.', ok, total);
+    return;
+  }
+  if (run.conclusion !== 'success') {
+    log(`merge run ${run.html_url || ''} ended: ${run.conclusion}`);
+    finishWithout(`Sent, but the merge on GitHub ended with "${run.conclusion}". Your jobs are kept there and the next run merges them.`, ok, total);
+    return;
+  }
+  const latest = JSON.parse((await gh.file('docs/data/latest.json')) || '{}');
+  const c = latest.counts || {};
+  const n = c.new || 0;
+  setProgress(1);
+  setStatus(`Done: ${ok} of ${total} sites read. ${n} new, ${c.back || 0} back, ${c.gone || 0} gone - ${c.active ?? '?'} jobs on your radar.`);
+  S.cfg.last = { at: new Date().toISOString(), new: n, ok, total, problems: latest.problems || [], states: keepStates(),
+    top: (latest.new || []).slice(0, 60).map((j) => ({ title: j.title, url: j.url, source: j.source, hints: j.hints || {} })) };
+  await saveConfig().catch(() => {});
+  showLast();
+  S.desktop.app.dock.setBadge(n ? String(n) : '').catch(() => {});
+  notify(`Job radar: ${n} new job${n === 1 ? '' : 's'} (${ok} of ${total} sites read). The agent reviews them at the next check.`);
+}
+
+function finishWithout(text, ok, total) {
+  setStatus(text);
+  setProgress(1);
+  S.cfg.last = { ...(S.cfg.last || {}), at: new Date().toISOString(), new: null, ok, total, states: keepStates() };
+  saveConfig().catch(() => {});
+  setHeart(null, 'see your radar page');
+  notify(`Job radar: ${ok} of ${total} sites read and sent. The new jobs show up on your radar page shortly.`);
+}
+
+$('go').addEventListener('click', () => { search(); });
+$('stop').addEventListener('click', () => {
+  if (!S.abort) return;
+  S.abort.abort();
+  $('stop').disabled = true;
+  $('stop').textContent = S.merging ? 'Stopped waiting' : 'Stopping…';
+  if (!S.merging) setStatus('Stopping - the sites read so far still get sent…');
+});
+$('open-log').addEventListener('click', () => { if (S.full) S.desktop.shell.openPath(P('last-run.log')).catch((e) => log('open log: ' + e.message)); });
+$('open-folder').addEventListener('click', () => { if (S.full) S.desktop.shell.showItemInFolder(P('config.json')).catch((e) => log('show folder: ' + e.message)); });
+
+// --- reminders (while the app is open)
+function tick() {
+  if (!S.full || !S.cfg.remindersOn || S.running) return;
+  const d = new Date();
+  const day = `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+  const now = d.getHours() * 60 + d.getMinutes();
+  for (const t of S.cfg.reminders) {
+    const m = /^(\d\d):(\d\d)$/.exec(t);
+    if (!m) continue;
+    const key = `${day} ${t}`;
+    const late = now - (+m[1] * 60 + +m[2]);
+    if (late < 0 || late >= 15 || S.fired.has(key)) continue;
+    S.fired.add(key);
+    try { localStorage.setItem('jr-fired', JSON.stringify([...S.fired].slice(-20))); } catch (e) { /* fine */ }
+    notify('Time for your job search: open Job radar and press Search now.');
+  }
+}
+
+function readyLine() {
+  if (!S.cfg.token) return 'One more step: paste your GitHub token in Settings below.';
+  const l = S.cfg.last;
+  const next = S.cfg.remindersOn && S.cfg.reminders.length ? ` Reminders at ${S.cfg.reminders.join(' and ')}.` : '';
+  return (l ? `Last search ${fmtWhen(l.at)}: ${l.ok ?? '?'} of ${l.total ?? '?'} sites read.` : 'Ready when you are.') + next;
+}
+
+// --- start-up: install button outside the app; the permission question inside it
+function gate(text, label, action) {
+  $('gate').hidden = false;
+  $('gate-text').textContent = text;
+  const b = $('gate-btn');
+  b.hidden = !label;
+  b.textContent = label || '';
+  b.onclick = action || null;
+}
+
+async function boot() {
+  const d = S.desktop;
+  S.home = await d.os.homedir();
+  S.sep = S.platform === 'win32' ? '\\' : '/';
+  S.full = true;
+  $('gate').hidden = true;
+  await loadConfig();
+  fillForm();
+  showLast();
+  $('go').disabled = false;
+  const waiting = await waitingFiles();
+  setStatus(readyLine() + (waiting.length ? ` ${waiting.length} earlier result${waiting.length > 1 ? 's go' : ' goes'} with the next search.` : ''));
+  setTray();
+  tick();
+  setInterval(tick, 20000);
+}
+
+async function checkAccess() {
+  const d = S.desktop;
+  let st = 'unavailable';
+  try { st = await d.permissions.state('full-access'); } catch (e) { log('permissions: ' + e.message); }
+  if (st === 'granted') return boot();
+  if (st === 'prompt') {
+    gate('Job radar needs full access: it starts your browser in the background to read the job sites, and keeps its settings in a .job-radar folder in your home folder.',
+      'Allow', async () => {
+        try {
+          const r = await d.permissions.request(['full-access', 'notifications', 'menu-bar']);
+          if (r['full-access'] === 'granted') await boot(); else checkAccess();
+        } catch (e) { gate("The question couldn't be asked: " + e.message, 'Try again', () => checkAccess()); }
+      });
+  } else if (st === 'denied') {
+    gate('Full access is turned off for this app, so it can\'t start the browser. Turn it on in its permissions.', 'Open permissions', async () => {
+      await d.permissions.manage().catch(() => {});
+      checkAccess();
+    });
+  } else {
+    gate("Full access isn't available right now. If Claude is still signing in, wait a moment.", 'Try again', () => checkAccess());
+  }
+  setStatus('Waiting for permission.');
+}
+
+async function start() {
+  renderScope();
+  renderLegend();
+  setHeart(null, 'no search yet');
+  const d = window.claude ? await window.claude.use('desktop') : null;
+  S.desktop = d;
+  if (!d || !d.fs) {
+    setStatus('Job radar works as an app on your computer.');
+    let st = 'unavailable';
+    try { st = d ? await d.install.state() : 'unavailable'; } catch (e) { /* stays unavailable */ }
+    if (st === 'available') {
+      gate('Install it as an app: it then reads your job sites from this computer when you press Search now.', 'Install as app', async () => {
+        const r = await d.install.request().catch((e) => 'failed: ' + e.message);
+        if (r !== 'installed') gate(`Not installed (${r}). You can try again.`, 'Install as app', $('gate-btn').onclick);
+      });
+    } else {
+      gate('This page works only as an app. Open it in the Claude desktop app on your computer and choose "Install as app".');
+    }
+    return;
+  }
+  d.app.dock.setIcon(drawIcon()).catch(() => {});
+  d.window.setOptions({ width: 1020, height: 780, minWidth: 380, minHeight: 520 }).catch(() => {});
+  S.platform = await d.os.platform().catch(() => '');
+  await checkAccess();
+}
+
+start().catch((e) => { setStatus('The app could not start: ' + e.message); log(e.stack || e.message); });
+}
+</script>
+</body>
+</html>
