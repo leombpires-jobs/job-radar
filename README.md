@@ -44,8 +44,9 @@ GitHub → Settings → Developer settings → Fine-grained tokens → only this
 | `fetchhtml` | ajax endpoint returning HTML (WP Job Manager, Career Value) |
 | `workday` | Workday career sites |
 
-`include` = regex a job link must match. `optional: true` = may be empty without
-counting as a problem.
+`include` = regex a job link must match. `optional: true` = may be empty or blocked
+without counting as a problem (it still shows in the Sources table). `polite_ms`
+slows one site down. `note` = why a source is set up that way.
 
 Check one source without saving anything:
 
