@@ -102,6 +102,10 @@ class Handler(http.server.BaseHTTPRequestHandler):
                     'document.getElementById(\'cc\').remove()">Alles weigeren</button><button>Accepteren</button></div>'
                     + "<ul>" + jobs_html("ck", 2) + "</ul>")
             return self.send(page(body))
+        if p == "/badges":
+            cards = "".join(f'<li><a href="/job/bd-{i}"><span>Technisch</span><h3>Monteur {i}</h3><p>Zwolle € 20,50 per uur</p></a></li>'
+                            for i in range(3))
+            return self.send(page("<ul>" + cards + "</ul>"))
         if p == "/flaky":
             # first visit fails like an overloaded server, the retry works
             STATE["flaky_hits"] = STATE.get("flaky_hits", 0) + 1
@@ -235,6 +239,12 @@ def test_blocked_and_robots(site, browser):
     assert res["status"] == "skipped"
 
 
+def test_title_from_heading_not_badge(site, browser):
+    res, items = run(browser, {"id": "t", "mode": "single", "url": site + "/badges", "include": ["/job/"]})
+    assert res["status"] == "ok" and len(items) == 3
+    assert sorted(i["title"] for i in items) == ["Monteur 0", "Monteur 1", "Monteur 2"]
+
+
 def test_retry_after_502(site, browser, monkeypatch):
     monkeypatch.setattr(radar.time, "sleep", lambda s: None)
     STATE["flaky_hits"] = 0
@@ -334,6 +344,9 @@ def test_normalize_url():
 def test_fix_title():
     assert radar.fix_title("Bekijk vacature", "Nieuw\nOperator 3 ploegen\nZwolle") == "Operator 3 ploegen"
     assert radar.fix_title("Lasser", "") == "Lasser"
+    assert radar.fix_title("/Fullstack Developer", "/Fullstack Developer\nDeventer") == "Fullstack Developer"
+    card = "Randstad Professional\nAgentic Engineer, Scania Logistics\nRandstad Professional\nZwolle"
+    assert radar.fix_title("Randstad Professional", card) == "Agentic Engineer, Scania Logistics"
 
 
 def test_robots_wildcards():
