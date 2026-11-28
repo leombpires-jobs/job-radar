@@ -5,7 +5,8 @@
     "kind: agency (step-up mostly), company (a lead's own site), board (job board/aggregator).",
     "optional: true = an unverified or often-empty page; an empty result is shown but not reported as a problem.",
     "Check a source by hand: python scraper/radar.py --only <id> --dry-run --no-details -v",
-    "note: why a source is set up the way it is. optional sources don't count as problems when empty, skipped or blocked."
+    "note: why a source is set up the way it is. optional sources don't count as problems when empty, skipped or blocked.",
+    "partial: true = only part of the list is read (e.g. page 1); its jobs are marked gone only after 30 days unseen."
   ],
   "defaults": {
     "max_pages": 40
@@ -218,7 +219,7 @@
         "rabobank\\.jobs/nl/vacature/"
       ],
       "optional": true,
-      "note": "rabobank.jobs answers 403 to GitHub's servers (28 Nov) - kept in case it lifts"
+      "note": "rabobank.jobs answers 403 to GitHub's servers (28 Nov): the morning review reads it instead; kept here in case it lifts"
     },
     {
       "id": "science-at-work",
@@ -229,12 +230,10 @@
       "include": [
         "scienceatwork\\.nl/job/"
       ],
-      "max_pages": 12,
-      "polite_ms": [
-        6000,
-        9000
-      ],
-      "note": "Cloudflare challenged page 2 at normal speed (28 Nov) - goes slower"
+      "max_pages": 1,
+      "note": "page 2+ gets a Cloudflare check from GitHub's servers (28 Nov): radar reads page 1, the morning review reads the rest",
+      "partial": true,
+      "optional": true
     },
     {
       "id": "picnic-nl",

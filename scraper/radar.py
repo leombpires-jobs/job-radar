@@ -719,8 +719,10 @@ def judge_health(src_id, res, health, cfg):
     return res
 
 
-def merge(prev_jobs, results, trusted, known_sources, now, baseline_sources=()):
-    """results: {source_id: [items]}. Returns (jobs, new_ids, gone_ids, back_ids)."""
+def merge(prev_jobs, results, trusted, known_sources, now, baseline_sources=(), partial_sources=(), partial_days=30):
+    """results: {source_id: [items]}. Returns (jobs, new_ids, gone_ids, back_ids).
+    partial_sources only show part of their list (e.g. page 1), so missing there doesn't mean gone:
+    their jobs go only after partial_days without being seen."""
     jobs = {k: dict(v) for k, v in prev_jobs.items()}
     new_ids, gone_ids, back_ids, seen = [], [], [], set()
     for sid, items in results.items():
@@ -750,8 +752,14 @@ def merge(prev_jobs, results, trusted, known_sources, now, baseline_sources=()):
                 j["text"] = it["text"]
                 if not j.get("detail"):
                     j["hints"] = hints.analyse(j["title"], j["text"])
+    cutoff = (datetime.fromisoformat(now) - timedelta(days=partial_days)).isoformat() if partial_sources else ""
     for jid, j in jobs.items():
         if j["status"] != "active" or jid in seen:
+            continue
+        if j["source"] in partial_sources:
+            if j.get("last_seen", now) < cutoff:
+                j["status"], j["gone_since"] = "gone", now
+                gone_ids.append(jid)
             continue
         if j["source"] in trusted or j["source"] not in known_sources:
             j["status"], j["gone_since"] = "gone", now
@@ -894,7 +902,8 @@ def main(argv=None):
         # a source's first run that finds anything is the baseline: index it, don't call it all "new"
         first_run = {sid for sid in report
                      if not any(h.get("count") for h in health.get("history", {}).get(sid, []))}
-        jobs, new_ids, gone_ids, back_ids = merge(prev_jobs, results, trusted, known, run_at, first_run)
+        partial = {s["id"] for s in sources if s.get("partial")}
+        jobs, new_ids, gone_ids, back_ids = merge(prev_jobs, results, trusted, known, run_at, first_run, partial)
 
         n_details = 0
         if not args.no_details and not args.dry_run:
