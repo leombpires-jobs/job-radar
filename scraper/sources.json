@@ -1,0 +1,241 @@
+{
+  "_readme": [
+    "One entry per site. mode = single | pages | loadmore | scroll | capture | fetchhtml | workday.",
+    "include/exclude are regexes tested against each link's full URL; only matching links count as jobs.",
+    "kind: agency (step-up mostly), company (a lead's own site), board (job board/aggregator).",
+    "optional: true = an unverified or often-empty page; an empty result is shown but not reported as a problem.",
+    "Check a source by hand: python scraper/radar.py --only <id> --dry-run --no-details -v"
+  ],
+  "defaults": {
+    "max_pages": 40
+  },
+  "sources": [
+    {
+      "id": "randstad",
+      "name": "Randstad (50 km, logistiek/productie/techniek/ICT...)",
+      "kind": "agency",
+      "mode": "loadmore",
+      "url": "https://www.randstad.nl/vacatures?locatie=Zwolle&afstand=50&vakgebied=Logistiek&vakgebied=Industrieel%20%2F%20Productie&vakgebied=Techniek&vakgebied=ICT&vakgebied=Engineering&vakgebied=Overig&vakgebied=Schoonmaak&vakgebied=Supply%20chain%20%26%20procurement",
+      "include": ["randstad\\.nl/vacatures/\\d+/"],
+      "loadmore_text": "^toon volgende",
+      "max_clicks": 20
+    },
+    {
+      "id": "tempo-team",
+      "name": "Tempo-Team (50 km)",
+      "kind": "agency",
+      "mode": "scroll",
+      "url": "https://www.tempo-team.nl/vacatures?locatie=Zwolle&afstand=50",
+      "include": ["tempo-team\\.nl/vacatures/\\d+"],
+      "max_scrolls": 40
+    },
+    {
+      "id": "olympia",
+      "name": "Olympia (50 km)",
+      "kind": "agency",
+      "mode": "pages",
+      "url_template": "https://www.olympia.nl/zoeken?lat=52.5167747&lon=6.083021899999999&range=50&loc=Zwolle&page={page}",
+      "include": ["olympia\\.nl/vacature/"],
+      "exclude": ["/sollicitatie"],
+      "max_pages": 45
+    },
+    {
+      "id": "youngcapital",
+      "name": "YoungCapital (Zwolle area)",
+      "kind": "agency",
+      "mode": "pages",
+      "url": "https://www.youngcapital.nl/vacatures-in/zwolle",
+      "url_template": "https://www.youngcapital.nl/vacatures-in/zwolle/{page}",
+      "include": ["youngcapital\\.nl/vacatures/\\d+-"],
+      "max_pages": 20
+    },
+    {
+      "id": "startpeople",
+      "name": "Start People (50 km)",
+      "kind": "agency",
+      "mode": "pages",
+      "url_template": "https://www.startpeople.nl/vacatures?page={page}&location=Zwolle&radius=50000",
+      "include": ["startpeople\\.nl/vacatures/[a-z0-9-]+-\\d{6,}(?:[?#/]|$)"],
+      "max_pages": 35
+    },
+    {
+      "id": "adecco",
+      "name": "Adecco (50 km)",
+      "kind": "agency",
+      "mode": "capture",
+      "url_template": "https://www.adecco.com/nl-nl/vacatures?jobLocation=Zwolle%2C+Netherlands&radius=50&pg={page}",
+      "capture": {
+        "url": "/api/data/jobs/summarized",
+        "request_contains": "Zwolle",
+        "items": "jobs",
+        "link": "https://www.adecco.com/nl-nl/vacature/{slug:jobTitle}-{slug:cityName}/{lower:jobId}",
+        "title": "jobTitle",
+        "pay": {"min": "minsalary", "max": "maxsalary", "unit": "salaryTimeScale"},
+        "text": ["cityName", "workMinHours", "workMaxHours", "contractTypeTitle", "educationLevelTitle", "shiftTitles", "postedDate"]
+      },
+      "max_pages": 15
+    },
+    {
+      "id": "manpower",
+      "name": "Manpower (50 km)",
+      "kind": "agency",
+      "mode": "pages",
+      "url_template": "https://www.manpower.nl/nl/zoek-vacatures?page={page}&latitude=52.5167747&longitude=6.083021899999999&place=Zwolle%2C+Netherlands&selectedDistance=50&ids=%7BselectedDistance%3A%5B0-50+km%5D%7D&sf=radius",
+      "include": ["manpower\\.nl/nl/vacatures/\\d+/"],
+      "max_pages": 35
+    },
+    {
+      "id": "otto",
+      "name": "OTTO Work Force (50 km)",
+      "kind": "agency",
+      "mode": "single",
+      "url": "https://www.ottoworkforce.eu/en/jobs?country=Netherlands&city=Zwolle&citySelected=1&distance=50&page=1&results=50",
+      "include": ["ottoworkforce\\.eu/en/jobs/\\d+-"]
+    },
+    {
+      "id": "randstad-scania",
+      "name": "Scania via Randstad",
+      "kind": "company",
+      "mode": "single",
+      "url": "https://www.randstad.nl/werken-bij/scania",
+      "include": ["randstad\\.nl/vacatures/\\d+/"]
+    },
+    {
+      "id": "randstad-fokker",
+      "name": "GKN Fokker via Randstad (search 'fokker')",
+      "kind": "company",
+      "mode": "loadmore",
+      "url": "https://www.randstad.nl/vacatures?zoekterm=fokker",
+      "include": ["randstad\\.nl/vacatures/\\d+/"],
+      "loadmore_text": "^toon volgende",
+      "max_clicks": 5,
+      "optional": true
+    },
+    {
+      "id": "topicus",
+      "name": "Topicus (werkenbijtopicus.nl)",
+      "kind": "company",
+      "mode": "pages",
+      "url": "https://www.werkenbijtopicus.nl/vacatures",
+      "url_template": "https://www.werkenbijtopicus.nl/vacatures/page/{page}",
+      "include": ["werkenbijtopicus\\.nl/vacature/\\d+/"],
+      "max_pages": 12
+    },
+    {
+      "id": "sqills",
+      "name": "Sqills careers",
+      "kind": "company",
+      "mode": "single",
+      "url": "https://careers.sqills.com/vacancies",
+      "include": ["careers\\.sqills\\.com/o/"]
+    },
+    {
+      "id": "careervalue",
+      "name": "Career Value (junior / starter / trainee)",
+      "kind": "board",
+      "mode": "fetchhtml",
+      "url": "https://www.careervalue.nl/vacatures/",
+      "fetch_templates": [
+        "/jm-ajax/get_listings/?per_page=100&page={page}&search_keywords=junior",
+        "/jm-ajax/get_listings/?per_page=100&page={page}&search_keywords=starter",
+        "/jm-ajax/get_listings/?per_page=100&page={page}&search_keywords=trainee"
+      ],
+      "json_field": "html",
+      "include": ["careervalue\\.nl/vacatures/[^/]+/[^/]+"],
+      "max_pages": 4
+    },
+    {
+      "id": "trainee-company",
+      "name": "The Trainee Company",
+      "kind": "company",
+      "mode": "single",
+      "url": "https://www.thetraineecompany.nl/vacatures",
+      "include": ["thetraineecompany\\.nl/vacatures/[a-z0-9-]+(?:[?#]|/?$)"]
+    },
+    {
+      "id": "trinamics",
+      "name": "Trinamics (technical, NL-wide)",
+      "kind": "agency",
+      "mode": "pages",
+      "url_template": "https://www.trinamics.nl/nl/technische-vacatures?page={page}",
+      "include": ["trinamics\\.nl/nl/vacancies/"],
+      "max_pages": 25
+    },
+    {
+      "id": "rabobank-starters",
+      "name": "Rabobank starters / Early Career",
+      "kind": "company",
+      "mode": "single",
+      "url": "https://rabobank.jobs/nl/vacatures/?job_type[]=starters",
+      "include": ["rabobank\\.jobs/nl/vacature/"],
+      "optional": true
+    },
+    {
+      "id": "science-at-work",
+      "name": "Science at Work (lab / life sciences)",
+      "kind": "agency",
+      "mode": "pages",
+      "url_template": "https://www.scienceatwork.nl/vacatures?page={page}",
+      "include": ["scienceatwork\\.nl/job/"],
+      "max_pages": 12
+    },
+    {
+      "id": "picnic-nl",
+      "name": "Picnic (NL jobs)",
+      "kind": "company",
+      "mode": "loadmore",
+      "url": "https://jobs.picnic.app/en/vacancies",
+      "include": ["jobs\\.picnic\\.app/en/vacancies/[A-Z0-9]{6,}/.+/netherlands(?:[?#]|/?$)"],
+      "loadmore_text": "^show (10 )?more$",
+      "max_clicks": 40
+    },
+    {
+      "id": "demcon",
+      "name": "Demcon (via Magnet.me)",
+      "kind": "company",
+      "mode": "single",
+      "url": "https://magnet.me/nl-NL/bedrijf/demcon/vacatures?tags=job",
+      "include": ["magnet\\.me/nl-NL/vacature/\\d+/"],
+      "scrolls": 4,
+      "optional": true
+    },
+    {
+      "id": "mploy",
+      "name": "Mploy Associates (via Magnet.me)",
+      "kind": "company",
+      "mode": "single",
+      "url": "https://magnet.me/nl-NL/bedrijf/mploy-associates/vacatures?tags=job",
+      "include": ["magnet\\.me/nl-NL/vacature/\\d+/"],
+      "scrolls": 4,
+      "optional": true
+    },
+    {
+      "id": "laborie",
+      "name": "Laborie (Jobvite)",
+      "kind": "company",
+      "mode": "single",
+      "url": "https://jobs.jobvite.com/laborie/jobs",
+      "include": ["jobs\\.jobvite\\.com/laborie/job/"],
+      "optional": true
+    },
+    {
+      "id": "ats-global",
+      "name": "ATS Global careers",
+      "kind": "company",
+      "mode": "single",
+      "url": "https://jobs.ats-global.com/",
+      "include": ["jobs\\.ats-global\\.com/.+/.+"],
+      "exclude": ["/(login|register|privacy|cookie|contact|candidate)"],
+      "optional": true
+    },
+    {
+      "id": "nedfinity",
+      "name": "Nedfinity careers",
+      "kind": "company",
+      "mode": "single",
+      "url": "https://www.nedfinity.com/careers",
+      "include": ["nedfinity\\.com/.*(vacature|vacancies|vacancy|jobs?|careers)/.+"],
+      "optional": true
+    }
+  ]
+}
