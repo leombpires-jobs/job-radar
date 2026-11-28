@@ -26,7 +26,13 @@
       card = p; text = t;
       if (t.length > 120 && /\d/.test(t)) break;
     }
-    const title = ((a.innerText || '').trim().split('\n')[0] || text.split('\n')[0] || '').slice(0, 160);
+    // the card's own heading is the most reliable title (first lines are often badges like "Technisch" or "Nieuw")
+    let heading = '';
+    for (const h of card.querySelectorAll('h1, h2, h3, h4, h5, [role=heading]')) {
+      const t = (h.innerText || '').trim().split('\n')[0];
+      if (t.length > 3) { heading = t; break; }
+    }
+    const title = (heading || (a.innerText || '').trim().split('\n')[0] || text.split('\n')[0] || '').slice(0, 160);
     const prev = out.get(href);
     if (!prev || text.length > prev.text.length) {
       out.set(href, { url: href, title, text: text.replace(/\s+\n/g, '\n').replace(/[ \t]+/g, ' ').slice(0, 600) });

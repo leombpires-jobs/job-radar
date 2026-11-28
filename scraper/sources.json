@@ -293,10 +293,10 @@
         "jobs\\.ats-global\\.com/.+/.+"
       ],
       "exclude": [
-        "/(login|register|privacy|cookie|contact|candidate)"
+        "/(login|register|privacy|cookie|contact|candidate|author|category|tag|page|feed)(/|$)"
       ],
       "optional": true,
-      "note": "found 1 link on 28 Nov - check it's a job"
+      "note": "28 Nov: only an /author/ link matched - excluded; empty is fine (optional)"
     },
     {
       "id": "nedfinity",

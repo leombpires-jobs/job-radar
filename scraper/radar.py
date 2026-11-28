@@ -168,11 +168,15 @@ def clean_text(s, n=600):
 
 
 def fix_title(title, text):
-    t = clean(title)
+    strip = lambda s: clean(s).lstrip("/|·•-–— ").strip()  # noqa: E731
+    t = strip(title)
+    lines = [l for l in (strip(x) for x in (text or "").splitlines()) if l]
+    # a first line that shows up again on the card is a badge ("Randstad Professional ... Randstad Professional")
+    if t and len(lines) > 1 and t == lines[0] and lines.count(t) > 1 and len(lines[1]) > len(t):
+        t = lines[1]
     if t and not GENERIC_TITLE.match(t) and len(t) > 3:
         return t
-    for line in (text or "").splitlines():
-        line = clean(line)
+    for line in lines:
         if len(line) > 3 and not GENERIC_TITLE.match(line):
             return line
     return t
