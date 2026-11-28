@@ -14,6 +14,7 @@
 #   - robots.txt is respected; blocked/captcha pages are reported, not bypassed
 
 import argparse
+import gzip
 import hashlib
 import json
 import os
@@ -840,27 +841,55 @@ def write_outputs(data_dir, jobs, sources, run, new_ids, gone_ids, back_ids):
     save_json(data_dir / "runs.json", runs[-90:])
 
 
+def read_inbox_file(f):
+    try:
+        raw = Path(f).read_bytes()
+        if str(f).endswith(".gz"):
+            raw = gzip.decompress(raw)
+        return json.loads(raw)
+    except (OSError, ValueError, EOFError):
+        return None
+
+
 def load_inbox(inbox_dir, by_id):
-    """Jobs sent from his own browser with the 'Send to radar' bookmark (one json file per send).
-    Only links that match the source's include patterns are taken."""
-    out, meta, files = {}, {}, []
-    for f in sorted(Path(inbox_dir).glob("*.json")):
+    """Jobs collected on his own computer: the desktop app (one file with every source, v2)
+    or an older single-source send (v1). Only links that match a source's include patterns count.
+    Returns (items per source, meta per source, ad texts by url, files)."""
+    out, meta, details, files = {}, {}, {}, []
+    for f in sorted(list(Path(inbox_dir).glob("*.json")) + list(Path(inbox_dir).glob("*.json.gz"))):
         files.append(f)
-        data = load_json(f, None)
-        if not isinstance(data, dict) or data.get("source") not in by_id:
+        data = read_inbox_file(f)
+        if not isinstance(data, dict):
             continue
-        src = by_id[data["source"]]
-        inc = [re.compile(r, re.I) for r in src.get("include", [])]
-        items = [it for it in data.get("items") or [] if isinstance(it, dict) and isinstance(it.get("url"), str)
-                 and (not inc or any(r.search(it["url"]) for r in inc))]
-        col = Collector(src.get("keep_query", False))
-        col.add(items)
-        out.setdefault(data["source"], {}).update(col.items)
-        m = meta.setdefault(data["source"], {"complete": False, "pages": 0, "at": ""})
-        m["complete"] = m["complete"] or bool(data.get("complete"))
-        m["pages"] = max(m["pages"], int(data.get("pages") or 0))
-        m["at"] = max(m["at"], str(data.get("collected_at") or ""))
-    return {k: list(v.values()) for k, v in out.items()}, meta, files
+        if data.get("v") == 2 and isinstance(data.get("sources"), dict):
+            parts = data["sources"].items()
+        elif data.get("source"):
+            parts = [(data["source"], {"status": "ok" if data.get("complete") else "partial", **data})]
+        else:
+            continue
+        for sid, part in parts:
+            if sid not in by_id or not isinstance(part, dict):
+                continue
+            src = by_id[sid]
+            inc = [re.compile(r, re.I) for r in src.get("include", [])]
+            items = [it for it in part.get("items") or [] if isinstance(it, dict) and isinstance(it.get("url"), str)
+                     and (not inc or any(r.search(it["url"]) for r in inc))]
+            col = Collector(src.get("keep_query", False))
+            col.add(items)
+            out.setdefault(sid, {}).update(col.items)
+            for it in items:
+                if isinstance(it.get("detail"), str) and len(it["detail"]) >= 150:
+                    url = normalize_url(it["url"], src.get("keep_query", False))
+                    if url:
+                        details[url] = clean_text(it["detail"], 15000)
+            m = meta.setdefault(sid, {"complete": False, "pages": 0, "at": "", "status": "", "message": ""})
+            ok = part.get("status", "ok") == "ok" and part.get("complete", True) is not False
+            m["complete"] = m["complete"] or ok
+            m["pages"] = max(m["pages"], int(part.get("pages") or 0))
+            at = str(part.get("collected_at") or data.get("collected_at") or "")
+            if at >= m["at"]:
+                m["at"], m["status"], m["message"] = at, str(part.get("status") or ""), str(part.get("message") or "")
+    return {k: list(v.values()) for k, v in out.items()}, meta, details, files
 
 
 # ---------------------------------------------------------------------------
@@ -897,7 +926,7 @@ def main(argv=None):
 
     data_dir = Path(args.data)
     by_id = sources_by_id(sources)
-    imported, imeta, inbox_files = load_inbox(data_dir / "inbox", by_id)
+    imported, imeta, idetails, inbox_files = load_inbox(data_dir / "inbox", by_id)
     if inbox_only and not inbox_files:
         log("inbox is empty - nothing to merge")
         return 0
@@ -930,25 +959,43 @@ def main(argv=None):
                 for it in items[:200]:
                     log(f"      {it['title'][:70]:<70} {it['url']}")
 
-        # what his browser sent counts like a run of that source
-        for sid, items in imported.items():
+        # what his computer collected counts like a run of that source; a link found by both is one job
+        for sid in set(imported) | set(imeta):
+            items = imported.get(sid, [])
+            ran_here = sid in results and report.get(sid, {}).get("status") == "ok"
             merged = {it["url"]: it for it in results.get(sid, [])}
             for it in items:
                 merged.setdefault(it["url"], it)
             results[sid] = list(merged.values())
             m = imeta[sid]
-            res = {"status": "ok" if m["complete"] else "partial", "count": len(results[sid]), "pages": m["pages"],
-                   "duration_s": 0, "message": f"sent from your browser {m['at'][:16].replace('T', ' ')}"}
+            when = m["at"][:16].replace("T", " ")
+            if m["complete"] or ran_here:
+                status, msg = "ok", f"from your computer {when}" + (" + GitHub" if ran_here else "")
+            elif items:
+                status, msg = "partial", f"from your computer {when}: {m['status']} {m['message']}".strip()
+            else:
+                status, msg = m["status"] or "fail", f"from your computer {when}: {m['message']}".strip()
+            res = {"status": status, "count": len(results[sid]), "pages": m["pages"], "duration_s": 0, "message": msg}
             report[sid] = judge_health(sid, res, health, cfg)
-            log(f"[{sid}] from browser -> {res['status']} {res['count']} jobs")
+            log(f"[{sid}] from your computer -> {res['status']} {res['count']} jobs")
 
         trusted = {sid for sid, r in report.items() if r["status"] == "ok"}
         known = {s["id"] for s in sources}
         # a source's first run that finds anything is the baseline: index it, don't call it all "new"
         first_run = {sid for sid in report
                      if not any(h.get("count") for h in health.get("history", {}).get(sid, []))}
-        partial = {s["id"] for s in sources if s.get("partial")}
+        # a source read only partly here (page 1) but read completely on his computer is complete
+        partial = {s["id"] for s in sources if s.get("partial")} - {sid for sid, m in imeta.items() if m["complete"]}
         jobs, new_ids, gone_ids, back_ids = merge(prev_jobs, results, trusted, known, run_at, first_run, partial)
+
+        # ad texts his computer already fetched for new jobs
+        for j in (jobs.values() if not args.dry_run else []):
+            text = idetails.get(j["url"])
+            if text and not j.get("detail"):
+                (data_dir / "details").mkdir(parents=True, exist_ok=True)
+                (data_dir / "details" / f"{j['id']}.txt").write_text(text)
+                j["detail"], j["detail_status"] = True, "ok"
+                j["hints"] = hints.analyse(j["title"], j.get("text", ""), text)
 
         n_details = 0
         if want_details:

@@ -8,7 +8,8 @@
     "note: why a source is set up the way it is. optional sources don't count as problems when empty, skipped or blocked.",
     "partial: true = only part of the list is read (e.g. page 1); its jobs are marked gone only after 30 days unseen.",
     "no_details: true = don't try to save the ad text (the ad pages are blocked too).",
-    "Jobs sent from your browser land in docs/data/inbox/ and are merged by a run with only=inbox."
+    "The desktop app (desktop/app.html) reads every source on his own computer when he presses Search now, sends the result to docs/data/inbox/ and starts a run with only=inbox to merge it.",
+    "app: settings that apply only in the desktop app, e.g. {\"max_pages\": 12} where GitHub's servers get blocked after page 1."
   ],
   "defaults": {
     "max_pages": 40
@@ -234,9 +235,12 @@
         "scienceatwork\\.nl/job/"
       ],
       "max_pages": 1,
-      "note": "page 2+ gets a Cloudflare check from GitHub's servers (28 Nov): radar reads page 1, the morning review reads the rest",
+      "note": "page 2+ gets a Cloudflare check from GitHub's servers (28 Nov): the GitHub run reads page 1, the desktop app reads them all",
       "partial": true,
-      "optional": true
+      "optional": true,
+      "app": {
+        "max_pages": 12
+      }
     },
     {
       "id": "picnic-nl",
