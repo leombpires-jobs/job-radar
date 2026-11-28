@@ -1,0 +1,375 @@
+# Tests run against a small fake job site on localhost, one route per pagination style.
+#   pytest -q                      (uses $CHROME_PATH if set, else Playwright's own Chromium)
+
+import http.server
+import json
+import os
+import socketserver
+import subprocess
+import sys
+import threading
+from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scraper"))
+import hints  # noqa: E402
+import radar  # noqa: E402
+
+STATE = {"removed": set()}
+
+
+def card(href, title, extra=""):
+    return f'<li class="job"><a href="{href}">{title}</a><p>Zwolle · € 15,05 per uur · 40 uur {extra}</p></li>'
+
+
+def page(body, title="Jobs", script=""):
+    return f"<!doctype html><html><head><title>{title}</title></head><body>{body}<script>{script}</script></body></html>"
+
+
+def jobs_html(prefix, n, start=0):
+    return "".join(card(f"/job/{prefix}-{i}", f"Operator {prefix} {i}") for i in range(start, start + n)
+                   if f"{prefix}-{i}" not in STATE["removed"])
+
+
+class Handler(http.server.BaseHTTPRequestHandler):
+    def send(self, body, ctype="text/html", status=200):
+        data = body.encode()
+        self.send_response(status)
+        self.send_header("content-type", ctype + "; charset=utf-8")
+        self.send_header("content-length", str(len(data)))
+        self.end_headers()
+        self.wfile.write(data)
+
+    def log_message(self, *a):
+        pass
+
+    def do_GET(self):
+        u = urlsplit(self.path)
+        q = {k: v[0] for k, v in parse_qs(u.query).items()}
+        p = u.path
+        if p == "/robots.txt":
+            return self.send("User-agent: *\nDisallow: /private\nDisallow: /*?secret=\n", "text/plain")
+        if p == "/pages":
+            n = int(q.get("page", 1))
+            return self.send(page(f"<ul>{jobs_html('p' + str(n), 4) if n <= 3 else ''}</ul>"))
+        if p == "/loadmore":
+            # 5 jobs, a button adds 5 more each click up to 15
+            script = """
+              let shown = 5;
+              document.getElementById('more').onclick = () => {
+                setTimeout(() => {
+                  const ul = document.querySelector('ul');
+                  for (let i = shown; i < shown + 5; i++) ul.insertAdjacentHTML('beforeend',
+                    `<li><a href="/job/lm-${i}">Monteur ${i}</a><p>Kampen € 3.100 - € 3.600 per maand</p></li>`);
+                  shown += 5;
+                  if (shown >= 15) document.getElementById('more').remove();
+                }, 300);
+              };"""
+            return self.send(page(f"<ul>{jobs_html('lm', 5)}</ul><button id='more'>Toon volgende 5</button>", script=script))
+        if p == "/scroll":
+            script = """
+              let shown = 6;
+              window.addEventListener('scroll', () => {
+                if (shown >= 18) return;
+                if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 50) {
+                  const ul = document.querySelector('ul');
+                  for (let i = shown; i < shown + 6; i++) ul.insertAdjacentHTML('beforeend',
+                    `<li style="height:200px"><a href="/job/sc-${i}">Picker ${i}</a></li>`);
+                  shown += 6;
+                }
+              });"""
+            items = "".join(f'<li style="height:200px"><a href="/job/sc-{i}">Picker {i}</a></li>' for i in range(6))
+            return self.send(page(f"<ul>{items}</ul>", script=script))
+        if p == "/capture":
+            n = int(q.get("pg", 1))
+            script = f"""
+              fetch('/api/jobs', {{method: 'POST', body: JSON.stringify({{loc: ''}})}});
+              fetch('/api/jobs', {{method: 'POST', body: JSON.stringify({{loc: 'Zwolle', pg: {n}}})}})
+                .then(r => r.json()).then(d => document.body.insertAdjacentHTML('beforeend',
+                  d.jobs.map(j => '<div class=card>' + j.jobTitle + '</div>').join('')));"""
+            return self.send(page("<h1>results</h1>", script=script))
+        if p == "/ajaxlist":
+            return self.send(page("<div id=list>loading</div>"))
+        if p == "/ajax":
+            n = int(q.get("page", 1))
+            kw = q.get("kw", "")
+            html = "".join(f'<li><a href="/job/ax-{kw}-{n}-{i}">Junior dev {kw} {n}.{i}</a> Deventer</li>' for i in range(3)) if n <= 2 else ""
+            return self.send(json.dumps({"html": html, "max": 2}), "application/json")
+        if p == "/cookie":
+            body = ('<div id="cc" style="position:fixed;inset:0;background:#fff"><button onclick="window.declined=1;'
+                    'document.getElementById(\'cc\').remove()">Alles weigeren</button><button>Accepteren</button></div>'
+                    + "<ul>" + jobs_html("ck", 2) + "</ul>")
+            return self.send(page(body))
+        if p == "/blocked":
+            return self.send(page("checking your browser", title="Just a moment..."))
+        if p == "/private":
+            return self.send(page("<a href='/job/x-1'>x</a>"))
+        if p.startswith("/job/"):
+            text = ("<main><h1>Operator</h1><p>Wij zoeken een operator in Zwolle.</p>"
+                    "<p>Je beheerst de Nederlandse taal in woord en geschrift.</p>"
+                    "<p>Salaris € 2.900 - € 3.300 bruto per maand, 3-ploegendienst.</p>" + "<p>tekst</p>" * 40 + "</main>")
+            return self.send(page(text, title="job"))
+        self.send("not found", status=404)
+
+    def do_POST(self):
+        u = urlsplit(self.path)
+        length = int(self.headers.get("content-length") or 0)
+        body = json.loads(self.rfile.read(length) or b"{}")
+        if u.path == "/api/jobs":
+            if body.get("loc") != "Zwolle":
+                jobs = [{"jobTitle": "Noise job elsewhere", "jobId": "JN-999", "cityName": "Maastricht"}]
+            else:
+                n = body.get("pg", 1)
+                jobs = [{"jobTitle": f"Productiemedewerker {n}.{i}", "jobId": f"JN-00{n}{i}", "cityName": "Kampen",
+                         "minsalary": 2800, "maxsalary": 3400, "salaryTimeScale": "Maand", "workMaxHours": 40}
+                        for i in range(3)] if n <= 2 else []
+            return self.send(json.dumps({"jobs": jobs}), "application/json")
+        self.send("{}", "application/json", 404)
+
+
+class Server(socketserver.ThreadingMixIn, http.server.HTTPServer):
+    daemon_threads = True
+    allow_reuse_address = True
+
+
+@pytest.fixture(scope="module")
+def site():
+    srv = Server(("127.0.0.1", 0), Handler)
+    t = threading.Thread(target=srv.serve_forever, daemon=True)
+    t.start()
+    yield f"http://127.0.0.1:{srv.server_address[1]}"
+    srv.shutdown()
+
+
+@pytest.fixture(scope="module")
+def browser():
+    pw_mod = pytest.importorskip("playwright.sync_api")
+    pw = pw_mod.sync_playwright().start()
+    opts = {"headless": True}
+    if os.environ.get("CHROME_PATH"):
+        opts["executable_path"] = os.environ["CHROME_PATH"]
+    b = pw.chromium.launch(**opts)
+    yield b
+    b.close()
+    pw.stop()
+
+
+FAST = radar.DEFAULTS | {"wait_ms": 200, "polite_ms": [0, 10], "timeout_ms": 8000}
+
+
+def run(browser, src):
+    return radar.run_source(browser, src, FAST, radar.Robots())
+
+
+# --- modes -------------------------------------------------------------------
+
+def test_pages(site, browser):
+    res, items = run(browser, {"id": "t", "mode": "pages", "url_template": site + "/pages?page={page}",
+                               "include": ["/job/"]})
+    assert res["status"] == "ok", res
+    assert len(items) == 12
+    assert res["pages"] == 4          # 3 with jobs + the empty one that stops it
+    one = next(i for i in items if i["url"].endswith("/job/p1-1"))
+    assert "Operator p1 1" in one["text"] and "Operator p1 2" not in one["text"]   # card = one job
+    assert hints.analyse(one["title"], one["text"])["pay_unit"] == "hour"
+
+
+def test_loadmore(site, browser):
+    res, items = run(browser, {"id": "t", "mode": "loadmore", "url": site + "/loadmore",
+                               "include": ["/job/"], "loadmore_text": "^toon volgende"})
+    assert res["status"] == "ok", res
+    assert len(items) == 15
+
+
+def test_scroll(site, browser):
+    res, items = run(browser, {"id": "t", "mode": "scroll", "url": site + "/scroll", "include": ["/job/"],
+                               "max_scrolls": 10})
+    assert res["status"] == "ok", res
+    assert len(items) == 18
+
+
+def test_capture_skips_unfiltered_calls(site, browser):
+    src = {"id": "t", "mode": "capture", "url_template": site + "/capture?pg={page}",
+           "capture": {"url": "/api/jobs", "request_contains": "Zwolle", "items": "jobs",
+                       "link": site + "/job/{slug:jobTitle}-{slug:cityName}/{lower:jobId}", "title": "jobTitle",
+                       "pay": {"min": "minsalary", "max": "maxsalary", "unit": "salaryTimeScale"},
+                       "text": ["cityName", "workMaxHours"]}}
+    res, items = run(browser, src)
+    assert res["status"] == "ok", res
+    assert len(items) == 6
+    assert not any("noise" in i["url"] for i in items)
+    assert items[0]["url"].endswith("/job/productiemedewerker-1-0-kampen/jn-0010")
+    h = hints.analyse(items[0]["title"], items[0]["text"])
+    assert h["pay_unit"] == "month" and h["pay_max"] == 3400
+
+
+def test_fetchhtml(site, browser):
+    src = {"id": "t", "mode": "fetchhtml", "url": site + "/ajaxlist",
+           "fetch_templates": ["/ajax?page={page}&kw=junior", "/ajax?page={page}&kw=trainee"],
+           "json_field": "html", "include": ["/job/ax-"]}
+    res, items = run(browser, src)
+    assert res["status"] == "ok", res
+    assert len(items) == 12
+
+
+def test_cookie_banner_declined(site, browser):
+    ctx = radar.new_context(browser)
+    pg = ctx.new_page()
+    radar.open_page(pg, site + "/cookie", FAST)
+    assert pg.evaluate("window.declined") == 1
+    ctx.close()
+
+
+def test_blocked_and_robots(site, browser):
+    res, _ = run(browser, {"id": "t", "mode": "single", "url": site + "/blocked", "include": ["/job/"]})
+    assert res["status"] == "blocked"
+    res, _ = run(browser, {"id": "t", "mode": "single", "url": site + "/private", "include": ["/job/"]})
+    assert res["status"] == "skipped"
+
+
+def test_empty_page_is_reported(site, browser):
+    res, items = run(browser, {"id": "t", "mode": "single", "url": site + "/pages?page=9", "include": ["/job/"],
+                               "wait_first_ms": 1500})
+    assert res["status"] == "empty" and not items
+
+
+# --- full run: baseline, then new / gone / back --------------------------------
+
+def cli(args):
+    # the real command, in its own process (a second sync Playwright can't share this one)
+    script = Path(__file__).resolve().parent.parent / "scraper" / "radar.py"
+    r = subprocess.run([sys.executable, str(script)] + args, capture_output=True, text=True, timeout=300)
+    if r.returncode != 0:
+        print(r.stdout[-3000:], r.stderr[-3000:])
+    return r.returncode
+
+
+def test_full_run(site, tmp_path):
+    conf = {"defaults": {"wait_ms": 200, "polite_ms": [0, 10], "timeout_ms": 8000, "detail_budget_s": 60},
+            "sources": [{"id": "pg", "name": "Pages", "mode": "pages", "url_template": site + "/pages?page={page}",
+                         "include": ["/job/"]},
+                        {"id": "lm", "name": "Load more", "mode": "loadmore", "url": site + "/loadmore",
+                         "include": ["/job/"], "loadmore_text": "^toon volgende"}]}
+    sp = tmp_path / "sources.json"
+    sp.write_text(json.dumps(conf))
+    data = tmp_path / "data"
+    chrome = ["--chrome", os.environ["CHROME_PATH"]] if os.environ.get("CHROME_PATH") else []
+    args = ["--sources", str(sp), "--data", str(data)] + chrome
+    radar_main = cli
+
+    STATE["removed"] = set()
+    assert radar_main(args) == 0
+    latest = json.loads((data / "latest.json").read_text())
+    assert latest["counts"]["baseline"] == 27 and latest["counts"]["new"] == 0
+    jobs = json.loads((data / "jobs.json").read_text())["jobs"]
+    assert len(jobs) == 27
+    assert any(j.get("detail") for j in jobs)              # details fetched for the backlog
+    assert list((data / "details").glob("*.txt"))
+    detailed = next(j for j in jobs if j.get("detail"))
+    assert detailed["hints"].get("dutch_required") is True
+
+    # second run: one job disappears from a healthy source
+    STATE["removed"] = {"p1-0"}
+    assert radar_main(args + ["--no-details"]) == 0
+    latest = json.loads((data / "latest.json").read_text())
+    assert latest["counts"]["gone"] == 1
+    assert latest["gone"][0]["url"].endswith("/job/p1-0")
+
+    # third run: it's back
+    STATE["removed"] = set()
+    assert radar_main(args + ["--no-details"]) == 0
+    latest = json.loads((data / "latest.json").read_text())
+    assert latest["counts"]["back"] == 1
+    health = json.loads((data / "health.json").read_text())
+    assert health["sources"]["pg"]["status"] == "ok" and health["sources"]["pg"]["count"] == 12
+    assert (data / "days").exists() and (data / "runs.json").exists()
+
+
+# --- pure functions -----------------------------------------------------------
+
+def test_merge_does_not_mark_gone_for_untrusted_source():
+    prev = {"a": {"id": "a", "source": "s1", "url": "u1", "title": "A", "text": "", "status": "active",
+                  "first_seen": "x", "last_seen": "x"},
+            "b": {"id": "b", "source": "s2", "url": "u2", "title": "B", "text": "", "status": "active",
+                  "first_seen": "x", "last_seen": "x"}}
+    jobs, new, gone, back = radar.merge(prev, {"s1": [], "s2": []}, trusted={"s1"}, known_sources={"s1", "s2"},
+                                        now="2026-11-28T05:00:00+00:00")
+    assert gone == ["a"]
+    assert jobs["b"]["status"] == "active"
+
+
+def test_merge_new_and_back():
+    url = "https://x.nl/job/1"
+    jid = radar.job_id(url)
+    prev = {jid: {"id": jid, "source": "s", "url": url, "title": "T", "text": "", "status": "gone",
+                  "gone_since": "y", "first_seen": "x", "last_seen": "x"}}
+    items = [{"url": url, "title": "T", "text": "t"}, {"url": "https://x.nl/job/2", "title": "N", "text": "n"}]
+    jobs, new, gone, back = radar.merge(prev, {"s": items}, {"s"}, {"s"}, "now")
+    assert back == [jid] and len(new) == 1 and not gone
+    assert "gone_since" not in jobs[jid]
+
+
+def test_normalize_url():
+    assert radar.normalize_url("https://A.nl/vacature/1?location=Zwolle&page=2#top") == "https://a.nl/vacature/1"
+    assert radar.normalize_url("https://A.nl/job?utm_source=x&id=5#top", keep_query=True) == "https://a.nl/job?id=5"
+
+
+def test_fix_title():
+    assert radar.fix_title("Bekijk vacature", "Nieuw\nOperator 3 ploegen\nZwolle") == "Operator 3 ploegen"
+    assert radar.fix_title("Lasser", "") == "Lasser"
+
+
+def test_robots_wildcards():
+    rules = radar.parse_robots("""
+User-agent: *
+Disallow: /vacatures?page=*&
+Allow: /vacatures?page=
+Disallow: /vacatures?
+Disallow: /*search=
+
+User-agent: AhrefsBot
+Disallow: /
+""")
+    ok = lambda u: radar.robots_allows(rules, "https://olympia.nl" + u)  # noqa: E731
+    assert ok("/zoeken?lat=1&loc=Zwolle&page=2")
+    assert ok("/vacatures?page=3")
+    assert not ok("/vacatures?page=3&sort=x")
+    assert not ok("/vacatures?loc=zwolle")
+    assert not ok("/jobs?search=x")
+    assert ok("/vacature/123")
+
+
+@pytest.mark.parametrize("text,lo,hi,unit", [
+    ("€ 3.100 - € 3.600 per maand", 3100, 3600, "month"),
+    ("€ 15,05 per uur", 15.05, 15.05, "hour"),
+    ("€20.11–21.48/h", 20.11, 21.48, "hour"),
+    ("Salaris: € 3.516 - € 5.021", 3516, 5021, "month"),
+    ("€ 2800 - € 3400 per maand", 2800, 3400, "month"),
+    ("tot € 19,49 bruto per uur", 19.49, 19.49, "hour"),
+    ("€42,000 - €60,000 per year", 42000, 60000, "year"),
+])
+def test_pay(text, lo, hi, unit):
+    pays = hints.find_pay(text)
+    assert pays, text
+    a, b, u, _ = pays[0]
+    assert (a, b, u) == (lo, hi, unit)
+
+
+def test_pay_ignores_small_extras():
+    assert hints.find_pay("reiskosten € 0,23 per km en € 500 bonus") == []
+
+
+def test_language_hints():
+    h = hints.analyse("Operator", "", "Je beheerst de Nederlandse taal in woord en geschrift. Dit is een fulltime baan bij ons team in Zwolle.")
+    assert h.get("dutch_required") is True
+    h = hints.analyse("Production worker", "", "You speak Dutch or English. We offer a great team and you will work in shifts with us.")
+    assert h.get("english_ok") is True
+    assert h.get("dutch_required") is None
+    assert h.get("shifts") is True
+
+
+def test_track_hint():
+    assert hints.analyse("Junior .NET Developer")["track"] == "dev"
+    assert hints.analyse("Procesoperator 5 ploegen")["track"] == "stepup"
