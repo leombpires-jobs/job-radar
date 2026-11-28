@@ -312,6 +312,38 @@ def test_full_run(site, tmp_path):
     assert (data / "days").exists() and (data / "runs.json").exists()
 
 
+def test_inbox_from_browser(tmp_path):
+    # what the "Send to radar" bookmark commits; merged by a run with --only inbox (no browser needed)
+    conf = {"sources": [{"id": "olympia", "name": "Olympia", "mode": "pages", "optional": True, "no_details": True,
+                         "url_template": "https://www.olympia.nl/zoeken?page={page}", "include": ["olympia\\.nl/vacature/"]}]}
+    sp = tmp_path / "sources.json"
+    sp.write_text(json.dumps(conf))
+    data = tmp_path / "data"
+    inbox = data / "inbox"
+    inbox.mkdir(parents=True)
+
+    def send(urls, name):
+        items = [{"url": u, "title": "Operator " + u[-1], "text": "Zwolle € 3.100 - € 3.600 per maand"} for u in urls]
+        items.append({"url": "https://evil.example/x", "title": "junk", "text": ""})     # not an Olympia job: ignored
+        (inbox / name).write_text(json.dumps({"v": 1, "source": "olympia", "complete": True, "pages": 3,
+                                              "collected_at": "2026-11-28T18:00:00Z", "items": items}))
+
+    send(["https://www.olympia.nl/vacature/a", "https://www.olympia.nl/vacature/b"], "olympia-1.json")
+    assert cli(["--sources", str(sp), "--data", str(data), "--only", "inbox"]) == 0
+    jobs = json.loads((data / "jobs.json").read_text())["jobs"]
+    assert sorted(j["url"][-1] for j in jobs) == ["a", "b"]
+    assert all(j.get("baseline") for j in jobs)            # first send = baseline
+    assert not list(inbox.glob("*.json"))                   # merged files are removed
+    health = json.loads((data / "health.json").read_text())
+    assert health["sources"]["olympia"]["status"] == "ok" and "browser" in health["sources"]["olympia"]["message"]
+
+    send(["https://www.olympia.nl/vacature/b", "https://www.olympia.nl/vacature/c"], "olympia-2.json")
+    assert cli(["--sources", str(sp), "--data", str(data), "--only", "inbox"]) == 0
+    latest = json.loads((data / "latest.json").read_text())
+    assert latest["counts"]["new"] == 1 and latest["new"][0]["url"].endswith("/c")
+    assert latest["counts"]["gone"] == 1 and latest["gone"][0]["url"].endswith("/a")
+
+
 # --- pure functions -----------------------------------------------------------
 
 def test_merge_does_not_mark_gone_for_untrusted_source():
