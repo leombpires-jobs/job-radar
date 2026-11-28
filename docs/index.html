@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0f172a">
+<title>Job radar</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="row">
+    <h1>Job radar</h1>
+    <span id="status" class="status" title="last run">…</span>
+  </div>
+  <div class="row actions">
+    <button id="searchNow" class="primary">Search now</button>
+    <a id="actionsLink" class="ghost" target="_blank" rel="noopener">GitHub</a>
+    <button id="settingsBtn" class="ghost" aria-label="Settings">⚙</button>
+  </div>
+  <div id="runState" class="runstate" hidden></div>
+</header>
+
+<section id="problems" class="problems" hidden>
+  <details>
+    <summary id="problemsTitle">Problems</summary>
+    <ul id="problemsList"></ul>
+  </details>
+</section>
+
+<nav class="tabs" role="tablist">
+  <button data-tab="new" class="tab on">New <b id="cNew">0</b></button>
+  <button data-tab="active" class="tab">All <b id="cActive">0</b></button>
+  <button data-tab="starred" class="tab">★ <b id="cStar">0</b></button>
+  <button data-tab="gone" class="tab">Gone <b id="cGone">0</b></button>
+</nav>
+
+<section class="filters">
+  <input id="q" type="search" placeholder="Search title, town, company…" autocomplete="off">
+  <div class="row wrap">
+    <select id="track">
+      <option value="">All jobs</option>
+      <option value="stepup">Step-up</option>
+      <option value="dev">Developer / IT</option>
+    </select>
+    <select id="source"><option value="">All sources</option></select>
+    <select id="sort">
+      <option value="new">Newest</option>
+      <option value="pay">Highest pay</option>
+    </select>
+  </div>
+  <div class="row wrap toggles">
+    <label><input id="fEnglish" type="checkbox"> English-friendly only</label>
+    <label><input id="fNoDutch" type="checkbox"> Hide "Dutch required"</label>
+    <label><input id="fHidden" type="checkbox"> Show hidden</label>
+  </div>
+  <div class="row small">
+    <span id="shown"></span>
+    <button id="markSeen" class="link">Mark all as seen</button>
+  </div>
+</section>
+
+<main id="list" class="list"></main>
+<p id="empty" class="empty" hidden>Nothing here.</p>
+
+<footer class="foot">
+  <details>
+    <summary>Sources</summary>
+    <table id="sourcesTable"></table>
+  </details>
+  <p class="small">Hints (pay, language, shifts) are guesses from the ad text: always open the ad.</p>
+</footer>
+
+<dialog id="settings">
+  <form method="dialog">
+    <h2>Settings</h2>
+    <p class="small">The <b>Search now</b> button needs a GitHub token that can start this repo's workflow.
+      It is stored only in this browser.</p>
+    <ol class="small">
+      <li>GitHub → Settings → Developer settings → Fine-grained tokens → Generate new token.</li>
+      <li>Repository access: only this repo. Permissions: <b>Actions: Read and write</b>.</li>
+      <li>Paste it here.</li>
+    </ol>
+    <label>Token <input id="token" type="password" autocomplete="off" placeholder="github_pat_…"></label>
+    <label>Repo (owner/name) <input id="repo" type="text" placeholder="auto"></label>
+    <div class="row">
+      <button value="save" class="primary">Save</button>
+      <button value="cancel" class="ghost">Close</button>
+      <button id="clearToken" value="clear" class="link danger">Remove token</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>

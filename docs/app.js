@@ -1,0 +1,296 @@
+// Phone page for job-radar: reads data/*.json written by the daily run.
+// Stars / hidden / "seen up to" live in localStorage on this device only.
+
+const $ = (s) => document.querySelector(s);
+const store = {
+  get(k, d) { try { const v = localStorage.getItem('jr.' + k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem('jr.' + k, JSON.stringify(v)); } catch (e) { /* private mode */ } },
+};
+
+const state = {
+  jobs: [], health: {}, latest: {}, tab: 'new',
+  stars: new Set(store.get('stars', [])),
+  hidden: new Set(store.get('hidden', [])),
+  seenUpTo: store.get('seenUpTo', null),
+};
+
+// owner/repo from https://<owner>.github.io/<repo>/, unless set in Settings
+function repoSlug() {
+  const saved = store.get('repo', '');
+  if (saved) return saved;
+  const owner = location.hostname.split('.')[0];
+  const repo = location.pathname.split('/').filter(Boolean)[0] || '';
+  return location.hostname.endsWith('github.io') && repo ? `${owner}/${repo}` : '';
+}
+
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const safeUrl = (u) => (/^https?:\/\//i.test(u || '') ? u : '#');
+
+function ago(iso) {
+  if (!iso) return 'never';
+  const m = Math.round((Date.now() - new Date(iso).getTime()) / 60000);
+  if (m < 1) return 'just now';
+  if (m < 60) return `${m} min ago`;
+  const h = Math.round(m / 60);
+  if (h < 36) return `${h} h ago`;
+  return `${Math.round(h / 24)} days ago`;
+}
+
+function money(v) { return v >= 1000 ? `€${(v / 1000).toFixed(1).replace('.0', '')}k` : `€${v.toFixed(2).replace(/\.00$/, '')}`; }
+
+function payLabel(h) {
+  if (!h || !h.pay_max) return '';
+  const unit = { hour: '/h', month: '/mo', year: '/yr', week: '/wk' }[h.pay_unit] || '';
+  const range = h.pay_min && h.pay_min !== h.pay_max ? `${money(h.pay_min)}–${money(h.pay_max)}` : money(h.pay_max);
+  const per = h.pay_unit !== 'month' && h.pay_month_max ? ` ≈ ${money(h.pay_month_max)}/mo` : '';
+  return range + unit + per;
+}
+
+function isNew(j) {
+  if (j.status !== 'active' || j.baseline) return false;
+  const since = state.seenUpTo || (state.latest.run_at ? new Date(new Date(state.latest.run_at).getTime() - 26 * 3600e3).toISOString() : '');
+  return !since || j.first_seen > since;
+}
+
+function englishFriendly(h) { return h && (h.english_ok || h.posting_lang === 'en'); }
+
+function filtered() {
+  const q = $('#q').value.trim().toLowerCase();
+  const track = $('#track').value, src = $('#source').value;
+  const fEn = $('#fEnglish').checked, fNoNl = $('#fNoDutch').checked, showHidden = $('#fHidden').checked;
+  let list = state.jobs.filter((j) => {
+    if (state.tab === 'new' && !isNew(j)) return false;
+    if (state.tab === 'active' && j.status !== 'active') return false;
+    if (state.tab === 'gone' && j.status !== 'gone') return false;
+    if (state.tab === 'starred' && !state.stars.has(j.id)) return false;
+    if (!showHidden && state.hidden.has(j.id) && state.tab !== 'starred') return false;
+    const h = j.hints || {};
+    if (track && !(h.track === track || h.track === 'both' || (h.track === '?' && track === 'stepup'))) return false;
+    if (src && j.source !== src) return false;
+    if (fEn && !englishFriendly(h)) return false;
+    if (fNoNl && h.dutch_required && !h.english_ok) return false;
+    if (q && !(`${j.title} ${j.text} ${j.source_name}`.toLowerCase().includes(q))) return false;
+    return true;
+  });
+  if ($('#sort').value === 'pay') {
+    list = list.slice().sort((a, b) => ((b.hints || {}).pay_month_max || 0) - ((a.hints || {}).pay_month_max || 0));
+  }
+  return list;
+}
+
+function chips(j) {
+  const h = j.hints || {};
+  const out = [];
+  if (isNew(j)) out.push('<span class="chip new">NEW</span>');
+  if (j.status === 'gone') out.push(`<span class="chip gone">GONE ${esc(ago(j.gone_since))}</span>`);
+  const pay = payLabel(h);
+  if (pay) out.push(`<span class="chip pay">${esc(pay)}</span>`);
+  if (h.english_ok) out.push('<span class="chip en">EN ok</span>');
+  else if (h.posting_lang === 'en') out.push('<span class="chip en">ad in English</span>');
+  if (h.dutch_required) out.push('<span class="chip nl">Dutch asked</span>');
+  if (h.track === 'dev') out.push('<span class="chip">dev/IT</span>');
+  if (h.shifts) out.push('<span class="chip">shifts</span>');
+  if (h.heavy) out.push('<span class="chip">physical</span>');
+  if (h.senior) out.push('<span class="chip">senior</span>');
+  if (h.exp_years) out.push(`<span class="chip">${h.exp_years}+ yrs exp</span>`);
+  if (h.edu && h.edu.length) out.push(`<span class="chip">${esc(h.edu.join('/').toUpperCase())}</span>`);
+  return out.join('');
+}
+
+function render() {
+  const list = filtered();
+  const shown = list.slice(0, 300);
+  $('#list').innerHTML = shown.map((j) => `
+    <article class="card${state.hidden.has(j.id) ? ' hidden' : ''}" data-id="${esc(j.id)}">
+      <h3><a href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener noreferrer">${esc(j.title || '(no title)')}</a></h3>
+      <div class="meta">${esc(j.source_name || j.source)} · first seen ${esc(ago(j.first_seen))}</div>
+      <p class="snip">${esc((j.text || '').split('\n').filter((l) => l.trim() && l.trim() !== j.title).slice(0, 3).join('\n'))}</p>
+      <div class="chips">${chips(j)}</div>
+      <div class="cardbar">
+        <button data-act="star">${state.stars.has(j.id) ? '★ Starred' : '☆ Star'}</button>
+        <button data-act="hide">${state.hidden.has(j.id) ? 'Unhide' : 'Hide'}</button>
+        ${j.detail ? '<button data-act="detail">Ad text</button>' : ''}
+      </div>
+    </article>`).join('');
+  $('#empty').hidden = list.length > 0;
+  $('#shown').textContent = `${list.length} shown${list.length > shown.length ? ' (first 300)' : ''}`;
+  $('#cNew').textContent = state.jobs.filter(isNew).length;
+  $('#cActive').textContent = state.jobs.filter((j) => j.status === 'active').length;
+  $('#cGone').textContent = state.jobs.filter((j) => j.status === 'gone').length;
+  $('#cStar').textContent = state.stars.size;
+}
+
+async function getJSON(path) {
+  const r = await fetch(`${path}?t=${Date.now()}`, { cache: 'no-store' });
+  if (!r.ok) throw new Error(`${path}: ${r.status}`);
+  return r.json();
+}
+
+async function load() {
+  try {
+    const [jobs, health, latest] = await Promise.all([getJSON('data/jobs.json'), getJSON('data/health.json'), getJSON('data/latest.json')]);
+    state.jobs = jobs.jobs || [];
+    state.health = health;
+    state.latest = latest;
+  } catch (e) {
+    $('#status').textContent = 'no data yet';
+    $('#status').className = 'status warn';
+    return;
+  }
+  const problems = state.health.problems || [];
+  $('#status').textContent = `updated ${ago(state.latest.run_at)}`;
+  $('#status').className = 'status' + (problems.length ? ' warn' : '');
+  $('#problems').hidden = !problems.length;
+  $('#problemsTitle').textContent = problems.length === 1 ? '1 source needs a look' : `${problems.length} sources need a look`;
+  $('#problemsList').innerHTML = problems.map((p) => `<li>${esc(p)}</li>`).join('');
+
+  const sources = Object.entries(state.health.sources || {});
+  $('#source').innerHTML = '<option value="">All sources</option>' + sources
+    .map(([id, s]) => `<option value="${esc(id)}">${esc(s.name || id)}</option>`).join('');
+  $('#sourcesTable').innerHTML = sources.map(([id, s]) => {
+    const cls = s.status === 'ok' ? 'st-ok' : ['fail', 'blocked', 'empty'].includes(s.status) ? 'st-bad' : 'st-warn';
+    return `<tr><td><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name || id)}</a></td>
+      <td class="${cls}">${esc(s.status || '-')}</td><td>${esc(s.count ?? '')}</td><td class="small">${esc(s.message || '')}</td></tr>`;
+  }).join('');
+  render();
+}
+
+// --- card buttons ---
+$('#list').addEventListener('click', async (e) => {
+  const btn = e.target.closest('button[data-act]');
+  if (!btn) return;
+  const cardEl = btn.closest('.card');
+  const id = cardEl.dataset.id;
+  const act = btn.dataset.act;
+  if (act === 'star') {
+    state.stars.has(id) ? state.stars.delete(id) : state.stars.add(id);
+    store.set('stars', [...state.stars]);
+    render();
+  } else if (act === 'hide') {
+    state.hidden.has(id) ? state.hidden.delete(id) : state.hidden.add(id);
+    store.set('hidden', [...state.hidden]);
+    render();
+  } else if (act === 'detail') {
+    const open = cardEl.querySelector('.detail');
+    if (open) { open.remove(); return; }
+    const box = document.createElement('div');
+    box.className = 'detail';
+    box.textContent = 'Loading…';
+    cardEl.appendChild(box);
+    try {
+      const r = await fetch(`data/details/${encodeURIComponent(id)}.txt?t=${Date.now()}`);
+      box.textContent = r.ok ? await r.text() : 'Ad text not saved.';
+    } catch (err) { box.textContent = 'Could not load the ad text.'; }
+  }
+});
+
+// --- tabs and filters ---
+document.querySelectorAll('.tab').forEach((t) => t.addEventListener('click', () => {
+  document.querySelectorAll('.tab').forEach((x) => x.classList.toggle('on', x === t));
+  state.tab = t.dataset.tab;
+  render();
+}));
+['#q', '#track', '#source', '#sort', '#fEnglish', '#fNoDutch', '#fHidden'].forEach((s) => $(s).addEventListener('input', () => {
+  if (s !== '#q') store.set('f' + s.slice(1), $(s).type === 'checkbox' ? $(s).checked : $(s).value);
+  render();
+}));
+['#track', '#sort'].forEach((s) => { const v = store.get('f' + s.slice(1), null); if (v !== null) $(s).value = v; });
+['#fEnglish', '#fNoDutch'].forEach((s) => { $(s).checked = !!store.get('f' + s.slice(1), false); });
+$('#markSeen').addEventListener('click', () => {
+  state.seenUpTo = new Date().toISOString();
+  store.set('seenUpTo', state.seenUpTo);
+  render();
+});
+
+// --- Search now: start the GitHub Actions workflow ---
+const WORKFLOW = 'scrape.yml';
+function setRunState(text) { $('#runState').hidden = !text; $('#runState').textContent = text || ''; }
+
+async function gh(path, opts = {}) {
+  const token = store.get('token', '');
+  const headers = { Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', ...(opts.headers || {}) };
+  if (token) headers.Authorization = `Bearer ${token}`;
+  return fetch(`https://api.github.com/repos/${repoSlug()}${path}`, { ...opts, headers });
+}
+
+async function searchNow() {
+  if (!repoSlug()) { openSettings(); return; }
+  if (!store.get('token', '')) {
+    // no token on this phone: open GitHub's own "Run workflow" page instead
+    window.open($('#actionsLink').href, '_blank');
+    setRunState('No token saved: use "Run workflow" on the GitHub page (or add a token in ⚙).');
+    return;
+  }
+  $('#searchNow').disabled = true;
+  const startedAt = new Date(Date.now() - 60e3).toISOString();
+  const r = await gh(`/actions/workflows/${WORKFLOW}/dispatches`, { method: 'POST', body: JSON.stringify({ ref: 'main' }) });
+  if (r.status !== 204) {
+    setRunState(`GitHub said ${r.status}. Token missing "Actions: write", expired, or wrong repo?`);
+    $('#searchNow').disabled = false;
+    return;
+  }
+  setRunState('Started. A run takes about 15–25 minutes; you can close this page.');
+  pollRun(startedAt);
+}
+
+async function pollRun(startedAt, tries = 0) {
+  if (tries > 120) { $('#searchNow').disabled = false; return; }
+  try {
+    const r = await gh(`/actions/workflows/${WORKFLOW}/runs?per_page=1&event=workflow_dispatch`);
+    const run = ((await r.json()).workflow_runs || [])[0];
+    if (run && run.created_at >= startedAt) {
+      if (run.status !== 'completed') {
+        setRunState(`Search ${run.status.replace('_', ' ')}… (${ago(run.created_at).replace(' ago', '')} so far)`);
+      } else if (run.conclusion === 'success') {
+        setRunState('Search finished. Waiting for the page to update…');
+        return waitForData(state.latest.run_at, 0);
+      } else {
+        setRunState(`Search ended: ${run.conclusion}. Open GitHub for the log.`);
+        $('#searchNow').disabled = false;
+        return;
+      }
+    }
+  } catch (e) { /* network hiccup, try again */ }
+  setTimeout(() => pollRun(startedAt, tries + 1), 20000);
+}
+
+async function waitForData(prevRun, tries) {
+  try {
+    const latest = await getJSON('data/latest.json');
+    if (latest.run_at !== prevRun) {
+      await load();
+      setRunState(`Updated: ${latest.counts.new} new, ${latest.counts.gone} gone.`);
+      $('#searchNow').disabled = false;
+      return;
+    }
+  } catch (e) { /* not deployed yet */ }
+  if (tries > 20) { setRunState('Finished, but the page has not refreshed yet. Pull to reload in a minute.'); $('#searchNow').disabled = false; return; }
+  setTimeout(() => waitForData(prevRun, tries + 1), 20000);
+}
+
+// --- settings ---
+function openSettings() {
+  $('#token').value = store.get('token', '');
+  $('#repo').value = store.get('repo', '');
+  $('#settings').showModal();
+}
+$('#settingsBtn').addEventListener('click', openSettings);
+$('#settings').addEventListener('close', () => {
+  const v = $('#settings').returnValue;
+  if (v === 'save') {
+    store.set('token', $('#token').value.trim());
+    store.set('repo', $('#repo').value.trim());
+    updateLinks();
+  } else if (v === 'clear') {
+    store.set('token', '');
+  }
+});
+$('#searchNow').addEventListener('click', searchNow);
+
+function updateLinks() {
+  const slug = repoSlug();
+  $('#actionsLink').href = slug ? `https://github.com/${slug}/actions/workflows/${WORKFLOW}` : 'https://github.com';
+}
+
+updateLinks();
+load();
