@@ -1,15 +1,43 @@
 # job-radar
 
-Daily snapshot of job ads near Zwolle (step-up jobs + developer/IT starter jobs).
-GitHub Actions opens every source in a headless browser once a day, keeps track of
-what is **new**, **still there** and **gone**, saves the ad text of new jobs, and
-publishes a phone page with a **Search now** button.
+Snapshot of job ads near Zwolle (step-up jobs + developer/IT starter jobs).
+The **Job radar desktop app** reads every source on my own PC when I press **Search now**
+(reminders at 08:15 and 19:15); a GitHub Actions run merges what it found, keeps track of
+what is **new**, **still there** and **gone**, and publishes the phone page. A backup run
+on GitHub reads the sites it can reach every morning, so a day without pressing still
+gets the big agencies.
 
 ```
-05:17 every day (or "Search now")
-  └─ scraper/radar.py ── 23 sources ──> docs/data/*.json ──> GitHub Pages (phone page)
-                                                  └─> daily review by Claude ──> shortlist sheet + phone notification
+Search now in the desktop app (my PC, my own Chrome/Edge in the background)
+  └─ desktop/collector.js ── all 23 sources ──> docs/data/inbox/ ──┐
+05:17 backup run on GitHub (sites that don't block GitHub)          │
+  └─ scraper/radar.py ──────────────────────────────────────────────┴─> docs/data/*.json ──> phone page
+                                       └─> review by Claude at 08:45 / 19:45 ──> shortlist sheet + phone notification
 ```
+
+## Desktop app
+
+`desktop/app.html` is published as a Claude artifact and installed from the Claude desktop
+app (**Install as app**). It needs "full access" once: it starts Chrome or Edge headless with
+its own profile (`~/.job-radar/browser-*`), reads every source the way `radar.py` does
+(same `sources.json`, same `extract.js`, robots.txt respected), saves the ad text of new jobs,
+gzips the lot into one file and commits it to `docs/data/inbox/` with the GitHub token from
+its settings (Contents + Actions: read and write). Then it starts a `scrape` run with
+`only=inbox`, waits for it (1-3 min) and shows the new jobs.
+
+- How it talks to the browser: an artifact page may not open sockets itself, so on Mac/Linux
+  Chrome runs with `--remote-debugging-pipe` (the DevTools messages go over the process's
+  stdin/stdout) and on Windows a small PowerShell relay (`desktop/relay.ps1`) passes them on.
+  If neither works it falls back to `--dump-dom` for the plain page lists.
+- Nothing gets lost: results go to `~/.job-radar/outbox/` first and only move to `sent/`
+  after GitHub has them; whatever didn't get through goes with the next search.
+- Merging: a link found by both the app and the GitHub run is one job. Only a source read
+  completely can mark jobs as gone, so the backup run never undoes the app's finds.
+- `app` in a source = settings for the app only (Science at Work: every page, not just page 1).
+- Build after changing `collector.js`, `relay.ps1`, `sources.json` or `extract.js`:
+  `python3 desktop/build.py`, then republish `desktop/app.html`.
+- Tests: `node desktop/test_collector.mjs` (collector over the pipe, the relay protocol and a
+  socket) and `tests/test_desktop_app.py` (the whole app against a fake GitHub).
 
 ## Phone page
 
@@ -55,15 +83,6 @@ pip install -r scraper/requirements.txt && python -m playwright install chromium
 python scraper/radar.py --only randstad --dry-run --no-details -v
 ```
 
-## Olympia: "Send to radar" bookmark
-
-Olympia blocks the GitHub servers, so it's filled from your own browser instead:
-open `docs/bookmark.html` on the phone page (link at the bottom), install the bookmark,
-then open Olympia and tap it. It reads Olympia's list in your browser, hands it to the
-phone page, and after you tap **Save** the page commits it to `docs/data/inbox/` and starts
-a quick merge run (`only=inbox`, ~1-2 min, no Claude involved). Two calendar reminders a
-day: `docs/reminders.ics`.
-
 ## What "needs a look" means
 
 | status | meaning | jobs marked gone? |
@@ -80,7 +99,7 @@ source works again.
 
 ## House rules
 
-- robots.txt is respected, one page at a time with pauses, one run a day (+ manual runs).
+- robots.txt is respected, one page at a time per site with pauses; the app at most twice a day by hand, plus one backup run.
 - Captchas/verification pages are reported, never bypassed.
 - Indeed and LinkedIn are not scraped (their terms forbid it); their own job-alert
   emails cover them.
@@ -94,7 +113,10 @@ scraper/radar.py      runner: browser, modes, robots, diff, details, outputs
 scraper/extract.js    link + card text extraction (same code works in a browser console)
 scraper/hints.py      pay / language / shifts / track guesses
 scraper/sources.json  the sites
-docs/                 phone page (index.html, app.js, style.css)
-docs/data/            jobs.json, latest.json, health.json, runs.json, days/, details/
-tests/                fake job site + tests (pytest)
+desktop/app-src.html  the desktop app's page; build.py puts collector.js & co. inside -> app.html
+desktop/collector.js  the same reading in the app (DevTools protocol), plus plan B (--dump-dom)
+desktop/relay.ps1     Windows: passes DevTools messages between the app and Chrome
+docs/                 phone page (index.html, app.js, style.css), reminders.ics
+docs/data/            jobs.json, latest.json, health.json, runs.json, days/, details/, inbox/
+tests/                fake job site + tests (pytest), incl. the desktop app end to end
 ```
