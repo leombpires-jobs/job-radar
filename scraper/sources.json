@@ -4,12 +4,14 @@
     "include/exclude are regexes tested against each link's full URL; only matching links count as jobs.",
     "kind: agency (step-up mostly), company (a lead's own site), board (job board/aggregator).",
     "optional: true = an unverified or often-empty page; an empty result is shown but not reported as a problem.",
+    "empty_text: a regex for the site's own \"no vacancies\" text. No links + that text = \"no openings right now\" (not a problem, and its old jobs are marked gone); no links without it = \"page layout may have changed\".",
     "Check a source by hand: python scraper/radar.py --only <id> --dry-run --no-details -v",
     "note: why a source is set up the way it is. optional sources don't count as problems when empty, skipped or blocked.",
     "partial: true = only part of the list is read (e.g. page 1); its jobs are marked gone only after 30 days unseen.",
     "no_details: true = don't try to save the ad text (the ad pages are blocked too).",
     "The desktop app (desktop/app.html) reads every source on his own computer when he presses Search now, sends the result to docs/data/inbox/ and starts a run with only=inbox to merge it.",
     "app: settings that apply only in the desktop app, e.g. {\"max_pages\": 12} where GitHub's servers get blocked after page 1.",
+    "app: {\"skip\": \"why\"} = the desktop app leaves this source out (shown as \"left to GitHub\"); the GitHub run still reads it.",
     "scope: \"it\" | \"games\" | \"bio\" = every job on this list is about that (NL-wide boards): the map and charts never put them in a step-up field, e.g. an IT board's \"Solution Architect\" counts as IT.",
     "only_fields: [\"sw\", \"data\", ...] = this list covers every field (all of Magnet.me's traineeships): only jobs whose field (scraper/labels.py) is one of these are kept, here and from the desktop app."
   ],
@@ -220,12 +222,12 @@
       "name": "Rabobank starters / Early Career",
       "kind": "company",
       "mode": "single",
-      "url": "https://rabobank.jobs/nl/vacatures/?job_type[]=starters",
+      "url": "https://rabobank.jobs/nl/vacatures/?job_branch[]=student-starter",
       "include": [
         "rabobank\\.jobs/nl/vacature/"
       ],
       "optional": true,
-      "note": "rabobank.jobs answers 403 to GitHub's servers (28 Nov): the morning review reads it instead; kept here in case it lifts"
+      "note": "30 Nov: the starter filter moved from job_type[]=starters (now 0 results) to the \"Studenten & Starters\" branch, job_branch[]=student-starter - mostly internships plus a few starter jobs. rabobank.jobs answers 403 to GitHub's servers (28 Nov), so the desktop app reads it"
     },
     {
       "id": "science-at-work",
@@ -237,15 +239,11 @@
         "scienceatwork\\.nl/job/"
       ],
       "max_pages": 1,
-      "note": "page 2+ gets a Cloudflare check from GitHub's servers (28 Nov): the GitHub run reads page 1, the desktop app reads them all",
+      "note": "page 2+ gets a Cloudflare check from GitHub's servers (28 Nov): the GitHub run reads page 1. 30 Nov: his computer gets the check on page 1 too - the app skips it (he agreed), nothing tries to get past the check",
       "partial": true,
       "optional": true,
       "app": {
-        "max_pages": 12,
-        "polite_ms": [
-          4000,
-          8000
-        ]
+        "skip": "asks this computer for a robot check (Cloudflare), so it's left to the daily GitHub search, which reads page 1"
       }
     },
     {
@@ -297,18 +295,19 @@
     },
     {
       "id": "ats-global",
-      "name": "ATS Global careers",
+      "name": "ATS Global careers (Netherlands)",
       "kind": "company",
-      "mode": "single",
-      "url": "https://jobs.ats-global.com/",
+      "mode": "fetchhtml",
+      "url": "https://jobs.ats-global.com/job_list/",
+      "fetch_template": "/jm-ajax/get_listings/?search_location=Netherlands&per_page=50&page={page}",
+      "json_field": "html",
       "include": [
-        "jobs\\.ats-global\\.com/.+/.+"
+        "jobs\\.ats-global\\.com/job/[^/?#]+/?$"
       ],
-      "exclude": [
-        "/(login|register|privacy|cookie|contact|candidate|author|category|tag|page|feed)(/|$)"
-      ],
+      "max_pages": 3,
+      "empty_text": "no listings matching your search|currently no vacancies",
       "optional": true,
-      "note": "28 Nov: only an /author/ link matched - excluded; empty is fine (optional)"
+      "note": "30 Nov: the jobs are on /job_list/ (WP Job Manager), not the landing page. Its own location search keeps the Dutch ones; all 22 openings were abroad then (UK, Malaysia, Mexico...), so \"no openings\" is normal"
     },
     {
       "id": "nedfinity",
@@ -319,8 +318,9 @@
       "include": [
         "nedfinity\\.com/.*(vacature|vacancies|vacancy|jobs?|careers|werken-bij)/.+"
       ],
+      "empty_text": "Niets gevonden",
       "optional": true,
-      "note": "careers page moved from /careers to /werken-bij (28 Nov); it listed no openings then, only an open application"
+      "note": "careers page moved from /careers to /werken-bij (28 Nov). 30 Nov: no openings, the list says \"Niets gevonden\" - that counts as \"no openings right now\", not as a broken page"
     },
     {
       "id": "magnet-it-traineeships",

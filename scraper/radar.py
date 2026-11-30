@@ -59,6 +59,10 @@ DEFAULTS = {
 TRACKING = re.compile(r"^(utm_|gclid$|fbclid$|mc_|_hs|trk|cmp$|campaign$|referrer$|ref$|source$|src$|from$|sort$)", re.I)
 BLOCKED_TITLE = re.compile(r"just a moment|attention required|access denied|verify you are human|additional verification|"
                            r"are you a robot|captcha|request blocked|^forbidden|security check|even geduld", re.I)
+# "none" = read fine and the site's own text (empty_text) says there are no openings right now: not a problem,
+# and like "ok" it can mark that source's old jobs gone. "empty" (no links, no such text) stays a warning.
+NO_OPENINGS = "no openings right now"
+GOOD = ("ok", "none")
 GENERIC_TITLE = re.compile(r"^(bekijk( de)?( vacature)?|lees meer|meer (info|informatie|lezen)|details|bekijken|solliciteer( direct| nu)?|"
                            r"apply( now)?|view( job)?|more info|read more|learn more|ga naar vacature|vacature bekijken|>|→|"
                            r"nieuw|new|uitgelicht|featured|top( ?vacature)?|vandaag|today|gisteren|yesterday|"
@@ -660,6 +664,9 @@ def run_source(browser, src, cfg, robots):
             res.update(status="skipped", message="robots.txt disallows this page")
         else:
             RUNNERS[src.get("mode", "single")](page, src, col, res, cfg)
+            # no links: if the site's own "no vacancies" text is there, the list is just empty right now
+            if not col.items and src.get("empty_text"):
+                res["none"] = empty_text_says(src["empty_text"], page.evaluate("document.body ? document.body.innerText : ''"))
     except Blocked as e:
         res.update(status="blocked", message=str(e))
     except Exception as e:
@@ -673,9 +680,20 @@ def run_source(browser, src, cfg, robots):
     items = list(col.items.values())
     res["count"] = len(items)
     res["duration_s"] = round(time.time() - t0, 1)
+    none = res.pop("none", False)
     if res["status"] == "ok" and not items:
-        res.update(status="empty", message=res["message"] or "no job links found - page layout may have changed")
+        if none:
+            res.update(status="none", message=NO_OPENINGS + (f" ({res['message']})" if res["message"] else ""))
+        else:
+            res.update(status="empty", message=res["message"] or "no job links found - page layout may have changed")
     return res, items
+
+
+def empty_text_says(pattern, text):
+    try:
+        return bool(re.search(pattern, text or "", re.I))
+    except re.error:
+        return False
 
 
 def fetch_details(browser, jobs, order, cfg, data_dir, robots, verbose=False):
@@ -1080,14 +1098,19 @@ def main(argv=None):
         # what his computer collected counts like a run of that source; a link found by both is one job
         for sid in set(imported) | set(imeta):
             items = keep_his_fields(by_id.get(sid, {}), imported.get(sid, []))
-            ran_here = sid in results and report.get(sid, {}).get("status") == "ok"
+            gh_status = report.get(sid, {}).get("status") if sid in results else None
+            ran_here = gh_status == "ok"
             merged = {it["url"]: it for it in results.get(sid, [])}
             for it in items:
                 merged.setdefault(it["url"], it)
             results[sid] = list(merged.values())
             m = imeta[sid]
             when = m["at"][:16].replace("T", " ")
-            if m["complete"] or ran_here:
+            if not results[sid] and "none" in (m["status"], gh_status):
+                # read fine (here and/or on his computer) and the site says it has no openings now
+                who = " + ".join(w for w, st in ((f"your computer {when}", m["status"]), ("GitHub", gh_status)) if st == "none")
+                status, msg = "none", f"{NO_OPENINGS} ({who})"
+            elif m["complete"] or ran_here:
                 status, msg = "ok", f"from your computer {when}" + (" + GitHub" if ran_here else "")
             elif items:
                 status, msg = "partial", f"from your computer {when}: {m['status']} {m['message']}".strip()
@@ -1097,7 +1120,7 @@ def main(argv=None):
             report[sid] = judge_health(sid, res, health, cfg)
             log(f"[{sid}] from your computer -> {res['status']} {res['count']} jobs")
 
-        trusted = {sid for sid, r in report.items() if r["status"] == "ok"}
+        trusted = {sid for sid, r in report.items() if r["status"] in GOOD}
         known = {s["id"] for s in sources}
         # a source's first run that finds anything is the baseline: index it, don't call it all "new"
         first_run = {sid for sid in report
@@ -1159,7 +1182,7 @@ def main(argv=None):
     for f in inbox_files:          # merged: the sends are done
         f.unlink()
     # all sources broken at once is worth a red run in GitHub
-    return 1 if report and all(r["status"] != "ok" for r in report.values()) else 0
+    return 1 if report and all(r["status"] not in GOOD for r in report.values()) else 0
 
 
 def sources_by_id(sources):
@@ -1167,10 +1190,11 @@ def sources_by_id(sources):
 
 
 def find_problems(report, by_id):
-    # optional pages may be empty/blocked/partial; anything else that isn't "ok" is worth a look
+    # optional pages may be empty/blocked/partial; anything else that isn't "ok" (or "none": the site
+    # itself says it has no openings) is worth a look
     return [f"{by_id[sid].get('name', sid)}: {r['status']} - {r.get('message', '')}"
             for sid, r in report.items()
-            if sid in by_id and r.get("status") != "ok"
+            if sid in by_id and r.get("status") not in GOOD
             and not (by_id[sid].get("optional") and r.get("status") in ("empty", "skipped", "blocked", "partial"))]
 
 
