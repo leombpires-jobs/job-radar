@@ -103,6 +103,9 @@ _LEVEL_TITLE = [
 _NO_EXPERIENCE = re.compile(r"\b(geen (werk)?ervaring (nodig|vereist|nodig\.)|zonder ervaring|no (prior )?experience "
                             r"(needed|required)|ervaring is niet nodig|ervaring niet vereist)\b", re.I)
 _EXP_YEARS = re.compile(r"(\d{1,2})\+?\s*(?:jaar|years?)\s*(?:aan\s+|of\s+)?(?:relevante\s+|werk)?(?:ervaring|experience)", re.I)
+# "0 - 2 jaar ervaring", "3-5 years of experience" (Magnet.me cards): the lower end is what he'd need
+_EXP_RANGE = re.compile(r"(\d{1,2})\s*(?:-|–|tot|to)\s*\d{1,2}\s*(?:jaar|years?)\s*(?:aan\s+|of\s+)?(?:relevante\s+|werk)?"
+                        r"(?:ervaring|experience)", re.I)
 
 _REMOTE = re.compile(r"\b(remote|volledig thuis\w*|100\s?% thuis\w*|thuiswerk(en|plek)?|werken vanuit huis|work from home|"
                      r"home[- ]?based|volledig op afstand|fully remote)\b", re.I)
@@ -142,7 +145,8 @@ def level_of(title, text="", detail=""):
     body = f"{text} {detail}"
     if _NO_EXPERIENCE.search(body):
         return "junior"
-    years = [int(y) for y in _EXP_YEARS.findall(body) if int(y) < 30]
+    years = [int(y) for y in _EXP_RANGE.findall(body)] or [int(y) for y in _EXP_YEARS.findall(body)]
+    years = [y for y in years if y < 30]
     if years:
         y = min(years)
         return "junior" if y <= 1 else "medior" if y <= 4 else "senior"
