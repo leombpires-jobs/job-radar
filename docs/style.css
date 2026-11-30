@@ -7,6 +7,7 @@
   :root { --bg: #0b1020; --card: #131a2e; --ink: #e5e7eb; --mute: #94a3b8; --line: #1f2a44; --chip: #1e2a4a; }
 }
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 body { margin: 0; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); }
 a { color: var(--acc); }
 .row { display: flex; gap: .5rem; align-items: center; }
@@ -42,12 +43,14 @@ button { cursor: pointer; }
 .tab.on { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 .tab.on b { color: inherit; opacity: .8; }
 
-.filters { padding: .6rem .9rem; display: grid; gap: .5rem; }
+.filters { padding: .6rem .9rem; display: grid; grid-template-columns: minmax(0, 1fr); gap: .5rem; }
+/* long source names must not push the page wider than a phone screen */
+.filters select { max-width: 100%; min-width: 0; text-overflow: ellipsis; }
 .filters input[type=search] { width: 100%; }
 .toggles label { font-size: .85rem; color: var(--mute); display: flex; gap: .3rem; align-items: center; }
 .filters .small { justify-content: space-between; }
 
-.list { padding: 0 .9rem 1rem; display: grid; gap: .6rem; }
+.list { padding: 0 .9rem 1rem; display: grid; grid-template-columns: minmax(0, 1fr); gap: .6rem; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: .8rem; padding: .7rem .8rem; }
 .card.hidden { opacity: .5; }
 .card h3 { margin: 0 0 .15rem; font-size: 1rem; line-height: 1.3; }
@@ -71,7 +74,7 @@ button { cursor: pointer; }
 
 .foot { padding: 0 .9rem 2rem; }
 .foot table { width: 100%; border-collapse: collapse; font-size: .8rem; margin-top: .4rem; }
-.foot td { border-top: 1px solid var(--line); padding: .3rem .2rem; vertical-align: top; }
+.foot td { border-top: 1px solid var(--line); padding: .3rem .2rem; vertical-align: top; overflow-wrap: anywhere; }
 .foot td.st-ok { color: var(--ok); } .foot td.st-bad { color: var(--bad); } .foot td.st-warn { color: var(--warn); }
 
 dialog { border: 1px solid var(--line); border-radius: .9rem; background: var(--card); color: var(--ink); max-width: 30rem; width: calc(100% - 2rem); }
@@ -80,3 +83,7 @@ dialog label { display: grid; gap: .25rem; margin: .5rem 0; font-size: .9rem; }
 dialog input { width: 100%; }
 dialog .row { margin-top: .8rem; }
 
+
+/* map & charts tab: overview.js brings its own styles; these make it sit in this page's colours */
+.overview { padding: .6rem .9rem 1rem; }
+body #overview.ov { --ov-surface: var(--card); --ov-text: var(--ink); --ov-text-2: var(--mute); --ov-grid: var(--line); }

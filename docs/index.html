@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#0f172a">
 <title>Job radar</title>
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 <header class="top">
@@ -35,6 +35,7 @@
   <button data-tab="active" class="tab">All <b id="cActive">0</b></button>
   <button data-tab="starred" class="tab">★ <b id="cStar">0</b></button>
   <button data-tab="gone" class="tab">Gone <b id="cGone">0</b></button>
+  <button data-tab="map" class="tab">Map &amp; charts</button>
 </nav>
 
 <section class="filters">
@@ -64,16 +65,15 @@
 
 <main id="list" class="list"></main>
 <p id="empty" class="empty" hidden>Nothing here.</p>
+<section id="overview" class="overview" hidden></section>
 
 <footer class="foot">
   <details>
     <summary>Sources</summary>
     <table id="sourcesTable"></table>
   </details>
-  <p class="small">Every site, Olympia included, is read by the <b>Job radar</b> app on your PC when you press
-    <b>Search now</b> there (this page's button starts the GitHub run, which can't reach Olympia &amp; co.).
-    Reminders: add to Google Calendar <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Job%20radar%3A%20press%20Search%20now&amp;details=Open%20Job%20radar%20on%20your%20PC%20and%20press%20Search%20now.&amp;dates=20261129T081500%2F20261129T082500&amp;ctz=Europe%2FAmsterdam&amp;recur=RRULE%3AFREQ%3DDAILY">08:15</a> and
-    <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Job%20radar%3A%20press%20Search%20now&amp;details=Open%20Job%20radar%20on%20your%20PC%20and%20press%20Search%20now.&amp;dates=20261129T191500%2F20261129T192500&amp;ctz=Europe%2FAmsterdam&amp;recur=RRULE%3AFREQ%3DDAILY">19:15</a> (repeat daily), or <a href="reminders.ics">both for another calendar</a>.</p>
+  <p class="small">Every site, Olympia included, is read by the <b>Job radar</b> app on your PC: by itself at 11:00 and 23:00,
+    or when you press <b>Search now</b> there. This page's button starts the GitHub run, which can't reach Olympia &amp; co.</p>
   <p class="small">Hints (pay, language, shifts) are guesses from the ad text: always open the ad.</p>
 </footer>
 
@@ -98,6 +98,6 @@
   </form>
 </dialog>
 
-<script src="app.js?v=5"></script>
+<script src="app.js?v=6"></script>
 </body>
 </html>

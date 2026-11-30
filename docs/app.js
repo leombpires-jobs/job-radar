@@ -188,8 +188,39 @@ $('#list').addEventListener('click', async (e) => {
 document.querySelectorAll('.tab').forEach((t) => t.addEventListener('click', () => {
   document.querySelectorAll('.tab').forEach((x) => x.classList.toggle('on', x === t));
   state.tab = t.dataset.tab;
-  render();
+  const map = state.tab === 'map';
+  $('.filters').hidden = map;
+  $('#list').hidden = map;
+  $('#overview').hidden = !map;
+  if (map) { $('#empty').hidden = true; openOverview(); } else render();
 }));
+
+// --- map & charts: overview.js draws them from data/overview.json, loaded the first time the tab opens
+let overviewOpen = false;
+async function openOverview() {
+  if (overviewOpen) return;
+  overviewOpen = true;
+  const box = $('#overview');
+  box.textContent = 'Loading the map…';
+  try {
+    if (!window.JobOverview) {
+      await new Promise((resolve, reject) => {
+        const s = document.createElement('script');
+        s.src = 'overview.js?v=1';
+        s.onload = resolve;
+        s.onerror = () => reject(new Error('overview.js did not load'));
+        document.head.append(s);
+      });
+    }
+    const data = await getJSON('data/overview.json');
+    window.JobOverview.mount(box, data, { storageKey: 'jr.overview' });
+  } catch (e) {
+    overviewOpen = false;
+    box.textContent = /404/.test(e.message)
+      ? 'The map appears after the next search (the radar has to write it once).'
+      : `The map could not load: ${e.message}`;
+  }
+}
 ['#q', '#track', '#source', '#sort', '#fEnglish', '#fNoDutch', '#fHidden'].forEach((s) => $(s).addEventListener('input', () => {
   if (s !== '#q') store.set('f' + s.slice(1), $(s).type === 'checkbox' ? $(s).checked : $(s).value);
   render();
