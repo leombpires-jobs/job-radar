@@ -71,6 +71,15 @@ button{cursor:pointer}
 .newlist .meta{display:block;font-size:14px;color:var(--soft)}
 .newlist .empty{color:var(--soft)}
 .problems{margin:0;padding-left:18px;color:var(--soft);font-size:15px}
+.charts{border-top:1px solid var(--line)}
+.charts-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-bottom:14px}
+.charts-head h2{margin:0}
+.charts-head .help{margin:0;flex:1 1 260px}
+/* the map & charts (docs/overview.js) in the app's paper and ink; its three group colours stay as validated */
+body #overview.ov{--ov-surface:var(--panel);--ov-text:var(--ink);--ov-text-2:var(--soft);--ov-grid:var(--line);--ov-focus:var(--hot);
+  font-family:Overpass,system-ui,-apple-system,"Segoe UI",sans-serif}
+body #overview.ov label.ov-c input{accent-color:var(--ink)}
+body #overview.ov h3{font-family:Overpass,system-ui,sans-serif}
 .settings{border-top:1px solid var(--line)}
 form{max-width:640px;display:grid;gap:16px}
 label{display:grid;gap:4px;font-weight:600}
@@ -144,8 +153,19 @@ footer p{margin:0}
       <div>
         <h2>Needs a look</h2>
         <ul class="problems" id="problems"><li>Nothing yet.</li></ul>
-        <p class="help">The agent reviews the new jobs at 08:45 and 19:45, puts the good ones in your shortlist and sends you a notification.</p>
+        <p class="help">The agent reviews the new jobs every day at 13:45, puts the good ones in your shortlist and sends you a notification.</p>
       </div>
+    </div>
+  </section>
+
+  <section class="band charts" id="charts">
+    <div class="wrap">
+      <div class="charts-head">
+        <h2>Map &amp; charts</h2>
+        <p class="help" id="ov-state">They show up after the first search.</p>
+        <button class="quiet" id="ov-refresh" type="button" hidden>Refresh</button>
+      </div>
+      <div id="overview"></div>
     </div>
   </section>
 
@@ -163,9 +183,9 @@ footer p{margin:0}
           <input type="text" id="f-repo" spellcheck="false">
         </label>
         <div>
-          <label class="check"><input type="checkbox" id="f-remind"> Remind me to search at</label>
-          <div class="times"><input type="time" id="f-r1" aria-label="first reminder"><span>and</span><input type="time" id="f-r2" aria-label="second reminder"></div>
-          <p class="help">These pop up only while the app is running (minimised is fine). For reminders that always reach you, add them to your phone's calendar from the bottom of your radar page.</p>
+          <label class="check"><input type="checkbox" id="f-auto"> Search by itself at</label>
+          <div class="times"><input type="time" id="f-a1" aria-label="first automatic search"><span>and</span><input type="time" id="f-a2" aria-label="second automatic search"></div>
+          <p class="help">While the app is open (minimised is fine). If the PC was off or asleep at that time, the missed search runs as soon as the app is open again. Search now works at any time.</p>
         </div>
         <label class="check"><input type="checkbox" id="f-show"> Show the browser window while searching</label>
         <label for="f-browser">Browser
@@ -196,12 +216,15 @@ footer p{margin:0}
 </main>
 
 <script type="application/json" id="embedded"><!--@EMBED@--></script>
+<script>
+/*@OVERVIEW@*/
+</script>
 <script type="module">
 /*@COLLECTOR@*/
 
 // ------------------------------------------------------------------------------------------
 // The app: everything above is collector.js (same code as the tests run). Below: the window,
-// settings, the browser start-up, GitHub, reminders.
+// settings, the browser start-up, GitHub, the automatic searches.
 {
 const EMBED = JSON.parse(document.getElementById('embedded').textContent);
 const $ = (id) => document.getElementById(id);
@@ -213,15 +236,14 @@ class Problem extends Error {}   // something he can fix himself: shown as it is
 const DEFAULT_CFG = {
   token: '', repo: 'leombpires-jobs/job-radar', apiBase: 'https://api.github.com',
   headless: true, browserPath: '', via: '',
-  reminders: ['08:15', '19:15'], remindersOn: true, last: null,
+  autoTimes: ['11:00', '23:00'], autoOn: true, autoDone: null, last: null,
 };
 const S = {
   desktop: null, platform: '', home: '', sep: '/', base: '', full: false, cfg: { ...DEFAULT_CFG },
   running: false, abort: null, merging: false,
   conf: EMBED.sources, sources: (EMBED.sources.sources || []).filter((s) => !s.disabled),
-  states: {}, logLines: [], fired: new Set(), done: 0,
+  states: {}, logLines: [], done: 0, auto: null, startedAt: Date.now(),
 };
-try { for (const k of JSON.parse(localStorage.getItem('jr-fired') || '[]')) S.fired.add(k); } catch (e) { /* no storage: reminders may repeat after a reload */ }
 
 // S.base: where the app keeps its data (settings, browser profile, results): D:\JobRadar on a PC that has a D: drive
 const P = (...parts) => [S.base, ...parts].join(S.sep);
@@ -327,6 +349,7 @@ function setRunning(on) {
   $('stop').hidden = !on;
   $('stop').disabled = false;
   $('stop').textContent = 'Stop';
+  $('ov-refresh').disabled = on || OV.busy;
   setTray();
 }
 
@@ -447,6 +470,8 @@ async function setTray() {
     if ((await d.permissions.state('menu-bar')) !== 'granted') return;
     const l = S.cfg.last;
     const lastLine = l ? `Last search ${fmtWhen(l.at)}: ${l.new ?? '?'} new` : 'No search yet';
+    const n = S.cfg.autoOn && nextSlot();
+    const nextLine = n ? `Next search ${n.toDateString() === new Date().toDateString() ? 'today' : 'tomorrow'} ${pad(n.getHours())}:${pad(n.getMinutes())}` : 'Automatic searches are off';
     await d.tray.set({
       icon: drawTrayIcon(),
       toolTip: S.running ? 'Searching…' : lastLine,
@@ -455,6 +480,7 @@ async function setTray() {
         { label: 'Show Job radar', click: () => { d.window.show().catch(() => {}); } },
         { type: 'separator' },
         { label: lastLine, enabled: false },
+        { label: nextLine, enabled: false },
       ],
     });
   } catch (e) { log('menu bar item: ' + e.message); }
@@ -485,11 +511,12 @@ function fillForm() {
   $('f-token').value = '';
   $('f-token').placeholder = S.cfg.token ? 'saved - paste a new one to replace it' : 'github_pat_…';
   $('f-repo').value = S.cfg.repo;
-  $('f-remind').checked = !!S.cfg.remindersOn;
-  $('f-r1').value = S.cfg.reminders[0] || '';
-  $('f-r2').value = S.cfg.reminders[1] || '';
+  $('f-auto').checked = !!S.cfg.autoOn;
+  $('f-a1').value = S.cfg.autoTimes[0] || '';
+  $('f-a2').value = S.cfg.autoTimes[1] || '';
   $('f-show').checked = !S.cfg.headless;
   $('f-browser').value = S.cfg.browserPath || '';
+  $('ov-refresh').hidden = !S.cfg.token;
 }
 $('form').addEventListener('submit', async (ev) => {
   ev.preventDefault();
@@ -498,8 +525,10 @@ $('form').addEventListener('submit', async (ev) => {
   if (tok && !/^(github_pat_|ghp_)[A-Za-z0-9_]{20,}$/.test(tok)) { $('saved').textContent = "That doesn't look like a GitHub token (they start with github_pat_)."; return; }
   if (tok) S.cfg.token = tok;
   S.cfg.repo = $('f-repo').value.trim() || DEFAULT_CFG.repo;
-  S.cfg.remindersOn = $('f-remind').checked;
-  S.cfg.reminders = [$('f-r1').value, $('f-r2').value].filter((t) => /^\d\d:\d\d$/.test(t));
+  S.cfg.autoOn = $('f-auto').checked;
+  S.cfg.autoTimes = [$('f-a1').value, $('f-a2').value].filter((t) => /^\d\d:\d\d$/.test(t));
+  // new times count from now: no catch-up for a time that was only just set
+  S.cfg.autoDone = slotKey(dueSlot());
   S.cfg.headless = !$('f-show').checked;
   const bp = $('f-browser').value.trim();
   if (bp && !(await S.desktop.fs.exists(bp).catch(() => false))) { $('saved').textContent = 'There is no browser at that path.'; return; }
@@ -725,6 +754,68 @@ class GitHub {
   }
 }
 
+// --- map & charts: docs/overview.js (inlined by build.py) draws them from the radar's overview.json.
+// The app keeps the last copy in its folder so they show as soon as it opens; each search brings the new one.
+const OV = { view: null, at: null, busy: false };
+
+function showOverview(text, from) {
+  let data = null;
+  try { data = JSON.parse(text); } catch (e) { /* said below */ }
+  if (!data || !Array.isArray(data.jobs) || !window.JobOverview) {
+    log(`map & charts (${from}): not usable`);
+    return false;
+  }
+  try {
+    OV.view = OV.view ? OV.view.refresh(data) : window.JobOverview.mount($('overview'), data, { storageKey: 'jr.app.overview' });
+  } catch (e) {
+    log(`map & charts (${from}): ${e.message}`);
+    return false;
+  }
+  OV.at = data.updated || null;
+  $('ov-state').textContent = 'The same as the Map & charts tab on your phone page. Tick fields and levels to change what the map shows.';
+  return true;
+}
+
+async function loadSavedOverview() {
+  try {
+    return showOverview(await S.desktop.fs.readFile(P('overview.json'), 'utf8'), 'saved copy');
+  } catch (e) {
+    if (!String(e.message).startsWith('ENOENT')) log("map & charts: couldn't read the saved copy: " + e.message);
+    return false;
+  }
+}
+
+// gh: the search's own connection to GitHub; without one (Refresh, start-up) curl does it
+async function fetchOverview(gh) {
+  const text = await gh.file('docs/data/overview.json');
+  // none yet: the radar writes it from its next run on
+  if (!text) return false;
+  if (!showOverview(text, 'GitHub')) return false;
+  await S.desktop.fs.writeFile(P('overview.json'), text, 'utf8').catch((e) => log("map & charts: couldn't keep a copy: " + e.message));
+  return true;
+}
+
+async function refreshOverview({ quiet = false } = {}) {
+  if (OV.busy || S.running || !S.full || !S.cfg.token) return;
+  OV.busy = true;
+  $('ov-refresh').disabled = true;
+  if (!quiet) $('ov-state').textContent = 'Getting the newest from your radar…';
+  try {
+    const request = await githubViaCurl();
+    if (!request) throw new Problem("Refresh needs curl, which comes with Windows 10 and 11. They still refresh after every search.");
+    const got = await fetchOverview(new GitHub(request));
+    if (!got && !OV.view) $('ov-state').textContent = 'They show up after the next search.';
+    else if (!quiet) log('map & charts refreshed');
+  } catch (e) {
+    log('map & charts: ' + e.message);
+    if (!quiet) $('ov-state').textContent = (e instanceof Problem ? e.message : `Couldn't get the newest: ${e.message}`) + (OV.at ? ` Showing the ones from ${fmtWhen(OV.at)}.` : '');
+  } finally {
+    OV.busy = false;
+    $('ov-refresh').disabled = false;
+  }
+}
+$('ov-refresh').addEventListener('click', () => { refreshOverview(); });
+
 // --- results waiting to be sent (~/.job-radar/outbox), so a failed upload loses nothing
 async function saveOutbox(payload) {
   const b64 = await gzipBase64(JSON.stringify(payload));
@@ -785,7 +876,7 @@ async function siteList(gh) {
   return { conf, extractJs, known };
 }
 
-async function search() {
+async function search(opts = {}) {
   if (S.running) return;
   if (!S.full) { setStatus('Allow the app first - the button is at the top.'); return; }
   if (!S.cfg.token) {
@@ -794,10 +885,17 @@ async function search() {
     $('f-token').focus();
     return;
   }
-  // notifications and the menu bar item are asked once, from this press, if they haven't been yet
-  const ps = await S.desktop.permissions.state().catch(() => ({}));
-  const ask = ['notifications', 'menu-bar'].filter((k) => ps[k] === 'prompt');
-  if (ask.length) await S.desktop.permissions.request(ask).catch(() => {});
+  S.auto = opts.auto || null;
+  if (S.auto) {
+    // marked done at the start: a search that fails doesn't retry until the next planned time
+    S.cfg.autoDone = S.auto;
+    await saveConfig().catch(() => {});
+  } else {
+    // notifications and the menu bar item are asked once, from this press, if they haven't been yet
+    const ps = await S.desktop.permissions.state().catch(() => ({}));
+    const ask = ['notifications', 'menu-bar'].filter((k) => ps[k] === 'prompt');
+    if (ask.length) await S.desktop.permissions.request(ask).catch(() => {});
+  }
   S.abort = new AbortController();
   S.states = {};
   S.logLines = [];
@@ -805,7 +903,7 @@ async function search() {
   setProgress(0.01);
   renderScope();
   renderLegend();
-  log(`search started (${S.platform})`);
+  log(`search started (${S.platform})` + (S.auto ? `: the automatic search planned for ${S.auto}` : ''));
   let browser = null, payload = null;
   try {
     const path = S.cfg.browserPath || (await findBrowser());
@@ -910,6 +1008,7 @@ async function mergeAndShow(gh, payload) {
     return;
   }
   const latest = JSON.parse((await gh.file('docs/data/latest.json')) || '{}');
+  await fetchOverview(gh).catch((e) => log("map & charts: couldn't get the new ones: " + e.message));
   const c = latest.counts || {};
   const n = c.new || 0;
   setProgress(1);
@@ -919,7 +1018,7 @@ async function mergeAndShow(gh, payload) {
   await saveConfig().catch(() => {});
   showLast();
   S.desktop.app.dock.setBadge(n ? String(n) : '').catch(() => {});
-  notify(`Job radar: ${n} new job${n === 1 ? '' : 's'} (${ok} of ${total} sites read). The agent reviews them at the next check.`);
+  notify(`Job radar${S.auto ? ' (automatic search)' : ''}: ${n} new job${n === 1 ? '' : 's'} (${ok} of ${total} sites read). The agent reviews them at 13:45.`);
 }
 
 function finishWithout(text, ok, total) {
@@ -928,7 +1027,7 @@ function finishWithout(text, ok, total) {
   S.cfg.last = { ...(S.cfg.last || {}), at: new Date().toISOString(), new: null, ok, total, states: keepStates() };
   saveConfig().catch(() => {});
   setHeart(null, 'see your radar page');
-  notify(`Job radar: ${ok} of ${total} sites read and sent. The new jobs show up on your radar page shortly.`);
+  notify(`Job radar${S.auto ? ' (automatic search)' : ''}: ${ok} of ${total} sites read and sent. The new jobs show up on your radar page shortly.`);
 }
 
 $('go').addEventListener('click', () => { search(); });
@@ -942,28 +1041,57 @@ $('stop').addEventListener('click', () => {
 $('open-log').addEventListener('click', () => { if (S.full) S.desktop.shell.openPath(P('last-run.log')).catch((e) => log('open log: ' + e.message)); });
 $('open-folder').addEventListener('click', () => { if (S.full) S.desktop.shell.showItemInFolder(P('config.json')).catch((e) => log('show folder: ' + e.message)); });
 
-// --- reminders (while the app is open)
-function tick() {
-  if (!S.full || !S.cfg.remindersOn || S.running) return;
-  const d = new Date();
-  const day = `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
-  const now = d.getHours() * 60 + d.getMinutes();
-  for (const t of S.cfg.reminders) {
-    const m = /^(\d\d):(\d\d)$/.exec(t);
-    if (!m) continue;
-    const key = `${day} ${t}`;
-    const late = now - (+m[1] * 60 + +m[2]);
-    if (late < 0 || late >= 15 || S.fired.has(key)) continue;
-    S.fired.add(key);
-    try { localStorage.setItem('jr-fired', JSON.stringify([...S.fired].slice(-20))); } catch (e) { /* fine */ }
-    notify('Time for your job search: open Job radar and press Search now.');
+// --- automatic searches (while the app is open)
+// the latest planned time that has already passed, today or yesterday
+function dueSlot(now = new Date()) {
+  const past = [];
+  for (const back of [0, 1]) {
+    const d = new Date(now.getFullYear(), now.getMonth(), now.getDate() - back);
+    for (const t of S.cfg.autoTimes) {
+      const m = /^(\d\d):(\d\d)$/.exec(t);
+      if (!m) continue;
+      const at = new Date(d.getFullYear(), d.getMonth(), d.getDate(), +m[1], +m[2]);
+      if (at <= now) past.push(at);
+    }
   }
+  return past.sort((a, b) => b - a)[0] || null;
+}
+const slotKey = (at) => (at ? `${at.getFullYear()}-${pad(at.getMonth() + 1)}-${pad(at.getDate())} ${pad(at.getHours())}:${pad(at.getMinutes())}` : null);
+function nextSlot(now = new Date()) {
+  const ahead = [];
+  for (const fwd of [0, 1]) {
+    for (const t of S.cfg.autoTimes) {
+      const m = /^(\d\d):(\d\d)$/.exec(t);
+      if (!m) continue;
+      const at = new Date(now.getFullYear(), now.getMonth(), now.getDate() + fwd, +m[1], +m[2]);
+      if (at > now) ahead.push(at);
+    }
+  }
+  return ahead.sort((a, b) => a - b)[0] || null;
+}
+
+function tick() {
+  if (!S.full || !S.cfg.autoOn || S.running || !S.cfg.token) return;
+  const at = dueSlot();
+  if (!at) return;
+  const key = slotKey(at);
+  if (S.cfg.autoDone === key) return;
+  // first time with automatic searches, or a search by hand since that time: nothing to catch up
+  if (!S.cfg.autoDone || (S.cfg.last && Date.parse(S.cfg.last.at) >= at.getTime())) {
+    S.cfg.autoDone = key;
+    saveConfig().catch(() => {});
+    return;
+  }
+  // a missed one waits a minute after the app opens, so it doesn't start while he's still looking
+  if (Date.now() - S.startedAt < (S.cfg.autoGraceMs ?? 60000)) return;
+  search({ auto: key });
 }
 
 function readyLine() {
   if (!S.cfg.token) return 'One more step: paste your GitHub token in Settings below.';
   const l = S.cfg.last;
-  const next = S.cfg.remindersOn && S.cfg.reminders.length ? ` Reminders at ${S.cfg.reminders.join(' and ')}.` : '';
+  const n = S.cfg.autoOn && nextSlot();
+  const next = n ? ` Next automatic search: ${n.toDateString() === new Date().toDateString() ? 'today' : 'tomorrow'} ${pad(n.getHours())}:${pad(n.getMinutes())}.` : '';
   return (l ? `Last search ${fmtWhen(l.at)}: ${l.ok ?? '?'} of ${l.total ?? '?'} sites read.` : 'Ready when you are.') + next;
 }
 
@@ -1010,6 +1138,9 @@ async function boot() {
   fillForm();
   showLast();
   $('go').disabled = false;
+  await loadSavedOverview();
+  // the 05:17 GitHub run and searches from the phone page change them too
+  if (!OV.at || Date.now() - Date.parse(OV.at) > 3 * 3600000) refreshOverview({ quiet: true });
   const waiting = await waitingFiles();
   setStatus(readyLine() + (waiting.length ? ` ${waiting.length} earlier result${waiting.length > 1 ? 's go' : ' goes'} with the next search.` : ''));
   setTray();

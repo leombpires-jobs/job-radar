@@ -839,8 +839,11 @@ export async function collect({ browser, sources, extractJs, knownUrls = new Set
   };
   await Promise.all(Array.from({ length: Math.max(1, cfg.concurrency) }, worker));
 
-  // new links only; taken in turns from each source so one big list can't use up detail_max alone
-  const lists = Object.values(results).map((r) => r.items.filter((it) => !knownUrls.has(it.url)));
+  // new links only; taken in turns from each source so one big list can't use up detail_max alone.
+  // no_details sources are left out, as in radar.py (ad pages blocked, or robots.txt asks for long pauses)
+  const noDetails = new Set(todo.filter((s) => s.no_details).map((s) => s.id));
+  const lists = Object.entries(results).filter(([id]) => !noDetails.has(id))
+    .map(([, r]) => r.items.filter((it) => !knownUrls.has(it.url)));
   const fresh = [], picked = new Set();
   for (let i = 0; lists.some((l) => i < l.length); i++) {
     for (const l of lists) {

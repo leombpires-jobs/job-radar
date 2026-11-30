@@ -134,6 +134,15 @@ assert.ok(b64.length > 100 && b64.length < JSON.stringify(payload).length);
   await b2.close();
   assert.deepEqual(vis, ['visible', 'visible', 'visible'], 'tabs opened side by side all count as on screen');
 }
+{
+  // no_details: no ad-text visits to that site (its ad pages are blocked, or robots.txt asks for long pauses)
+  const b3 = await startBrowser('pipe', mkdtempSync(join(tmpdir(), 'jr-nod-')));
+  const nod = sources.filter((x) => ['badges', 'cookie'].includes(x.id)).map((x) => (x.id === 'badges' ? { ...x, no_details: true } : x));
+  const o = (await collect({ browser: b3, sources: nod, extractJs, cfg: { wait_ms: 200, polite_ms: [0, 10], timeout_ms: 8000, detail_max: 5 } })).sources;
+  await b3.close();
+  assert.ok(o.badges.items.length === 3 && o.badges.items.every((i) => !i.detail), 'no ad texts from a no_details source');
+  assert.ok(o.cookie.items.length === 2 && o.cookie.items.every((i) => i.detail), 'the other source still gets its ad texts');
+}
 console.log('collector OK (pipe)');
 
 // --- the other two ways to reach the browser, with the parts that lean on the connection most:
