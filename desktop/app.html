@@ -187,6 +187,10 @@ footer p{margin:0}
           <div class="times"><input type="time" id="f-a1" aria-label="first automatic search"><span>and</span><input type="time" id="f-a2" aria-label="second automatic search"></div>
           <p class="help">While the app is open (minimised is fine). If the PC was off or asleep at that time, the missed search runs as soon as the app is open again. Search now works at any time.</p>
         </div>
+        <div>
+          <label class="check"><input type="checkbox" id="f-check"> Claude reads every new ad</label>
+          <p class="help">It notes what the ad itself says: level, hours and shifts, pay, Dutch/English, diploma, experience, skills, car, remote. You see it on the job cards and the map. The first time, Claude asks you to allow it, so press Search now once yourself; after that the automatic searches do it too. Up to 150 ads a search; uses your Claude allowance.</p>
+        </div>
         <label class="check"><input type="checkbox" id="f-show"> Show the browser window while searching</label>
         <label for="f-browser">Browser
           <small>Found by itself. Only fill this in if you want another Chrome or Edge.</small>
@@ -215,7 +219,7 @@ footer p{margin:0}
   </footer>
 </main>
 
-<script type="application/json" id="embedded">{"sources": {"_readme": ["One entry per site. mode = single | pages | loadmore | scroll | capture | fetchhtml | workday.", "include/exclude are regexes tested against each link's full URL; only matching links count as jobs.", "kind: agency (step-up mostly), company (a lead's own site), board (job board/aggregator).", "optional: true = an unverified or often-empty page; an empty result is shown but not reported as a problem.", "Check a source by hand: python scraper/radar.py --only \u003cid> --dry-run --no-details -v", "note: why a source is set up the way it is. optional sources don't count as problems when empty, skipped or blocked.", "partial: true = only part of the list is read (e.g. page 1); its jobs are marked gone only after 30 days unseen.", "no_details: true = don't try to save the ad text (the ad pages are blocked too).", "The desktop app (desktop/app.html) reads every source on his own computer when he presses Search now, sends the result to docs/data/inbox/ and starts a run with only=inbox to merge it.", "app: settings that apply only in the desktop app, e.g. {\"max_pages\": 12} where GitHub's servers get blocked after page 1.", "scope: \"it\" | \"games\" | \"bio\" = every job on this list is about that (NL-wide boards): the map and charts never put them in a step-up field, e.g. an IT board's \"Solution Architect\" counts as IT."], "defaults": {"max_pages": 40}, "sources": [{"id": "randstad", "name": "Randstad (50 km, logistiek/productie/techniek/ICT...)", "kind": "agency", "mode": "loadmore", "url": "https://www.randstad.nl/vacatures?locatie=Zwolle&afstand=50&vakgebied=Logistiek&vakgebied=Industrieel%20%2F%20Productie&vakgebied=Techniek&vakgebied=ICT&vakgebied=Engineering&vakgebied=Overig&vakgebied=Schoonmaak&vakgebied=Supply%20chain%20%26%20procurement", "include": ["randstad\\.nl/vacatures/\\d+/"], "loadmore_text": "^toon volgende", "max_clicks": 20}, {"id": "tempo-team", "name": "Tempo-Team (50 km)", "kind": "agency", "mode": "scroll", "url": "https://www.tempo-team.nl/vacatures?locatie=Zwolle&afstand=50", "include": ["tempo-team\\.nl/vacatures/\\d+"], "max_scrolls": 40}, {"id": "olympia", "name": "Olympia (50 km)", "kind": "agency", "mode": "pages", "url_template": "https://www.olympia.nl/zoeken?lat=52.5167747&lon=6.083021899999999&range=50&loc=Zwolle&page={page}", "include": ["olympia\\.nl/vacature/"], "exclude": ["/sollicitatie"], "max_pages": 45, "optional": true, "note": "blocks GitHub's servers and Claude's web reader (28 Nov): read by the desktop app on his PC", "no_details": true}, {"id": "youngcapital", "name": "YoungCapital (Zwolle area)", "kind": "agency", "mode": "pages", "url": "https://www.youngcapital.nl/vacatures-in/zwolle", "url_template": "https://www.youngcapital.nl/vacatures-in/zwolle/{page}", "include": ["youngcapital\\.nl/vacatures/\\d+-"], "max_pages": 20}, {"id": "startpeople", "name": "Start People (50 km)", "kind": "agency", "mode": "pages", "url_template": "https://www.startpeople.nl/vacatures?page={page}&location=Zwolle&radius=50000", "include": ["startpeople\\.nl/vacatures/[a-z0-9-]+-\\d{6,}(?:[?#/]|$)"], "max_pages": 35}, {"id": "adecco", "name": "Adecco (50 km)", "kind": "agency", "mode": "capture", "url_template": "https://www.adecco.com/nl-nl/vacatures?jobLocation=Zwolle%2C+Netherlands&radius=50&pg={page}", "capture": {"url": "/api/data/jobs/summarized", "request_contains": "Zwolle", "items": "jobs", "link": "https://www.adecco.com/nl-nl/vacature/{slug:jobTitle}-{slug:cityName}/{lower:jobId}", "title": "jobTitle", "pay": {"min": "minsalary", "max": "maxsalary", "unit": "salaryTimeScale"}, "text": ["cityName", "workMinHours", "workMaxHours", "contractTypeTitle", "educationLevelTitle", "shiftTitles", "postedDate"]}, "max_pages": 15}, {"id": "manpower", "name": "Manpower (50 km)", "kind": "agency", "mode": "pages", "url_template": "https://www.manpower.nl/nl/zoek-vacatures?page={page}&latitude=52.5167747&longitude=6.083021899999999&place=Zwolle%2C+Netherlands&selectedDistance=50&ids=%7BselectedDistance%3A%5B0-50+km%5D%7D&sf=radius", "include": ["manpower\\.nl/nl/vacatures/\\d+/"], "max_pages": 35}, {"id": "otto", "name": "OTTO Work Force (50 km)", "kind": "agency", "mode": "single", "url": "https://www.ottoworkforce.eu/en/jobs?country=Netherlands&city=Zwolle&citySelected=1&distance=50&page=1&results=50", "include": ["ottoworkforce\\.eu/en/jobs/\\d+-"]}, {"id": "randstad-scania", "name": "Scania via Randstad", "kind": "company", "mode": "single", "url": "https://www.randstad.nl/werken-bij/scania", "include": ["randstad\\.nl/vacatures/\\d+/"]}, {"id": "randstad-fokker", "name": "GKN Fokker via Randstad (search 'fokker')", "kind": "company", "mode": "loadmore", "url": "https://www.randstad.nl/vacatures?zoekterm=fokker", "include": ["randstad\\.nl/vacatures/\\d+/"], "loadmore_text": "^toon volgende", "max_clicks": 5, "optional": true}, {"id": "topicus", "name": "Topicus (werkenbijtopicus.nl)", "kind": "company", "mode": "pages", "url": "https://www.werkenbijtopicus.nl/vacatures", "url_template": "https://www.werkenbijtopicus.nl/vacatures/page/{page}", "include": ["werkenbijtopicus\\.nl/vacature/\\d+/"], "max_pages": 12}, {"id": "sqills", "name": "Sqills careers", "kind": "company", "mode": "single", "url": "https://careers.sqills.com/vacancies", "include": ["careers\\.sqills\\.com/o/"]}, {"id": "careervalue", "name": "Career Value (junior / starter / trainee)", "kind": "board", "mode": "fetchhtml", "url": "https://www.careervalue.nl/vacatures/", "fetch_templates": ["/jm-ajax/get_listings/?per_page=100&page={page}&search_keywords=junior", "/jm-ajax/get_listings/?per_page=100&page={page}&search_keywords=starter", "/jm-ajax/get_listings/?per_page=100&page={page}&search_keywords=trainee"], "json_field": "html", "include": ["careervalue\\.nl/vacatures/[^/]+/[^/]+"], "max_pages": 4, "optional": true, "note": "Cloudflare 'Even geduld' page blocks GitHub's servers (28 Nov) - kept in case it lifts"}, {"id": "trainee-company", "name": "The Trainee Company", "kind": "company", "mode": "single", "url": "https://www.thetraineecompany.nl/vacatures", "include": ["thetraineecompany\\.nl/vacatures/[a-z0-9-]+(?:[?#]|/?$)"]}, {"id": "trinamics", "name": "Trinamics (technical, NL-wide)", "kind": "agency", "mode": "pages", "url_template": "https://www.trinamics.nl/nl/technische-vacatures?page={page}", "include": ["trinamics\\.nl/nl/vacancies/"], "max_pages": 25}, {"id": "rabobank-starters", "name": "Rabobank starters / Early Career", "kind": "company", "mode": "single", "url": "https://rabobank.jobs/nl/vacatures/?job_type[]=starters", "include": ["rabobank\\.jobs/nl/vacature/"], "optional": true, "note": "rabobank.jobs answers 403 to GitHub's servers (28 Nov): the morning review reads it instead; kept here in case it lifts"}, {"id": "science-at-work", "name": "Science at Work (lab / life sciences)", "kind": "agency", "mode": "pages", "url_template": "https://www.scienceatwork.nl/vacatures?page={page}", "include": ["scienceatwork\\.nl/job/"], "max_pages": 1, "note": "page 2+ gets a Cloudflare check from GitHub's servers (28 Nov): the GitHub run reads page 1, the desktop app reads them all", "partial": true, "optional": true, "app": {"max_pages": 12, "polite_ms": [4000, 8000]}}, {"id": "picnic-nl", "name": "Picnic (NL jobs)", "kind": "company", "mode": "loadmore", "url": "https://jobs.picnic.app/en/vacancies", "include": ["jobs\\.picnic\\.app/en/vacancies/[A-Z0-9]{6,}/.+/netherlands(?:[?#]|/?$)"], "loadmore_text": "^show (10 )?more$", "max_clicks": 40}, {"id": "demcon", "name": "Demcon (via Magnet.me)", "kind": "company", "mode": "single", "url": "https://magnet.me/nl-NL/bedrijf/demcon/vacatures?tags=job", "include": ["magnet\\.me/nl-NL/vacature/\\d+/"], "scrolls": 4, "optional": true}, {"id": "mploy", "name": "Mploy Associates (via Magnet.me)", "kind": "company", "mode": "single", "url": "https://magnet.me/nl-NL/bedrijf/mploy-associates/vacatures?tags=job", "include": ["magnet\\.me/nl-NL/vacature/\\d+/"], "scrolls": 4, "optional": true}, {"id": "laborie", "name": "Laborie (Jobvite)", "kind": "company", "mode": "single", "url": "https://jobs.jobvite.com/laborie/jobs", "include": ["jobs\\.jobvite\\.com/laborie/job/"], "optional": true}, {"id": "ats-global", "name": "ATS Global careers", "kind": "company", "mode": "single", "url": "https://jobs.ats-global.com/", "include": ["jobs\\.ats-global\\.com/.+/.+"], "exclude": ["/(login|register|privacy|cookie|contact|candidate|author|category|tag|page|feed)(/|$)"], "optional": true, "note": "28 Nov: only an /author/ link matched - excluded; empty is fine (optional)"}, {"id": "nedfinity", "name": "Nedfinity careers", "kind": "company", "mode": "single", "url": "https://www.nedfinity.com/werken-bij", "include": ["nedfinity\\.com/.*(vacature|vacancies|vacancy|jobs?|careers|werken-bij)/.+"], "optional": true, "note": "careers page moved from /careers to /werken-bij (28 Nov); it listed no openings then, only an open application"}, {"id": "magnet-it-traineeships", "name": "Magnet.me IT traineeships (NL-wide)", "kind": "board", "mode": "pages", "url": "https://magnet.me/nl-NL/traineeships/nederland/it", "url_template": "https://magnet.me/nl-NL/traineeships/nederland/it?page={page}", "include": ["magnet\\.me/nl-NL/vacature/\\d+/"], "max_pages": 10, "scope": "it", "note": "robots.txt (30 Nov) only forbids query= and country= on these lists; page= is fine. Crawl-delay 1 s: the normal pause covers it"}, {"id": "rijksoverheid-ict", "name": "Rijksoverheid ICT jobs and traineeships (werkenvoornederland.nl)", "kind": "board", "mode": "pages", "url": "https://www.werkenvoornederland.nl/vacatures?vakgebied=CVG.08", "url_template": "https://www.werkenvoornederland.nl/vacatures?vakgebied=CVG.08&pagina={page}", "include": ["werkenvoornederland\\.nl/vacatures/[a-z0-9-]+-[A-Z0-9]+-\\d{4}-\\d+"], "max_pages": 30, "scope": "it", "note": "vakgebied CVG.08 = ICT (about 280 on 30 Nov), incl. the Rijks I-traineeship and Belastingdienst IT traineeships"}, {"id": "dutch-games", "name": "Dutch Games Industry job board", "kind": "board", "mode": "single", "url": "https://www.dutchgamesindustry.nl/jobs", "include": ["dutchgamesindustry\\.nl/job/job_[0-9a-f]+"], "scope": "games", "note": "the Dutch Games Association's board: every game studio in NL can post there (116 jobs on 30 Nov, all on one page)"}, {"id": "academictransfer-bioinf", "name": "AcademicTransfer: bioinformatics", "kind": "board", "mode": "single", "url": "https://www.academictransfer.com/en/jobs/?q=bioinformatics", "include": ["academictransfer\\.com/en/jobs/\\d+/"], "scope": "bio", "optional": true, "no_details": true, "note": "universities and institutes; mostly PhD and research posts. robots.txt asks 10 s between pages, so no ad texts"}, {"id": "magnet-ict", "name": "Magnet.me ICT jobs (NL-wide, every level)", "kind": "board", "mode": "pages", "url": "https://magnet.me/nl-NL/banen/nederland/it", "url_template": "https://magnet.me/nl-NL/banen/nederland/it?page={page}", "include": ["magnet\\.me/nl-NL/vacature/\\d+/"], "max_pages": 200, "scope": "it", "note": "the big one: about 3,700 ICT jobs in 186 pages (30 Nov), mostly hbo/wo employers. Its first read is a baseline, not 3,700 'new'"}]}, "extract": "(args) => {\n  const inc = (args.include || []).map(s => new RegExp(s, 'i'));\n  const exc = (args.exclude || []).map(s => new RegExp(s, 'i'));\n  const isJob = (href) => (!inc.length || inc.some(r => r.test(href))) && !exc.some(r => r.test(href));\n  const clean = (h) => { try { const u = new URL(h, location.href); u.hash = ''; return u.href; } catch (e) { return null; } };\n  const out = new Map();\n  for (const a of document.querySelectorAll('a[href]')) {\n    const href = clean(a.getAttribute('href'));\n    if (!href || !isJob(href)) continue;\n    // walk up to the card that holds the job's details, but stop before a box\n    // that also holds another job (that would be the whole list)\n    let card = a, text = (a.innerText || '').trim();\n    for (let i = 0; i \u003c 7 && card.parentElement; i++) {\n      const p = card.parentElement;\n      const t = (p.innerText || '').trim();\n      if (t.length > 1500) break;\n      let other = false;\n      for (const b of p.querySelectorAll('a[href]')) {\n        const h = clean(b.getAttribute('href'));\n        if (h && h !== href && isJob(h)) { other = true; break; }\n      }\n      if (other) break;\n      card = p; text = t;\n      if (t.length > 120 && /\\d/.test(t)) break;\n    }\n    // the card's own heading is the most reliable title (first lines are often badges like \"Technisch\" or \"Nieuw\")\n    let heading = '';\n    for (const h of card.querySelectorAll('h1, h2, h3, h4, h5, [role=heading]')) {\n      const t = (h.innerText || '').trim().split('\\n')[0];\n      if (t.length > 3) { heading = t; break; }\n    }\n    const title = (heading || (a.innerText || '').trim().split('\\n')[0] || text.split('\\n')[0] || '').slice(0, 160);\n    const prev = out.get(href);\n    if (!prev || text.length > prev.text.length) {\n      out.set(href, { url: href, title, text: text.replace(/\\s+\\n/g, '\\n').replace(/[ \\t]+/g, ' ').slice(0, 600) });\n    }\n  }\n  return [...out.values()];\n}\n", "relay": "# Job radar relay (Windows): passes DevTools messages between the app and the browser's socket,\n# because the app's page may not open the socket itself.\n#   in  (stdin):  one JSON message per line, plain ASCII (the app escapes anything else)\n#   out (stdout): '#ready' once connected, then one base64 line per message from the browser,\n#                 so the console code page can't mangle job titles with accents\n# Stops when the app closes stdin or the browser closes the socket.\n# Run as: powershell -NoLogo -NoProfile -NonInteractive -WindowStyle Hidden -ExecutionPolicy Bypass -File relay.ps1 -Url ws://...\nparam([Parameter(Mandatory = $true)][string]$Url)\n$ErrorActionPreference = 'Stop'\n$none = [System.Threading.CancellationToken]::None\n$utf8 = New-Object System.Text.UTF8Encoding($false)\n$stdin = New-Object System.IO.StreamReader([Console]::OpenStandardInput(), $utf8)\n$stdout = [Console]::OpenStandardOutput()\n\nfunction Send-Line([string]$text) {\n  $bytes = [System.Text.Encoding]::ASCII.GetBytes($text + \"`n\")\n  $stdout.Write($bytes, 0, $bytes.Length)\n  $stdout.Flush()\n}\n\n$ws = New-Object System.Net.WebSockets.ClientWebSocket\n# the browser is on this computer: never route it through a proxy\n$ws.Options.Proxy = $null\n$ws.Options.KeepAliveInterval = [TimeSpan]::FromSeconds(30)\n$ws.ConnectAsync([Uri]$Url, $none).GetAwaiter().GetResult()\nSend-Line '#ready'\n\n$buf = New-Object byte[] 1048576\n$msg = New-Object System.IO.MemoryStream\n$reading = $stdin.ReadLineAsync()\n$receiving = $ws.ReceiveAsync([ArraySegment[byte]]::new($buf), $none)\ntry {\n  while ($true) {\n    [void][System.Threading.Tasks.Task]::WaitAny([System.Threading.Tasks.Task[]]@($reading, $receiving), 1000)\n    if ($reading.IsCompleted) {\n      $line = $reading.GetAwaiter().GetResult()\n      if ($null -eq $line) { break }\n      if ($line.Length -gt 0) {\n        $bytes = $utf8.GetBytes($line)\n        $ws.SendAsync([ArraySegment[byte]]::new($bytes), [System.Net.WebSockets.WebSocketMessageType]::Text, $true, $none).GetAwaiter().GetResult()\n      }\n      $reading = $stdin.ReadLineAsync()\n    }\n    if ($receiving.IsCompleted) {\n      $r = $receiving.GetAwaiter().GetResult()\n      if ($r.MessageType -eq [System.Net.WebSockets.WebSocketMessageType]::Close) { break }\n      $msg.Write($buf, 0, $r.Count)\n      # a big answer comes in several frames: send it on only when it's whole\n      if ($r.EndOfMessage) {\n        Send-Line ([Convert]::ToBase64String($msg.GetBuffer(), 0, [int]$msg.Length))\n        $msg.SetLength(0)\n      }\n      $receiving = $ws.ReceiveAsync([ArraySegment[byte]]::new($buf), $none)\n    }\n  }\n} finally {\n  if ($ws.State -eq [System.Net.WebSockets.WebSocketState]::Open) {\n    try { [void]$ws.CloseAsync([System.Net.WebSockets.WebSocketCloseStatus]::NormalClosure, '', $none).Wait(2000) } catch { }\n  }\n}\n"}</script>
+<script type="application/json" id="embedded">{"sources": {"_readme": ["One entry per site. mode = single | pages | loadmore | scroll | capture | fetchhtml | workday.", "include/exclude are regexes tested against each link's full URL; only matching links count as jobs.", "kind: agency (step-up mostly), company (a lead's own site), board (job board/aggregator).", "optional: true = an unverified or often-empty page; an empty result is shown but not reported as a problem.", "Check a source by hand: python scraper/radar.py --only \u003cid> --dry-run --no-details -v", "note: why a source is set up the way it is. optional sources don't count as problems when empty, skipped or blocked.", "partial: true = only part of the list is read (e.g. page 1); its jobs are marked gone only after 30 days unseen.", "no_details: true = don't try to save the ad text (the ad pages are blocked too).", "The desktop app (desktop/app.html) reads every source on his own computer when he presses Search now, sends the result to docs/data/inbox/ and starts a run with only=inbox to merge it.", "app: settings that apply only in the desktop app, e.g. {\"max_pages\": 12} where GitHub's servers get blocked after page 1.", "scope: \"it\" | \"games\" | \"bio\" = every job on this list is about that (NL-wide boards): the map and charts never put them in a step-up field, e.g. an IT board's \"Solution Architect\" counts as IT."], "defaults": {"max_pages": 40}, "sources": [{"id": "randstad", "name": "Randstad (50 km, logistiek/productie/techniek/ICT...)", "kind": "agency", "mode": "loadmore", "url": "https://www.randstad.nl/vacatures?locatie=Zwolle&afstand=50&vakgebied=Logistiek&vakgebied=Industrieel%20%2F%20Productie&vakgebied=Techniek&vakgebied=ICT&vakgebied=Engineering&vakgebied=Overig&vakgebied=Schoonmaak&vakgebied=Supply%20chain%20%26%20procurement", "include": ["randstad\\.nl/vacatures/\\d+/"], "loadmore_text": "^toon volgende", "max_clicks": 20}, {"id": "tempo-team", "name": "Tempo-Team (50 km)", "kind": "agency", "mode": "scroll", "url": "https://www.tempo-team.nl/vacatures?locatie=Zwolle&afstand=50", "include": ["tempo-team\\.nl/vacatures/\\d+"], "max_scrolls": 40}, {"id": "olympia", "name": "Olympia (50 km)", "kind": "agency", "mode": "pages", "url_template": "https://www.olympia.nl/zoeken?lat=52.5167747&lon=6.083021899999999&range=50&loc=Zwolle&page={page}", "include": ["olympia\\.nl/vacature/"], "exclude": ["/sollicitatie"], "max_pages": 45, "optional": true, "note": "blocks GitHub's servers and Claude's web reader (28 Nov): read by the desktop app on his PC", "no_details": true}, {"id": "youngcapital", "name": "YoungCapital (Zwolle area)", "kind": "agency", "mode": "pages", "url": "https://www.youngcapital.nl/vacatures-in/zwolle", "url_template": "https://www.youngcapital.nl/vacatures-in/zwolle/{page}", "include": ["youngcapital\\.nl/vacatures/\\d+-"], "max_pages": 20}, {"id": "startpeople", "name": "Start People (50 km)", "kind": "agency", "mode": "pages", "url_template": "https://www.startpeople.nl/vacatures?page={page}&location=Zwolle&radius=50000", "include": ["startpeople\\.nl/vacatures/[a-z0-9-]+-\\d{6,}(?:[?#/]|$)"], "max_pages": 35}, {"id": "adecco", "name": "Adecco (50 km)", "kind": "agency", "mode": "capture", "url_template": "https://www.adecco.com/nl-nl/vacatures?jobLocation=Zwolle%2C+Netherlands&radius=50&pg={page}", "capture": {"url": "/api/data/jobs/summarized", "request_contains": "Zwolle", "items": "jobs", "link": "https://www.adecco.com/nl-nl/vacature/{slug:jobTitle}-{slug:cityName}/{lower:jobId}", "title": "jobTitle", "pay": {"min": "minsalary", "max": "maxsalary", "unit": "salaryTimeScale"}, "text": ["cityName", "workMinHours", "workMaxHours", "contractTypeTitle", "educationLevelTitle", "shiftTitles", "postedDate"]}, "max_pages": 15}, {"id": "manpower", "name": "Manpower (50 km)", "kind": "agency", "mode": "pages", "url_template": "https://www.manpower.nl/nl/zoek-vacatures?page={page}&latitude=52.5167747&longitude=6.083021899999999&place=Zwolle%2C+Netherlands&selectedDistance=50&ids=%7BselectedDistance%3A%5B0-50+km%5D%7D&sf=radius", "include": ["manpower\\.nl/nl/vacatures/\\d+/"], "max_pages": 35}, {"id": "otto", "name": "OTTO Work Force (50 km)", "kind": "agency", "mode": "single", "url": "https://www.ottoworkforce.eu/en/jobs?country=Netherlands&city=Zwolle&citySelected=1&distance=50&page=1&results=50", "include": ["ottoworkforce\\.eu/en/jobs/\\d+-"]}, {"id": "randstad-scania", "name": "Scania via Randstad", "kind": "company", "mode": "single", "url": "https://www.randstad.nl/werken-bij/scania", "include": ["randstad\\.nl/vacatures/\\d+/"]}, {"id": "randstad-fokker", "name": "GKN Fokker via Randstad (search 'fokker')", "kind": "company", "mode": "loadmore", "url": "https://www.randstad.nl/vacatures?zoekterm=fokker", "include": ["randstad\\.nl/vacatures/\\d+/"], "loadmore_text": "^toon volgende", "max_clicks": 5, "optional": true}, {"id": "topicus", "name": "Topicus (werkenbijtopicus.nl)", "kind": "company", "mode": "pages", "url": "https://www.werkenbijtopicus.nl/vacatures", "url_template": "https://www.werkenbijtopicus.nl/vacatures/page/{page}", "include": ["werkenbijtopicus\\.nl/vacature/\\d+/"], "max_pages": 12}, {"id": "sqills", "name": "Sqills careers", "kind": "company", "mode": "single", "url": "https://careers.sqills.com/vacancies", "include": ["careers\\.sqills\\.com/o/"]}, {"id": "careervalue", "name": "Career Value (junior / starter / trainee)", "kind": "board", "mode": "fetchhtml", "url": "https://www.careervalue.nl/vacatures/", "fetch_templates": ["/jm-ajax/get_listings/?per_page=100&page={page}&search_keywords=junior", "/jm-ajax/get_listings/?per_page=100&page={page}&search_keywords=starter", "/jm-ajax/get_listings/?per_page=100&page={page}&search_keywords=trainee"], "json_field": "html", "include": ["careervalue\\.nl/vacatures/[^/]+/[^/]+"], "max_pages": 4, "optional": true, "note": "Cloudflare 'Even geduld' page blocks GitHub's servers (28 Nov) - kept in case it lifts"}, {"id": "trainee-company", "name": "The Trainee Company", "kind": "company", "mode": "single", "url": "https://www.thetraineecompany.nl/vacatures", "include": ["thetraineecompany\\.nl/vacatures/[a-z0-9-]+(?:[?#]|/?$)"]}, {"id": "trinamics", "name": "Trinamics (technical, NL-wide)", "kind": "agency", "mode": "pages", "url_template": "https://www.trinamics.nl/nl/technische-vacatures?page={page}", "include": ["trinamics\\.nl/nl/vacancies/"], "max_pages": 25}, {"id": "rabobank-starters", "name": "Rabobank starters / Early Career", "kind": "company", "mode": "single", "url": "https://rabobank.jobs/nl/vacatures/?job_type[]=starters", "include": ["rabobank\\.jobs/nl/vacature/"], "optional": true, "note": "rabobank.jobs answers 403 to GitHub's servers (28 Nov): the morning review reads it instead; kept here in case it lifts"}, {"id": "science-at-work", "name": "Science at Work (lab / life sciences)", "kind": "agency", "mode": "pages", "url_template": "https://www.scienceatwork.nl/vacatures?page={page}", "include": ["scienceatwork\\.nl/job/"], "max_pages": 1, "note": "page 2+ gets a Cloudflare check from GitHub's servers (28 Nov): the GitHub run reads page 1, the desktop app reads them all", "partial": true, "optional": true, "app": {"max_pages": 12, "polite_ms": [4000, 8000]}}, {"id": "picnic-nl", "name": "Picnic (NL jobs)", "kind": "company", "mode": "loadmore", "url": "https://jobs.picnic.app/en/vacancies", "include": ["jobs\\.picnic\\.app/en/vacancies/[A-Z0-9]{6,}/.+/netherlands(?:[?#]|/?$)"], "loadmore_text": "^show (10 )?more$", "max_clicks": 40}, {"id": "demcon", "name": "Demcon (via Magnet.me)", "kind": "company", "mode": "single", "url": "https://magnet.me/nl-NL/bedrijf/demcon/vacatures?tags=job", "include": ["magnet\\.me/nl-NL/vacature/\\d+/"], "scrolls": 4, "optional": true}, {"id": "mploy", "name": "Mploy Associates (via Magnet.me)", "kind": "company", "mode": "single", "url": "https://magnet.me/nl-NL/bedrijf/mploy-associates/vacatures?tags=job", "include": ["magnet\\.me/nl-NL/vacature/\\d+/"], "scrolls": 4, "optional": true}, {"id": "laborie", "name": "Laborie (Jobvite)", "kind": "company", "mode": "single", "url": "https://jobs.jobvite.com/laborie/jobs", "include": ["jobs\\.jobvite\\.com/laborie/job/"], "optional": true}, {"id": "ats-global", "name": "ATS Global careers", "kind": "company", "mode": "single", "url": "https://jobs.ats-global.com/", "include": ["jobs\\.ats-global\\.com/.+/.+"], "exclude": ["/(login|register|privacy|cookie|contact|candidate|author|category|tag|page|feed)(/|$)"], "optional": true, "note": "28 Nov: only an /author/ link matched - excluded; empty is fine (optional)"}, {"id": "nedfinity", "name": "Nedfinity careers", "kind": "company", "mode": "single", "url": "https://www.nedfinity.com/werken-bij", "include": ["nedfinity\\.com/.*(vacature|vacancies|vacancy|jobs?|careers|werken-bij)/.+"], "optional": true, "note": "careers page moved from /careers to /werken-bij (28 Nov); it listed no openings then, only an open application"}, {"id": "magnet-it-traineeships", "name": "Magnet.me IT traineeships (NL-wide)", "kind": "board", "mode": "pages", "url": "https://magnet.me/nl-NL/traineeships/nederland/it", "url_template": "https://magnet.me/nl-NL/traineeships/nederland/it?page={page}", "include": ["magnet\\.me/nl-NL/vacature/\\d+/"], "max_pages": 10, "scope": "it", "note": "robots.txt (30 Nov) only forbids query= and country= on these lists; page= is fine. Crawl-delay 1 s: the normal pause covers it"}, {"id": "rijksoverheid-ict", "name": "Rijksoverheid ICT jobs and traineeships (werkenvoornederland.nl)", "kind": "board", "mode": "pages", "url": "https://www.werkenvoornederland.nl/vacatures?vakgebied=CVG.08", "url_template": "https://www.werkenvoornederland.nl/vacatures?vakgebied=CVG.08&pagina={page}", "include": ["werkenvoornederland\\.nl/vacatures/[a-z0-9-]+-[A-Z0-9]+-\\d{4}-\\d+"], "max_pages": 30, "scope": "it", "note": "vakgebied CVG.08 = ICT (about 280 on 30 Nov), incl. the Rijks I-traineeship and Belastingdienst IT traineeships"}, {"id": "dutch-games", "name": "Dutch Games Industry job board", "kind": "board", "mode": "single", "url": "https://www.dutchgamesindustry.nl/jobs", "include": ["dutchgamesindustry\\.nl/job/job_[0-9a-f]+"], "scope": "games", "note": "the Dutch Games Association's board: every game studio in NL can post there (116 jobs on 30 Nov, all on one page)"}, {"id": "academictransfer-bioinf", "name": "AcademicTransfer: bioinformatics", "kind": "board", "mode": "single", "url": "https://www.academictransfer.com/en/jobs/?q=bioinformatics", "include": ["academictransfer\\.com/en/jobs/\\d+/"], "scope": "bio", "optional": true, "no_details": true, "note": "universities and institutes; mostly PhD and research posts. robots.txt asks 10 s between pages, so no ad texts"}, {"id": "magnet-ict", "name": "Magnet.me ICT jobs (NL-wide, every level)", "kind": "board", "mode": "pages", "url": "https://magnet.me/nl-NL/banen/nederland/it", "url_template": "https://magnet.me/nl-NL/banen/nederland/it?page={page}", "include": ["magnet\\.me/nl-NL/vacature/\\d+/"], "max_pages": 200, "scope": "it", "note": "the big one: about 3,700 ICT jobs in 186 pages (30 Nov), mostly hbo/wo employers. Its first read is a baseline, not 3,700 'new'"}, {"id": "house-of-beta", "name": "House of Bèta traineeships (via Magnet.me)", "kind": "company", "mode": "single", "url": "https://magnet.me/nl-NL/bedrijf/house-of-beta/vacatures", "include": ["magnet\\.me/nl-NL/vacature/\\d+/"], "scrolls": 6, "optional": true, "note": "traineeships for graduates, incl. 'IT zonder vooropleiding in IT' (no IT degree needed), data science and business analyst. Its IT traineeships are on Magnet.me's IT lists too; the others aren't (30 Nov)"}]}, "extract": "(args) => {\n  const inc = (args.include || []).map(s => new RegExp(s, 'i'));\n  const exc = (args.exclude || []).map(s => new RegExp(s, 'i'));\n  const isJob = (href) => (!inc.length || inc.some(r => r.test(href))) && !exc.some(r => r.test(href));\n  const clean = (h) => { try { const u = new URL(h, location.href); u.hash = ''; return u.href; } catch (e) { return null; } };\n  const out = new Map();\n  for (const a of document.querySelectorAll('a[href]')) {\n    const href = clean(a.getAttribute('href'));\n    if (!href || !isJob(href)) continue;\n    // walk up to the card that holds the job's details, but stop before a box\n    // that also holds another job (that would be the whole list)\n    let card = a, text = (a.innerText || '').trim();\n    for (let i = 0; i \u003c 7 && card.parentElement; i++) {\n      const p = card.parentElement;\n      const t = (p.innerText || '').trim();\n      if (t.length > 1500) break;\n      let other = false;\n      for (const b of p.querySelectorAll('a[href]')) {\n        const h = clean(b.getAttribute('href'));\n        if (h && h !== href && isJob(h)) { other = true; break; }\n      }\n      if (other) break;\n      card = p; text = t;\n      if (t.length > 120 && /\\d/.test(t)) break;\n    }\n    // the card's own heading is the most reliable title (first lines are often badges like \"Technisch\" or \"Nieuw\")\n    let heading = '';\n    for (const h of card.querySelectorAll('h1, h2, h3, h4, h5, [role=heading]')) {\n      const t = (h.innerText || '').trim().split('\\n')[0];\n      if (t.length > 3) { heading = t; break; }\n    }\n    const title = (heading || (a.innerText || '').trim().split('\\n')[0] || text.split('\\n')[0] || '').slice(0, 160);\n    const prev = out.get(href);\n    if (!prev || text.length > prev.text.length) {\n      out.set(href, { url: href, title, text: text.replace(/\\s+\\n/g, '\\n').replace(/[ \\t]+/g, ' ').slice(0, 600) });\n    }\n  }\n  return [...out.values()];\n}\n", "relay": "# Job radar relay (Windows): passes DevTools messages between the app and the browser's socket,\n# because the app's page may not open the socket itself.\n#   in  (stdin):  one JSON message per line, plain ASCII (the app escapes anything else)\n#   out (stdout): '#ready' once connected, then one base64 line per message from the browser,\n#                 so the console code page can't mangle job titles with accents\n# Stops when the app closes stdin or the browser closes the socket.\n# Run as: powershell -NoLogo -NoProfile -NonInteractive -WindowStyle Hidden -ExecutionPolicy Bypass -File relay.ps1 -Url ws://...\nparam([Parameter(Mandatory = $true)][string]$Url)\n$ErrorActionPreference = 'Stop'\n$none = [System.Threading.CancellationToken]::None\n$utf8 = New-Object System.Text.UTF8Encoding($false)\n$stdin = New-Object System.IO.StreamReader([Console]::OpenStandardInput(), $utf8)\n$stdout = [Console]::OpenStandardOutput()\n\nfunction Send-Line([string]$text) {\n  $bytes = [System.Text.Encoding]::ASCII.GetBytes($text + \"`n\")\n  $stdout.Write($bytes, 0, $bytes.Length)\n  $stdout.Flush()\n}\n\n$ws = New-Object System.Net.WebSockets.ClientWebSocket\n# the browser is on this computer: never route it through a proxy\n$ws.Options.Proxy = $null\n$ws.Options.KeepAliveInterval = [TimeSpan]::FromSeconds(30)\n$ws.ConnectAsync([Uri]$Url, $none).GetAwaiter().GetResult()\nSend-Line '#ready'\n\n$buf = New-Object byte[] 1048576\n$msg = New-Object System.IO.MemoryStream\n$reading = $stdin.ReadLineAsync()\n$receiving = $ws.ReceiveAsync([ArraySegment[byte]]::new($buf), $none)\ntry {\n  while ($true) {\n    [void][System.Threading.Tasks.Task]::WaitAny([System.Threading.Tasks.Task[]]@($reading, $receiving), 1000)\n    if ($reading.IsCompleted) {\n      $line = $reading.GetAwaiter().GetResult()\n      if ($null -eq $line) { break }\n      if ($line.Length -gt 0) {\n        $bytes = $utf8.GetBytes($line)\n        $ws.SendAsync([ArraySegment[byte]]::new($bytes), [System.Net.WebSockets.WebSocketMessageType]::Text, $true, $none).GetAwaiter().GetResult()\n      }\n      $reading = $stdin.ReadLineAsync()\n    }\n    if ($receiving.IsCompleted) {\n      $r = $receiving.GetAwaiter().GetResult()\n      if ($r.MessageType -eq [System.Net.WebSockets.WebSocketMessageType]::Close) { break }\n      $msg.Write($buf, 0, $r.Count)\n      # a big answer comes in several frames: send it on only when it's whole\n      if ($r.EndOfMessage) {\n        Send-Line ([Convert]::ToBase64String($msg.GetBuffer(), 0, [int]$msg.Length))\n        $msg.SetLength(0)\n      }\n      $receiving = $ws.ReceiveAsync([ArraySegment[byte]]::new($buf), $none)\n    }\n  }\n} finally {\n  if ($ws.State -eq [System.Net.WebSockets.WebSocketState]::Open) {\n    try { [void]$ws.CloseAsync([System.Net.WebSockets.WebSocketCloseStatus]::NormalClosure, '', $none).Wait(2000) } catch { }\n  }\n}\n"}</script>
 <script>
 // Job radar overview: a map of the Netherlands, counts per field and level, pay ranges and the jobs that
 // appear and disappear each day, all from data/overview.json, with field/level filters that apply live.
@@ -237,6 +241,9 @@ footer p{margin:0}
   ];
   const groupOf = (f) => (f.id === 'trainee' ? 'trainee' : f.track === 'dev' ? 'dev' : 'stepup');
   const DAY = 86400000;
+  // the job table's columns, sortable; a job without the value (no pay, no level, no place) always goes last
+  const LEVEL_RANK = { intern: 0, trainee: 1, junior: 2, medior: 3, senior: 4 };
+  const SORT_KEYS = ['title', 'field', 'level', 'where', 'source', 'date', 'pay'];
 
   // Colours: three validated slots (colour-blind safe as a set, light and dark), always the same
   // colour for the same group whatever the filters show.
@@ -290,9 +297,18 @@ footer p{margin:0}
 .ov .ov-time svg{display:block;max-width:100%;height:190px}
 .ov table{width:100%;border-collapse:collapse;font-size:13px}
 .ov th{text-align:left;font-weight:600;color:var(--ov-text-2);border-bottom:1px solid var(--ov-grid);padding:6px 6px 6px 0}
+.ov th button.ov-sort{font:inherit;font-weight:600;color:inherit;background:none;border:0;padding:4px 0;cursor:pointer;display:inline-flex;gap:4px;
+  align-items:center;text-align:left}
+.ov th[aria-sort="ascending"],.ov th[aria-sort="descending"]{color:var(--ov-text)}
+.ov th .ov-arrow{font-size:10px;min-width:10px}
+.ov td.num,.ov th.num{text-align:right}.ov th.num button.ov-sort{margin-left:auto}
+.ov .ov-sortbar{display:none;gap:8px;align-items:center;margin:0 0 8px;font-size:13px;flex-wrap:wrap}
+.ov .ov-sortbar select{font:inherit;font-size:13px;min-height:32px;border-radius:8px;border:1px solid var(--ov-grid);background:var(--ov-surface);
+  color:var(--ov-text);padding:0 8px}
 .ov td{border-bottom:1px solid var(--ov-grid);padding:7px 6px 7px 0;vertical-align:top}
 .ov td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .ov td a{color:inherit;font-weight:600}
+.ov .ov-checked{color:var(--ov-text-2);font-size:12px}
 .ov .ov-more{margin-top:10px}
 .ov .ov-tip{position:absolute;pointer-events:none;background:var(--ov-surface);color:var(--ov-text);border:1px solid var(--ov-grid);
   border-radius:8px;padding:6px 9px;font-size:12px;box-shadow:0 4px 14px rgba(0,0,0,.18);max-width:240px;z-index:5}
@@ -302,7 +318,7 @@ footer p{margin:0}
   .ov .ov-row{grid-template-columns:minmax(0,9em) minmax(0,1fr) auto}}
 @media (max-width:600px){.ov .ov-checks{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 8px}
   .ov label.ov-c{display:flex;min-height:30px;align-items:flex-start;padding-top:6px}.ov label.ov-c .t{flex:1 1 auto}}
-@media (max-width:600px){.ov thead{display:none}.ov tr{display:grid;padding:6px 0;border-bottom:1px solid var(--ov-grid)}
+@media (max-width:600px){.ov .ov-sortbar{display:flex}.ov thead{display:none}.ov tr{display:grid;padding:6px 0;border-bottom:1px solid var(--ov-grid)}
   .ov td{border:0;padding:1px 0}.ov td.num{text-align:left}.ov td[data-l]::before{content:attr(data-l) ": ";color:var(--ov-text-2)}}
 `;
 
@@ -338,7 +354,7 @@ footer p{margin:0}
       level: raw.levels[r[col.level]], place: r[col.place] >= 0 ? places[r[col.place]] : null,
       remote: ['', 'hybrid', 'remote'][r[col.remote]] || '', gone: !!r[col.gone], first: r[col.first_seen],
       goneSince: r[col.gone_since], payMin: r[col.pay_month_min], payMax: r[col.pay_month_max], url: r[col.url],
-      baseline: !!r[col.baseline],
+      baseline: !!r[col.baseline], checked: col.checked !== undefined && !!r[col.checked],
     }));
     return { updated: raw.updated, fields, levels: raw.levels, places, jobs, days: raw.timeline ? raw.timeline.days : [],
       credit: raw.places_credit || '' };
@@ -354,11 +370,12 @@ footer p{margin:0}
       fields: new Set(saved.fields || D.fields.map((f) => f.id)),
       levels: new Set(saved.levels || D.levels.map((l) => l.id)),
       gone: !!saved.gone,
+      sort: saved.sort && SORT_KEYS.includes(saved.sort.key) ? saved.sort : { key: 'date', dir: 'desc' },
       place: null,
       shown: 50,
     };
     const remember = () => {
-      try { localStorage.setItem(key, JSON.stringify({ fields: [...S.fields], levels: [...S.levels], gone: S.gone })); } catch (e) { /* fine */ }
+      try { localStorage.setItem(key, JSON.stringify({ fields: [...S.fields], levels: [...S.levels], gone: S.gone, sort: S.sort })); } catch (e) { /* fine */ }
     };
     const colorOf = (g) => `var(--ov-s${GROUPS.find((x) => x.id === g).slot})`;
 
@@ -614,13 +631,57 @@ footer p{margin:0}
     // --- the matching jobs (the table view of everything above)
     function drawList(jobs) {
       listCard.textContent = '';
-      const sorted = [...jobs].sort((a, b) => (S.gone ? (b.goneSince || '').localeCompare(a.goneSince || '') : b.first.localeCompare(a.first)));
+      const dateOf = (j) => (S.gone ? j.goneSince : j.first) || '';
+      const cols = {
+        title: { label: 'Job', dir: 'asc', val: (j) => (j.title || '').toLowerCase() },
+        field: { label: 'Field', dir: 'asc', val: (j) => j.field.label.toLowerCase() },
+        level: { label: 'Level', dir: 'asc', val: (j) => LEVEL_RANK[j.level.id] ?? 9, none: (j) => !(j.level.id in LEVEL_RANK) },
+        where: { label: 'Where', dir: 'asc', val: (j) => (j.place ? j.place.name : j.remote).toLowerCase(), none: (j) => !j.place && !j.remote },
+        source: { label: 'Source', dir: 'asc', val: (j) => j.source.name.toLowerCase() },
+        date: { label: S.gone ? 'Gone since' : 'Found', dir: 'desc', val: dateOf },
+        pay: { label: 'Pay / month', dir: 'desc', val: (j) => j.payMax || j.payMin || 0, none: (j) => !j.payMin, num: true },
+      };
+      const col = cols[S.sort.key] || cols.date;
+      const sign = S.sort.dir === 'asc' ? 1 : -1;
+      const cmp = (a, b) => {
+        const na = col.none ? col.none(a) : false, nb = col.none ? col.none(b) : false;
+        if (na !== nb) return na ? 1 : -1;
+        const va = col.val(a), vb = col.val(b);
+        const d = typeof va === 'number' ? va - vb : String(va).localeCompare(String(vb));
+        // ties: newest first
+        return d * sign || dateOf(b).localeCompare(dateOf(a));
+      };
+      const sorted = [...jobs].sort(cmp);
+      const sortBy = (k) => {
+        S.sort = S.sort.key === k ? { key: k, dir: S.sort.dir === 'asc' ? 'desc' : 'asc' } : { key: k, dir: cols[k].dir };
+        remember();
+        drawList(jobs);
+      };
       listCard.append(h('h3', { text: `${S.gone ? 'Gone' : 'Open'} jobs in this selection: ${fmt(sorted.length)}` }));
-      const t = h('table', {}, h('thead', {}, h('tr', {}, ['Job', 'Field', 'Level', 'Where', 'Source', S.gone ? 'Gone since' : 'Found', 'Pay / month']
-        .map((c) => h('th', { text: c })))));
+      // phones: the table has no header row there, so the order is picked from a menu
+      const pickSort = h('select', { 'aria-label': 'Sort the jobs by', onchange: () => {
+        const [k, d] = pickSort.value.split(':'); S.sort = { key: k, dir: d }; remember(); drawList(jobs); } });
+      for (const k of SORT_KEYS) {
+        for (const d of (cols[k].dir === 'asc' ? ['asc', 'desc'] : ['desc', 'asc'])) {
+          const word = k === 'date' ? (d === 'desc' ? 'newest first' : 'oldest first') : k === 'pay' ? (d === 'desc' ? 'highest first' : 'lowest first')
+            : k === 'level' ? (d === 'asc' ? 'internship first' : 'senior first') : (d === 'asc' ? 'A-Z' : 'Z-A');
+          pickSort.append(h('option', { value: `${k}:${d}`, text: `${cols[k].label}, ${word}` }));
+        }
+      }
+      pickSort.value = `${S.sort.key}:${S.sort.dir}`;
+      listCard.append(h('label', { class: 'ov-sortbar' }, 'Sort by', pickSort));
+      const head = SORT_KEYS.map((k) => {
+        const on = S.sort.key === k;
+        const th = h('th', { 'aria-sort': on ? (S.sort.dir === 'asc' ? 'ascending' : 'descending') : 'none', class: cols[k].num ? 'num' : '' },
+          h('button', { type: 'button', class: 'ov-sort', onclick: () => sortBy(k) }, cols[k].label,
+            h('span', { class: 'ov-arrow', 'aria-hidden': 'true', text: on ? (S.sort.dir === 'asc' ? '▲' : '▼') : '' })));
+        return th;
+      });
+      const t = h('table', {}, h('thead', {}, h('tr', {}, head)));
       const tb = h('tbody', {});
       for (const j of sorted.slice(0, S.shown)) {
-        const title = isHttps(j.url) ? h('a', { href: j.url, target: '_blank', rel: 'noopener', text: j.title || j.url }) : h('span', { text: j.title });
+        const link = isHttps(j.url) ? h('a', { href: j.url, target: '_blank', rel: 'noopener', text: j.title || j.url }) : h('span', { text: j.title });
+        const title = j.checked ? h('span', {}, link, h('span', { class: 'ov-checked', title: 'Claude read the ad: level, place and pay come from it', text: ' ✓' })) : link;
         const where = j.place ? j.place.name + (j.remote ? ` (${j.remote})` : '') : j.remote || '-';
         const pay = j.payMin ? (j.payMax && j.payMax !== j.payMin ? `${euro(j.payMin)}-${euro(j.payMax).slice(1)}` : euro(j.payMin)) : '';
         tb.append(h('tr', {}, h('td', {}, title), h('td', { 'data-l': 'Field' }, h('i', { class: 'ov-key', style: `background:${colorOf(j.field.group)};margin-right:6px` }), j.field.label),
@@ -1671,6 +1732,7 @@ const DEFAULT_CFG = {
   token: '', repo: 'leombpires-jobs/job-radar', apiBase: 'https://api.github.com',
   headless: true, browserPath: '', via: '',
   autoTimes: ['11:00', '23:00'], autoOn: true, autoDone: null, last: null,
+  checkAds: true, checkOk: false, checkMax: 150,
 };
 const S = {
   desktop: null, platform: '', home: '', sep: '/', base: '', full: false, cfg: { ...DEFAULT_CFG },
@@ -1803,6 +1865,24 @@ function flagsText(h) {
   if (h.heavy) out.push('lifting?');
   return out.join(' · ');
 }
+// what Claude read in the ad, in a few words
+function agentText(a) {
+  const f = (n) => Math.round(n).toLocaleString('en-GB');
+  const out = [];
+  if (a.level) out.push({ intern: 'internship', trainee: 'traineeship' }[a.level] || a.level);
+  if (a.pay_min || a.pay_max) {
+    const lo = a.pay_min || a.pay_max, hi = a.pay_max || a.pay_min;
+    out.push(`€${f(lo)}${hi !== lo ? '–' + f(hi) : ''} ${{ hour: 'an hour', year: 'a year' }[a.pay_per] || 'a month'}`);
+  }
+  if (a.hours_min || a.hours_max) out.push(`${a.hours_min && a.hours_max && a.hours_min !== a.hours_max ? a.hours_min + '–' + a.hours_max : (a.hours_max || a.hours_min)} h`);
+  if (a.dutch === 'required') out.push('Dutch required');
+  else if (a.dutch === 'not needed') out.push('no Dutch needed');
+  if (a.diploma && a.diploma !== 'none') out.push(a.diploma.toUpperCase());
+  if (a.experience_years) out.push(`${a.experience_years}+ yrs`);
+  if (a.remote && a.remote !== 'onsite') out.push(a.remote);
+  if (a.car) out.push('car needed');
+  return out;
+}
 function renderNew(list, title) {
   $('new-title').textContent = title;
   const ul = $('newlist');
@@ -1822,7 +1902,7 @@ function renderNew(list, title) {
     t.textContent = j.title || j.url || '(no title)';
     const meta = document.createElement('span');
     meta.className = 'meta';
-    meta.textContent = [sourceName(j.source), payText(j.hints), flagsText(j.hints)].filter(Boolean).join(' · ');
+    meta.textContent = [sourceName(j.source), ...(j.agent ? agentText(j.agent) : [payText(j.hints), flagsText(j.hints)])].filter(Boolean).join(' · ');
     li.append(t, meta);
     ul.append(li);
   }
@@ -1949,6 +2029,7 @@ function fillForm() {
   $('f-a1').value = S.cfg.autoTimes[0] || '';
   $('f-a2').value = S.cfg.autoTimes[1] || '';
   $('f-show').checked = !S.cfg.headless;
+  $('f-check').checked = !!S.cfg.checkAds;
   $('f-browser').value = S.cfg.browserPath || '';
   $('ov-refresh').hidden = !S.cfg.token;
 }
@@ -1964,6 +2045,7 @@ $('form').addEventListener('submit', async (ev) => {
   // new times count from now: no catch-up for a time that was only just set
   S.cfg.autoDone = slotKey(dueSlot());
   S.cfg.headless = !$('f-show').checked;
+  S.cfg.checkAds = $('f-check').checked;
   const bp = $('f-browser').value.trim();
   if (bp && !(await S.desktop.fs.exists(bp).catch(() => false))) { $('saved').textContent = 'There is no browser at that path.'; return; }
   S.cfg.browserPath = bp;
@@ -2250,6 +2332,103 @@ async function refreshOverview({ quiet = false } = {}) {
 }
 $('ov-refresh').addEventListener('click', () => { refreshOverview(); });
 
+// --- Claude reads every new ad and notes what the ad itself says, so new jobs don't rest on guesses from the title.
+// Jobs from this search come with their ad text; jobs the 05:17 GitHub run found get theirs from docs/data/details.
+// Whatever doesn't get read this time (limit reached, Claude busy) waits in to-check.json for the next search.
+const CHECK_PROMPT = `You read one job ad (Dutch or English) and return only a JSON object with what the ad itself states.
+Never guess: use "unknown", null, false or an empty list when the ad doesn't say.
+{
+ "level": "intern" (internship, stage, student job) | "trainee" (traineeship) | "junior" (entry level, 0-2 years) | "medior" (2-5 years) | "senior" (5+ years, lead, expert, manager) | "unknown",
+ "hours_min": number|null, "hours_max": number|null,   // hours per week
+ "schedule": [] of "day" | "shifts" | "evening" | "night" | "weekend" | "flexible" | "irregular",
+ "pay_min": number|null, "pay_max": number|null, "pay_per": "hour" | "month" | "year" | "unknown",   // gross pay as stated
+ "dutch": "required" | "preferred" | "not needed" | "unknown",
+ "english": "required" | "preferred" | "not needed" | "unknown",
+ "other_languages": [],
+ "diploma": "none" | "mbo" | "hbo" | "wo" | "phd" | "unknown",   // the minimum asked
+ "diploma_field": "",   // field of study asked, short
+ "experience_years": number|null,   // minimum asked; 0 when the ad says no experience is needed
+ "skills": [],   // at most 6 required skills, tools or licences, short ("C#", "SQL", "forklift licence")
+ "contract": "permanent" | "temporary" | "agency" | "traineeship" | "internship" | "freelance" | "unknown",
+ "remote": "remote" | "hybrid" | "onsite" | "unknown",
+ "place": "",   // city of the work location
+ "car": true|false,   // own car or driving licence required
+ "lifting": true|false,   // heavy lifting or heavy physical work
+ "summary": ""   // one short line in English: what the job is
+}`;
+const CHECK_KEYS = ['level', 'hours_min', 'hours_max', 'schedule', 'pay_min', 'pay_max', 'pay_per', 'dutch', 'english', 'other_languages',
+  'diploma', 'diploma_field', 'experience_years', 'skills', 'contract', 'remote', 'place', 'car', 'lifting', 'summary'];
+
+async function loadQueue() {
+  try {
+    const q = JSON.parse(await S.desktop.fs.readFile(P('to-check.json'), 'utf8'));
+    const week = Date.now() - 7 * 86400000;
+    return Array.isArray(q) ? q.filter((x) => x && x.url && Date.parse(x.at || 0) > week) : [];
+  } catch (e) { return []; }
+}
+const saveQueue = (q) => S.desktop.fs.writeFile(P('to-check.json'), JSON.stringify(q.slice(0, 300)), 'utf8').catch((e) => log('to-check.json: ' + e.message));
+
+async function checkAds(payload, unread, gh) {
+  if (!S.cfg.checkAds) return;
+  // the first reading asks his consent: only from a search he started himself, never an automatic one
+  if (!S.cfg.checkOk && S.auto) { log("Claude's ad reading waits until you press Search now once (it asks you first)"); return; }
+  const sample = window.claude ? await window.claude.use('sample').catch(() => null) : null;
+  if (!sample) { log("Claude can't read the ads in this window"); return; }
+  const now = new Date().toISOString();
+  const todo = new Map();
+  const add = (x) => { if (x.url && !todo.has(x.url) && !(payload.agent || {})[x.url]) todo.set(x.url, x); };
+  // leftovers first, then this search's new jobs, then the radar's unread ones
+  for (const x of await loadQueue()) add(x);
+  for (const [sid, part] of Object.entries(payload.sources)) {
+    for (const it of part.items) if (it.detail) add({ url: it.url, title: it.title, card: it.text || '', ad: it.detail, source: sourceName(sid), at: now });
+  }
+  for (const j of unread.slice(0, 60)) add({ ...j, at: now });
+  const list = [...todo.values()];
+  if (!list.length) return;
+  const max = Math.max(1, S.cfg.checkMax || 150);
+  payload.agent = payload.agent || {};
+  let done = 0, failed = 0, stop = '';
+  const queue = list.slice(0, max);
+  const one = async (job) => {
+    let ad = job.ad;
+    if (!ad && job.id) ad = await gh.file(`docs/data/details/${job.id}.txt`).catch(() => null);
+    if (!ad) { failed++; return; }
+    const input = `${CHECK_PROMPT}\n\nJob title: ${job.title || ''}\nFound via: ${job.source || ''}\nCard text: ${String(job.card || '').slice(0, 600)}\n\nAd text:\n${String(ad).slice(0, 7000)}`;
+    const ctl = new AbortController();
+    const timer = setTimeout(() => ctl.abort(), 90000);
+    try {
+      const raw = await sample.json(input, { modelTier: 'quick', signal: ctl.signal });
+      if (raw && typeof raw === 'object') {
+        payload.agent[job.url] = Object.fromEntries(CHECK_KEYS.filter((k) => k in raw).map((k) => [k, raw[k]]));
+        done++;
+        if (!S.cfg.checkOk) { S.cfg.checkOk = true; saveConfig().catch(() => {}); }
+      } else failed++;
+    } catch (e) {
+      const code = (e && e.code) || '';
+      if (code === 'rate_limited' || code === 'not_granted') stop = stop || code;
+      else failed++;
+    } finally { clearTimeout(timer); }
+  };
+  log(`Claude reads ${queue.length} new ad${queue.length === 1 ? '' : 's'}${list.length > max ? ` (${list.length - max} wait for the next search)` : ''}`);
+  let next = 0;
+  const worker = async () => {
+    while (next < queue.length && !stop && !S.abort.signal.aborted) {
+      const job = queue[next++];
+      setStatus(`Claude is reading the new ads: ${done + failed + 1} of ${queue.length}…`);
+      setProgress(0.86 + 0.02 * ((done + failed) / queue.length));
+      await one(job);
+    }
+  };
+  await Promise.all([worker(), worker(), worker()]);
+  if (stop === 'not_granted') log("Claude's ad reading isn't allowed for this app; turn it off in Settings or allow it when asked");
+  if (stop === 'rate_limited') log('Claude is busy (rate limit): the rest of the ads get read next time');
+  // not read: kept (without the ad text of radar jobs, which is fetched again) for the next search
+  const left = list.filter((x) => !payload.agent[x.url]).map((x) => ({ ...x, ad: x.id ? undefined : x.ad }));
+  await saveQueue(left);
+  log(`Claude read ${done} ad${done === 1 ? '' : 's'}${failed ? `, ${failed} couldn't be read` : ''}${left.length ? `, ${left.length} wait` : ''}`);
+  if (!Object.keys(payload.agent).length) delete payload.agent;
+}
+
 // --- results waiting to be sent (~/.job-radar/outbox), so a failed upload loses nothing
 async function saveOutbox(payload) {
   const b64 = await gzipBase64(JSON.stringify(payload));
@@ -2298,16 +2477,21 @@ async function siteList(gh) {
     if (e instanceof Problem) throw e;
     log("couldn't get the list of sites from GitHub, using the app's own copy: " + e.message);
   }
-  let known = new Set();
+  let known = new Set(), unread = [];
   try {
     const jj = await gh.file('docs/data/jobs.json');
-    if (jj) known = new Set((JSON.parse(jj).jobs || []).map((j) => j.url));
+    const all = jj ? (JSON.parse(jj).jobs || []) : [];
+    known = new Set(all.map((j) => j.url));
+    // new on the radar in the last 3 days (e.g. found by the 05:17 run), with a saved ad text but no reading yet
+    const since = new Date(Date.now() - 3 * 86400000).toISOString();
+    unread = all.filter((j) => j.status === 'active' && !j.baseline && !j.agent && j.detail && (j.first_seen || '') >= since)
+      .map((j) => ({ id: j.id, url: j.url, title: j.title, card: j.text || '', source: j.source_name || j.source }));
   } catch (e) {
     if (e instanceof Problem) throw e;
     log("couldn't read the radar's job list (ad texts get fetched for everything): " + e.message);
   }
   log(`list of sites from ${from}; the radar knows ${known.size} jobs`);
-  return { conf, extractJs, known };
+  return { conf, extractJs, known, unread };
 }
 
 async function search(opts = {}) {
@@ -2385,6 +2569,7 @@ async function search(opts = {}) {
     log(`read ${ok} of ${S.sources.length} sites, ${links} job links`);
     if (!links) throw new Problem(S.abort.signal.aborted ? 'Stopped before anything was found.' : "Couldn't read any site - is the internet on? The log below has the details.");
 
+    await checkAds(payload, site.unread, gh);
     await saveOutbox(payload);
     setStatus('Sending the results to GitHub…');
     setProgress(0.88);
@@ -2448,7 +2633,7 @@ async function mergeAndShow(gh, payload) {
   setProgress(1);
   setStatus(`Done: ${ok} of ${total} sites read. ${n} new, ${c.back || 0} back, ${c.gone || 0} gone - ${c.active ?? '?'} jobs on your radar.`);
   S.cfg.last = { at: new Date().toISOString(), new: n, ok, total, problems: latest.problems || [], states: keepStates(),
-    top: (latest.new || []).slice(0, 60).map((j) => ({ title: j.title, url: j.url, source: j.source, hints: j.hints || {} })) };
+    top: (latest.new || []).slice(0, 60).map((j) => ({ title: j.title, url: j.url, source: j.source, hints: j.hints || {}, agent: j.agent || null })) };
   await saveConfig().catch(() => {});
   showLast();
   S.desktop.app.dock.setBadge(n ? String(n) : '').catch(() => {});

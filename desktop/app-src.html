@@ -187,6 +187,10 @@ footer p{margin:0}
           <div class="times"><input type="time" id="f-a1" aria-label="first automatic search"><span>and</span><input type="time" id="f-a2" aria-label="second automatic search"></div>
           <p class="help">While the app is open (minimised is fine). If the PC was off or asleep at that time, the missed search runs as soon as the app is open again. Search now works at any time.</p>
         </div>
+        <div>
+          <label class="check"><input type="checkbox" id="f-check"> Claude reads every new ad</label>
+          <p class="help">It notes what the ad itself says: level, hours and shifts, pay, Dutch/English, diploma, experience, skills, car, remote. You see it on the job cards and the map. The first time, Claude asks you to allow it, so press Search now once yourself; after that the automatic searches do it too. Up to 150 ads a search; uses your Claude allowance.</p>
+        </div>
         <label class="check"><input type="checkbox" id="f-show"> Show the browser window while searching</label>
         <label for="f-browser">Browser
           <small>Found by itself. Only fill this in if you want another Chrome or Edge.</small>
@@ -237,6 +241,7 @@ const DEFAULT_CFG = {
   token: '', repo: 'leombpires-jobs/job-radar', apiBase: 'https://api.github.com',
   headless: true, browserPath: '', via: '',
   autoTimes: ['11:00', '23:00'], autoOn: true, autoDone: null, last: null,
+  checkAds: true, checkOk: false, checkMax: 150,
 };
 const S = {
   desktop: null, platform: '', home: '', sep: '/', base: '', full: false, cfg: { ...DEFAULT_CFG },
@@ -369,6 +374,24 @@ function flagsText(h) {
   if (h.heavy) out.push('lifting?');
   return out.join(' · ');
 }
+// what Claude read in the ad, in a few words
+function agentText(a) {
+  const f = (n) => Math.round(n).toLocaleString('en-GB');
+  const out = [];
+  if (a.level) out.push({ intern: 'internship', trainee: 'traineeship' }[a.level] || a.level);
+  if (a.pay_min || a.pay_max) {
+    const lo = a.pay_min || a.pay_max, hi = a.pay_max || a.pay_min;
+    out.push(`€${f(lo)}${hi !== lo ? '–' + f(hi) : ''} ${{ hour: 'an hour', year: 'a year' }[a.pay_per] || 'a month'}`);
+  }
+  if (a.hours_min || a.hours_max) out.push(`${a.hours_min && a.hours_max && a.hours_min !== a.hours_max ? a.hours_min + '–' + a.hours_max : (a.hours_max || a.hours_min)} h`);
+  if (a.dutch === 'required') out.push('Dutch required');
+  else if (a.dutch === 'not needed') out.push('no Dutch needed');
+  if (a.diploma && a.diploma !== 'none') out.push(a.diploma.toUpperCase());
+  if (a.experience_years) out.push(`${a.experience_years}+ yrs`);
+  if (a.remote && a.remote !== 'onsite') out.push(a.remote);
+  if (a.car) out.push('car needed');
+  return out;
+}
 function renderNew(list, title) {
   $('new-title').textContent = title;
   const ul = $('newlist');
@@ -388,7 +411,7 @@ function renderNew(list, title) {
     t.textContent = j.title || j.url || '(no title)';
     const meta = document.createElement('span');
     meta.className = 'meta';
-    meta.textContent = [sourceName(j.source), payText(j.hints), flagsText(j.hints)].filter(Boolean).join(' · ');
+    meta.textContent = [sourceName(j.source), ...(j.agent ? agentText(j.agent) : [payText(j.hints), flagsText(j.hints)])].filter(Boolean).join(' · ');
     li.append(t, meta);
     ul.append(li);
   }
@@ -515,6 +538,7 @@ function fillForm() {
   $('f-a1').value = S.cfg.autoTimes[0] || '';
   $('f-a2').value = S.cfg.autoTimes[1] || '';
   $('f-show').checked = !S.cfg.headless;
+  $('f-check').checked = !!S.cfg.checkAds;
   $('f-browser').value = S.cfg.browserPath || '';
   $('ov-refresh').hidden = !S.cfg.token;
 }
@@ -530,6 +554,7 @@ $('form').addEventListener('submit', async (ev) => {
   // new times count from now: no catch-up for a time that was only just set
   S.cfg.autoDone = slotKey(dueSlot());
   S.cfg.headless = !$('f-show').checked;
+  S.cfg.checkAds = $('f-check').checked;
   const bp = $('f-browser').value.trim();
   if (bp && !(await S.desktop.fs.exists(bp).catch(() => false))) { $('saved').textContent = 'There is no browser at that path.'; return; }
   S.cfg.browserPath = bp;
@@ -816,6 +841,103 @@ async function refreshOverview({ quiet = false } = {}) {
 }
 $('ov-refresh').addEventListener('click', () => { refreshOverview(); });
 
+// --- Claude reads every new ad and notes what the ad itself says, so new jobs don't rest on guesses from the title.
+// Jobs from this search come with their ad text; jobs the 05:17 GitHub run found get theirs from docs/data/details.
+// Whatever doesn't get read this time (limit reached, Claude busy) waits in to-check.json for the next search.
+const CHECK_PROMPT = `You read one job ad (Dutch or English) and return only a JSON object with what the ad itself states.
+Never guess: use "unknown", null, false or an empty list when the ad doesn't say.
+{
+ "level": "intern" (internship, stage, student job) | "trainee" (traineeship) | "junior" (entry level, 0-2 years) | "medior" (2-5 years) | "senior" (5+ years, lead, expert, manager) | "unknown",
+ "hours_min": number|null, "hours_max": number|null,   // hours per week
+ "schedule": [] of "day" | "shifts" | "evening" | "night" | "weekend" | "flexible" | "irregular",
+ "pay_min": number|null, "pay_max": number|null, "pay_per": "hour" | "month" | "year" | "unknown",   // gross pay as stated
+ "dutch": "required" | "preferred" | "not needed" | "unknown",
+ "english": "required" | "preferred" | "not needed" | "unknown",
+ "other_languages": [],
+ "diploma": "none" | "mbo" | "hbo" | "wo" | "phd" | "unknown",   // the minimum asked
+ "diploma_field": "",   // field of study asked, short
+ "experience_years": number|null,   // minimum asked; 0 when the ad says no experience is needed
+ "skills": [],   // at most 6 required skills, tools or licences, short ("C#", "SQL", "forklift licence")
+ "contract": "permanent" | "temporary" | "agency" | "traineeship" | "internship" | "freelance" | "unknown",
+ "remote": "remote" | "hybrid" | "onsite" | "unknown",
+ "place": "",   // city of the work location
+ "car": true|false,   // own car or driving licence required
+ "lifting": true|false,   // heavy lifting or heavy physical work
+ "summary": ""   // one short line in English: what the job is
+}`;
+const CHECK_KEYS = ['level', 'hours_min', 'hours_max', 'schedule', 'pay_min', 'pay_max', 'pay_per', 'dutch', 'english', 'other_languages',
+  'diploma', 'diploma_field', 'experience_years', 'skills', 'contract', 'remote', 'place', 'car', 'lifting', 'summary'];
+
+async function loadQueue() {
+  try {
+    const q = JSON.parse(await S.desktop.fs.readFile(P('to-check.json'), 'utf8'));
+    const week = Date.now() - 7 * 86400000;
+    return Array.isArray(q) ? q.filter((x) => x && x.url && Date.parse(x.at || 0) > week) : [];
+  } catch (e) { return []; }
+}
+const saveQueue = (q) => S.desktop.fs.writeFile(P('to-check.json'), JSON.stringify(q.slice(0, 300)), 'utf8').catch((e) => log('to-check.json: ' + e.message));
+
+async function checkAds(payload, unread, gh) {
+  if (!S.cfg.checkAds) return;
+  // the first reading asks his consent: only from a search he started himself, never an automatic one
+  if (!S.cfg.checkOk && S.auto) { log("Claude's ad reading waits until you press Search now once (it asks you first)"); return; }
+  const sample = window.claude ? await window.claude.use('sample').catch(() => null) : null;
+  if (!sample) { log("Claude can't read the ads in this window"); return; }
+  const now = new Date().toISOString();
+  const todo = new Map();
+  const add = (x) => { if (x.url && !todo.has(x.url) && !(payload.agent || {})[x.url]) todo.set(x.url, x); };
+  // leftovers first, then this search's new jobs, then the radar's unread ones
+  for (const x of await loadQueue()) add(x);
+  for (const [sid, part] of Object.entries(payload.sources)) {
+    for (const it of part.items) if (it.detail) add({ url: it.url, title: it.title, card: it.text || '', ad: it.detail, source: sourceName(sid), at: now });
+  }
+  for (const j of unread.slice(0, 60)) add({ ...j, at: now });
+  const list = [...todo.values()];
+  if (!list.length) return;
+  const max = Math.max(1, S.cfg.checkMax || 150);
+  payload.agent = payload.agent || {};
+  let done = 0, failed = 0, stop = '';
+  const queue = list.slice(0, max);
+  const one = async (job) => {
+    let ad = job.ad;
+    if (!ad && job.id) ad = await gh.file(`docs/data/details/${job.id}.txt`).catch(() => null);
+    if (!ad) { failed++; return; }
+    const input = `${CHECK_PROMPT}\n\nJob title: ${job.title || ''}\nFound via: ${job.source || ''}\nCard text: ${String(job.card || '').slice(0, 600)}\n\nAd text:\n${String(ad).slice(0, 7000)}`;
+    const ctl = new AbortController();
+    const timer = setTimeout(() => ctl.abort(), 90000);
+    try {
+      const raw = await sample.json(input, { modelTier: 'quick', signal: ctl.signal });
+      if (raw && typeof raw === 'object') {
+        payload.agent[job.url] = Object.fromEntries(CHECK_KEYS.filter((k) => k in raw).map((k) => [k, raw[k]]));
+        done++;
+        if (!S.cfg.checkOk) { S.cfg.checkOk = true; saveConfig().catch(() => {}); }
+      } else failed++;
+    } catch (e) {
+      const code = (e && e.code) || '';
+      if (code === 'rate_limited' || code === 'not_granted') stop = stop || code;
+      else failed++;
+    } finally { clearTimeout(timer); }
+  };
+  log(`Claude reads ${queue.length} new ad${queue.length === 1 ? '' : 's'}${list.length > max ? ` (${list.length - max} wait for the next search)` : ''}`);
+  let next = 0;
+  const worker = async () => {
+    while (next < queue.length && !stop && !S.abort.signal.aborted) {
+      const job = queue[next++];
+      setStatus(`Claude is reading the new ads: ${done + failed + 1} of ${queue.length}…`);
+      setProgress(0.86 + 0.02 * ((done + failed) / queue.length));
+      await one(job);
+    }
+  };
+  await Promise.all([worker(), worker(), worker()]);
+  if (stop === 'not_granted') log("Claude's ad reading isn't allowed for this app; turn it off in Settings or allow it when asked");
+  if (stop === 'rate_limited') log('Claude is busy (rate limit): the rest of the ads get read next time');
+  // not read: kept (without the ad text of radar jobs, which is fetched again) for the next search
+  const left = list.filter((x) => !payload.agent[x.url]).map((x) => ({ ...x, ad: x.id ? undefined : x.ad }));
+  await saveQueue(left);
+  log(`Claude read ${done} ad${done === 1 ? '' : 's'}${failed ? `, ${failed} couldn't be read` : ''}${left.length ? `, ${left.length} wait` : ''}`);
+  if (!Object.keys(payload.agent).length) delete payload.agent;
+}
+
 // --- results waiting to be sent (~/.job-radar/outbox), so a failed upload loses nothing
 async function saveOutbox(payload) {
   const b64 = await gzipBase64(JSON.stringify(payload));
@@ -864,16 +986,21 @@ async function siteList(gh) {
     if (e instanceof Problem) throw e;
     log("couldn't get the list of sites from GitHub, using the app's own copy: " + e.message);
   }
-  let known = new Set();
+  let known = new Set(), unread = [];
   try {
     const jj = await gh.file('docs/data/jobs.json');
-    if (jj) known = new Set((JSON.parse(jj).jobs || []).map((j) => j.url));
+    const all = jj ? (JSON.parse(jj).jobs || []) : [];
+    known = new Set(all.map((j) => j.url));
+    // new on the radar in the last 3 days (e.g. found by the 05:17 run), with a saved ad text but no reading yet
+    const since = new Date(Date.now() - 3 * 86400000).toISOString();
+    unread = all.filter((j) => j.status === 'active' && !j.baseline && !j.agent && j.detail && (j.first_seen || '') >= since)
+      .map((j) => ({ id: j.id, url: j.url, title: j.title, card: j.text || '', source: j.source_name || j.source }));
   } catch (e) {
     if (e instanceof Problem) throw e;
     log("couldn't read the radar's job list (ad texts get fetched for everything): " + e.message);
   }
   log(`list of sites from ${from}; the radar knows ${known.size} jobs`);
-  return { conf, extractJs, known };
+  return { conf, extractJs, known, unread };
 }
 
 async function search(opts = {}) {
@@ -951,6 +1078,7 @@ async function search(opts = {}) {
     log(`read ${ok} of ${S.sources.length} sites, ${links} job links`);
     if (!links) throw new Problem(S.abort.signal.aborted ? 'Stopped before anything was found.' : "Couldn't read any site - is the internet on? The log below has the details.");
 
+    await checkAds(payload, site.unread, gh);
     await saveOutbox(payload);
     setStatus('Sending the results to GitHub…');
     setProgress(0.88);
@@ -1014,7 +1142,7 @@ async function mergeAndShow(gh, payload) {
   setProgress(1);
   setStatus(`Done: ${ok} of ${total} sites read. ${n} new, ${c.back || 0} back, ${c.gone || 0} gone - ${c.active ?? '?'} jobs on your radar.`);
   S.cfg.last = { at: new Date().toISOString(), new: n, ok, total, problems: latest.problems || [], states: keepStates(),
-    top: (latest.new || []).slice(0, 60).map((j) => ({ title: j.title, url: j.url, source: j.source, hints: j.hints || {} })) };
+    top: (latest.new || []).slice(0, 60).map((j) => ({ title: j.title, url: j.url, source: j.source, hints: j.hints || {}, agent: j.agent || null })) };
   await saveConfig().catch(() => {});
   showLast();
   S.desktop.app.dock.setBadge(n ? String(n) : '').catch(() => {});
