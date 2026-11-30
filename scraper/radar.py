@@ -356,16 +356,31 @@ def dismiss_cookies(page):
         return None
 
 
-def check_blocked(page, status):
-    title = ""
+def page_title(page):
     try:
-        title = page.title() or ""
+        return page.title() or ""
     except Exception:
-        pass
+        return ""
+
+
+def check_blocked(page, status):
+    title = page_title(page)
+    # a "please wait" page often clears by itself after a few seconds, as it does for a person:
+    # give it that time. Nothing gets clicked; if it stays, the site counts as blocked.
+    waited = 0
+    while BLOCKED_TITLE.search(title) and waited < 15000:
+        page.wait_for_timeout(1500)
+        waited += 1500
+        title = page_title(page)
+        if not BLOCKED_TITLE.search(title):
+            status = 200
+            page.wait_for_timeout(800)
+            dismiss_cookies(page)
     if BLOCKED_TITLE.search(title):
         raise Blocked(f"blocked/challenge page ({title[:60]})")
     if status in (401, 403, 429):
         raise Blocked(f"HTTP {status}")
+    return status
 
 
 def open_page(page, url, cfg):
@@ -381,7 +396,7 @@ def open_page(page, url, cfg):
     page.wait_for_timeout(400)
     if dismiss_cookies(page):
         page.wait_for_timeout(400)
-    check_blocked(page, status)
+    status = check_blocked(page, status)
     if status >= 500:
         raise RuntimeError(f"HTTP {status} on {url}")
     return status

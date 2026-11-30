@@ -239,7 +239,11 @@
       "partial": true,
       "optional": true,
       "app": {
-        "max_pages": 12
+        "max_pages": 12,
+        "polite_ms": [
+          4000,
+          8000
+        ]
       }
     },
     {
