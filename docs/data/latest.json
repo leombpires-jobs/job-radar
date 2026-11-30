@@ -1,98 +1,599 @@
 {
- "run_at": "2026-11-30T05:22:24+00:00",
- "duration_s": 2475,
+ "run_at": "2026-11-30T10:22:56+00:00",
+ "duration_s": 0,
  "counts": {
-  "active": 6788,
-  "new": 6,
-  "gone": 2,
-  "back": 0,
-  "baseline": 9
+  "active": 6666,
+  "new": 33,
+  "gone": 159,
+  "back": 4,
+  "baseline": 0
  },
  "problems": [],
  "new": [
   {
-   "id": "c29d9651caaf",
+   "id": "1b910cd21434",
+   "source": "manpower",
+   "title": "Flavour operator Yellow Chips Emmeloord",
+   "url": "https://www.manpower.nl/nl/vacatures/240662/flavour-operator-yellow-chips-emmeloord",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "Flavour operator Yellow Chips Emmeloord\n€ 2720 - € 3627 Per maand",
+   "hints": {
+    "pay_min": 2720.0,
+    "pay_max": 3627.0,
+    "pay_unit": "month",
+    "pay_month_min": 2720,
+    "pay_month_max": 3627,
+    "english_ok": true,
+    "dutch_required": true,
+    "posting_lang": "nl",
+    "track": "stepup",
+    "shifts": true,
+    "edu": [
+     "mbo"
+    ]
+   },
+   "detail_excerpt": "< VIND VACATURES Flavour operator Yellow Chips Emmeloord Vacaturenummer: 240662 Geplaatst: november 25, 2026\nSoort dienstverband: Uitzenden\nSalaris: € 2720 - € 3627 Per maand\nOpleiding : MBO\nMinimale ervaring: 1-2 jaar\nEnglish speaking candidate? Click here to view the English version of this vacancy\nGeef smaak aan het productieproces en verdien tot € 3.627,80 bruto per maand! Als operator kruidenlijn bij Yellow Chips zorg jij ervoor dat iedere chip perfect gekruid de productielijn verlaat. Je ontvangt reiskostenverg\nBrutosalaris van € 2.720,80 tot € 3.627,80 per maand inclusief 6,7% ploegentoeslag\nReiskostenvergoeding van € 0,25 per kilometer bij een reisafstand van 10 tot en met 40 kilometer enkele reis\nUitzendcontract via Manpower\nDe werktijden in deze fulltime functie zijn in een tweeploegendienst:\n07.00 tot 15.00 uur\n15.00 tot 23.00 uur\nMinimaal een afgeronde mbo-opleiding en relevante werkervaring binnen een productieomgeving en met het instellen en bedienen van machines\nGoede beheersing van de Nederlandse taal in verband met werkinstructies en kwaliteitsregistraties\nReiskostenvergoeding\n4. Contractaanbieding\nJe krijgt een contract aangeboden waarin jouw salaris en alle overige voorwaarden staan opgenomen.\nGefeliciteerd! Je kunt binnenkort starten bij je nieuwe baan!"
+  },
+  {
+   "id": "ad15bc5248d2",
+   "source": "magnet-ict",
+   "title": "Embedded Controls Software Engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1119566/embedded-controls-software-engineer",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "Embedded Controls Software Engineer\nDen Haag\n2 - 10 jaar ervaring\nHBO of WO bachelor\n€ 4.500 - € 6.000 per maand\nLiken\nSolliciteren",
+   "hints": {
+    "pay_min": 4500.0,
+    "pay_max": 6000.0,
+    "pay_unit": "month",
+    "pay_month_min": 4500,
+    "pay_month_max": 6000,
+    "posting_lang": "en",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "bachelor",
+     "hbo",
+     "wo"
+    ],
+    "exp_years": 10
+   },
+   "detail_excerpt": "Alle foto’s bekijken DeWarmte Energie 45 werknemers\n€ 4.500 - € 6.000 per maand\nOpleidingsniveau\nHBO of WO bachelor\nEngels (Vloeiend)\nWe are looking for an experienced Embedded Controls Software Engineer to develop and evolve the software that operates our heat pumps and, increasingly, a broader range of connected energy devices. As part of our Control\nDiagnose complex behaviour across software, electronics, sensors, hydraulics and the physical installation.\nGradually migrate our existing Python-based control software to a compiled systems programming language, with Rust as the preferred direction.\nYou become familiar with the physical behaviour of our products and the interfaces between software and hardware.\nYou help define and validate the architecture for migrating our Python-based control software to a compiled language.\nEssential experiences and skills\nSeveral years of hands-on software engineering experience, ideally at mid- to senior level, including experience with production systems.\nPractical experience developing, implementing and validating control algorithms for physical products, machines or energy systems."
+  },
+  {
+   "id": "1c2a34f052e7",
+   "source": "randstad",
+   "title": "Vakantiewerk inpakker kerstdinerboxen",
+   "url": "https://www.randstad.nl/vacatures/759708/vakantiewerk-inpakker-kerstdinerboxen",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "Vakantiewerk inpakker kerstdinerboxen\nIJsselmuiden\n€ 11,66 - 15,02 per uur\n8 - 40 uur, 1 - 5 dagen p.w.\nGeen\nbekijk vacature",
+   "hints": {
+    "pay_min": 11.66,
+    "pay_max": 15.02,
+    "pay_unit": "hour",
+    "pay_month_min": 1920,
+    "pay_month_max": 2473,
+    "hours": 38,
+    "dutch_required": true,
+    "posting_lang": "nl",
+    "track": "stepup"
+   },
+   "detail_excerpt": "30 november 2026 vacaturenummer: 759708 vacature introductie Zoek je een leuke manier om extra bij te verdienen? Wil je van betekenis zijn tijdens de decembermaand? Ga dan aan de slag als vakantiemedewerker! Je helpt mee om heerlijke kerstdinerboxen netjes in te pakken. Dankzij jouw inzet genieten h\nAantrekkelijk salaris en toeslagen\nVroege (05:30) of late (14:00) ploeg\nJe spreekt Nederlands\nJe bent 8 tot 38 uur per week beschikbaar\nJe werkt in de ploeg van 05:30 tot 14:00 uur of van 14:00 tot 22:30 uur\nJe bent fysiek in staat om actief inpakwerk uit te voeren\nTijdens je werkdag ben je lekker fysiek bezig. Je werkt prettig samen in een hecht team. De muziek staat aan voor een gezellige sfeer.\nprint verstuur via e-mail"
+  },
+  {
+   "id": "37331b02bd06",
+   "source": "dutch-games",
+   "title": "Financieel Administratief Medewerker",
+   "url": "https://www.dutchgamesindustry.nl/job/job_4ee3cb59ec6803b48b023729875cfbba",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "Financieel Administratief Medewerker\nRotterdam HQ\nFirst Found today\n→",
+   "hints": {
+    "posting_lang": "en",
+    "track": "dev"
+   },
+   "detail_excerpt": "Home › Jobs › i3D.net › Financieel Administratief Medewerker Financieel Administratief Medewerker at i3D.net Rotterdam HQ\nFinancieel Administratief Medewerker is an open job vacancy at i3D.net, a game hosting company based in Rotterdam HQ, the Netherlands. We first spotted this position in our Dutch Games Industry directory on November 30, \ni3D.net is an active member of the Dutch game development ecosystem, founded in 2002 and employing approximately 100+ people. Alongside this role, i3D.net currently has 3 other open positions available.\nHow to Apply: This is an official vacancy from i3D.net tracked by the Dutch Games Industry job board. Because the full role description, candidate requirements, and application form are hosted on the studio's own recruit\nExplore all active job vacancies and internships across Dutch game studios and service providers."
+  },
+  {
+   "id": "175862f651d1",
+   "source": "dutch-games",
+   "title": "Senior Risk & Compliance Manager",
+   "url": "https://www.dutchgamesindustry.nl/job/job_b508f85fabbf491333c2ccdf3f28a8d3",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "Senior Risk & Compliance Manager\nRotterdam HQ\nSenior\nFirst Found today\n→",
+   "hints": {
+    "posting_lang": "en",
+    "track": "dev",
+    "senior": true
+   },
+   "detail_excerpt": "Home › Jobs › i3D.net › Senior Risk & Compliance Manager SENIOR Senior Risk & Compliance Manager at i3D.net\nDutch Games Industry\nSenior Risk & Compliance Manager is an open job vacancy at i3D.net, a game hosting company based in Rotterdam HQ, the Netherlands. We first spotted this position in our Dutch Games Industry directory on November 30, 2026\nBased on the vacancy details, this position is categorized under Senior. i3D.net is an active member of the Dutch game development ecosystem, founded in 2002 and employing approximately 100+ people. Alongside this role, \nHow to Apply: This is an official vacancy from i3D.net tracked by the Dutch Games Industry job board. Because the full role description, candidate requirements, and application form are hosted on the studio's own recruit\nExplore all active job vacancies and internships across Dutch game studios and service providers."
+  },
+  {
+   "id": "9fc9d2bc272c",
+   "source": "dutch-games",
+   "title": "Lead Security Analyst",
+   "url": "https://www.dutchgamesindustry.nl/job/job_4674f7c12c9c0501f0b308ea4814a43b",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "Lead Security Analyst\nRotterdam HQ\nSenior\nFirst Found today\n→",
+   "hints": {
+    "posting_lang": "en",
+    "track": "dev"
+   },
+   "detail_excerpt": "Home › Jobs › i3D.net › Lead Security Analyst SENIOR Lead Security Analyst at i3D.net\nDutch Games Industry\nLead Security Analyst is an open job vacancy at i3D.net, a game hosting company based in Rotterdam HQ, the Netherlands. We first spotted this position in our Dutch Games Industry directory on November 30, 2026 (today), m\nBased on the vacancy details, this position is categorized under Senior. i3D.net is an active member of the Dutch game development ecosystem, founded in 2002 and employing approximately 100+ people. Alongside this role, \nHow to Apply: This is an official vacancy from i3D.net tracked by the Dutch Games Industry job board. Because the full role description, candidate requirements, and application form are hosted on the studio's own recruit\nQA Lead (hybrid, full time)\nArt Lead (Contractor)\nExplore all active job vacancies and internships across Dutch game studios and service providers."
+  },
+  {
+   "id": "9cb4dbe0705b",
+   "source": "dutch-games",
+   "title": "Senior Database Reliability Engineer - Global Infrastructure",
+   "url": "https://www.dutchgamesindustry.nl/job/job_036a26e895acd8d886fefba9a6ebc0af",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "Senior Database Reliability Engineer - Global Infrastructure\nRotterdam HQ\nSenior\nDevelopment\nFirst Found today\n→",
+   "hints": {
+    "posting_lang": "en",
+    "track": "dev",
+    "senior": true
+   },
+   "detail_excerpt": "Home › Jobs › i3D.net › Senior Database Reliability Engineer - Global Infrastructure SENIOR DEVELOPMENT Senior Database Reliability Engineer - Global Infrastructure\nDutch Games Industry\nSenior Database Reliability Engineer - Global Infrastructure is an open job vacancy at i3D.net, a game hosting company based in Rotterdam HQ, the Netherlands. We first spotted this position in our Dutch Games Industry di\nBased on the vacancy details, this position is categorized under Senior, Development. i3D.net is an active member of the Dutch game development ecosystem, founded in 2002 and employing approximately 100+ people. Alongsid\nHow to Apply: This is an official vacancy from i3D.net tracked by the Dutch Games Industry job board. Because the full role description, candidate requirements, and application form are hosted on the studio's own recruit\nExplore all active job vacancies and internships across Dutch game studios and service providers."
+  },
+  {
+   "id": "b6a7dba77b39",
+   "source": "dutch-games",
+   "title": "Springlab",
+   "url": "https://www.dutchgamesindustry.nl/job/job_18f033d7dc619ac94338d49d707cb228",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "Springlab\nUtrecht\n1 open position\n10+ employees\nCommercieel Manager\nFirst Found today\n→",
+   "hints": {
+    "hours": 20,
+    "posting_lang": "en",
+    "track": "dev"
+   },
+   "detail_excerpt": "Home › Jobs › Springlab › Commercieel Manager Commercieel Manager at Springlab Utrecht\nCommercieel Manager is an open job vacancy at Springlab, a social serious game developer based in Utrecht, the Netherlands. We first spotted this position in our Dutch Games Industry directory on November 30, 2026 (today\nSpringlab is an active member of the Dutch game development ecosystem, founded in 2013 and employing approximately 10+ people. Their portfolio includes titles such as Springloop, Peuterpakket.\nHow to Apply: This is an official vacancy from Springlab tracked by the Dutch Games Industry job board. Because the full role description, candidate requirements, and application form are hosted on the studio's own recru\nOffice Manager - On-site, 16-20 hours\nDutch Game Studio\nExplore all active job vacancies and internships across Dutch game studios and service providers."
+  },
+  {
+   "id": "ce333ca04646",
+   "source": "trinamics",
+   "title": "POWERTRAIN CONTROLS & MECHATRONICS ENGINEER",
+   "url": "https://www.trinamics.nl/nl/vacancies/powertrain-controls-mechatronics-engineer-14859",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "POWERTRAIN CONTROLS & MECHATRONICS ENGINEER\nAutomotive\nEINDHOVEN\nvan € 5.800 tot € 7.300 p/m\nMedior",
+   "hints": {
+    "pay_min": 5800.0,
+    "pay_max": 7300.0,
+    "pay_unit": "month",
+    "pay_month_min": 5800,
+    "pay_month_max": 7300,
+    "hours": 36,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "bachelor"
+    ]
+   },
+   "detail_excerpt": "We waarderen uw privacy We gebruiken cookies om uw browse-ervaring te verbeteren, gepersonaliseerde advertenties of inhoud weer te geven en ons verkeer te analyseren. Door op ‘Alles accepteren’ te klikken, stemt u in met ons gebruik van cookies. Aanpassen Alles afwijzen\nVAN € 5.800 TOT € 7.300 P/M\nAls Powertrain Controls & Mechatronics Engineer (embedded systems engineer / component integration engineer) in Eindhoven integreer jij elektronisch aangestuurde sensoren, actuatoren, pompen en motor-generatoren in de aa\nVoor een toonaangevende vrachtwagenfabrikant in Eindhoven zoekt Trinamics een teamspeler met sterke communicatieve vaardigheden. Je werkt in een modern ontwikkel- en testcentrum, binnen de afdeling die de hardware van ni\nSalarisindicatie: € 5.800 – € 7.300 bruto per maand op basis van 36 uur per week.\nWerken aan de motoren en aandrijflijnen van de toekomst, waaronder hybride en waterstof.\nBachelor Elektrotechniek, Embedded Systems, Automotive Engineering, Systems Engineering, Mechatronica of een vergelijkbare technische richting\nMinimaal 3 jaar relevante werkervaring\nAffiniteit met elektronisch aangestuurde sensoren, actuatoren, motoren en generatoren\nJe bent verantwoordelijk voor de digitale integratie (embedded functionaliteit) van elektronisch aangestuurde sensoren, actuatoren, pompen en motor-generatoren in de powertrain.\nJE AVONTUUR GAAT VAN START\nWELKE OPLEIDINGSMOGELIJKHEDEN BIEDT TRINAMICS?"
+  },
+  {
+   "id": "cd7ab2343535",
+   "source": "trinamics",
+   "title": "SERVICE TECHNICIAN",
+   "url": "https://www.trinamics.nl/nl/vacancies/service-technician-14860",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "SERVICE TECHNICIAN\nInstallatietechniek\nAmsterdam\nvan € 3.200 tot € 4.000 p/m\nMedior",
+   "hints": {
+    "pay_min": 3200.0,
+    "pay_max": 4000.0,
+    "pay_unit": "month",
+    "pay_month_min": 3200,
+    "pay_month_max": 4000,
+    "dutch_required": true,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "mbo"
+    ]
+   },
+   "detail_excerpt": "We waarderen uw privacy We gebruiken cookies om uw browse-ervaring te verbeteren, gepersonaliseerde advertenties of inhoud weer te geven en ons verkeer te analyseren. Door op ‘Alles accepteren’ te klikken, stemt u in met ons gebruik van cookies. Aanpassen Alles afwijzen\nVAN € 3.200 TOT € 4.000 P/M\nAls Service Technician (servicemonteur / storingsmonteur beveiligingsapparatuur) op Schiphol houd jij de scanning- en detectieapparatuur op de luchthaven in topconditie. Je voert preventief onderhoud uit, verhelpt storin\nVoor een internationaal technologiebedrijf dat actief is in vrijwel alle terreinen van de elektrotechniek en elektronica zoekt Trinamics een Service Technician. Je werkt op Schiphol in een 24/7-serviceorganisatie met een\nSalarisindicatie: € 3.200 – € 4.000 bruto per maand, afhankelijk van je ervaring, plus ploegentoeslag.\nEen rooster met na elke cyclus 4 diensten vrij.\nMinimaal MBO-3 Elektrotechniek\nErvaring binnen een serviceafdeling\nJe beheerst Nederlands en Engels\nVCA-gecertificeerd\nBereid om in 24/7-ploegendienst te werken\nProductkennis van scanning- en detectieapparatuur of vergelijkbare installaties, inclusief de software\nPreventief onderhoud aan scanning- en detectieapparatuur:\nJe test opnieuw, neemt de apparatuur weer in bedrijf en handelt defecte materialen af.\nJe draait mee in de 24/7-serviceorganisatie in ploegendienst.\nJE AVONTUUR GAAT VAN START\nWELKE OPLEIDINGSMOGELIJKHEDEN BIEDT TRINAMICS?"
+  },
+  {
+   "id": "d49401f267ec",
+   "source": "trinamics",
+   "title": "TRANSPORTPLANNER",
+   "url": "https://www.trinamics.nl/nl/vacancies/transportplanner-14861",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "TRANSPORTPLANNER\nLogistiek / Supply Chain\nEde\nvan € 3.000 tot € 3.800 p/m\nMedior",
+   "hints": {
+    "pay_min": 3000.0,
+    "pay_max": 3800.0,
+    "pay_unit": "month",
+    "pay_month_min": 3000,
+    "pay_month_max": 3800,
+    "hours": 40,
+    "dutch_required": true,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "mbo"
+    ]
+   },
+   "detail_excerpt": "We waarderen uw privacy We gebruiken cookies om uw browse-ervaring te verbeteren, gepersonaliseerde advertenties of inhoud weer te geven en ons verkeer te analyseren. Door op ‘Alles accepteren’ te klikken, stemt u in met ons gebruik van cookies. Aanpassen Alles afwijzen\nVAN € 3.000 TOT € 3.800 P/M\nJe werkt fulltime (40 uur per week) in dagdienst op de productielocatie in Ede.\nSalaris tussen € 3.000 en € 3.800 bruto per maand op basis van 40 uur, afhankelijk van kennis en ervaring.\nVast contract via Trinamics (deta-vast): eerst detachering, daarna overname in vaste dienst bij de opdrachtgever.\nGelijkwaardige beloning: geen verschil in arbeidsvoorwaarden met collega's in vaste dienst.\nNetto reiskostenvergoeding van € 0,25 per km (€ 0,40 per km met de fiets).\nAfgeronde mbo+-opleiding\nErvaring met logistieke processen en transportplanning\nGoede SAP-kennis en ervaring met geautomatiseerde systemen (zoals MS Office)\nErvaring met orderverwerking en magazijnprocessen\nUitstekende beheersing van de Nederlandse taal; goed Engels in woord en geschrift\nKennis van de Duitse taal\nJE AVONTUUR GAAT VAN START\nWELKE OPLEIDINGSMOGELIJKHEDEN BIEDT TRINAMICS?"
+  },
+  {
+   "id": "653dc9d48efe",
+   "source": "trinamics",
+   "title": "ORDER MANAGER",
+   "url": "https://www.trinamics.nl/nl/vacancies/order-manager-14864",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "ORDER MANAGER\nLogistiek / Supply Chain\nEindhoven\nvan € 3.000 tot € 3.700 p/m\nStarter",
+   "hints": {
+    "pay_min": 3000.0,
+    "pay_max": 3700.0,
+    "pay_unit": "month",
+    "pay_month_min": 3000,
+    "pay_month_max": 3700,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "hbo",
+     "wo"
+    ]
+   },
+   "detail_excerpt": "We waarderen uw privacy We gebruiken cookies om uw browse-ervaring te verbeteren, gepersonaliseerde advertenties of inhoud weer te geven en ons verkeer te analyseren. Door op ‘Alles accepteren’ te klikken, stemt u in met ons gebruik van cookies. Aanpassen Alles afwijzen\nVAN € 3.000 TOT € 3.700 P/M\nTrinamics zoekt deze collega voor een hightech maakbedrijf in Eindhoven dat complexe modules en systemen bouwt voor internationale klanten. Je komt in een team van 14 collega's. Starters op hbo/wo-niveau zijn van harte w\nSalarisindicatie: € 3.000 – € 3.700 bruto per maand, afhankelijk van opleiding en ervaring.\nHbo werk- en denkniveau, via opleiding of ervaring.\nErvaring in customer service, ordermanagement of vergelijkbaar werk (een bijbaan of stage telt ook mee).\nEen afgeronde hbo- of wo-opleiding.\nJe ochtend staat in het teken van interne overleggen: dagstart, productieoverleg en escalaties met planning, productie en programmamanagement. 's Middags spreek je klanten over escalaties en KPI's zoals levertrouw.\nJe stemt proactief leverdata, wijzigingen en forecasts af met klanten en vertaalt die naar een uitvoerbare planning.\nJe werkt nauw samen met planning, supply chain en programmamanagement om processen en leverbetrouwbaarheid te verbeteren, en start op termijn zelf verbeterprojecten op.\nJE AVONTUUR GAAT VAN START\nWELKE OPLEIDINGSMOGELIJKHEDEN BIEDT TRINAMICS?"
+  },
+  {
+   "id": "595cbe24b90f",
+   "source": "trinamics",
+   "title": "COMMERCIEEL MEDEWERKER BINNENDIENST / SALES SUPPORT",
+   "url": "https://www.trinamics.nl/nl/vacancies/commercieel-medewerker-binnendienst-sales-support-14848",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "COMMERCIEEL MEDEWERKER BINNENDIENST / SALES SUPPORT\nTechnisch Commercieel\nBreda\nvan € 3.000 tot € 3.500 p/m\nMedior",
+   "hints": {
+    "pay_min": 3000.0,
+    "pay_max": 3500.0,
+    "pay_unit": "month",
+    "pay_month_min": 3000,
+    "pay_month_max": 3500,
+    "hours": 40,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true
+   },
+   "detail_excerpt": "We waarderen uw privacy We gebruiken cookies om uw browse-ervaring te verbeteren, gepersonaliseerde advertenties of inhoud weer te geven en ons verkeer te analyseren. Door op ‘Alles accepteren’ te klikken, stemt u in met ons gebruik van cookies. Aanpassen Alles afwijzen\nCOMMERCIEEL MEDEWERKER BINNENDIENST / SALES SUPPORT\nVAN € 3.000 TOT € 3.500 P/M\nBen jij een commercieel medewerker binnendienst, sales support medewerker of orderdesk medewerker in de regio Breda? Voor een internationaal merk in huishoudelijke apparaten in Breda zoekt Trinamics een Commercieel Medew\nWerklocatie: Breda. Uren: 32 tot 40 uur per week.\nSalarisindicatie € 3.000 tot € 3.500 bruto per maand op basis van 40 uur, afhankelijk van ervaring.\nVaste baan via Trinamics op basis van deta-vast: eerst een periode van detachering, gevolgd door overname in vaste dienst bij de opdrachtgever.\nEen functie voor 32 tot 40 uur per week.\nErvaring in een commerciële binnendienst, ordermanagement of customer service omgeving.\nBeschikbaar voor minimaal 32 uur per week, op korte termijn\nErvaring met SAP\nAls commercieel medewerker binnendienst ben je een belangrijke schakel tussen de organisatie en de B2B-klanten. Vanuit de order desk, het commerciële aanspreekpunt voor klanten, zorg je dat orders soepel verlopen en dat \nJE AVONTUUR GAAT VAN START\nWELKE OPLEIDINGSMOGELIJKHEDEN BIEDT TRINAMICS?"
+  },
+  {
+   "id": "c0d6a16ebbcc",
+   "source": "trinamics",
+   "title": "MEEWERKEND VOORMAN ASSEMBLAGE",
+   "url": "https://www.trinamics.nl/nl/vacancies/meewerkend-voorman-assemblage-14849",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "MEEWERKEND VOORMAN ASSEMBLAGE\nMachinebouw\n's-Hertogenbosch\nvan € 4.000 tot € 4.800 p/m\nMedior",
+   "hints": {
+    "pay_min": 4000.0,
+    "pay_max": 4800.0,
+    "pay_unit": "month",
+    "pay_month_min": 4000,
+    "pay_month_max": 4800,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "mbo"
+    ]
+   },
+   "detail_excerpt": "We waarderen uw privacy We gebruiken cookies om uw browse-ervaring te verbeteren, gepersonaliseerde advertenties of inhoud weer te geven en ons verkeer te analyseren. Door op ‘Alles accepteren’ te klikken, stemt u in met ons gebruik van cookies. Aanpassen Alles afwijzen\nVAN € 4.000 TOT € 4.800 P/M\nAls meewerkend voorman assemblage (teamleider montage / ploegleider) in Den Bosch stuur je een team assemblagemonteurs aan én bouw je zelf mee aan industriële koelcompressoren en warmtepompen. Voor een internationale pro\nJe werkt in dagdienst op een moderne productielocatie.\nSalaris tot € 4.800 bruto per maand, afhankelijk van ervaring\nDagdienst, geen ploegen\nEen vast contract via detachering bij Trinamics\nRuime ervaring in mechanische assemblage of montage\nErvaring met het aansturen van een team (people management)\nJe spreekt en schrijft goed Nederlands\nTechnische opleiding op mbo-niveau, bijvoorbeeld werktuigbouwkunde\nErvaring in de machinebouw of met compressoren / koeltechniek\nErvaring in een LEAN-productieomgeving\nJe coacht je teamleden, voert gesprekken en houdt de samenwerking goed, ook als het even schuurt.\nJE AVONTUUR GAAT VAN START\nWELKE OPLEIDINGSMOGELIJKHEDEN BIEDT TRINAMICS?"
+  },
+  {
+   "id": "a5220aa2c952",
+   "source": "trinamics",
+   "title": "ASSEMBLAGEMONTEUR",
+   "url": "https://www.trinamics.nl/nl/vacancies/assemblagemonteur-14850",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "ASSEMBLAGEMONTEUR\nMachinebouw\n's-Hertogenbosch\nvan € 3.000 tot € 4.000 p/m\nMedior",
+   "hints": {
+    "pay_min": 3000.0,
+    "pay_max": 4000.0,
+    "pay_unit": "month",
+    "pay_month_min": 3000,
+    "pay_month_max": 4000,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "mbo"
+    ]
+   },
+   "detail_excerpt": "We waarderen uw privacy We gebruiken cookies om uw browse-ervaring te verbeteren, gepersonaliseerde advertenties of inhoud weer te geven en ons verkeer te analyseren. Door op ‘Alles accepteren’ te klikken, stemt u in met ons gebruik van cookies. Aanpassen Alles afwijzen\nVAN € 3.000 TOT € 4.000 P/M\nJe werkt in dagdienst in een internationaal team.\nSalaris tot € 4.000 bruto per maand, afhankelijk van ervaring\nDagdienst, geen ploegen\nEen vast contract via detachering bij Trinamics\nErvaring met grof mechanische montage of assemblage\nTechnische opleiding op mbo-niveau, bijvoorbeeld werktuigbouwkunde\nErvaring in de machinebouw of met compressoren / koeltechniek\nVCA en/of een hijs- of heftruckcertificaat\nJE AVONTUUR GAAT VAN START\nWELKE OPLEIDINGSMOGELIJKHEDEN BIEDT TRINAMICS?"
+  },
+  {
+   "id": "9d2e7f92f488",
+   "source": "trinamics",
+   "title": "MEDEWERKER BUITENDIENST WATERMETERS",
+   "url": "https://www.trinamics.nl/nl/vacancies/medewerker-buitendienst-watermeters-14854",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "MEDEWERKER BUITENDIENST WATERMETERS\nInstallatietechniek\nRotterdam\nvan € 3.000 tot € 4.000 p/m\nJunior",
+   "hints": {
+    "pay_min": 3000.0,
+    "pay_max": 4000.0,
+    "pay_unit": "month",
+    "pay_month_min": 3000,
+    "pay_month_max": 4000,
+    "hours": 40,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "mbo"
+    ],
+    "exp_years": 2
+   },
+   "detail_excerpt": "We waarderen uw privacy We gebruiken cookies om uw browse-ervaring te verbeteren, gepersonaliseerde advertenties of inhoud weer te geven en ons verkeer te analyseren. Door op ‘Alles accepteren’ te klikken, stemt u in met ons gebruik van cookies. Aanpassen Alles afwijzen\nMEDEWERKER BUITENDIENST WATERMETERS\nVAN € 3.000 TOT € 4.000 P/M\nVoor een groot drinkwaterbedrijf in de regio Rotterdam zoekt Trinamics een Medewerker Buitendienst Watermeters (servicemonteur / buitendienstmedewerker). Je bent dagelijks onderweg in je eigen werkgebied en bezoekt parti\nIn deze afwisselende functie komen techniek, administratie en klantcontact samen. Je werkt grotendeels zelfstandig en draagt direct bij aan betrouwbaar drinkwater voor miljoenen mensen en bedrijven. Het gaat om 32 tot 40\nSalaris tussen € 3.000 en € 4.000 bruto per maand (op basis van 40 uur), afhankelijk van kennis en ervaring\nVast contract via detachering bij Trinamics\nEen maandelijks flexibel budget bovenop je salaris, met onder meer vakantiegeld en eindejaarsuitkering\n52 uur per jaar voor persoonlijke ontwikkeling en duurzame inzetbaarheid\n32 tot 40 uur per week, met aandacht voor een gezonde balans tussen werk en privé\nOpleidingen en trainingen om jezelf verder te ontwikkelen\nMbo-3 diploma, bij voorkeur in een technische richting\nMinimaal 2 jaar werkervaring in de buitendienst, bijvoorbeeld als monteur, loodgieter of servicemedewerker"
+  },
+  {
+   "id": "1cd5dd7ea3a0",
+   "source": "trinamics",
+   "title": "SENIOR 3D MEETTECHNICUS",
+   "url": "https://www.trinamics.nl/nl/vacancies/senior-3d-meettechnicus-14855",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "SENIOR 3D MEETTECHNICUS\nHigh tech industrie\nEindhoven\nvan € 4.000 tot € 4.800 p/m\nSenior",
+   "hints": {
+    "pay_min": 4000.0,
+    "pay_max": 4800.0,
+    "pay_unit": "month",
+    "pay_month_min": 4000,
+    "pay_month_max": 4800,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "mbo"
+    ],
+    "senior": true,
+    "exp_years": 5
+   },
+   "detail_excerpt": "We waarderen uw privacy We gebruiken cookies om uw browse-ervaring te verbeteren, gepersonaliseerde advertenties of inhoud weer te geven en ons verkeer te analyseren. Door op ‘Alles accepteren’ te klikken, stemt u in met ons gebruik van cookies. Aanpassen Alles afwijzen\nVAN € 4.000 TOT € 4.800 P/M\nEen salaris tussen € 4.000 en € 4.800 bruto per maand, afhankelijk van je ervaring.\nWerken met state-of-the-art meetapparatuur aan producten voor de hightechindustrie.\nMinimaal mbo-niveau 3, richting Werktuigbouwkunde of Fijnmechanica.\nMinimaal 5 jaar ervaring als 3D-meetspecialist of meettechnicus.\nErvaring met CMM-meetmachines van Mitutoyo en/of Zeiss.\nErvaring met meetsoftware zoals MCOSMOS, CAT1000 of Calypso.\nErvaring met alle drie de meetpakketten (MCOSMOS, CAT1000 én Calypso).\nErvaring met ruwheids- en optische metingen.\nWerkervaring in de hightech-, semiconductor- of analytische industrie.\nJouw metingen bepalen of een onderdeel de deur uit mag. Dagelijks werk je met zeer nauwkeurige meetapparatuur en controleer je of producten aan de technische specificaties voldoen.\nJe doet ruwheidsmetingen en controleert onderdelen met optische meetapparatuur.\nJE AVONTUUR GAAT VAN START\nWELKE OPLEIDINGSMOGELIJKHEDEN BIEDT TRINAMICS?"
+  },
+  {
+   "id": "f3e9a2dcf928",
+   "source": "trinamics",
+   "title": "SENIOR PROJECT RESPONSIBLE ENGINEER",
+   "url": "https://www.trinamics.nl/nl/vacancies/senior-project-responsible-engineer-14842",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "SENIOR PROJECT RESPONSIBLE ENGINEER\nHigh tech industrie\nEde\nvan € 6.000 tot € 7.400 p/m\nSenior",
+   "hints": {
+    "pay_min": 6000.0,
+    "pay_max": 7400.0,
+    "pay_unit": "month",
+    "pay_month_min": 6000,
+    "pay_month_max": 7400,
+    "hours": 40,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "hbo",
+     "wo"
+    ],
+    "senior": true,
+    "exp_years": 5
+   },
+   "detail_excerpt": "We waarderen uw privacy We gebruiken cookies om uw browse-ervaring te verbeteren, gepersonaliseerde advertenties of inhoud weer te geven en ons verkeer te analyseren. Door op ‘Alles accepteren’ te klikken, stemt u in met ons gebruik van cookies. Aanpassen Alles afwijzen\nVAN € 6.000 TOT € 7.400 P/M\nJe werkt 40 uur per week op de locatie in Ede.\nSalaris tussen € 6.000 en € 7.400 bruto per maand op basis van 40 uur, afhankelijk van kennis en ervaring.\nVast contract via Trinamics (deta-vast): eerst een periode detachering, daarna overname in vaste dienst bij de opdrachtgever.\nNetto reiskostenvergoeding van € 0,25 per km (€ 0,40 per km met de fiets).\nAfgeronde hbo- of wo-opleiding in een technische richting, bij voorkeur Systems Engineering.\nMinimaal 5 jaar ervaring in een leidende engineering- of projectrol binnen een complexe matrixorganisatie.\nErvaring met het opstellen en toepassen van een SEMP en niveau 2-ontwikkelprocessen.\nErvaring met WBS, detailplanning en sturen op budget en forecast (EAC).\nErvaring met technisch risicomanagement en werken met een Configuration Committee.\nUitstekende beheersing van het Nederlands en Engels, in woord en geschrift.\nDe Nederlandse nationaliteit: de veiligheidsscreening voor deze functie vereist dat.\nErvaring met het plannen van prototype-inzet voor verificatie en validatie (V&V).\nKennis van de Duitse taal."
+  },
+  {
+   "id": "e7862d325ac4",
+   "source": "trinamics",
+   "title": "MEDIOR MAINTENANCE & FACILITIES COÖRDINATOR",
+   "url": "https://www.trinamics.nl/nl/vacancies/medior-maintenance-facilities-co%C3%B6rdinator-14843",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "MEDIOR MAINTENANCE & FACILITIES COÖRDINATOR\nMachinebouw\nHorst\nvan € 3.500 tot € 4.500 p/m\nMedior",
+   "hints": {
+    "pay_min": 3500.0,
+    "pay_max": 4500.0,
+    "pay_unit": "month",
+    "pay_month_min": 3500,
+    "pay_month_max": 4500,
+    "dutch_required": true,
+    "posting_lang": "nl",
+    "track": "both",
+    "shifts": true,
+    "edu": [
+     "hbo",
+     "mbo"
+    ],
+    "exp_years": 3
+   },
+   "detail_excerpt": "We waarderen uw privacy We gebruiken cookies om uw browse-ervaring te verbeteren, gepersonaliseerde advertenties of inhoud weer te geven en ons verkeer te analyseren. Door op ‘Alles accepteren’ te klikken, stemt u in met ons gebruik van cookies. Aanpassen Alles afwijzen\nVAN € 3.500 TOT € 4.500 P/M\nAls Maintenance & Facilities Coördinator (werkvoorbereider onderhoud / coördinator technische dienst) in Horst zorg je dat machines, productie-installaties, gebouwen en facilitaire voorzieningen goed blijven draaien. Je \nVoor een internationaal machinebouwbedrijf in Horst (Noord-Limburg) zoekt Trinamics een medior coördinator voor de technische dienst. Je komt direct in vaste dienst bij de opdrachtgever en werkt in dagdienst.\nEen salaris tussen € 3.500 en € 4.500 bruto per maand, afhankelijk van ervaring.\nWerken in dagdienst, geen ploegendienst.\nMbo-4 werktuigbouwkunde, elektrotechniek of mechatronica, of vergelijkbaar werk- en denkniveau.\nMinimaal 3 jaar ervaring in onderhoud of een technische dienst in een productieomgeving.\nErvaring met het plannen en coördineren van onderhoud of het aansturen van monteurs en externe partijen.\nGoede beheersing van de Nederlandse taal.\nErvaring met een onderhoudsbeheersysteem (CMMS), bijvoorbeeld SAP-PM.\nErvaring met Root Cause Analysis en verbetermethodieken zoals TPM.\nEen hbo-opleiding werktuigbouwkunde of elektrotechniek.\nJe beoordeelt storingen, bepaalt prioriteiten en stuurt onderhoudsmonteurs en externe partijen aan."
+  },
+  {
+   "id": "630a634291d6",
+   "source": "trinamics",
+   "title": "MEDIOR TEST ENGINEER MECHATRONICA",
+   "url": "https://www.trinamics.nl/nl/vacancies/medior-test-engineer-mechatronica-14845",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "MEDIOR TEST ENGINEER MECHATRONICA\nHigh tech industrie\nEindhoven\nvan € 3.200 tot € 4.200 p/m\nMedior",
+   "hints": {
+    "pay_min": 3200.0,
+    "pay_max": 4200.0,
+    "pay_unit": "month",
+    "pay_month_min": 3200,
+    "pay_month_max": 4200,
+    "dutch_required": true,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "hbo",
+     "mbo"
+    ]
+   },
+   "detail_excerpt": "We waarderen uw privacy We gebruiken cookies om uw browse-ervaring te verbeteren, gepersonaliseerde advertenties of inhoud weer te geven en ons verkeer te analyseren. Door op ‘Alles accepteren’ te klikken, stemt u in met ons gebruik van cookies. Aanpassen Alles afwijzen\nVAN € 3.200 TOT € 4.200 P/M\nVoor een toonaangevende hightech maakindustrie in de regio Eindhoven zoekt Trinamics een gedreven test engineer. Je werkt in een cleanroom, fulltime in 2-ploegendienst.\nEen salaris tussen € 3.200 en € 4.200 bruto per maand, afhankelijk van opleiding en ervaring, plus ploegentoeslag voor de 2-ploegendienst.\nOpleiding en specialisatie in het testen van hightech systemen.\nMbo-4 (mbo+) of hbo-opleiding mechatronica of vergelijkbaar.\nBereid om in 2-ploegendienst te werken.\nGoede beheersing van de Nederlandse taal.\nErvaring met testen, afstellen of kalibreren van mechatronische of hightech systemen.\nErvaring met werken in een cleanroom.\nJe voert duurtesten uit en kwalificeert modules volgens vaste testprotocollen.\nJE AVONTUUR GAAT VAN START\nWELKE OPLEIDINGSMOGELIJKHEDEN BIEDT TRINAMICS?"
+  },
+  {
+   "id": "2b90284bfd35",
+   "source": "olympia",
+   "title": "Productiemedewerker bakkerij",
+   "url": "https://www.olympia.nl/vacature/productiemedewerker-bakkerij_178171001",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "Nieuw\nProductiemedewerker bakkerij\nBen jij op zoek naar een leuke parttime baan waarbij je actief bezig bent en deel uitmaakt van een gezellig team? Werk je graag in een dynamische omgeving en steek je graag de handen uit de mouwen? Dan hebben wij de perf\n€ 14,99 - € 29,88\nApeldoorn\n8 - 40 uur",
+   "hints": {
+    "pay_min": 14.99,
+    "pay_max": 29.88,
+    "pay_unit": "hour",
+    "pay_month_min": 2598,
+    "pay_month_max": 5179,
+    "posting_lang": "nl",
+    "track": "stepup"
+   }
+  },
+  {
+   "id": "906be95da644",
    "source": "rijksoverheid-ict",
-   "title": "Lead datamanagement",
-   "url": "https://www.werkenvoornederland.nl/vacatures/lead-datamanagement-RIVM-2026-1821",
-   "first_seen": "2026-11-30T05:22:24+00:00",
-   "card": "Lead datamanagement\nRIVM\nBilthoven\n32 - 36 uur\nSchaal 12\n€4.818 - €7.094 (bruto)\nWo\nSolliciteer voor 11 december 2026 Nog 11 dagen\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 26 november 2026\nAls lead datamanagement speel je een sleutelrol in de digitale toekomst van de publieke gezondheid. Binnen het nieuwe domein PPG (Preventieprogramma's en Opschaling voor de Publieke Gezondheid) bij het RIVM bouw je mee aan het vergroten van de datavolwassenheid. Als...\nBekijk vacature\nBewaar vacature: Lead datamanagement",
+   "title": "Transformatieleider Agile werken",
+   "url": "https://www.werkenvoornederland.nl/vacatures/transformatieleider-agile-werken-RVO-2026-2054",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "Transformatieleider Agile werken\nRijksdienst voor Ondernemend Nederland (RVO)\nDen Haag\n32 - 36 uur\nSchaal 13\n€5.353 - €7.956 (bruto)\nWo\nSolliciteer voor 4 januari 2027\nArbeidsovereenkomst voor bepaalde tijd\nVacature\nPlaatsingsdatum: 30 november 2026\nBij RVO ondersteunen we ondernemers en overheden bij duurzame groei en innovatie. Deze maatschappelijke missie vraagt om een wendbare IV-voortbrenging die continu waarde levert voor onze klanten. Het Expertisecentrum Agile@RVO speelt een cruciale rol in de verdere ontwikkeling van SAFe/Agile...\nBekijk vacature\nBewaar vacature: Transformatieleider A",
+   "hints": {
+    "pay_min": 5353.0,
+    "pay_max": 7956.0,
+    "pay_unit": "month",
+    "pay_month_min": 5353,
+    "pay_month_max": 7956,
+    "hours": 36,
+    "posting_lang": "nl",
+    "track": "dev",
+    "edu": [
+     "hbo",
+     "wo"
+    ],
+    "exp_years": 10
+   },
+   "detail_excerpt": "Naar overzicht Transformatieleider Agile werken Rijksdienst voor Ondernemend Nederland (RVO) Den Haag\nSchaal 13 / €5.353 - €7.956 (bruto)\nDocumentatie en Informatievoorziening, ICT, Onderwijs / opleiding\nRijksdienst voor Ondernemend Nederland (RVO)\nBij RVO ondersteunen we ondernemers en overheden bij duurzame groei en innovatie. Deze maatschappelijke missie vraagt om een wendbare IV-voortbrenging die continu waarde levert voor onze klanten. Het Expertisecentrum Agi\nJe bent een gelijkwaardige sparringpartner op bestuurlijk niveau voor het Centraal Portfolioboard (CPB), de Directie IV, Business Owners en de Portefeuillehouder Agile Transformatie. Je ondersteunt hen bij het invullen v\nMet jouw verbindende en dienende leiderschapsstijl geef je leiding aan het Expertisecentrum en de transformatiecoaches die hier werkzaam zijn. Je zorgt ervoor dat de beschikbare coachcapaciteit optimaal wordt benut en bo\nBestuurlijk Eigenaarschap & Advisering: Adviseren en uitdagen van het CPB, de Directie IV en Business Owners bij het invullen van hun leiderschapsrol en het verminderen van onderlinge afhankelijkheden tussen portfolio’s."
+  },
+  {
+   "id": "96422f4fc061",
+   "source": "rijksoverheid-ict",
+   "title": "IT-auditor Cyber- en Fysieke Weerbaarheid",
+   "url": "https://www.werkenvoornederland.nl/vacatures/it-auditor-cyber-en-fysieke-weerbaarheid-NVWA-2026-6624",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "IT-auditor Cyber- en Fysieke Weerbaarheid\nNederlandse Voedsel- en Warenautoriteit (NVWA)\n= Woonplaats\n32 - 36 uur\nSchaal 13\n€5.353 - €7.956 (bruto)\nWo\nSolliciteer voor 21 december 2026\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 30 november 2026\nAls IT-auditor bij de NVWA werk je aan de frontlinie van de cyber- en fysieke weerbaarheid van de levensmiddelensector. Jij hebt direct impact op de veiligheid van onze vitale sector door toezicht te houden op bedrijven die dienen te voldoen...\nBekijk vacature\nBewaar vacature: IT-auditor Cyber- en Fy",
+   "hints": {
+    "pay_min": 5353.0,
+    "pay_max": 7956.0,
+    "pay_unit": "month",
+    "pay_month_min": 5353,
+    "pay_month_max": 7956,
+    "hours": 36,
+    "posting_lang": "nl",
+    "track": "?",
+    "shifts": true,
+    "edu": [
+     "master",
+     "wo"
+    ]
+   },
+   "detail_excerpt": "Naar overzicht IT-auditor Cyber- en Fysieke Weerbaarheid Nederlandse Voedsel- en Warenautoriteit (NVWA) = Woonplaats\nSchaal 13 / €5.353 - €7.956 (bruto)\nBewaar vacature: IT-auditor Cyber- en Fysieke Weerbaarheid\nIT-auditor Cyber- en Fysieke Weerbaarheid\nNederlandse Voedsel- en Warenautoriteit (NVWA)\nBewaar vacature: IT-auditor Cyber- en Fysieke Weerbaarheid\nAls IT-auditor bij de NVWA werk je aan de frontlinie van de cyber- en fysieke weerbaarheid van de levensmiddelensector. Jij hebt direct impact op de veiligheid van onze vitale sector door toezicht te houden op bedrijven \nIn deze rol ben je verantwoordelijk voor het uitvoeren van audits bij levensmiddelenbedrijven, zowel proactief als ook na melding van een (cyber)incident. Als lead IT-auditor werk je nauw samen met een IT-specialist en s\nPlannen, voorbereiden, uitvoeren en verslaglegging van audits op het gebied van cyber- en fysieke weerbaarheid als lead auditor in de levensmiddelensector.\nZet jouw kennis en ervaring in en bouw mee aan ons nieuwe team om de cyber- en fysieke weerbaarheid van de levensmiddelensector te versterken.\n€5.353 - €7.956 (bruto)\nHet salaris is gebaseerd op een werkweek van 36 uur."
+  },
+  {
+   "id": "be04ee12eaae",
+   "source": "rijksoverheid-ict",
+   "title": "Senior Scrum Master",
+   "url": "https://www.werkenvoornederland.nl/vacatures/senior-scrum-master-LOG-2026-6465",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "Senior Scrum Master\nLogius (Ministerie van BZK)\nDen Haag\n36 uur\nSchaal 12\n€4.818 - €7.094 (bruto)\nWo, Hbo\nSolliciteer voor 14 december 2026 Nog 14 dagen\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 30 november 2026\nSamenwerken, knelpunten oplossen en resultaten boeken: daar help jij teams bij. Als Senior Scrum Master zorg je voor structuur in het werk en help je teams om steeds zelfstandiger en effectiever samen te werken. Je faciliteert de Scrum- en SAFe-werkwijzen,...\nBekijk vacature\nBewaar vacature: Senior Scrum Master",
    "hints": {
     "pay_min": 4818.0,
     "pay_max": 7094.0,
     "pay_unit": "month",
     "pay_month_min": 4818,
     "pay_month_max": 7094,
-    "hours": 36,
-    "dutch_required": true,
     "posting_lang": "nl",
-    "track": "?",
+    "track": "dev",
     "edu": [
      "hbo",
      "master",
-     "mbo",
      "wo"
     ],
+    "senior": true,
     "exp_years": 5
    },
-   "detail_excerpt": "Naar overzicht Lead datamanagement RIVM Bilthoven\nUniversitair Master\nSchaal 12 / €4.818 - €7.094 (bruto)\n€4.818 - €7.094 (bruto)\nHet salaris is gebaseerd op een werkweek van 36 uur.\nNaast het salaris ontvang je een Individueel Keuzebudget (IKB). Het IKB bestaat uit geld (16,50% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorw\nOm deze rol succesvol in te vullen neem je stevige inhoudelijke kennis mee op het gebied van datagovernance en beschik je over natuurlijk gezag en organisatiesensitiviteit om kaders neer te zetten en de organisatie mee t\nDit neem je mee aan kennis en ervaring\nJe beschikt over een hbo- of wo-werk- en denkniveau en hebt minimaal 5 jaar ervaring binnen het datadomein.\nJe hebt ervaring met het vertalen van strategie en beleid naar concrete roadmaps, processen en werkwijzen.\nJe hebt ervaring met governance boards en senior stakeholdermanagement binnen business, IT, privacy en security in complexe en politiek-bestuurlijke organisaties.\nJe beschikt over grondige kennis van DAMA-DMBoK, datagovernancemodellen en en de kennisgebieden en beheerst de Nederlandse taal uitstekend."
+   "detail_excerpt": "Naar overzicht Senior Scrum Master Logius (Ministerie van BZK) Den Haag\nSchaal 12 / €4.818 - €7.094 (bruto)\nBewaar vacature: Senior Scrum Master\nSenior Scrum Master\nBewaar vacature: Senior Scrum Master\nSamenwerken, knelpunten oplossen en resultaten boeken: daar help jij teams bij. Als Senior Scrum Master zorg je voor structuur in het werk en help je teams om steeds zelfstandiger en effectiever samen te werken. Je facil\nBinnen de ART LVBB &STOP werken drie teams: twee ontwikkelteams en een beheerteam. Als Senior Scrum Master begeleid je de twee ontwikkelteams. Je zorgt dat de teams hun Agile werkwijze goed kunnen uitvoeren en dat Scrum \nJe hebt oog voor wat er tussen de teams gebeurt en stimuleert dat teams kennis en ervaringen delen en elkaar actief weten te vinden. Je werkt nauw samen met de Release Train Engineer (RTE), de Product Manager en de Produ\n€4.818 - €7.094 (bruto)\nHet salaris is gebaseerd op een werkweek van 36 uur.\nNaast het salaris ontvang je een Individueel Keuzebudget (IKB). Het IKB bestaat uit geld (16,50% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorw"
   },
   {
-   "id": "baf012f069cc",
+   "id": "a5858db716e0",
    "source": "rijksoverheid-ict",
-   "title": "Portfolio Adviseur",
-   "url": "https://www.werkenvoornederland.nl/vacatures/portfolio-adviseur-NCSC-2026-7821",
-   "first_seen": "2026-11-30T05:22:24+00:00",
-   "card": "Portfolio Adviseur\nNationaal Cyber Security Centrum\nDen Haag\n32 - 36 uur\nSchaal 11\n€4.132 - €6.275 (bruto)\nWo, Hbo\nSolliciteer voor 13 december 2026 Nog 13 dagen\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 26 november 2026\nBij het NCSC werk jij in het hart van de Nederlandse cybersecurity. Samen met gedreven collega’s verbind jij publieke en private partners, duik jij diep in de techniek of beleidsvorming, en maak jij direct impact op de digitale veiligheid van...\nBekijk vacature\nBewaar vacature: Portfolio Adviseur",
+   "title": "DevOps Engineer - Team Wallet",
+   "url": "https://www.werkenvoornederland.nl/vacatures/devops-engineer-team-wallet-LOG-2026-1267",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "DevOps Engineer - Team Wallet\nLogius (Ministerie van BZK)\nDen Haag\n36 uur\nSchaal 11\n€4.132 - €6.275 (bruto)\nHbo\nSolliciteer voor 14 december 2026 Nog 14 dagen\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 30 november 2026\nBen jij de DevOps Engineer die de nieuwe Wallet software laat landen, configureert en gebruiksklaar maakt? Hoe zorg je ervoor dat burgers en bedrijven veilig en betrouwbaar kunnen inloggen, gegevens kunnen delen en digitaal kunnen ondertekenen, zowel in Nederland als...\nBekijk vacature\nBewaar vacature: DevOps Engineer - Team",
    "hints": {
     "pay_min": 4132.0,
     "pay_max": 6275.0,
     "pay_unit": "month",
     "pay_month_min": 4132,
     "pay_month_max": 6275,
-    "hours": 36,
+    "posting_lang": "nl",
+    "track": "dev",
+    "edu": [
+     "hbo",
+     "wo"
+    ]
+   },
+   "detail_excerpt": "Naar overzicht DevOps Engineer - Team Wallet Logius (Ministerie van BZK) Den Haag\nSchaal 11 / €4.132 - €6.275 (bruto)\nHoe zorg je ervoor dat burgers en bedrijven veilig en betrouwbaar kunnen inloggen, gegevens kunnen delen en digitaal kunnen ondertekenen, zowel in Nederland als in andere Europese lidstaten? Daar werkt het programma EDI-\nTeam Wallet is een scrumteam binnen een Agile Release Train (SAFe). Je werkt veel samen met specialisten uit andere ART’s, die de aanpalende voorzieningen, de infrastructuur en de platformen kennen. Omdat de voorzieninge\nJe werk stopt niet bij het werkend krijgen van de software. Je bent medeverantwoordelijk voor het configureren, verbeteren en migreren van de voorzieningen, en je zorgt ervoor dat ze goed blijven functioneren terwijl ze \nArchitectuur en processen: je verbetert deze voor betrouwbaarheid en prestaties en draagt bij aan de architectuurroadmap voor een toekomstbestendige infrastructuur;\n€4.132 - €6.275 (bruto)\nVaste dienst voorafgegaan door een jaarcontract\nHet salaris is gebaseerd op een werkweek van 36 uur."
+  },
+  {
+   "id": "cc3a5cf44405",
+   "source": "rijksoverheid-ict",
+   "title": "Business Architect",
+   "url": "https://www.werkenvoornederland.nl/vacatures/business-architect-KLU-2026-7635",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "Business Architect\nMinisterie van Defensie\nBreda\n38 uur\nSchaal 12\n€6.244 - €8.067 (bruto)\nHbo\nSolliciteer voor 8 januari 2027\nTijdelijke aanstelling met uitzicht op vaste aanstelling\nVacature\nPlaatsingsdatum: 27 november 2026\nWil jij bijdragen aan de veiligheid en vrede in binnen- en buitenland? Naast de ruim 47.000 beroepsmilitairen en 10.000 reservisten werken er ook bijna 30.000 burgers bij Defensie, samen zorgen we voor een professionele omgeving. Nu is het jouw moment...\nBekijk vacature\nBewaar vacature: Business Architect",
+   "hints": {
+    "pay_min": 6244.0,
+    "pay_max": 8067.0,
+    "pay_unit": "month",
+    "pay_month_min": 6244,
+    "pay_month_max": 8067,
     "posting_lang": "nl",
     "track": "?",
     "edu": [
      "bachelor",
-     "hbo",
-     "master",
-     "wo"
-    ]
+     "hbo"
+    ],
+    "senior": true,
+    "exp_years": 3
    },
-   "detail_excerpt": "Naar overzicht Portfolio Adviseur Nationaal Cyber Security Centrum Den Haag\nUniversitair Master, Hbo bachelor\nSchaal 11 / €4.132 - €6.275 (bruto)\nBij het NCSC werk jij in het hart van de Nederlandse cybersecurity. Samen met gedreven collega’s verbind jij publieke en private partners, duik jij diep in de techniek of beleidsvorming, en maak jij direct impact op de d\nAls portfolioadviseur speel je een belangrijke rol in het begeleiden van het NCSC van ambitie naar resultaat. Je vertaalt organisatiedoelen naar concrete portfolio-keuzes en resultaten en brengt doelen, voortgang, capaci\nMaakt het portfolio digitaal inzichtelijk en levert relevante sturingsinformatie en analyses voor onderbouwde besluitvorming door directie, waardestroom- en competentiemanagers.\n€4.132 - €6.275 (bruto)\nHet salaris is gebaseerd op een werkweek van 36 uur.\nNaast het salaris ontvang je een individueel keuzebudget (IKB). Het IKB bestaat uit geld (16,5% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorwa\nJe schakelt makkelijk tussen strategie, tactiek en uitvoering. Een sterk ontwikkeld gevoel voor bestuurlijke en organisatorische verhoudingen is zeker mooi meegenomen. Je ziet verbanden, stelt de juiste vragen en durft h"
+   "detail_excerpt": "Naar overzicht Business Architect Ministerie van Defensie Breda\nHbo, Hbo bachelor\nSchaal 12 / €6.244 - €8.067 (bruto)\nArchitectuur en infrastructuur\nBouw mee aan de digitale ruggengraat van de Nederlandse Luchtmacht\nMet jouw expertise in architectuur zorg je ervoor dat onze militairen altijd beschikken over juiste en betrouwbare informatie‑ en technologische fundamenten. Zo lever je een directe bijdrage aan wereldwijde veiligheid en\nBinnen het Commando Lucht‑ en Ruimtestrijdkrachten (CLRS) draag jij als Business Architect bij aan de uitvoering van de missie. Je werkt in een multidisciplinair team van burgers en militairen dat de strategische ambitie\nStrategie ontwikkelen & coördineren – vertaal de strategische ambities naar een samenhangende CLRS‑architectuur (business, data, informatie en technologie).\nKaders & richtlijnen opzetten – ontwikkel en beheer architectuur‑kaders die richting geven aan alle ontwikkelingen binnen het CLRS‑domein.\nAdvies en governance – adviseer het Sectiehoofd Informatieplanning & Strategie (en andere sectiehoofden) over architectuurvraagstukken; waarborg compliance met wet‑ en regelgeving, ethische standaarden en Defensie‑brede "
   },
   {
-   "id": "8ac6f34309b4",
+   "id": "8e5392f5907a",
    "source": "rijksoverheid-ict",
-   "title": "Adviseur IT Risk & Compliance",
-   "url": "https://www.werkenvoornederland.nl/vacatures/adviseur-it-risk-compliance-DUO-2026-4813",
-   "first_seen": "2026-11-30T05:22:24+00:00",
-   "card": "Adviseur IT Risk & Compliance\nDienst Uitvoering Onderwijs (DUO)\nDen Haag\n32 - 36 uur\nSchaal 11\n€4.132 - €6.275 (bruto)\nHbo\nSolliciteer voor 12 december 2026 Nog 12 dagen\nArbeidsovereenkomst voor onbepaalde tijd\nVacature\nPlaatsingsdatum: 26 november 2026\nHoe vertaal je informatiebeveiligingseisen naar de dagelijkse praktijk van product owners en DevOps-teams? Hoe krijg je meer grip op bestaande IT-risico's en zorg je dat verbetermaatregelen daadwerkelijk worden opgepakt? En hoe neem je management en collega's daarin mee? Juist die...\nBekijk vacature\nBewaar vacature: Adviseur IT Risk & Complianc",
+   "title": "Data Management Architect",
+   "url": "https://www.werkenvoornederland.nl/vacatures/data-management-architect-KLU-2026-2981",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "Data Management Architect\nMinisterie van Defensie\nBreda\n38 uur\nSchaal 12\n€6.244 - €8.067 (bruto)\nHbo\nTijdelijke aanstelling met uitzicht op vaste aanstelling\nVacature\nPlaatsingsdatum: 27 november 2026\nWil jij bijdragen aan de veiligheid en vrede in binnen- en buitenland? Naast de ruim 47.000 beroepsmilitairen en 10.000 reservisten werken er ook bijna 30.000 burgers bij Defensie, samen zorgen we voor een professionele omgeving. Nu is het jouw moment...\nBekijk vacature\nBewaar vacature: Data Management Architect",
    "hints": {
-    "pay_min": 4132.0,
-    "pay_max": 6275.0,
+    "pay_min": 6244.0,
+    "pay_max": 8067.0,
     "pay_unit": "month",
-    "pay_month_min": 4132,
-    "pay_month_max": 6275,
-    "hours": 36,
+    "pay_month_min": 6244,
+    "pay_month_max": 8067,
     "posting_lang": "nl",
     "track": "dev",
     "edu": [
      "bachelor",
      "hbo",
      "wo"
-    ]
+    ],
+    "senior": true
    },
-   "detail_excerpt": "Naar overzicht Adviseur IT Risk & Compliance Dienst Uitvoering Onderwijs (DUO) Den Haag\nSchaal 11 / €4.132 - €6.275 (bruto)\nDienst Uitvoering Onderwijs (DUO)\nHoe vertaal je informatiebeveiligingseisen naar de dagelijkse praktijk van product owners en DevOps-teams? Hoe krijg je meer grip op bestaande IT-risico's en zorg je dat verbetermaatregelen daadwerkelijk worden opgepakt?\nAls Adviseur IT Risk & Compliance werk je binnen de directie Zakelijke Dienstverlening (ZD). Je bent het eerste aanspreekpunt voor informatiebeveiliging en IT-risicomanagement Je werkt in de eerste lijn, samen met de tea\nBeveiligingsnormen vertalen naar de praktijk. Je vertaalt DUO-brede voorschriften en BIO-eisen naar concrete werkzaamheden voor DevOps-teams. Binnen de Agile SAFe-werkwijze adviseer je hoe deze werkzaamheden in de werkpa\n€4.132 - €6.275 (bruto)\nHet salaris is gebaseerd op een werkweek van 36 uur.\neen Individueel Keuzebudget (IKB) van 16,5% van je bruto jaarsalaris, voor bijvoorbeeld de aflossing van je studieschuld, een (elektrische) fiets inclusief accessoires, verduurzaming van je woning, extra verlof of andere\nvolledige vergoeding van je ov-reiskosten. Reis je met de auto? Dan geldt een kilometervergoeding"
+   "detail_excerpt": "Naar overzicht Data Management Architect Ministerie van Defensie Breda\nSchaal 12 / €6.244 - €8.067 (bruto)\n(Data)analyse, Architectuur en infrastructuur\nBouw mee aan de digitale ruggengraat van de Nederlandse luchtmacht.\nBinnen de luchtmacht (het Commando Lucht- en Ruimtestrijdkrachten) zorgen we dat onze eenheden altijd klaar zijn voor hun missies. Als Data Management Architect vorm jij de digitale basis hiervan. Je werkt in een multidi\nJe vertaalt wetgeving, beveiligingseisen en Defensiebrede afspraken naar toepasbare data-afspraken en richtlijnen.\n€6.244 - €8.067 (bruto)\nHet salaris is gebaseerd op een werkweek van 38 uur.\nNaast het salaris ontvang je een Individueel Keuzebudget (IKB). Het IKB bestaat uit geld (16,33% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorw\nJe hebt een WO-diploma in Informatica of een vergelijkbaar vakgebied.\nJe hebt ruime ervaring met data management of data governance.\nJe hebt ervaring met het opstellen en invoeren van kaders, principes of standaarden voor data management.\nJe hebt ruime ervaring als Software Engineer of Architect.\nJe hebt ervaring met data management tooling.\nJe hebt eerder ervaring opgedaan binnen de IT-organisatie van Defensie."
   },
   {
-   "id": "201ff4416d8b",
+   "id": "61312d616303",
    "source": "rijksoverheid-ict",
-   "title": "Learning & Development Adviseur",
-   "url": "https://www.werkenvoornederland.nl/vacatures/learning-development-adviseur-DEF2666-2097-8600",
-   "first_seen": "2026-11-30T05:22:24+00:00",
-   "card": "Learning & Development Adviseur\nMinisterie van Defensie\nUtrecht\n38 uur\nSchaal 11\n€5.184 - €7.114 (bruto)\nHbo\nSolliciteer voor 6 januari 2027\nTijdelijke aanstelling met uitzicht op vaste aanstelling\nVacature\nPlaatsingsdatum: 18 november 2026\nAls Learning & Development Adviseur adviseer en ondersteun je IT medewerkers om zich te blijvend te professionaliseren door de juiste leeroplossingen te ontwerpen en in te zetten. Je signaleert leerbehoeften, vertaalt deze naar interventies en programma’s, en helpt bij het...\nBekijk vacature\nBewaar vacature: Learning & Development Adviseur",
+   "title": "Data Architect",
+   "url": "https://www.werkenvoornederland.nl/vacatures/data-architect-KLU-2026-1422",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "Data Architect\nMinisterie van Defensie\nBreda\n38 uur\nSchaal 11\n€5.184 - €7.114 (bruto)\nHbo\nSolliciteer voor 8 januari 2027\nTijdelijke aanstelling met uitzicht op vaste aanstelling\nVacature\nPlaatsingsdatum: 27 november 2026\nWil jij bijdragen aan de veiligheid en vrede in binnen- en buitenland? Naast de ruim 47.000 beroepsmilitairen en 10.000 reservisten werken er ook bijna 30.000 burgers bij Defensie, samen zorgen we voor een professionele omgeving. Nu is het jouw moment...\nBekijk vacature\nBewaar vacature: Data Architect",
    "hints": {
     "pay_min": 5184.0,
     "pay_max": 7114.0,
@@ -101,82 +602,1322 @@
     "pay_month_max": 7114,
     "posting_lang": "nl",
     "track": "?",
-    "shifts": true,
     "edu": [
      "bachelor",
-     "hbo",
+     "hbo"
+    ],
+    "senior": true,
+    "exp_years": 2
+   },
+   "detail_excerpt": "Naar overzicht Data Architect Ministerie van Defensie Breda\nHbo, Hbo bachelor\nSchaal 11 / €5.184 - €7.114 (bruto)\nArchitectuur en infrastructuur\nBinnen de luchtmacht (het Commando Lucht- en Ruimtestrijdkrachten) werken we aan een sterk digitaal fundament. Je maakt deel uit van een team van experts binnen de CIO-office. Hier werk je in een multidisciplinaire omgev\nJe vertaalt complexe technische problemen naar een helder plan van aanpak binnen projecten.\nJe werkt samen met projectteams om de nieuwste architectuuroplossingen te realiseren.\nJe geeft het management advies over de nieuwste trends in data (architectuur) en IT.\n€5.184 - €7.114 (bruto)\nHet salaris is gebaseerd op een werkweek van 38 uur.\nNaast het salaris ontvang je een Individueel Keuzebudget (IKB). Het IKB bestaat uit geld (16,33% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorw\nJe hebt een HBO-diploma in Informatica of een vergelijkbare technische richting.\nJe hebt minimaal 2 jaar relevante ervaring met het ontwerpen van data-architectuur.\nJe hebt ervaring met datamodellering en met het vertalen van informatiebehoeften naar uitvoerbare architectuurkeuzes."
+  },
+  {
+   "id": "44d50ecaa032",
+   "source": "topicus",
+   "title": "Business Development Associate International",
+   "url": "https://www.werkenbijtopicus.nl/vacature/374/business-development-associate-international",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "/Business Development Associate International\nConsultancy & Sales\nStaff\nDeventer\n32 - 40\nBekijk vacature",
+   "hints": {
+    "posting_lang": "nl",
+    "track": "dev",
+    "edu": [
      "mbo"
     ]
    },
-   "detail_excerpt": "Naar overzicht Learning & Development Adviseur Ministerie van Defensie Utrecht\nSchaal 11 / €5.184 - €7.114 (bruto)\nICT, Onderwijs / opleiding\nAls Learning & Development Adviseur adviseer en ondersteun je IT medewerkers om zich te blijvend te professionaliseren door de juiste leeroplossingen te ontwerpen en in te zetten. Je signaleert leerbehoeften, vertaalt de\nAls L&D adviseur onderhoud je je relaties en netwerken, bevordert je de zichtbaarheid van de IT Academy, en stimuleer je een leercultuur binnen de organisatie. Je speelt ook een belangrijke rol in multidisciplinaire proj\n€5.184 - €7.114 (bruto)\nHet genoemde salaris is gebaseerd op een volledige werkweek van 38 uur. Je inschaling wordt gebaseerd op je werkervaring en opleidingsachtergrond.\nBij Defensie bouw je elke maand 16,33% van het bruto salaris op in het Individueel Keuzebudget. Je kunt het gebruiken voor het kopen van extra verlofuren of voor fiscale doeleinden.\nAantoonbaar HBO werk-/denkniveau (Diploma’s, capaciteitentest), bij voorkeur een afgeronde HBO opleiding.\nErvaring binnen IT en/of opleidingsmanagement, bij voorkeur op met leer- en ontwikkelvraagstukken op tactisch-strategisch niveau."
+   "detail_excerpt": "/jouwimpact De impact die je gaat maken als Business Development Associate International Topicus bouwt en koopt verticale softwareplatformen voor finance, zorg en onderwijs. Denk aan Eduarte, waarmee mbo-scholen hun onderwijs organiseren, of VIPLive, waarmee huisartsenorganisaties hun zorg inrichten"
   },
   {
-   "id": "3a3f120ef011",
-   "source": "rijksoverheid-ict",
-   "title": "UX Designer",
-   "url": "https://www.werkenvoornederland.nl/vacatures/ux-designer-CJIB-2026-1290",
-   "first_seen": "2026-11-30T05:22:24+00:00",
-   "card": "UX Designer\nCentraal Justitieel Incassobureau\nLeeuwarden\n32 - 36 uur\nSchaal 12\n€4.818 - €7.094 (bruto)\nWo\nSolliciteer voor 5 januari 2027\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 18 november 2026\nAls Senior UX Designer bij het CJIB geef je richting aan het UX-vak en positioneer je gebruikersgericht ontwerpen als strategisch onderdeel van onze dienstverlening. Je kijkt verder dan één team of product en zorgt voor samenhang, kwaliteit en borging van...\nBekijk vacature\nBewaar vacature: UX Designer",
+   "id": "a7b85f54ce3d",
+   "source": "startpeople",
+   "title": "Dossiervoorbereider IND Zwolle",
+   "url": "https://www.startpeople.nl/vacatures/dossiervoorbereider-ind-zwolle-4028783",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "Dossiervoorbereider IND Zwolle\nZwolle\n€ 21,38 - € 28,58 p/u\nFulltime\nTijdelijk\nMBO 4",
    "hints": {
-    "pay_min": 4818.0,
-    "pay_max": 7094.0,
-    "pay_unit": "month",
-    "pay_month_min": 4818,
-    "pay_month_max": 7094,
+    "pay_min": 21.38,
+    "pay_max": 28.58,
+    "pay_unit": "hour",
+    "pay_month_min": 3335,
+    "pay_month_max": 4458,
     "hours": 36,
+    "english_ok": true,
     "posting_lang": "nl",
     "track": "?",
     "edu": [
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 8
+     "mbo"
+    ]
    },
-   "detail_excerpt": "Naar overzicht UX Designer Centraal Justitieel Incassobureau Leeuwarden\nSchaal 12 / €4.818 - €7.094 (bruto)\nAls Senior UX Designer bij het CJIB geef je richting aan het UX-vak en positioneer je gebruikersgericht ontwerpen als strategisch onderdeel van onze dienstverlening. Je kijkt verder dan één team of product en zorgt voor \nhet ontwerpen en richting geven aan complexe, domein overstijgende digitale producten en diensten, waarbij je de samenhang en kwaliteit organisatie breed bewaakt;\n€4.818 - €7.094 (bruto)\nHet salaris is gebaseerd op een werkweek van 36 uur.\nNaast het salaris ontvang je een individueel keuzebudget (IKB). Het IKB bestaat uit geld (16,5% van je brutojaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorwaa\nJe bent een ervaren Senior UX Designer met een duidelijke visie op de rol van UX binnen een complexe uitvoeringsorganisatie. Je kijkt verder dan afzonderlijke producten of teams en overziet de samenhang tussen dienstverl\nJe beweegt je met gemak binnen een bestuurlijke en dynamische context. Je begrijpt hoe belangen, kaders en verantwoordelijkheden zich tot elkaar verhouden en weet hierin koers te houden. Je neemt eigenaarschap voor de kw"
+   "detail_excerpt": "Vacatures Vind jouw baan bij Start People Onze vacatures Op zoek naar een baan die bij je past? Bij Start People vind je vacatures in verschillende vakgebieden en regio’s. Of je nu zoekt naar flexibel werk of een vaste baan: er is altijd een vacature die aansluit bij jouw wensen en ervaring. Bekijk \nOpleidingsniveau\n€ 21,38 - € 28,58 p/u\n€ 3.400 - € 3.600 p/m\nEnglish Speaking Construction Worker – Trailers\n€ 3.400 - € 3.600 p/m\nStuur ons een open sollicitatie. Dan helpen wij je aan een baan die bij je past. We doen het samen. Dat is ons werk.\n€ 3.400 - € 3.600 p/m\n€ 16,00 - € 18,00 p/u\n€ 3.500 - € 4.000 p/m\nMontagemedewerker dagdienst\n€ 3.000 - € 3.418 p/m\nEnglish Speaking Working Foreman - Industrial Coating\n€ 3.600 - € 4.200 p/m\n€ 21,38 - € 28,58 p/u\n€ 21,38 - € 28,58 p/u\nMBO 4-diploma of aantoonbaar MBO+ werk- en denkniveau.\nErvaring met administratieve processen en digitale systemen (bv. MS Office).\nGoede beheersing van Nederlands en Engels, mondeling en schriftelijk.\nAffiniteit met datakwaliteit en juridische processen, secuur werken.\nSalaris tussen €21,38 en €28,58 per uur.\nTijdelijk contract met kans op verlenging.\nWerkweek van 28 tot 36 uur.\nReiskostenvergoeding voor reizen naar diverse locaties.\nBij Start People belonen wij volgens het principe van gelijkwaardige beloning; je arbeidsvoorwaarden sluiten altijd aan bij die van collega's die rechtstreeks bij de opdrachtgever in dienst zijn. Dit betekent dat naast h\nStart People Overheid\nOntdek leuke vacatures bij jou in de buurt"
   },
   {
-   "id": "992406b24596",
+   "id": "11c7fd162fc4",
+   "source": "startpeople",
+   "title": "Allround elektrotechnisch monteur",
+   "url": "https://www.startpeople.nl/vacatures/allround-elektrotechnisch-monteur-4029890",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "Nieuw\nAllround elektrotechnisch monteur\nWijhe\n€ 4.350 - € 5.500 p/m\nFulltime\nTijdelijk met uitzicht op vast\nMBO 3",
+   "hints": {
+    "pay_min": 4350.0,
+    "pay_max": 5500.0,
+    "pay_unit": "month",
+    "pay_month_min": 4350,
+    "pay_month_max": 5500,
+    "hours": 40,
+    "english_ok": true,
+    "posting_lang": "nl",
+    "track": "stepup",
+    "shifts": true,
+    "edu": [
+     "mbo"
+    ]
+   },
+   "detail_excerpt": "Vacatures Vind jouw baan bij Start People Onze vacatures Op zoek naar een baan die bij je past? Bij Start People vind je vacatures in verschillende vakgebieden en regio’s. Of je nu zoekt naar flexibel werk of een vaste baan: er is altijd een vacature die aansluit bij jouw wensen en ervaring. Bekijk \nOpleidingsniveau\n€ 4.350 - € 5.500 p/m\n€ 3.400 - € 3.600 p/m\nEnglish Speaking Construction Worker – Trailers\n€ 3.400 - € 3.600 p/m\nStuur ons een open sollicitatie. Dan helpen wij je aan een baan die bij je past. We doen het samen. Dat is ons werk.\n€ 3.400 - € 3.600 p/m\n€ 16,00 - € 18,00 p/u\n€ 3.500 - € 4.000 p/m\nMontagemedewerker dagdienst\n€ 3.000 - € 3.418 p/m\nEnglish Speaking Working Foreman - Industrial Coating\n€ 3.600 - € 4.200 p/m\nBen jij sterk in elektrotechniek en krijg je energie van het oplossen van complexe storingen? Als elektromonteur bij Aalberts in Wijhe werk je met robotarmen, PLC-besturingen en moderne industriële installaties. Je verdi\n€ 4.350 - € 5.500 p/m\n€ 4.350 - € 5.500 p/m\nBen jij sterk in elektrotechniek en krijg je energie van het oplossen van complexe storingen? Als elektromonteur bij Aalberts in Wijhe werk je met robotarmen, PLC-besturingen en moderne industriële installaties. Je verdi\nMinimaal mbo 3 richting Elektrotechniek, Mechatronica of vergelijkbaar.\nErvaring met elektrotechnische storingen binnen een industriële omgeving.\nBereidheid om in 2 ploegen te werken.\n€4.350 tot €5.550 bruto per maand inclusief ploegentoeslag.\n2-ploegendienst, 32 tot 40 uur per week."
+  },
+  {
+   "id": "ded56c76edfb",
+   "source": "startpeople",
+   "title": "Logistiek productiemedewerker FrieslandCampina",
+   "url": "https://www.startpeople.nl/vacatures/logistiek-productiemedewerker-frieslandcampina-4028016",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "Nieuw\nLogistiek productiemedewerker FrieslandCampina\nLochem\n€ 18,27 - € 20,80 p/u\nFulltime\nTijdelijk met uitzicht op vast\nMBO 3",
+   "hints": {
+    "pay_min": 18.27,
+    "pay_max": 20.8,
+    "pay_unit": "hour",
+    "pay_month_min": 3167,
+    "pay_month_max": 3605,
+    "english_ok": true,
+    "posting_lang": "nl",
+    "track": "stepup",
+    "shifts": true,
+    "edu": [
+     "mbo"
+    ],
+    "exp_years": 2
+   },
+   "detail_excerpt": "Vacatures Vind jouw baan bij Start People Onze vacatures Op zoek naar een baan die bij je past? Bij Start People vind je vacatures in verschillende vakgebieden en regio’s. Of je nu zoekt naar flexibel werk of een vaste baan: er is altijd een vacature die aansluit bij jouw wensen en ervaring. Bekijk \nOpleidingsniveau\n€ 18,27 - € 20,80 p/u\n€ 3.400 - € 3.600 p/m\nEnglish Speaking Construction Worker – Trailers\n€ 3.400 - € 3.600 p/m\nStuur ons een open sollicitatie. Dan helpen wij je aan een baan die bij je past. We doen het samen. Dat is ons werk.\n€ 3.400 - € 3.600 p/m\n€ 16,00 - € 18,00 p/u\n€ 3.500 - € 4.000 p/m\nMontagemedewerker dagdienst\n€ 3.000 - € 3.418 p/m\nEnglish Speaking Working Foreman - Industrial Coating\n€ 3.600 - € 4.200 p/m\nHeb jij ervaring in de productie, kun je heftruckrijden en ben je toe aan een nieuwe uitdaging? Bij FrieslandCampina in Lochem combineer je logistieke werkzaamheden met het ondersteunen van het productieproces. Je verdie\n€ 18,27 - € 20,80 p/u\n€ 18,27 - € 20,80 p/u\nHeb jij ervaring in de productie, kun je heftruckrijden en ben je toe aan een nieuwe uitdaging? Bij FrieslandCampina in Lochem combineer je logistieke werkzaamheden met het ondersteunen van het productieproces. Je verdie\nMinimaal 1 tot 2 jaar ervaring in productie, logistiek of magazijnwerk.\nErvaring met heftruckrijden.\nBereidheid om in 5 ploegen te werken.\n€18,27 tot €20,80 bruto per uur exclusief ploegentoeslag.\nGemiddeld 33,6 uur per week in 5 ploegen en 37,95% toeslag!\nUitzicht op een vast contract."
+  },
+  {
+   "id": "3253db67dec0",
+   "source": "startpeople",
+   "title": "Medewerker Technische Dienst",
+   "url": "https://www.startpeople.nl/vacatures/medewerker-technische-dienst-4030112",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "Nieuw\nMedewerker Technische Dienst\nAlmelo\n€ 3.000 - € 3.500 p/m\nFulltime\nTijdelijk met uitzicht op vast\nMBO 3",
+   "hints": {
+    "pay_min": 3000.0,
+    "pay_max": 3500.0,
+    "pay_unit": "month",
+    "pay_month_min": 3000,
+    "pay_month_max": 3500,
+    "english_ok": true,
+    "posting_lang": "nl",
+    "track": "?",
+    "shifts": true,
+    "edu": [
+     "mbo"
+    ]
+   },
+   "detail_excerpt": "Vacatures Vind jouw baan bij Start People Onze vacatures Op zoek naar een baan die bij je past? Bij Start People vind je vacatures in verschillende vakgebieden en regio’s. Of je nu zoekt naar flexibel werk of een vaste baan: er is altijd een vacature die aansluit bij jouw wensen en ervaring. Bekijk \nOpleidingsniveau\nMedewerker Technische Dienst\n€ 3.000 - € 3.500 p/m\n€ 3.400 - € 3.600 p/m\nEnglish Speaking Construction Worker – Trailers\n€ 3.400 - € 3.600 p/m\nStuur ons een open sollicitatie. Dan helpen wij je aan een baan die bij je past. We doen het samen. Dat is ons werk.\n€ 3.400 - € 3.600 p/m\n€ 16,00 - € 18,00 p/u\n€ 3.500 - € 4.000 p/m\nMontagemedewerker dagdienst\n€ 3.000 - € 3.418 p/m\nEnglish Speaking Working Foreman - Industrial Coating\n€ 3.600 - € 4.200 p/m\nMedewerker Technische Dienst\nBen jij een technisch talent dat houdt van uitdaging, afwisseling en procesverbetering? Kom werken in Almelo bij een hecht familiebedrijf in Almelo als technische dienst medewerker met volop ontwikkelmogelijkheden! Solli\n€ 3.000 - € 3.500 p/m\nMedewerker Technische Dienst\n€ 3.000 - € 3.500 p/m\nBen jij een technisch talent dat houdt van uitdaging, afwisseling en procesverbetering? Kom werken in Almelo bij een hecht familiebedrijf in Almelo als technische dienst medewerker met volop ontwikkelmogelijkheden! Solli"
+  }
+ ],
+ "back": [
+  {
+   "id": "45f5a5a3b628",
+   "source": "youngcapital",
+   "title": "Geneesmiddelenonderzoek GL0018-1737-GRQ (Vergoeding tot €4.284,-)",
+   "url": "https://www.youngcapital.nl/vacatures/6743735-geneesmiddelenonderzoek-gl0018-1737-grq-vergoeding-tot-4-284",
+   "first_seen": "2026-11-30T00:09:13+00:00",
+   "card": "Geneesmiddelenonderzoek GL0018-1737-GRQ (Vergoeding tot €4.284,-)\nLandelijk (dus ook bij jou in de buurt)\nIn overeenstemming\n1 - 40 uur per week\nNieuw! Solliciteer als één van de eersten\nLees meer",
+   "hints": {
+    "pay_min": 4284.0,
+    "pay_max": 4284.0,
+    "pay_unit": "month",
+    "pay_month_min": 4284,
+    "pay_month_max": 4284,
+    "hours": 40,
+    "posting_lang": "nl",
+    "track": "?",
+    "heavy": true,
+    "shifts": true
+   },
+   "detail_excerpt": "Nieuw! Solliciteer als één van de eersten Geneesmiddelenonderzoek GL0018-1737-GRQ (Vergoeding tot €4.284,-) Iets goed doen voor een ander en tegelijk iets bijverdienen? Doe dan mee aan ons geneesmiddelenonderzoek en ontvang een vergoeding tot €3.863,- SOLLICITEER DIRECT\nICON zoekt deelnemers voor een geneesmiddelenonderzoek naar een nieuw middel voor nierziekten (ADPKD). Voor je deelname ontvang je een vergoeding van €4.284,-.\nMeedoen aan geneesmiddelenonderzoek levert jou én een ander iets op. Je draagt bij aan de ontwikkeling van nieuwe medicijnen en daarmee aan een beter leven voor patiënten. Voor jouw deelname ontvang je een vergoeding van\nBruto vergoeding van €4.284,-\nReiskostenvergoeding (€0,23 per km, maximaal €193,20)\nGeen minimale opleiding vereist.\nOpleidingsniveaus\nLandelijk (dus ook bij jou in de buurt)\nDienstverbanden\nLandelijk (dus ook bij jou in de buurt)\n1 - 40 uur per week\nWe heten wel YoungCapital, maar iedereen is even welkom. Ook als je al wat meer ervaring hebt. Meer weten? Check onze FAQ."
+  },
+  {
+   "id": "ad0468dd234f",
    "source": "rijksoverheid-ict",
-   "title": "Java Ontwikkelaar",
-   "url": "https://www.werkenvoornederland.nl/vacatures/java-ontwikkelaar-AIVD-2026-5938",
-   "first_seen": "2026-11-30T05:22:24+00:00",
-   "card": "Java Ontwikkelaar\nAlgemene Inlichtingen- en Veiligheidsdienst\nZoetermeer\n32 - 36 uur\nSchaal 11\n€4.132 - €6.275 (bruto)\nWo, Hbo\nSolliciteer voor 9 december 2026 Nog 9 dagen\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 18 november 2026\nEen goede informatievoorziening is voor de Algemene Inlichtingen- en Veiligheidsdienst (AIVD) van groot belang. Als java ontwikkelaar zorg je ervoor dat deze informatie op de juiste manier bij de onderzoeksteams terecht komt. Samen met gedreven collega’s bouw je aan topapplicaties...\nBekijk vacature\nBewaar vacatu",
+   "title": "Medior Java/Kotlin ontwikkelaar (Afdeling Dataverstrekking)",
+   "url": "https://www.werkenvoornederland.nl/vacatures/medior-java-kotlin-ontwikkelaar-afdeling-dataverstrekking-KVK-2026-2086",
+   "first_seen": "2026-11-30T02:10:32+00:00",
+   "card": "Medior Java/Kotlin ontwikkelaar (Afdeling Dataverstrekking)\nKVK\nUtrecht\n32 - 40 uur\nSchaal 11\n€4.132 - €6.275 (bruto)\nHbo, Wo\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 16 november 2026\nKVK maakt zich klaar voor de toekomst. Om beter te kunnen inspelen op de wensen van onze klanten maken wij onze dienstverlening flexibeler en onze ICT up-to-date. KVK zet vol in op digitalisering en heeft zichzelf als doel gesteld om...\nBekijk vacature\nBewaar vacature: Medior Java/Kotlin ontwikkelaar (Afdeling Dataverstrekking)",
    "hints": {
     "pay_min": 4132.0,
     "pay_max": 6275.0,
     "pay_unit": "month",
     "pay_month_min": 4132,
     "pay_month_max": 6275,
-    "hours": 36,
-    "posting_lang": "nl",
+    "hours": 40,
     "track": "dev",
-    "shifts": true,
     "edu": [
-     "bachelor",
      "hbo",
-     "mbo",
      "wo"
-    ],
-    "exp_years": 3
-   },
-   "detail_excerpt": "Naar overzicht Java Ontwikkelaar Algemene Inlichtingen- en Veiligheidsdienst Zoetermeer\nWo, Hbo bachelor\nSchaal 11 / €4.132 - €6.275 (bruto)\nAlgemene Inlichtingen- en Veiligheidsdienst\nEen goede informatievoorziening is voor de Algemene Inlichtingen- en Veiligheidsdienst (AIVD) van groot belang. Als java ontwikkelaar zorg je ervoor dat deze informatie op de juiste manier bij de onderzoeksteams terecht \nWe werken in DevOps-teams waardoor we natuurlijk van het hele team verwachten dat ze meedenken over, en meewerken aan het beheerbaar houden van het landschap. Dit beheerwerk vind je geen probleem, want repetitief werk au\nWerken bij de AIVD in een ontwikkelteam betekent werken met de nieuwste technologieën. Je krijgt de ruimte om te experimenteren en je ideeën zelf te implementeren. Je toekomstige collega’s zijn gepassioneerd, gedreven en\n€4.132 - €6.275 (bruto)\nHet salaris is gebaseerd op een volledige werkweek. Daarnaast is aan het werken bij de AIVD een toeslag verbonden. Deze toeslag bedraagt bij indiensttreding € 269,40 en loopt op tot maximaal € 818,24 bruto per maand bij "
-  }
- ],
- "back": [],
- "gone": [
-  {
-   "id": "ad0468dd234f",
-   "source": "rijksoverheid-ict",
-   "title": "Medior Java/Kotlin ontwikkelaar (Afdeling Dataverstrekking)",
-   "url": "https://www.werkenvoornederland.nl/vacatures/medior-java-kotlin-ontwikkelaar-afdeling-dataverstrekking-KVK-2026-2086",
-   "first_seen": "2026-11-30T02:10:32+00:00"
+    ]
+   }
   },
   {
    "id": "c10fbde2bccc",
    "source": "rijksoverheid-ict",
    "title": "Medior DevOps Engineer - Diplomadiensten",
    "url": "https://www.werkenvoornederland.nl/vacatures/medior-devops-engineer-diplomadiensten-DUO-2026-2900",
+   "first_seen": "2026-11-30T02:10:32+00:00",
+   "card": "Medior DevOps Engineer - Diplomadiensten\nDienst Uitvoering Onderwijs (DUO)\nGroningen\n32 - 36 uur\nSchaal 10\n€3.496 - €5.535 (bruto)\nHbo\nSolliciteer voor 5 december 2026 Nog 5 dagen\nArbeidsovereenkomst voor onbepaalde tijd\nVacature\nPlaatsingsdatum: 13 november 2026\nAls DevOps Engineer bij Dienst Uitvoering Onderwijs (DUO) ben je er niet om systemen “even opnieuw te starten” als het misgaat. Je zorgt juist dat het niet misgaat. Het gaat om Mijn diploma’s en om EMREX, de applicatie voor internationale...\nBekijk vacature\nBewaar vacature: Medior DevOps Engineer - Diplomadiensten",
+   "hints": {
+    "pay_min": 3496.0,
+    "pay_max": 5535.0,
+    "pay_unit": "month",
+    "pay_month_min": 3496,
+    "pay_month_max": 5535,
+    "hours": 36,
+    "track": "dev",
+    "edu": [
+     "hbo"
+    ]
+   }
+  },
+  {
+   "id": "9f469e16e136",
+   "source": "rijksoverheid-ict",
+   "title": "Coördinator informatiehuishouding",
+   "url": "https://www.werkenvoornederland.nl/vacatures/coordinator-informatiehuishouding-FIN-2026-2256",
+   "first_seen": "2026-11-30T02:10:32+00:00",
+   "card": "Coördinator informatiehuishouding\nMinisterie van Financiën\nDen Haag\n36 uur\nSchaal 13\n€5.353 - €7.956 (bruto)\nWo\nSolliciteer voor 2 december 2026 Nog 2 dagen\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 11 november 2026\nOns ministerie werkt dagelijks met informatie die belangrijk is voor beleid, besluitvorming en verantwoording. Die informatie moet vindbaar, betrouwbaar, veilig en duurzaam toegankelijk zijn. Als coördinator informatiehuishouding (IHH) zorg jij dat strategie, beleid en uitvoering samenkomen en daadwerkelijk resultaat opleveren.",
+   "hints": {
+    "pay_min": 5353.0,
+    "pay_max": 7956.0,
+    "pay_unit": "month",
+    "pay_month_min": 5353,
+    "pay_month_max": 7956,
+    "track": "stepup",
+    "edu": [
+     "wo"
+    ]
+   }
+  }
+ ],
+ "gone": [
+  {
+   "id": "305293f2da26",
+   "source": "magnet-it-traineeships",
+   "title": "Trainee Digital & Technology Transformation - Building the digital backbone of the energy transition",
+   "url": "https://magnet.me/nl-NL/vacature/1112241/trainee-digital---technology-transformation---building-the-digital-backbone-of-the-energy-transition",
    "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "bee6a2214f7e",
+   "source": "magnet-it-traineeships",
+   "title": "Junior Developer (Traineeship)",
+   "url": "https://magnet.me/nl-NL/vacature/1083851/junior-developer--traineeship-",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "cf4f7b5c9257",
+   "source": "magnet-it-traineeships",
+   "title": "Junior Developer (Traineeship)",
+   "url": "https://magnet.me/nl-NL/vacature/1083850/junior-developer--traineeship-",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "66d519a7efeb",
+   "source": "magnet-it-traineeships",
+   "title": "Business AI Designer bij ING",
+   "url": "https://magnet.me/nl-NL/vacature/1077552/business-ai-designer-bij-ing",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "3d5b0aad7b58",
+   "source": "rijksoverheid-ict",
+   "title": "idu data-analist (582045) DAOG",
+   "url": "https://www.werkenvoornederland.nl/vacatures/idu-data-analist-582045-daog-DEF2694-2081-7705",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "be2f34fde089",
+   "source": "rijksoverheid-ict",
+   "title": "Technisch architect douane",
+   "url": "https://www.werkenvoornederland.nl/vacatures/technisch-architect-douane-BD-2026-8139",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "1c9f0ca295c4",
+   "source": "rijksoverheid-ict",
+   "title": "Adviseur AVG en HR-processen",
+   "url": "https://www.werkenvoornederland.nl/vacatures/adviseur-avg-en-hr-processen-BZ-2026-5670",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "f4dda5f94d46",
+   "source": "rijksoverheid-ict",
+   "title": "Senior Test Engineer",
+   "url": "https://www.werkenvoornederland.nl/vacatures/senior-test-engineer-RIVM-2026-7353",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "7f1b0394a57c",
+   "source": "rijksoverheid-ict",
+   "title": "IV-adviseur",
+   "url": "https://www.werkenvoornederland.nl/vacatures/iv-adviseur-CIBG-2026-6836",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "31d4d61737cc",
+   "source": "magnet-ict",
+   "title": "Computer Systems Storage software engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1118478/computer-systems-storage-software-engineer",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "511cbecf2e67",
+   "source": "magnet-ict",
+   "title": "Java Developer OV Betalen",
+   "url": "https://magnet.me/nl-NL/vacature/1110285/java-developer-ov-betalen",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "8c84ecc0766d",
+   "source": "magnet-ict",
+   "title": "Lead Solution Architect TTS (tijdelijke aanstelling 2 jaar)",
+   "url": "https://magnet.me/nl-NL/vacature/1109963/lead-solution-architect-tts--tijdelijke-aanstelling-2-jaar-",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "2f249b994cf2",
+   "source": "magnet-ict",
+   "title": "Technisch beheerder IT DGK",
+   "url": "https://magnet.me/nl-NL/vacature/1108311/technisch-beheerder-it-dgk",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "33f60435ef6d",
+   "source": "magnet-ict",
+   "title": "Security monitoring specialist",
+   "url": "https://magnet.me/nl-NL/vacature/1106053/security-monitoring-specialist",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "a77d833116a5",
+   "source": "magnet-ict",
+   "title": "HR Technology Consultant – Talent Acquisition",
+   "url": "https://magnet.me/nl-NL/vacature/1102670/hr-technology-consultant--talent-acquisition",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "2426ca52390a",
+   "source": "magnet-ict",
+   "title": "Senior Product Owner",
+   "url": "https://magnet.me/nl-NL/vacature/1000941/senior-product-owner",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "61b7ac28185d",
+   "source": "magnet-ict",
+   "title": "Data Engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1000934/data-engineer",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "8b20ab0a3c70",
+   "source": "magnet-ict",
+   "title": "Senior Functioneel Beheerder",
+   "url": "https://magnet.me/nl-NL/vacature/1000929/senior-functioneel-beheerder",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "bbe01a421d43",
+   "source": "magnet-ict",
+   "title": "Senior Data Engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1000765/senior-data-engineer",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "606864609da8",
+   "source": "manpower",
+   "title": "Medewerker Wasserij Hoogeveen",
+   "url": "https://www.manpower.nl/nl/vacatures/230108/medewerker-wasserij-hoogeveen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "24a1df417b4e",
+   "source": "manpower",
+   "title": "BE / C Chauffeur Hoogeveen",
+   "url": "https://www.manpower.nl/nl/vacatures/230523/be-c-chauffeur-hoogeveen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "f48d9a16f124",
+   "source": "manpower",
+   "title": "Mechanisch operator regio Emmen",
+   "url": "https://www.manpower.nl/nl/vacatures/232152/mechanisch-operator-regio-emmen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "1cefbc075034",
+   "source": "manpower",
+   "title": "Mechanisch operator regio Hoogeveen",
+   "url": "https://www.manpower.nl/nl/vacatures/232153/mechanisch-operator-regio-hoogeveen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "562784651804",
+   "source": "manpower",
+   "title": "Allround Logistiek Medewerker Rijsen",
+   "url": "https://www.manpower.nl/nl/vacatures/241693/allround-logistiek-medewerker-rijsen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "e405ae095903",
+   "source": "manpower",
+   "title": "Productie medewerker Hardenberg",
+   "url": "https://www.manpower.nl/nl/vacatures/229488/productie-medewerker-hardenberg",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "50dce9379efa",
+   "source": "manpower",
+   "title": "Quality Enigneer Hardenberg",
+   "url": "https://www.manpower.nl/nl/vacatures/232561/quality-enigneer-hardenberg",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "285152ec2c1a",
+   "source": "manpower",
+   "title": "Productiemedewerker Hoogeveen",
+   "url": "https://www.manpower.nl/nl/vacatures/231652/productiemedewerker-hoogeveen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "2a347a952fe7",
+   "source": "manpower",
+   "title": "Teamleider productie Hoogeveen",
+   "url": "https://www.manpower.nl/nl/vacatures/238458/teamleider-productie-hoogeveen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "0b570078818a",
+   "source": "manpower",
+   "title": "Projectleider Hoogeveen",
+   "url": "https://www.manpower.nl/nl/vacatures/239320/projectleider-hoogeveen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "6e682205e242",
+   "source": "manpower",
+   "title": "Technisch Operator GKN Fokker Hoogeveen",
+   "url": "https://www.manpower.nl/nl/vacatures/241660/technisch-operator-gkn-fokker-hoogeveen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "7557cc714296",
+   "source": "manpower",
+   "title": "Assistent Spuiter 2 ploegen Hoogeveen",
+   "url": "https://www.manpower.nl/nl/vacatures/239744/assistent-spuiter-2-ploegen-hoogeveen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "e551e9b154d3",
+   "source": "manpower",
+   "title": "Technisch assemblage medewerker 2 ploegen Hoogeveen",
+   "url": "https://www.manpower.nl/nl/vacatures/239743/technisch-assemblage-medewerker-2-ploegen-hoogeveen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "d62672a8f18d",
+   "source": "manpower",
+   "title": "Technisch assemblage medewerker Hoogeveen",
+   "url": "https://www.manpower.nl/nl/vacatures/239742/technisch-assemblage-medewerker-hoogeveen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "91df212594e7",
+   "source": "manpower",
+   "title": "Productiemedewerker vliegtuigonderdelen",
+   "url": "https://www.manpower.nl/nl/vacatures/240722/productiemedewerker-vliegtuigonderdelen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "596f2e4af692",
+   "source": "manpower",
+   "title": "Manager Projecten bouw Hoogeveen",
+   "url": "https://www.manpower.nl/nl/vacatures/241273/manager-projecten-bouw-hoogeveen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "33347f22e4af",
+   "source": "manpower",
+   "title": "Sales Engineer Hoogeveen",
+   "url": "https://www.manpower.nl/nl/vacatures/241272/sales-engineer-hoogeveen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "cdae7f53d12d",
+   "source": "manpower",
+   "title": "Werkvoorbereider Wapeningsstaal Hoogeveen",
+   "url": "https://www.manpower.nl/nl/vacatures/241274/werkvoorbereider-wapeningsstaal-hoogeveen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "5f74ec78d436",
+   "source": "manpower",
+   "title": "Commercieel medewerker Hoogeveen",
+   "url": "https://www.manpower.nl/nl/vacatures/240015/commercieel-medewerker-hoogeveen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "cb761aae5264",
+   "source": "manpower",
+   "title": "Productiemedewerker mixingroom Hoogeveen",
+   "url": "https://www.manpower.nl/nl/vacatures/237063/productiemedewerker-mixingroom-hoogeveen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "adb54a291bfc",
+   "source": "manpower",
+   "title": "Customer service medewerker Hoogeveen",
+   "url": "https://www.manpower.nl/nl/vacatures/240011/customer-service-medewerker-hoogeveen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "fad1fd37707f",
+   "source": "manpower",
+   "title": "Operator Snijmachines Hoogeveen",
+   "url": "https://www.manpower.nl/nl/vacatures/241471/operator-snijmachines-hoogeveen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "73f7c80757f0",
+   "source": "manpower",
+   "title": "Medewerker Composietproductie GKN Hoogeveen",
+   "url": "https://www.manpower.nl/nl/vacatures/241473/medewerker-composietproductie-gkn-hoogeveen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "43af640f2a62",
+   "source": "manpower",
+   "title": "Operator 2 ploegen Hoogeveen",
+   "url": "https://www.manpower.nl/nl/vacatures/239739/operator-2-ploegen-hoogeveen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "f72896793115",
+   "source": "manpower",
+   "title": "Extrusieoperator Hoogeveen",
+   "url": "https://www.manpower.nl/nl/vacatures/236605/extrusieoperator-hoogeveen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "593ee8843291",
+   "source": "manpower",
+   "title": "Allround Metaalbewerker Hoogeveen",
+   "url": "https://www.manpower.nl/nl/vacatures/234744/allround-metaalbewerker-hoogeveen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "2e5ae8de34c8",
+   "source": "manpower",
+   "title": "Assemblagemedewerker Harderwijk",
+   "url": "https://www.manpower.nl/nl/vacatures/237487/assemblagemedewerker-harderwijk",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "18b0b230b1a0",
+   "source": "manpower",
+   "title": "Technisch commercieel medewerker Hardewijk",
+   "url": "https://www.manpower.nl/nl/vacatures/238415/technisch-commercieel-medewerker-hardewijk",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "87f41a875e02",
+   "source": "manpower",
+   "title": "Productie 5 ploegen Hardenberg",
+   "url": "https://www.manpower.nl/nl/vacatures/238104/productie-5-ploegen-hardenberg",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "ac77df76eecd",
+   "source": "manpower",
+   "title": "Logistiek medewerker dagdienst Hoogeveen",
+   "url": "https://www.manpower.nl/nl/vacatures/240045/logistiek-medewerker-dagdienst-hoogeveen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "0d5c1058065f",
+   "source": "manpower",
+   "title": "Productie medewerker 5 ploegen Gramsbergen",
+   "url": "https://www.manpower.nl/nl/vacatures/230678/productie-medewerker-5-ploegen-gramsbergen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "b98f07b4a4ff",
+   "source": "manpower",
+   "title": "Leerling Operator 3 Ploegen Almelo",
+   "url": "https://www.manpower.nl/nl/vacatures/241518/leerling-operator-3-ploegen-almelo",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "1447fbe7c34e",
+   "source": "manpower",
+   "title": "Senior Operator Almelo",
+   "url": "https://www.manpower.nl/nl/vacatures/237554/senior-operator-almelo",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "a9b3e082aa16",
+   "source": "manpower",
+   "title": "Technisch Projectmanager Afbouw & Vloeren Rijssen",
+   "url": "https://www.manpower.nl/nl/vacatures/234766/technisch-projectmanager-afbouw-vloeren-rijssen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "2e30c834f437",
+   "source": "manpower",
+   "title": "Operator A 3 ploegen Almelo",
+   "url": "https://www.manpower.nl/nl/vacatures/234880/operator-a-3-ploegen-almelo",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "914a6d883a58",
+   "source": "manpower",
+   "title": "Operator 3-ploegen Almelo",
+   "url": "https://www.manpower.nl/nl/vacatures/233461/operator-3-ploegen-almelo",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "4a1a21ea0829",
+   "source": "manpower",
+   "title": "Aankomend Projectmanager Almelo",
+   "url": "https://www.manpower.nl/nl/vacatures/231798/aankomend-projectmanager-almelo",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "c048c8eca2e4",
+   "source": "manpower",
+   "title": "Procesoperator 2-ploegendienst Nijverdal",
+   "url": "https://www.manpower.nl/nl/vacatures/231112/procesoperator-2-ploegendienst-nijverdal",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "7996d0b8a1bb",
+   "source": "manpower",
+   "title": "Reachtrucker 3 ploegen Almelo",
+   "url": "https://www.manpower.nl/nl/vacatures/239340/reachtrucker-3-ploegen-almelo",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "edb1f073f863",
+   "source": "manpower",
+   "title": "Heftruckchauffeur dagdienst Hengelo",
+   "url": "https://www.manpower.nl/nl/vacatures/240684/heftruckchauffeur-dagdienst-hengelo",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "477ccacbb567",
+   "source": "manpower",
+   "title": "Reachtrucker 2 ploegen Almelo",
+   "url": "https://www.manpower.nl/nl/vacatures/239339/reachtrucker-2-ploegen-almelo",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "2a05d8b8a4fe",
+   "source": "manpower",
+   "title": "Technisch Assemblagemedewerker Almelo",
+   "url": "https://www.manpower.nl/nl/vacatures/237066/technisch-assemblagemedewerker-almelo",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "fd6a9571aa3f",
+   "source": "manpower",
+   "title": "Logistiek medewerker Almelo",
+   "url": "https://www.manpower.nl/nl/vacatures/220897/logistiek-medewerker-almelo",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "0f360cd7abd3",
+   "source": "manpower",
+   "title": "Heftruckchauffeur technische productie | Tot € 3.025 | Wolvega",
+   "url": "https://www.manpower.nl/nl/vacatures/237144/heftruckchauffeur-technische-productie-tot-3025-wolvega",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "5bb5f140d989",
+   "source": "manpower",
+   "title": "Leerling monteur carrosseriebouw Wolvega",
+   "url": "https://www.manpower.nl/nl/vacatures/229688/leerling-monteur-carrosseriebouw-wolvega",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "cf4e020cb664",
+   "source": "manpower",
+   "title": "Technisch Monteur Laadkleppen Wolvega",
+   "url": "https://www.manpower.nl/nl/vacatures/240976/technisch-monteur-laadkleppen-wolvega",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "cceb05b925a8",
+   "source": "manpower",
+   "title": "Zelfstandig Carrosseriebouwer Wolvega",
+   "url": "https://www.manpower.nl/nl/vacatures/236127/zelfstandig-carrosseriebouwer-wolvega",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "b7df9ec6f0a7",
+   "source": "manpower",
+   "title": "Leerling Monteur Almelo",
+   "url": "https://www.manpower.nl/nl/vacatures/233270/leerling-monteur-almelo",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "02bf71084824",
+   "source": "manpower",
+   "title": "Monteur technische dienst Almelo",
+   "url": "https://www.manpower.nl/nl/vacatures/236939/monteur-technische-dienst-almelo",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "5cae29713abb",
+   "source": "manpower",
+   "title": "Service Monteur Liften Lelystad",
+   "url": "https://www.manpower.nl/nl/vacatures/239074/service-monteur-liften-lelystad",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "e0c5db363680",
+   "source": "manpower",
+   "title": "Reparatiemonteur liften Lelystad",
+   "url": "https://www.manpower.nl/nl/vacatures/239062/reparatiemonteur-liften-lelystad",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "2734c5557893",
+   "source": "manpower",
+   "title": "Monteur Liften Nieuwbouw Lelystad",
+   "url": "https://www.manpower.nl/nl/vacatures/239149/monteur-liften-nieuwbouw-lelystad",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "13cad70fc191",
+   "source": "manpower",
+   "title": "Moderniseringsmonteur Liften Regio Lelystad",
+   "url": "https://www.manpower.nl/nl/vacatures/239134/moderniseringsmonteur-liften-regio-lelystad",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "421ca1bdc6e9",
+   "source": "manpower",
+   "title": "Expeditie Medewerker Wijster",
+   "url": "https://www.manpower.nl/nl/vacatures/231316/expeditie-medewerker-wijster",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "996d464c8bb4",
+   "source": "manpower",
+   "title": "operator 5-ploegen Wijster",
+   "url": "https://www.manpower.nl/nl/vacatures/231651/operator-5-ploegen-wijster",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "493cc6371ecf",
+   "source": "manpower",
+   "title": "Proces Engineer",
+   "url": "https://www.manpower.nl/nl/vacatures/241331/proces-engineer",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "4014abf72b97",
+   "source": "manpower",
+   "title": "Productiemedewerker 2 ploegen Coevorden",
+   "url": "https://www.manpower.nl/nl/vacatures/234997/productiemedewerker-2-ploegen-coevorden",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "37a2f5c715cd",
+   "source": "manpower",
+   "title": "Medewerker nabewerking Coevorden",
+   "url": "https://www.manpower.nl/nl/vacatures/212478/medewerker-nabewerking-coevorden",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "4fa5045090e0",
+   "source": "manpower",
+   "title": "Operator inpak regio Emmen",
+   "url": "https://www.manpower.nl/nl/vacatures/234058/operator-inpak-regio-emmen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "9b23fa13cac4",
+   "source": "manpower",
+   "title": "Medewerker Wasserij Coevorden",
+   "url": "https://www.manpower.nl/nl/vacatures/219631/medewerker-wasserij-coevorden",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "e58614b1e4cf",
+   "source": "manpower",
+   "title": "Magazijnmedewerker Coevorden (3-ploegen)",
+   "url": "https://www.manpower.nl/nl/vacatures/232646/magazijnmedewerker-coevorden-3-ploegen-",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "2fffbee89b8c",
+   "source": "manpower",
+   "title": "Algemeen technisch medewerker Coevorden",
+   "url": "https://www.manpower.nl/nl/vacatures/229880/algemeen-technisch-medewerker-coevorden",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "511104dc88c4",
+   "source": "manpower",
+   "title": "Magazijnmedewerker in dagdienst met interne opleiding in Coevorden",
+   "url": "https://www.manpower.nl/nl/vacatures/236575/magazijnmedewerker-in-dagdienst-met-interne-opleiding-in-coevorden",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "bbeed3affd56",
+   "source": "manpower",
+   "title": "Productie medewerker dagdienst Coevorden",
+   "url": "https://www.manpower.nl/nl/vacatures/236578/productie-medewerker-dagdienst-coevorden",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "7eef9f7724e8",
+   "source": "manpower",
+   "title": "Productiemedewerker dagdienst Coevorden",
+   "url": "https://www.manpower.nl/nl/vacatures/235771/productiemedewerker-dagdienst-coevorden",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "3c20012f8742",
+   "source": "manpower",
+   "title": "Operator Bakkerij in Coevorden (vijfploegendienst)",
+   "url": "https://www.manpower.nl/nl/vacatures/229595/operator-bakkerij-in-coevorden-vijfploegendienst-",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "5258a5cc613f",
+   "source": "manpower",
+   "title": "Machinesteller dagdienst Coevorden",
+   "url": "https://www.manpower.nl/nl/vacatures/235720/machinesteller-dagdienst-coevorden",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "d1b1b6bef2a5",
+   "source": "manpower",
+   "title": "Operator Inpak 2-ploegen Coevorden",
+   "url": "https://www.manpower.nl/nl/vacatures/229596/operator-inpak-2-ploegen-coevorden",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "74f7df95fc47",
+   "source": "manpower",
+   "title": "Klantenservice medewerker B2B Lelystad",
+   "url": "https://www.manpower.nl/nl/vacatures/235722/klantenservice-medewerker-b2b-lelystad",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "bef267e28d8a",
+   "source": "manpower",
+   "title": "Logistiek medewerker Arvato Lelystad",
+   "url": "https://www.manpower.nl/nl/vacatures/238167/logistiek-medewerker-arvato-lelystad",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "5fe5907293ab",
+   "source": "manpower",
+   "title": "Kwaliteitsmedewerkers Arvato Lelystad",
+   "url": "https://www.manpower.nl/nl/vacatures/238650/kwaliteitsmedewerkers-arvato-lelystad",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "2a3a8658fb5b",
+   "source": "manpower",
+   "title": "Procesoperator Inpak Sintjohannesga (regio Heerenveen/Joure)",
+   "url": "https://www.manpower.nl/nl/vacatures/233859/procesoperator-inpak-sintjohannesga-regio-heerenveenjoure-",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "3817eadd5c5f",
+   "source": "manpower",
+   "title": "Leerling Magazijnmedewerker",
+   "url": "https://www.manpower.nl/nl/vacatures/238328/leerling-magazijnmedewerker",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "55c65f8650a3",
+   "source": "manpower",
+   "title": "Magazijnmedewerker",
+   "url": "https://www.manpower.nl/nl/vacatures/238326/magazijnmedewerker",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "e754a559f90c",
+   "source": "manpower",
+   "title": "Parttime magazijnmedewerker UPS Heerenveen",
+   "url": "https://www.manpower.nl/nl/vacatures/224999/parttime-magazijnmedewerker-ups-heerenveen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "1773b1ef4128",
+   "source": "manpower",
+   "title": "Parttime loodsmedewerker UPS Heerenveen",
+   "url": "https://www.manpower.nl/nl/vacatures/215395/parttime-loodsmedewerker-ups-heerenveen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "fe9245e332b7",
+   "source": "manpower",
+   "title": "Parttime loodsmedewerker UPS Heerenveen",
+   "url": "https://www.manpower.nl/nl/vacatures/173207/parttime-loodsmedewerker-ups-heerenveen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "e0b40db82e6d",
+   "source": "manpower",
+   "title": "Wensink Automonteur Heereveen",
+   "url": "https://www.manpower.nl/nl/vacatures/240170/wensink-automonteur-heereveen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "dbd934281155",
+   "source": "manpower",
+   "title": "Administratief Medewerker Douane Heerenveen",
+   "url": "https://www.manpower.nl/nl/vacatures/241656/administratief-medewerker-douane-heerenveen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "78bc9e08cb6b",
+   "source": "manpower",
+   "title": "Truckmonteur Mercedes-Benz Heerenveen",
+   "url": "https://www.manpower.nl/nl/vacatures/240164/truckmonteur-mercedes-benz-heerenveen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "ff70ebba52af",
+   "source": "manpower",
+   "title": "Logistiek medewerker UPS Heerenveen",
+   "url": "https://www.manpower.nl/nl/vacatures/221697/logistiek-medewerker-ups-heerenveen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "008551d94f19",
+   "source": "manpower",
+   "title": "Productiemedewerker Hengelo",
+   "url": "https://www.manpower.nl/nl/vacatures/237068/productiemedewerker-hengelo",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "427390651c04",
+   "source": "manpower",
+   "title": "Operator Assistent Hengelo",
+   "url": "https://www.manpower.nl/nl/vacatures/236884/operator-assistent-hengelo",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "9614f184fb6c",
+   "source": "manpower",
+   "title": "Servicedesk Medewerker Hengelo",
+   "url": "https://www.manpower.nl/nl/vacatures/241364/servicedesk-medewerker-hengelo",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "19ff5454a06d",
+   "source": "manpower",
+   "title": "Monteur Liften Nieuwbouw Hengelo",
+   "url": "https://www.manpower.nl/nl/vacatures/239156/monteur-liften-nieuwbouw-hengelo",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "e78d22e618ab",
+   "source": "manpower",
+   "title": "Moderniseringsmonteur Liften regio Hengelo",
+   "url": "https://www.manpower.nl/nl/vacatures/239150/moderniseringsmonteur-liften-regio-hengelo",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "4018b608f840",
+   "source": "manpower",
+   "title": "Servicemonteur Liften Hengelo",
+   "url": "https://www.manpower.nl/nl/vacatures/239143/servicemonteur-liften-hengelo",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "462df6bd2a3f",
+   "source": "manpower",
+   "title": "Reparatiemonteur Liften Hengelo",
+   "url": "https://www.manpower.nl/nl/vacatures/239132/reparatiemonteur-liften-hengelo",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "e27869b663a8",
+   "source": "manpower",
+   "title": "Productieleider Kabeltechnologie Joure",
+   "url": "https://www.manpower.nl/nl/vacatures/240558/productieleider-kabeltechnologie-joure",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "924e7708eea6",
+   "source": "manpower",
+   "title": "Logistiek medewerker Hengelo",
+   "url": "https://www.manpower.nl/nl/vacatures/241117/logistiek-medewerker-hengelo",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "7ea110474e92",
+   "source": "manpower",
+   "title": "Senior Logistiek Medewerker Hengelo",
+   "url": "https://www.manpower.nl/nl/vacatures/233776/senior-logistiek-medewerker-hengelo",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "6d9a8f59dda4",
+   "source": "manpower",
+   "title": "Warehouse Medewerker Hengelo (dagdienst)",
+   "url": "https://www.manpower.nl/nl/vacatures/229896/warehouse-medewerker-hengelo-dagdienst-",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "2d982f250c21",
+   "source": "manpower",
+   "title": "Assemblagemedewerker Hightech",
+   "url": "https://www.manpower.nl/nl/vacatures/236807/assemblagemedewerker-hightech",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "1c996ed10b5e",
+   "source": "manpower",
+   "title": "Assemblage monteur Hengelo",
+   "url": "https://www.manpower.nl/nl/vacatures/232656/assemblage-monteur-hengelo",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "955b7d1d3aae",
+   "source": "manpower",
+   "title": "Talent Acquisition Specialist Hengelo",
+   "url": "https://www.manpower.nl/nl/vacatures/235117/talent-acquisition-specialist-hengelo",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "92457075bba3",
+   "source": "manpower",
+   "title": "Klantenservice IT Hengelo",
+   "url": "https://www.manpower.nl/nl/vacatures/231963/klantenservice-it-hengelo",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "468857595d35",
+   "source": "manpower",
+   "title": "Test Technician Hightech",
+   "url": "https://www.manpower.nl/nl/vacatures/236821/test-technician-hightech",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "94d82812e3d1",
+   "source": "manpower",
+   "title": "Logistiek Medewerker (Tijdelijke Opdracht) Hengelo",
+   "url": "https://www.manpower.nl/nl/vacatures/241169/logistiek-medewerker-tijdelijke-opdracht-hengelo",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "59143c3d3a33",
+   "source": "manpower",
+   "title": "Productiemedewerker Dagdienst Veenoord",
+   "url": "https://www.manpower.nl/nl/vacatures/241496/productiemedewerker-dagdienst-veenoord",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "fde1591d9ece",
+   "source": "manpower",
+   "title": "Machinebediener Imperial Joure",
+   "url": "https://www.manpower.nl/nl/vacatures/233730/machinebediener-imperial-joure",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "8701db098e5e",
+   "source": "manpower",
+   "title": "Operator verpakken Joure",
+   "url": "https://www.manpower.nl/nl/vacatures/201016/operator-verpakken-joure",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "3ddeaa8e6a5c",
+   "source": "manpower",
+   "title": "Operator Stortzolder 3-ploegen Joure",
+   "url": "https://www.manpower.nl/nl/vacatures/241587/operator-stortzolder-3-ploegen-joure",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "a4b0d07d5f35",
+   "source": "manpower",
+   "title": "Logistiek Administratief Medewerker Neede",
+   "url": "https://www.manpower.nl/nl/vacatures/239978/logistiek-administratief-medewerker-neede",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "8aabc81c8446",
+   "source": "manpower",
+   "title": "Tijdelijke administratief medewerker Neede",
+   "url": "https://www.manpower.nl/nl/vacatures/239876/tijdelijke-administratief-medewerker-neede",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "749b834ddbc9",
+   "source": "manpower",
+   "title": "Servicemonteur B&G Hekwerk regio Almere",
+   "url": "https://www.manpower.nl/nl/vacatures/236881/servicemonteur-b-g-hekwerk-regio-almere",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "cad66b6e812b",
+   "source": "manpower",
+   "title": "Medewerker Housekeeping part-time Emmen",
+   "url": "https://www.manpower.nl/nl/vacatures/240608/medewerker-housekeeping-part-time-emmen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "8b5c5a1797db",
+   "source": "manpower",
+   "title": "Medewerker beddenservice parttime Parc Sandur Emmen",
+   "url": "https://www.manpower.nl/nl/vacatures/238848/medewerker-beddenservice-parttime-parc-sandur-emmen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "3f9528d41bcc",
+   "source": "manpower",
+   "title": "Gewasverzorger Enkhuizen",
+   "url": "https://www.manpower.nl/nl/vacatures/230345/gewasverzorger-enkhuizen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "c1ae116cdbfe",
+   "source": "manpower",
+   "title": "Aan de slag bij Syngenta Enkhuizen",
+   "url": "https://www.manpower.nl/nl/vacatures/206494/aan-de-slag-bij-syngenta-enkhuizen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "fc6eed5bede6",
+   "source": "manpower",
+   "title": "Magazijnmedewerker Syngenta Enkhuizen",
+   "url": "https://www.manpower.nl/nl/vacatures/241418/magazijnmedewerker-syngenta-enkhuizen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "41be9c86041d",
+   "source": "manpower",
+   "title": "Meewerkend voorman logistiek Eibergen",
+   "url": "https://www.manpower.nl/nl/vacatures/235902/meewerkend-voorman-logistiek-eibergen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "1325a7550bf3",
+   "source": "manpower",
+   "title": "Procesoperator 2 ploegen Eibergen",
+   "url": "https://www.manpower.nl/nl/vacatures/237217/procesoperator-2-ploegen-eibergen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "d904d8322711",
+   "source": "manpower",
+   "title": "Operator 3-Ploegendienst Emmen",
+   "url": "https://www.manpower.nl/nl/vacatures/236533/operator-3-ploegendienst-emmen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "747b321c2060",
+   "source": "manpower",
+   "title": "Logistiek en Expeditie medewerkers Emmen",
+   "url": "https://www.manpower.nl/nl/vacatures/236522/logistiek-en-expeditie-medewerkers-emmen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "94c2a70fae8b",
+   "source": "manpower",
+   "title": "Assemblage medewerker dagdienst Emmen",
+   "url": "https://www.manpower.nl/nl/vacatures/236531/assemblage-medewerker-dagdienst-emmen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "6fb3e6ec07e6",
+   "source": "manpower",
+   "title": "Magazijnmedewerker Hardenberg",
+   "url": "https://www.manpower.nl/nl/vacatures/225325/magazijnmedewerker-hardenberg",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "1d72e35335e2",
+   "source": "manpower",
+   "title": "Productiemedewerker dagdienst Emmen",
+   "url": "https://www.manpower.nl/nl/vacatures/236530/productiemedewerker-dagdienst-emmen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "74bf9ddbff0a",
+   "source": "manpower",
+   "title": "Operator dagdienst Emmen",
+   "url": "https://www.manpower.nl/nl/vacatures/236534/operator-dagdienst-emmen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "711ad1e5422b",
+   "source": "manpower",
+   "title": "Operator 5-Ploegendienst Emmen",
+   "url": "https://www.manpower.nl/nl/vacatures/236532/operator-5-ploegendienst-emmen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "a4effe827b2a",
+   "source": "manpower",
+   "title": "Productiemedewerker Emmen",
+   "url": "https://www.manpower.nl/nl/vacatures/237459/productiemedewerker-emmen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "87f97ac3b69d",
+   "source": "manpower",
+   "title": "Reachtruck medewerker DSV Oldenzaal",
+   "url": "https://www.manpower.nl/nl/vacatures/241686/reachtruck-medewerker-dsv-oldenzaal",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "58fa2aa1d4b3",
+   "source": "manpower",
+   "title": "Orderpicker DSV Oldenzaal",
+   "url": "https://www.manpower.nl/nl/vacatures/241685/orderpicker-dsv-oldenzaal",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "af0cc7c25c96",
+   "source": "manpower",
+   "title": "Werken in de actie op het TT Circuit Assen Flexibel eventwerk! 🏁",
+   "url": "https://www.manpower.nl/nl/vacatures/235711/werken-in-de-actie-op-het-tt-circuit-assen-flexibel-eventwerk-",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "251fe54db29d",
+   "source": "manpower",
+   "title": "Evenement medewerker TT Assen",
+   "url": "https://www.manpower.nl/nl/vacatures/232145/evenement-medewerker-tt-assen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "a06f5eb3b0d0",
+   "source": "manpower",
+   "title": "Operator A of B Finishing in Emmen (2-ploegen)",
+   "url": "https://www.manpower.nl/nl/vacatures/230028/operator-a-of-b-finishing-in-emmen-2-ploegen-",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "cb2884c4500e",
+   "source": "manpower",
+   "title": "Chauffeur dagdienst NL Enschede",
+   "url": "https://www.manpower.nl/nl/vacatures/237847/chauffeur-dagdienst-nl-enschede",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "b7127059016d",
+   "source": "careervalue",
+   "title": "Vacature in Utrecht: Junior Mendix consultants gezocht voor fijne organisatie!",
+   "url": "https://www.careervalue.nl/vacatures/low-code/vacature-in-utrecht-junior-mendix-consultants-gezocht-voor-fijne-organisatie/",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "f0751897770b",
+   "source": "careervalue",
+   "title": "Vacature in Zeist: Azure Data Engineer, junior tot senior",
+   "url": "https://www.careervalue.nl/vacatures/big-data/vacature-in-zeist-azure-data-engineer-junior-tot-senior/",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "5e2663b1766a",
+   "source": "randstad",
+   "title": "Flexpool productiemedewerker, Trivium Packaging Netherlands",
+   "url": "https://www.randstad.nl/vacatures/759724/flexpool-productiemedewerker",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "205cfb92a963",
+   "source": "tempo-team",
+   "title": "Facilitair medewerker gemeente Zwolle",
+   "url": "https://www.tempo-team.nl/vacatures/761061/facilitair-medewerker-gemeente-zwolle",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "8c8d56b849cd",
+   "source": "youngcapital",
+   "title": "Wordt full- of parttime telefonisch verkoop medewerker vanuit huis!",
+   "url": "https://www.youngcapital.nl/vacatures/6646373-wordt-full-of-parttime-telefonisch-verkoop-medewerker-vanuit-huis",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "e0753c02b62d",
+   "source": "youngcapital",
+   "title": "Thuiswerk job als callcenter medewerker",
+   "url": "https://www.youngcapital.nl/vacatures/4533769-thuiswerk-job-als-callcenter-medewerker",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "085367a179ee",
+   "source": "youngcapital",
+   "title": "Fulltime telefonisch sales medewerker vanuit huis!",
+   "url": "https://www.youngcapital.nl/vacatures/6323532-fulltime-telefonisch-sales-medewerker-vanuit-huis",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "33ee4018ea94",
+   "source": "youngcapital",
+   "title": "Geneesmiddelenonderzoek NO0009-0887-GRQ(Vergoeding van €20.158,-)",
+   "url": "https://www.youngcapital.nl/vacatures/9572331-geneesmiddelenonderzoek-no0009-0887-grq-vergoeding-van-20-158",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "cd1b7e30465d",
+   "source": "youngcapital",
+   "title": "Zelfstandig werken? Start als freelancer in Zwolle!",
+   "url": "https://www.youngcapital.nl/vacatures/2025075-zelfstandig-werken-start-als-freelancer-in-zwolle",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "9eac95e49a12",
+   "source": "youngcapital",
+   "title": "Flexibel werk in de logistiek in Zwolle!",
+   "url": "https://www.youngcapital.nl/vacatures/2025031-flexibel-werk-in-de-logistiek-in-zwolle",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "359b6c7949b9",
+   "source": "startpeople",
+   "title": "Dossiervoorbereider CBB IND",
+   "url": "https://www.startpeople.nl/vacatures/dossiervoorbereider-cbb-ind-4028783",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "523f55d44fe7",
+   "source": "startpeople",
+   "title": "Allround monteur TD | 2 ploegen | tot €5500,- BPM",
+   "url": "https://www.startpeople.nl/vacatures/allround-monteur-td-2-ploegen-tot-5500-bpm-3995534",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "09568484119d",
+   "source": "startpeople",
+   "title": "Medewerker Technische Dienst",
+   "url": "https://www.startpeople.nl/vacatures/medewerker-technische-dienst-3983828",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "2d477bf5ef89",
+   "source": "topicus",
+   "title": "Commercieel Directeur Screening & Preventie",
+   "url": "https://www.werkenbijtopicus.nl/vacature/198/commercieel-directeur-screening-preventie",
+   "first_seen": "2026-11-28T12:02:55+00:00"
   }
  ]
 }

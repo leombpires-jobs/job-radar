@@ -1,0 +1,118 @@
+Naar overzicht
+DevOps Engineer - Team Wallet
+Logius (Ministerie van BZK)
+Den Haag
+- route
+Hbo
+36 uur
+Schaal 11 / €4.132 - €6.275 (bruto)
+ICT, Development en testing
+Solliciteren
+Bewaar vacature: DevOps Engineer - Team Wallet
+Print
+Kenmerk: 5757, Plaatsingsdatum: 30 november 2026
+Solliciteer voor 14 december 2026
+Nog 14 dagen
+DevOps Engineer - Team Wallet
+Logius (Ministerie van BZK)
+Bewaar vacature: DevOps Engineer - Team Wallet
+Solliciteren
+voor 14 december 2026
+Op deze pagina:
+Dit ga je doen
+Dit krijg je
+Dit bieden we nog meer
+Dit vragen wij
+Hier kom je te werken
+Bijzonderheden
+Over de functiegroep
+Stel gerust je vraag
+Dit ga je doen
+Ben jij de DevOps Engineer die de nieuwe Wallet software laat landen, configureert en gebruiksklaar maakt?
+Hoe zorg je ervoor dat burgers en bedrijven veilig en betrouwbaar kunnen inloggen, gegevens kunnen delen en digitaal kunnen ondertekenen, zowel in Nederland als in andere Europese lidstaten? Daar werkt het programma EDI-stelsel NL aan. De herziene eIDAS-verordening verplicht elke lidstaat om ten minste één Europese Digitale Identiteit-wallet (EDI-wallet) beschikbaar te stellen, die vervolgens in alle lidstaten te gebruiken is. Het programma werkt in opdracht van het Ministerie van Economische Zaken. Het project is open source en staat op GitHub (MinBZK/nl-wallet).
+Als DevOps Engineer in team Wallet richt je je in deze fase op het in beheer nemen van de Wallet-software. Die software is ontwikkeld door een andere partij en wordt bij Logius geplaatst. Jij laat hem landen, configureert hem en maakt hem gebruiksklaar. De doorontwikkeling van de applicatie zelf ligt nu niet bij jou. Je ondersteunt wel bij de implementatie van nieuwe versies die derden opleveren, voert wijzigingen door en signaleert en initieert de netwerkwijzigingen die nodig zijn. Je werkt met Kubernetes-clusters, maar beheert die niet zelf. Logging en monitoring zijn daarom een belangrijk deel van je werk.
+Team Wallet is een scrumteam binnen een Agile Release Train (SAFe). Je werkt veel samen met specialisten uit andere ART’s, die de aanpalende voorzieningen, de infrastructuur en de platformen kennen. Omdat de voorzieningen complex zijn, is die samenwerking essentieel. Als multidisciplinair specialist vorm je regelmatig de brug tussen architectuur, functioneel en technisch beheer en de Product Owner. In overleggen met ontwikkeling en architectuur vertegenwoordig je de beheerorganisatie.
+Je werk stopt niet bij het werkend krijgen van de software. Je bent medeverantwoordelijk voor het configureren, verbeteren en migreren van de voorzieningen, en je zorgt ervoor dat ze goed blijven functioneren terwijl ze zich verder ontwikkelen. Knelpunten en risico’s in voorzieningen en migraties zie je op tijd aankomen, en je neemt maatregelen voordat ze een probleem worden. Je visie op infrastructuur, operatie, doorontwikkeling en beheer van het uiteindelijke product is welkom, zodat het team tijdig kan bijsturen. Zo zet je je technische kennis in voor een voorziening waarmee burgers en bedrijven in alle EU-lidstaten hun digitale identiteit veilig kunnen gebruiken. Jouw visie en mening op het vlak van infrastructuur, operatie, doorontwikkeling en beheer van het uiteindelijke product is hierbij gewenst, om zodoende tijdig bij te sturen waar nodig.
+Je houdt je onder andere bezig met
+In beheer nemen: je neemt de containers van de Wallet-software in beheer en maakt ze gebruiksklaar;
+Nieuwe versies: je ondersteunt bij de implementatie van nieuwe versies die derden opleveren;
+Wijzigingen: je voert wijzigingen in de voorziening door en initieert noodzakelijke netwerkwijzigingen;
+Knelpunten en risico’s: je signaleert deze proactief in voorzieningen en migraties en neemt maatregelen;
+Samenwerking: je zorgt samen met onder andere ketenbeheerders en architecten voor soepele migraties en doorontwikkelingen;
+Architectuur en processen: je verbetert deze voor betrouwbaarheid en prestaties en draagt bij aan de architectuurroadmap voor een toekomstbestendige infrastructuur;
+Scrum en SAFe: je neemt deel aan de Scrum- en SAFe-ceremonies.
+Dit krijg je
+Schaal 11
+€4.132 - €6.275 (bruto)
+Arbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd
+Vaste dienst voorafgegaan door een jaarcontract
+36 uur
+Het salaris is gebaseerd op een werkweek van 36 uur.
+Dit bieden we nog meer
+Naast het salaris ontvang je een Individueel Keuzebudget (IKB). Het IKB bestaat uit geld (16,50% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorwaarden zelf samenstellen. Je kunt er bijvoorbeeld voor kiezen om een deel van je maandinkomen te laten uitbetalen wanneer jij dat wenst. Ook kun je dit budget omzetten in verlof en andersom of besteden aan fiscaal vriendelijke doelen. De Rijksoverheid hecht sterk aan persoonlijke groei en loopbaanontwikkeling en biedt daarvoor tal van mogelijkheden. Tot de secundaire arbeidsvoorwaarden behoren onder meer verschillende studiefaciliteiten, bedrijfsfitness, volledige vergoeding van je OV-reiskosten woon-werkverkeer en gedeeltelijk betaald ouderschapsverlof.
+Dit vragen wij
+Je bent een DevOps Engineer met een sterke IT-achtergrond en brede kennis van softwareontwikkeling, beheer en migratieprocessen. Je kunt bestaande systemen verbeteren en nieuwe functionaliteit implementeren, en je hebt goede sociale vaardigheden. Daarnaast beschik je over:
+Hbo-werk- en denkniveau, bij voorkeur aangetoond middels een relevant diploma;
+Vaardigheid in het werken met Kubernetes-clusters;
+Ervaring met het opzetten van lokale omgevingen met Docker;
+Ervaring met logging en metrieken in Kibana en Grafana;
+Ervaring met werken in een DevOps-team in combinatie met SAFe;
+Functiegerelateerde (SAFe/Agile-)certificeringen, of de bereidheid om die op korte termijn te behalen.
+De Rijksoverheid streeft ernaar een werkgever te zijn waar iedere medewerker, ongeacht leeftijd, sekse, geaardheid, etnische afkomst of arbeidsbeperking, graag wil werken. Werken aan maatschappelijke vraagstukken in divers samengestelde teams maakt ons effectiever en innovatiever. Bij Logius is daarom iedereen welkom!
+Hier kom je te werken
+Meer over Directie Productiehuis
+Het Productiehuis binnen Logius zorgt voor het beheer en de doorontwikkeling van alle voorzieningen en de infrastructuur van Logius volgens de Scaled Agile Framework (SAFe)-methodiek. In het Productiehuis zijn zes Agile Release Trains (ARTs): authenticatie en machtigen, gegevens en berichten, berichtenverkeer, gegevensgebruik, platform & connectiviteit en toegang en wallet. Samen met de andere directies realiseren we het afgestemde portfolio waar beheer een substantieel onderdeel van is. Samenwerking binnen Logius is daarom essentieel. Denk bijvoorbeeld aan samenwerking tussen architecten, tussen productmanagers en tussen inkoop en portfolio- en relatiemanagement. Binnen de ART werk je veel samen met de door-ontwikkelteams en de applicatieleverancier. Zo creëren we samen een dienstverlening met maximale toegevoegde waarde.
+Over Logius (Ministerie van BZK)
+Logius is misschien (nog) niet de naam die een belletje doet rinkelen, maar onze producten doen dat wel. DigiD en MijnOverheid zijn e-diensten die vrijwel iedereen in Nederland gebruikt. Ze worden door ons als dienst digitale overheid, onderdeel van het ministerie van Binnenlandse Zaken en Koninkrijksrelaties, ontwikkeld en beheerd. We ontwikkelen nog heel wat andere producten en diensten voor de digitale overheid en beheren complexe digitale overheidsstandaarden. We zijn actief betrokken bij belangrijke afsprakenstelsels, zoals eHerkenning. Meer weten over onze producten? Neem een kijkje op logius.nl!
+Logius werkt in het hart van de digitale overheid. En daar zijn we met zijn allen behoorlijk trots op. Iedere dag opnieuw zorgen we ervoor dat onze digitale dienstverlening partijen met elkaar in verbinding brengt; de overheid, burgers en bedrijven. We werken met ICT, maar alles draait uiteindelijk om mensen. We denken na over nieuwe kansen die het digitale tijdperk biedt. Dat doen we door in gesprek te blijven met opdrachtgevers, afnemers en ook met burgers en bedrijven. En vooral door als team Logius te leren van elkaar, kansen te zien en goede initiatieven een podium te geven. Waarom zijn we koploper in het ontwikkelen van digitale producten? Omdat Logius collega’s gedreven zijn en alle kans krijgen om te groeien. Omdat we samenwerken. Wij werken voor Nederland.
+Logius (Ministerie van BZK)
+Bijzonderheden
+Minimaal 2 dagen in de week op kantoor in Den Haag aanwezig;
+Een positief VOG is een vereiste voor deze vacature;
+24/7 standby dienstverlening wordt op ten duur verwacht waarbij je dit afwisselt met je team en hierdoor eens per 4-6 weken een standby dienst zal draaien;
+Inschaling vindt plaats op basis van je opleiding, kennis en werkervaring;
+Referenties kunnen worden opgevraagd als onderdeel van het sollicitatieproces, maar dit doen we altijd in overleg met jou;
+Logius is continu in ontwikkeling, ook nu. We verbeteren onze manier van samenwerken en richten onze organisatie toekomstbestendiger in vanaf 2027. Voor de meeste functies heeft dit geen impact op het werk zelf, al kan de plek van teams in de organisatie veranderen. We vinden het belangrijk om hier eerlijk over te zijn. Je solliciteert bij een organisatie die continu professionaliseert én waar jouw expertise hard nodig blijft. Heb je vragen over de organisatieontwikkelingen binnen Logius? Wij beantwoorden deze graag tijdens het sollicitatiegesprek.
+Over de functiegroep Expert Iv
+Door het Functiegebouw Rijk worden medewerkers en leidinggevenden geholpen bij het maken van resultaat- en ontwikkelafspraken in functioneringsgesprekken en krijgt men inzicht in de loopbaanmogelijkheden binnen de Rijksoverheid.
+Meer informatie op Functiegebouw Rijksoverheid
+Stel gerust je vraag
+Meer informatie over deze vacature
+Kimberley van der Weijden
+kimberley.weijden@logius.nl
+0611915553
+Meer informatie over de sollicitatieprocedure
+Lorenzo Schenk
+lorenzo.schenk@logius.nl
++31 629184377
+Solliciteren
+Logius (Ministerie van BZK) nodigt je uit op hun site te solliciteren. Via onderstaande knop verlaat je deze site en ga je direct naar het sollicitatieformulier. Het Rijk hecht waarde aan een diverse en inclusieve organisatie. Werken in divers samengestelde teams maakt ons effectiever, innovatiever en het werk leuker. Eenieder wordt daarom uitgenodigd te solliciteren.
+Solliciteren op externe site
+Relevante vacatures
+IT Architect - BSNk (Toegangsvoorzieningen & Wallet)
+Logius (Ministerie van BZK)
+Den Haag
+Wo
+Hbo
+36 uur
+Schaal 12
+€4.818 - €7.094 (bruto)
+Bekijk de vacature
+Senior Ketenbeheerder - Toegangsvoorzieningen en Wallet
+Logius (Ministerie van BZK)
+Den Haag
+Hbo
+36 uur
+Schaal 10, Schaal 11
+€3.496 - €6.275 (bruto)
+Bekijk de vacature
+Netwerkbeheerder - Anti-DDoS
+Logius (Ministerie van BZK)
+Den Haag
+Hbo
+Wo
+36 uur
+Schaal 11
+€4.132 - €6.275 (bruto)
+Bekijk de vacature
+Scroll naar de top van de pagina
