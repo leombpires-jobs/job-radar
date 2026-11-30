@@ -64,6 +64,10 @@ button { cursor: pointer; }
 .chip.pay { background: #dcfce7; color: #14532d; font-weight: 600; }
 .chip.nl { background: #fee2e2; color: #7f1d1d; }
 .chip.en { background: #dbeafe; color: #1e3a8a; }
+.chip.ok { background: transparent; border: 1px solid var(--ok); color: var(--ok); }
+.chip.lvl { font-weight: 600; }
+.chip.skill { background: transparent; border: 1px solid var(--line); color: var(--mute); }
+.card .sum { font-size: .88rem; margin: .3rem 0 0; }
 @media (prefers-color-scheme: dark) {
   .chip.pay { background: #14532d; color: #dcfce7; } .chip.nl { background: #7f1d1d; color: #fee2e2; } .chip.en { background: #1e3a8a; color: #dbeafe; }
 }

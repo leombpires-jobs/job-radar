@@ -18,6 +18,9 @@
   ];
   const groupOf = (f) => (f.id === 'trainee' ? 'trainee' : f.track === 'dev' ? 'dev' : 'stepup');
   const DAY = 86400000;
+  // the job table's columns, sortable; a job without the value (no pay, no level, no place) always goes last
+  const LEVEL_RANK = { intern: 0, trainee: 1, junior: 2, medior: 3, senior: 4 };
+  const SORT_KEYS = ['title', 'field', 'level', 'where', 'source', 'date', 'pay'];
 
   // Colours: three validated slots (colour-blind safe as a set, light and dark), always the same
   // colour for the same group whatever the filters show.
@@ -71,9 +74,18 @@
 .ov .ov-time svg{display:block;max-width:100%;height:190px}
 .ov table{width:100%;border-collapse:collapse;font-size:13px}
 .ov th{text-align:left;font-weight:600;color:var(--ov-text-2);border-bottom:1px solid var(--ov-grid);padding:6px 6px 6px 0}
+.ov th button.ov-sort{font:inherit;font-weight:600;color:inherit;background:none;border:0;padding:4px 0;cursor:pointer;display:inline-flex;gap:4px;
+  align-items:center;text-align:left}
+.ov th[aria-sort="ascending"],.ov th[aria-sort="descending"]{color:var(--ov-text)}
+.ov th .ov-arrow{font-size:10px;min-width:10px}
+.ov td.num,.ov th.num{text-align:right}.ov th.num button.ov-sort{margin-left:auto}
+.ov .ov-sortbar{display:none;gap:8px;align-items:center;margin:0 0 8px;font-size:13px;flex-wrap:wrap}
+.ov .ov-sortbar select{font:inherit;font-size:13px;min-height:32px;border-radius:8px;border:1px solid var(--ov-grid);background:var(--ov-surface);
+  color:var(--ov-text);padding:0 8px}
 .ov td{border-bottom:1px solid var(--ov-grid);padding:7px 6px 7px 0;vertical-align:top}
 .ov td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .ov td a{color:inherit;font-weight:600}
+.ov .ov-checked{color:var(--ov-text-2);font-size:12px}
 .ov .ov-more{margin-top:10px}
 .ov .ov-tip{position:absolute;pointer-events:none;background:var(--ov-surface);color:var(--ov-text);border:1px solid var(--ov-grid);
   border-radius:8px;padding:6px 9px;font-size:12px;box-shadow:0 4px 14px rgba(0,0,0,.18);max-width:240px;z-index:5}
@@ -83,7 +95,7 @@
   .ov .ov-row{grid-template-columns:minmax(0,9em) minmax(0,1fr) auto}}
 @media (max-width:600px){.ov .ov-checks{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 8px}
   .ov label.ov-c{display:flex;min-height:30px;align-items:flex-start;padding-top:6px}.ov label.ov-c .t{flex:1 1 auto}}
-@media (max-width:600px){.ov thead{display:none}.ov tr{display:grid;padding:6px 0;border-bottom:1px solid var(--ov-grid)}
+@media (max-width:600px){.ov .ov-sortbar{display:flex}.ov thead{display:none}.ov tr{display:grid;padding:6px 0;border-bottom:1px solid var(--ov-grid)}
   .ov td{border:0;padding:1px 0}.ov td.num{text-align:left}.ov td[data-l]::before{content:attr(data-l) ": ";color:var(--ov-text-2)}}
 `;
 
@@ -119,7 +131,7 @@
       level: raw.levels[r[col.level]], place: r[col.place] >= 0 ? places[r[col.place]] : null,
       remote: ['', 'hybrid', 'remote'][r[col.remote]] || '', gone: !!r[col.gone], first: r[col.first_seen],
       goneSince: r[col.gone_since], payMin: r[col.pay_month_min], payMax: r[col.pay_month_max], url: r[col.url],
-      baseline: !!r[col.baseline],
+      baseline: !!r[col.baseline], checked: col.checked !== undefined && !!r[col.checked],
     }));
     return { updated: raw.updated, fields, levels: raw.levels, places, jobs, days: raw.timeline ? raw.timeline.days : [],
       credit: raw.places_credit || '' };
@@ -135,11 +147,12 @@
       fields: new Set(saved.fields || D.fields.map((f) => f.id)),
       levels: new Set(saved.levels || D.levels.map((l) => l.id)),
       gone: !!saved.gone,
+      sort: saved.sort && SORT_KEYS.includes(saved.sort.key) ? saved.sort : { key: 'date', dir: 'desc' },
       place: null,
       shown: 50,
     };
     const remember = () => {
-      try { localStorage.setItem(key, JSON.stringify({ fields: [...S.fields], levels: [...S.levels], gone: S.gone })); } catch (e) { /* fine */ }
+      try { localStorage.setItem(key, JSON.stringify({ fields: [...S.fields], levels: [...S.levels], gone: S.gone, sort: S.sort })); } catch (e) { /* fine */ }
     };
     const colorOf = (g) => `var(--ov-s${GROUPS.find((x) => x.id === g).slot})`;
 
@@ -395,13 +408,57 @@
     // --- the matching jobs (the table view of everything above)
     function drawList(jobs) {
       listCard.textContent = '';
-      const sorted = [...jobs].sort((a, b) => (S.gone ? (b.goneSince || '').localeCompare(a.goneSince || '') : b.first.localeCompare(a.first)));
+      const dateOf = (j) => (S.gone ? j.goneSince : j.first) || '';
+      const cols = {
+        title: { label: 'Job', dir: 'asc', val: (j) => (j.title || '').toLowerCase() },
+        field: { label: 'Field', dir: 'asc', val: (j) => j.field.label.toLowerCase() },
+        level: { label: 'Level', dir: 'asc', val: (j) => LEVEL_RANK[j.level.id] ?? 9, none: (j) => !(j.level.id in LEVEL_RANK) },
+        where: { label: 'Where', dir: 'asc', val: (j) => (j.place ? j.place.name : j.remote).toLowerCase(), none: (j) => !j.place && !j.remote },
+        source: { label: 'Source', dir: 'asc', val: (j) => j.source.name.toLowerCase() },
+        date: { label: S.gone ? 'Gone since' : 'Found', dir: 'desc', val: dateOf },
+        pay: { label: 'Pay / month', dir: 'desc', val: (j) => j.payMax || j.payMin || 0, none: (j) => !j.payMin, num: true },
+      };
+      const col = cols[S.sort.key] || cols.date;
+      const sign = S.sort.dir === 'asc' ? 1 : -1;
+      const cmp = (a, b) => {
+        const na = col.none ? col.none(a) : false, nb = col.none ? col.none(b) : false;
+        if (na !== nb) return na ? 1 : -1;
+        const va = col.val(a), vb = col.val(b);
+        const d = typeof va === 'number' ? va - vb : String(va).localeCompare(String(vb));
+        // ties: newest first
+        return d * sign || dateOf(b).localeCompare(dateOf(a));
+      };
+      const sorted = [...jobs].sort(cmp);
+      const sortBy = (k) => {
+        S.sort = S.sort.key === k ? { key: k, dir: S.sort.dir === 'asc' ? 'desc' : 'asc' } : { key: k, dir: cols[k].dir };
+        remember();
+        drawList(jobs);
+      };
       listCard.append(h('h3', { text: `${S.gone ? 'Gone' : 'Open'} jobs in this selection: ${fmt(sorted.length)}` }));
-      const t = h('table', {}, h('thead', {}, h('tr', {}, ['Job', 'Field', 'Level', 'Where', 'Source', S.gone ? 'Gone since' : 'Found', 'Pay / month']
-        .map((c) => h('th', { text: c })))));
+      // phones: the table has no header row there, so the order is picked from a menu
+      const pickSort = h('select', { 'aria-label': 'Sort the jobs by', onchange: () => {
+        const [k, d] = pickSort.value.split(':'); S.sort = { key: k, dir: d }; remember(); drawList(jobs); } });
+      for (const k of SORT_KEYS) {
+        for (const d of (cols[k].dir === 'asc' ? ['asc', 'desc'] : ['desc', 'asc'])) {
+          const word = k === 'date' ? (d === 'desc' ? 'newest first' : 'oldest first') : k === 'pay' ? (d === 'desc' ? 'highest first' : 'lowest first')
+            : k === 'level' ? (d === 'asc' ? 'internship first' : 'senior first') : (d === 'asc' ? 'A-Z' : 'Z-A');
+          pickSort.append(h('option', { value: `${k}:${d}`, text: `${cols[k].label}, ${word}` }));
+        }
+      }
+      pickSort.value = `${S.sort.key}:${S.sort.dir}`;
+      listCard.append(h('label', { class: 'ov-sortbar' }, 'Sort by', pickSort));
+      const head = SORT_KEYS.map((k) => {
+        const on = S.sort.key === k;
+        const th = h('th', { 'aria-sort': on ? (S.sort.dir === 'asc' ? 'ascending' : 'descending') : 'none', class: cols[k].num ? 'num' : '' },
+          h('button', { type: 'button', class: 'ov-sort', onclick: () => sortBy(k) }, cols[k].label,
+            h('span', { class: 'ov-arrow', 'aria-hidden': 'true', text: on ? (S.sort.dir === 'asc' ? '▲' : '▼') : '' })));
+        return th;
+      });
+      const t = h('table', {}, h('thead', {}, h('tr', {}, head)));
       const tb = h('tbody', {});
       for (const j of sorted.slice(0, S.shown)) {
-        const title = isHttps(j.url) ? h('a', { href: j.url, target: '_blank', rel: 'noopener', text: j.title || j.url }) : h('span', { text: j.title });
+        const link = isHttps(j.url) ? h('a', { href: j.url, target: '_blank', rel: 'noopener', text: j.title || j.url }) : h('span', { text: j.title });
+        const title = j.checked ? h('span', {}, link, h('span', { class: 'ov-checked', title: 'Claude read the ad: level, place and pay come from it', text: ' ✓' })) : link;
         const where = j.place ? j.place.name + (j.remote ? ` (${j.remote})` : '') : j.remote || '-';
         const pay = j.payMin ? (j.payMax && j.payMax !== j.payMin ? `${euro(j.payMin)}-${euro(j.payMax).slice(1)}` : euro(j.payMin)) : '';
         tb.append(h('tr', {}, h('td', {}, title), h('td', { 'data-l': 'Field' }, h('i', { class: 'ov-key', style: `background:${colorOf(j.field.group)};margin-right:6px` }), j.field.label),

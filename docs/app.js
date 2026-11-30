@@ -54,6 +54,46 @@ function isNew(j) {
 
 function englishFriendly(h) { return h && (h.english_ok || h.posting_lang === 'en'); }
 
+// the guesses from the ad text (hints), overruled by what Claude read in the ad (j.agent) where it said something
+function facts(j) {
+  const h = { ...(j.hints || {}) };
+  const a = j.agent;
+  if (!a) return h;
+  if (a.dutch === 'required') { h.dutch_required = true; h.english_ok = false; }
+  if (a.dutch === 'not needed') { h.dutch_required = false; h.english_ok = true; }
+  if (a.pay_min || a.pay_max) {
+    const lo = a.pay_min || a.pay_max, hi = a.pay_max || a.pay_min;
+    const k = a.pay_per === 'hour' ? (a.hours_max || a.hours_min || 40) * 4.33 : a.pay_per === 'year' ? 1 / 12 : 1;
+    Object.assign(h, { pay_min: lo, pay_max: hi, pay_unit: a.pay_per || 'month', pay_month_min: Math.round(lo * k), pay_month_max: Math.round(hi * k) });
+  }
+  return h;
+}
+
+const LEVEL_WORD = { intern: 'internship', trainee: 'traineeship', junior: 'junior', medior: 'medior', senior: 'senior' };
+function agentChips(a) {
+  const out = ['<span class="chip ok" title="Claude read the ad">✓ ad read</span>'];
+  if (a.level) out.push(`<span class="chip lvl">${esc(LEVEL_WORD[a.level])}</span>`);
+  if (a.hours_min || a.hours_max) {
+    const hrs = a.hours_min && a.hours_max && a.hours_min !== a.hours_max ? `${a.hours_min}–${a.hours_max}` : (a.hours_max || a.hours_min);
+    out.push(`<span class="chip">${esc(hrs)} h/wk</span>`);
+  }
+  if (a.schedule && a.schedule.length) out.push(`<span class="chip">${esc(a.schedule.join(' · '))}</span>`);
+  if (a.dutch === 'required') out.push('<span class="chip nl">Dutch required</span>');
+  else if (a.dutch === 'preferred') out.push('<span class="chip">Dutch a plus</span>');
+  else if (a.dutch === 'not needed') out.push('<span class="chip en">no Dutch needed</span>');
+  if (a.english === 'required') out.push('<span class="chip en">English required</span>');
+  if (a.other_languages && a.other_languages.length) out.push(`<span class="chip">${esc(a.other_languages.join(', '))}</span>`);
+  if (a.diploma) out.push(`<span class="chip">${esc(a.diploma === 'none' ? 'no diploma asked' : a.diploma.toUpperCase())}${a.diploma_field ? ' · ' + esc(a.diploma_field) : ''}</span>`);
+  if (a.experience_years === 0) out.push('<span class="chip">no experience needed</span>');
+  else if (a.experience_years) out.push(`<span class="chip">${esc(a.experience_years)}+ yrs exp</span>`);
+  if (a.remote && a.remote !== 'onsite') out.push(`<span class="chip">${esc(a.remote)}</span>`);
+  if (a.contract && ['agency', 'temporary', 'freelance'].includes(a.contract)) out.push(`<span class="chip">${esc(a.contract === 'agency' ? 'via agency' : a.contract)}</span>`);
+  if (a.car) out.push('<span class="chip nl">car needed</span>');
+  if (a.lifting) out.push('<span class="chip">physical</span>');
+  for (const sk of (a.skills || []).slice(0, 4)) out.push(`<span class="chip skill">${esc(sk)}</span>`);
+  return out;
+}
+
 function filtered() {
   const q = $('#q').value.trim().toLowerCase();
   const track = $('#track').value, src = $('#source').value;
@@ -64,7 +104,7 @@ function filtered() {
     if (state.tab === 'gone' && j.status !== 'gone') return false;
     if (state.tab === 'starred' && !state.stars.has(j.id)) return false;
     if (!showHidden && state.hidden.has(j.id) && state.tab !== 'starred') return false;
-    const h = j.hints || {};
+    const h = facts(j);
     if (track && !(h.track === track || h.track === 'both' || (h.track === '?' && track === 'stepup'))) return false;
     if (src && j.source !== src) return false;
     if (fEn && !englishFriendly(h)) return false;
@@ -73,18 +113,20 @@ function filtered() {
     return true;
   });
   if ($('#sort').value === 'pay') {
-    list = list.slice().sort((a, b) => ((b.hints || {}).pay_month_max || 0) - ((a.hints || {}).pay_month_max || 0));
+    list = list.slice().sort((a, b) => (facts(b).pay_month_max || 0) - (facts(a).pay_month_max || 0));
   }
   return list;
 }
 
 function chips(j) {
-  const h = j.hints || {};
+  const h = facts(j);
   const out = [];
   if (isNew(j)) out.push('<span class="chip new">NEW</span>');
   if (j.status === 'gone') out.push(`<span class="chip gone">GONE ${esc(ago(j.gone_since))}</span>`);
   const pay = payLabel(h);
   if (pay) out.push(`<span class="chip pay">${esc(pay)}</span>`);
+  // Claude read the ad: its facts instead of the guesses
+  if (j.agent) return out.concat(agentChips(j.agent)).join('');
   if (h.english_ok) out.push('<span class="chip en">EN ok</span>');
   else if (h.posting_lang === 'en') out.push('<span class="chip en">ad in English</span>');
   if (h.dutch_required) out.push('<span class="chip nl">Dutch asked</span>');
@@ -104,6 +146,7 @@ function render() {
     <article class="card${state.hidden.has(j.id) ? ' hidden' : ''}" data-id="${esc(j.id)}">
       <h3><a href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener noreferrer">${esc(j.title || '(no title)')}</a></h3>
       <div class="meta">${esc(j.source_name || j.source)} · first seen ${esc(ago(j.first_seen))}</div>
+      ${j.agent && j.agent.summary ? `<p class="sum">${esc(j.agent.summary)}${j.agent.place ? ' · ' + esc(j.agent.place) : ''}</p>` : ''}
       <p class="snip">${esc((j.text || '').split('\n').filter((l) => l.trim() && l.trim() !== j.title).slice(0, 3).join('\n'))}</p>
       <div class="chips">${chips(j)}</div>
       <div class="cardbar">
@@ -206,7 +249,7 @@ async function openOverview() {
     if (!window.JobOverview) {
       await new Promise((resolve, reject) => {
         const s = document.createElement('script');
-        s.src = 'overview.js?v=1';
+        s.src = 'overview.js?v=2';
         s.onload = resolve;
         s.onerror = () => reject(new Error('overview.js did not load'));
         document.head.append(s);
