@@ -100,5 +100,17 @@
   "gone": 0,
   "back": 0,
   "baseline": 35
+ },
+ {
+  "run_at": "2026-11-30T21:16:29+00:00",
+  "duration_s": 0,
+  "problems": [
+   "Manpower (50 km): drop - only 110 jobs, usually ~247 - not marking anything gone"
+  ],
+  "active": 6681,
+  "new": 51,
+  "gone": 81,
+  "back": 10,
+  "baseline": 0
  }
 ]

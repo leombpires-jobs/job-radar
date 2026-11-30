@@ -1,0 +1,116 @@
+Naar overzicht
+Platform engineer - HashiCorp Vault
+Logius (Ministerie van BZK)
+Den Haag
+- route
+Gepromoveerd, Wo
+36 uur
+Schaal 12 / €4.818 - €7.094 (bruto)
+ICT
+Solliciteren
+Bewaar vacature: Platform engineer - HashiCorp Vault
+Print
+Kenmerk: 4783, Plaatsingsdatum: 30 november 2026
+Solliciteer voor 14 december 2026
+Nog 14 dagen
+Platform engineer - HashiCorp Vault
+Logius (Ministerie van BZK)
+Bewaar vacature: Platform engineer - HashiCorp Vault
+Solliciteren
+voor 14 december 2026
+Op deze pagina:
+Dit ga je doen
+Dit krijg je
+Dit bieden we nog meer
+Dit vragen wij
+Hier kom je te werken
+Bijzonderheden
+Over de functiegroep
+Stel gerust je vraag
+Dit ga je doen
+Bouw jij als Platform Engineer mee aan een veilig fundament voor de digitale overheid?
+Hoe zorg je ervoor dat applicaties veilig met elkaar kunnen communiceren, zonder dat wachtwoorden, sleutels en certificaten op kwetsbare plekken terechtkomen? Bij Logius werk je aan een oplossing voor precies die uitdaging. Als Platform Engineer HashiCorp Vault beheer en ontwikkel je het centrale platform waarmee applicaties veilig gebruikmaken van gevoelige gegevens. Zo draag je bij aan betrouwbare digitale overheidsdienstverlening waarop burgers, bedrijven en overheidsorganisaties dagelijks vertrouwen. Jouw doel? Een digitale wereld waarin miljoenen mensen en bedrijven vlot en veilig kunnen communiceren met uiteenlopende overheidsinstanties.
+Binnen het centrale Vault-team ben je als Platform Engineer verantwoordelijk voor het beheer en de doorontwikkeling van het platform voor secret management. Met HashiCorp Vault zorg je ervoor dat applicaties op een veilige, gecontroleerde en betrouwbare manier toegang krijgen tot onder andere wachtwoorden, tokens en certificaten.
+Om dat te realiseren combineer je technisch beheer met automatisering en ontwikkeling. In jouw rol houd je het platform operationeel, verbeter je bestaande tooling en werk je aan oplossingen die het beheer veiliger en efficiënter maken. Daarbij kijk je niet alleen naar de techniek van vandaag, maar ook naar hoe het platform betrouwbaar en toekomstbestendig kan blijven. Je werkt in een DevOps-systemteam waarin beheer en doorontwikkeling samenkomen. Tijdens de dagstart stem je werkzaamheden en hulpvragen af met je collega's. Vervolgens werk je zelfstandig of samen met het team aan technische verbeteringen, beheerwerkzaamheden of vragen vanuit afnemende applicatieteams. Jullie werken in sprints van twee weken en stemmen de prioriteiten af binnen de SAFe-werkwijze van Logius.
+Wil jij met jouw technische kennis bijdragen aan een groter maatschappelijk belang? En lijkt het je interessant om te werken aan een specialistisch platform dat een belangrijke rol speelt in de veiligheid en betrouwbaarheid van de digitale overheid? Bij Logius krijg je de kans om jouw expertise in te zetten op een plek waar techniek en maatschappelijke impact samenkomen. Klaar om jouw kennis in te zetten voor een digitale overheid waarop miljoenen mensen vertrouwen? Solliciteer dan snel!
+Wat ga je doen?
+Beheren, onderhouden en verbeteren van het HashiCorp Vault-platform;
+Het automatiseren van infrastructuur en configuraties met onder andere Terraform en Ansible;
+Het analyseren en oplossen van technische problemen rondom het platform;
+Het ondersteunen van applicatieteams bij het veilig aansluiten op Vault;
+Het toepassen van kennis van Linux, security, toegangsbeheer en certificaten om de betrouwbaarheid van het platform te waarborgen.
+Dit krijg je
+Schaal 12
+€4.818 - €7.094 (bruto)
+Arbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd
+Vaste dienst voorafgegaan door een jaarcontract
+36 uur
+Het salaris is gebaseerd op een werkweek van 36 uur.
+Dit bieden we nog meer
+Naast het salaris ontvang je een Individueel Keuzebudget (IKB). Het IKB bestaat uit geld (16,50% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorwaarden zelf samenstellen. Je kunt er bijvoorbeeld voor kiezen om een deel van je maandinkomen te laten uitbetalen wanneer jij dat wenst. Ook kun je dit budget omzetten in verlof en andersom of besteden aan fiscaal vriendelijke doelen. De Rijksoverheid hecht sterk aan persoonlijke groei en loopbaanontwikkeling en biedt daarvoor tal van mogelijkheden. Tot de secundaire arbeidsvoorwaarden behoren onder meer verschillende studiefaciliteiten, bedrijfsfitness, volledige vergoeding van je OV-reiskosten woon-werkverkeer en gedeeltelijk betaald ouderschapsverlof.
+Dit vragen wij
+Je beschikt over hbo werk- en denkniveau, bij voorkeur aangetoond middels een relevant diploma;
+Je bschikt over ervaring met Linux beheer, bij voorkeur Red Hat Enterprise Linux;
+Je beschikt over ervaring met infrastructure as code, bijvoorbeeld Terraform en Ansible;
+Je beschikt over ervaring met platform engineering binnen on-premise omgevingen;
+Kennis van security, Identity and Access Management (IAM), encryptie en Public Key Infrastructure (PKI) is een vereiste;
+Tot slot beschik je over ervaring met secret management, bij voorkeur HashiCorp Vault.
+De volgende competenties sluiten goed aan bij deze functie
+Je bent pro-actief, zelfstandig en goed in staat om prioriteiten te stellen in je werk;
+Je bent samenwerkingsgericht, communicatief vaardig en flexibel waardoor je met anderen een gezamenlijk resultaat kunt bereiken en daarbij ga je inhoudelijke discussies niet uit de weg.
+De Rijksoverheid streeft ernaar een werkgever te zijn waar iedere medewerker, ongeacht leeftijd, sekse, geaardheid, etnische afkomst en arbeidsbeperking voor wil werken. Werken aan maatschappelijke vraagstukken in divers samengestelde teams maakt ons effectiever en innovatiever. Bij Logius is daarom iedereen welkom!
+Hier kom je te werken
+Meer over Directie Productiehuis
+Het Productiehuis binnen Logius zorgt voor het beheer en de doorontwikkeling van alle voorzieningen en de infrastructuur van Logius volgens de Scaled Agile Framework (SAFe)-methodiek. In het Productiehuis zijn zes Agile Release Trains (ARTs): authenticatie en machtigen, gegevens en berichten, berichtenverkeer, gegevensgebruik, platform & connectiviteit en toegang en wallet. Samen met de andere directies realiseren we het afgestemde portfolio waar beheer een substantieel onderdeel van is. Samenwerking binnen Logius is daarom essentieel. Denk bijvoorbeeld aan samenwerking tussen architecten, tussen productmanagers en tussen inkoop en portfolio- en relatiemanagement. Binnen de ART werk je veel samen met de door-ontwikkelteams en de applicatieleverancier. Zo creëren we samen een dienstverlening met maximale toegevoegde waarde.
+Over Logius (Ministerie van BZK)
+Logius is misschien (nog) niet de naam die een belletje doet rinkelen, maar onze producten doen dat wel. DigiD en MijnOverheid zijn e-diensten die vrijwel iedereen in Nederland gebruikt. Ze worden door ons als dienst digitale overheid, onderdeel van het ministerie van Binnenlandse Zaken en Koninkrijksrelaties, ontwikkeld en beheerd. We ontwikkelen nog heel wat andere producten en diensten voor de digitale overheid en beheren complexe digitale overheidsstandaarden. We zijn actief betrokken bij belangrijke afsprakenstelsels, zoals eHerkenning. Meer weten over onze producten? Neem een kijkje op logius.nl!
+Logius werkt in het hart van de digitale overheid. En daar zijn we met zijn allen behoorlijk trots op. Iedere dag opnieuw zorgen we ervoor dat onze digitale dienstverlening partijen met elkaar in verbinding brengt; de overheid, burgers en bedrijven. We werken met ICT, maar alles draait uiteindelijk om mensen. We denken na over nieuwe kansen die het digitale tijdperk biedt. Dat doen we door in gesprek te blijven met opdrachtgevers, afnemers en ook met burgers en bedrijven. En vooral door als team Logius te leren van elkaar, kansen te zien en goede initiatieven een podium te geven. Waarom zijn we koploper in het ontwikkelen van digitale producten? Omdat Logius collega’s gedreven zijn en alle kans krijgen om te groeien. Omdat we samenwerken. Wij werken voor Nederland.
+Logius (Ministerie van BZK)
+Bijzonderheden
+Inschaling (schaal 12, €4.818 - €7.094) vindt plaats op basis van je opleiding, kennis en werkervaring.
+Een positief VOG is een vereiste voor deze vacature.
+Referenties kunnen worden opgevraagd als onderdeel van het sollicitatieproces, maar dit doen we altijd in overleg met jou.
+Logius is continu in ontwikkeling, ook nu. We verbeteren onze manier van samenwerken en richten onze organisatie toekomstbestendiger in. Voor de meeste functies heeft dit geen impact op het werk zelf, al kan de plek van teams in de organisatie veranderen. We vinden het belangrijk om hier eerlijk over te zijn. Je solliciteert bij een organisatie die continu professionaliseert én waar jouw expertise hard nodig blijft. Heb je vragen over de organisatieontwikkelingen binnen Logius? Wij beantwoorden deze graag tijdens het sollicitatiegesprek.
+Over de functiegroep Expert Iv
+Door het Functiegebouw Rijk worden medewerkers en leidinggevenden geholpen bij het maken van resultaat- en ontwikkelafspraken in functioneringsgesprekken en krijgt men inzicht in de loopbaanmogelijkheden binnen de Rijksoverheid.
+Meer informatie op Functiegebouw Rijksoverheid
+Stel gerust je vraag
+Meer informatie over deze vacature
+Kimberley van der Weijden
+kimberley.weijden@logius.nl
+0611915553
+Meer informatie over de sollicitatieprocedure
+Lorenzo Schenk
+lorenzo.schenk@logius.nl
++31 629184377
+Solliciteren
+Logius (Ministerie van BZK) nodigt je uit op hun site te solliciteren. Via onderstaande knop verlaat je deze site en ga je direct naar het sollicitatieformulier. Het Rijk hecht waarde aan een diverse en inclusieve organisatie. Werken in divers samengestelde teams maakt ons effectiever, innovatiever en het werk leuker. Eenieder wordt daarom uitgenodigd te solliciteren.
+Solliciteren op externe site
+Relevante vacatures
+Junior Java Developer - BSNK
+Logius (Ministerie van BZK)
+Den Haag
+Wo
+Hbo
+36 uur
+Schaal 10
+€3.496 - €5.535 (bruto)
+Bekijk de vacature
+DevOps Engineer - Team Wallet
+Logius (Ministerie van BZK)
+Den Haag
+Hbo
+36 uur
+Schaal 11
+€4.132 - €6.275 (bruto)
+Bekijk de vacature
+Netwerkbeheerder - Anti-DDoS
+Logius (Ministerie van BZK)
+Den Haag
+Hbo
+Wo
+36 uur
+Schaal 11
+€4.132 - €6.275 (bruto)
+Bekijk de vacature
+Scroll naar de top van de pagina
