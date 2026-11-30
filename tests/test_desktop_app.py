@@ -14,7 +14,7 @@ import socketserver
 import subprocess
 import sys
 import threading
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -335,7 +335,7 @@ def world(tmp_path):
     (home / ".job-radar").mkdir(parents=True)
     chrome = find_chrome()
     (home / ".job-radar" / "config.json").write_text(json.dumps(
-        {"repo": "o/r", "apiBase": f"http://127.0.0.1:{gh.server_address[1]}", "reminders": ["08:15", "19:15"],
+        {"repo": "o/r", "apiBase": f"http://127.0.0.1:{gh.server_address[1]}", "autoOn": False,
          "browserPath": chrome, "helperPage": base + "/badges"}))
     desk = Desk(home, chrome)
     yield {"site": base, "gh": gh, "home": home, "desk": desk, "data": data}
@@ -418,6 +418,20 @@ def test_desktop_app_end_to_end(world):
         assert json.loads((jr / "config.json").read_text())["via"] == "pipe"
         assert "search started" in (jr / "last-run.log").read_text()
 
+        # map & charts: the merge's overview.json comes along, is kept for the next start, and filters live
+        page.wait_for_selector("#overview .ov-map svg")
+        assert (jr / "overview.json").read_text() == (world["data"] / "overview.json").read_text()
+        assert page.is_visible("#ov-refresh")
+        open_now = sum(1 for r in json.loads((jr / "overview.json").read_text())["jobs"] if not r[7])
+        assert open_now >= n
+        def summary():
+            return int(re.sub(r"\D", "", page.text_content("#overview .ov-sum b")))
+        assert summary() == open_now
+        page.click("#overview button:has-text('None')")
+        assert summary() == 0
+        page.click("#overview button:has-text('All fields')")
+        assert summary() == open_now
+
         # GitHub fails the upload: the results stay on the computer and go with the next search
         gh.fail_puts = 1
         status = search_and_wait(page)
@@ -435,6 +449,32 @@ def test_desktop_app_end_to_end(world):
         assert status.startswith("Done:"), status + "\n" + log
         assert "GitHub calls go through curl" in log, log
         assert len(gh.puts) == 4 and len(gh.dispatches) == 3
+
+        # Refresh, outside a search, gets the newest map & charts through curl
+        (jr / "overview.json").unlink()
+        page.click("#ov-refresh")
+        page.wait_for_function("document.querySelector('#log').textContent.includes('map & charts refreshed')", timeout=60000)
+        assert (jr / "overview.json").exists()
+
+        # an automatic search that was due while the app was closed runs as soon as it opens again
+        slot = datetime.now() - timedelta(minutes=1)
+        cfg = json.loads((jr / "config.json").read_text())
+        cfg.update(autoOn=True, autoTimes=[slot.strftime("%H:%M")], autoDone="2026-01-01 00:00", autoGraceMs=0)
+        cfg["last"]["at"] = (datetime.now(timezone.utc) - timedelta(hours=1)).isoformat()
+        (jr / "config.json").write_text(json.dumps(cfg))
+        page.reload(wait_until="domcontentloaded")
+        page.wait_for_selector("#gate-btn:not([hidden])")
+        page.click("#gate-btn")
+        # the saved map & charts show before anything else happens
+        page.wait_for_selector("#overview .ov-map svg")
+        page.wait_for_function("!document.querySelector('#go').disabled && /^(Done|Sent|Something|Couldn|The )/.test(document.querySelector('#status').textContent)",
+                               timeout=240000)
+        status, log = page.text_content("#status"), page.text_content("#log")
+        assert status.startswith("Done:"), status + "\n" + log
+        assert f"the automatic search planned for {slot.strftime('%Y-%m-%d %H:%M')}" in log, log
+        assert len(gh.puts) == 5 and len(gh.dispatches) == 4
+        assert any("(automatic search)" in x for x in page.evaluate("window.__notes"))
+        assert json.loads((jr / "config.json").read_text())["autoDone"] == slot.strftime("%Y-%m-%d %H:%M")
     finally:
         b.close()
         pw.stop()
