@@ -337,10 +337,12 @@ export function b64ToText(b64) {
 
 export class Tab {
   static async open(cdp, userAgent) {
-    const { targetId } = await cdp.send('Target.createTarget', { url: 'about:blank' });
+    // its own window: a tab behind another one counts as hidden, and hidden pages don't load more on scroll
+    const { targetId } = await cdp.send('Target.createTarget', { url: 'about:blank', newWindow: true });
     const { sessionId } = await cdp.send('Target.attachToTarget', { targetId, flatten: true });
     const tab = new Tab(cdp, targetId, sessionId);
     await tab.send('Page.enable');
+    await tab.send('Emulation.setFocusEmulationEnabled', { enabled: true }).catch(() => {});
     await tab.send('Network.enable');
     if (userAgent) await tab.send('Network.setUserAgentOverride', { userAgent, acceptLanguage: 'nl-NL,nl;q=0.9,en;q=0.8' });
     return tab;
@@ -405,10 +407,14 @@ export class Tab {
 //                     messages between its stdin/stdout and the socket (PowerShell on Windows)
 // portFile + readFile: Chrome also writes its port into <profile>/DevToolsActivePort; reading it
 // covers a browser that keeps its stderr to itself. Delete the old file before calling.
-// the cache stays small (64 MB): this browser only ever visits the same two dozen job sites
+// the cache stays small (64 MB): this browser only ever visits the same two dozen job sites.
+// The three sites read side by side must all count as on screen, or pages that load more jobs as you
+// scroll stop after the first batch (Tempo-Team gave 15 of ~309): no throttling of background pages.
 export const BROWSER_ARGS = ['--no-first-run', '--no-default-browser-check', '--disable-background-networking',
   '--disable-sync', '--disable-gpu', '--window-size=1366,900', '--lang=nl-NL',
-  '--disk-cache-size=67108864', '--disable-gpu-shader-disk-cache'];
+  '--disk-cache-size=67108864', '--disable-gpu-shader-disk-cache',
+  '--disable-background-timer-throttling', '--disable-renderer-backgrounding', '--disable-backgrounding-occluded-windows',
+  '--disable-features=CalculateNativeWinOcclusion'];
 
 export async function launchBrowser(spawn, browserPath, profileDir, opts = {}) {
   const { headless = true, via = 'websocket', relay, portFile, readFile, timeoutMs = 30000 } = opts;
@@ -552,7 +558,15 @@ async function openPage(tab, url, cfg, signal) {
   }
   await sleep(400);
   if (await dismissCookies(tab)) await sleep(400);
-  const title = String(await tab.expr('document.title').catch(() => '') || '');
+  const titleNow = async () => String(await tab.expr('document.title').catch(() => '') || '');
+  let title = await titleNow();
+  // a "please wait" page (Science at Work's "Even geduld...") often clears by itself after a few seconds,
+  // as it does for a person: give it that time. Nothing gets clicked; if it stays, the site counts as blocked.
+  for (let i = 0; i < 10 && BLOCKED_TITLE.test(title); i++) {
+    await sleep(1500);
+    title = await titleNow();
+    if (!BLOCKED_TITLE.test(title)) { status = 200; await sleep(800); if (await dismissCookies(tab)) await sleep(400); }
+  }
   if (BLOCKED_TITLE.test(title)) throw new Blocked(`blocked/challenge page (${title.slice(0, 60)})`);
   if ([401, 403, 429].includes(status)) throw new Blocked(`HTTP ${status}`);
   if (status >= 500) throw new Error(`HTTP ${status} on ${url}`);

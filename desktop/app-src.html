@@ -172,6 +172,7 @@ footer p{margin:0}
           <small>Found by itself. Only fill this in if you want another Chrome or Edge.</small>
           <input type="text" id="f-browser" spellcheck="false">
         </label>
+        <p class="help" id="where"></p>
         <div class="controls"><button class="go" type="submit">Save</button><p class="saved" id="saved"></p></div>
       </form>
     </div>
@@ -215,14 +216,15 @@ const DEFAULT_CFG = {
   reminders: ['08:15', '19:15'], remindersOn: true, last: null,
 };
 const S = {
-  desktop: null, platform: '', home: '', sep: '/', full: false, cfg: { ...DEFAULT_CFG },
+  desktop: null, platform: '', home: '', sep: '/', base: '', full: false, cfg: { ...DEFAULT_CFG },
   running: false, abort: null, merging: false,
   conf: EMBED.sources, sources: (EMBED.sources.sources || []).filter((s) => !s.disabled),
   states: {}, logLines: [], fired: new Set(), done: 0,
 };
 try { for (const k of JSON.parse(localStorage.getItem('jr-fired') || '[]')) S.fired.add(k); } catch (e) { /* no storage: reminders may repeat after a reload */ }
 
-const P = (...parts) => [S.home, '.job-radar', ...parts].join(S.sep);
+// S.base: where the app keeps its data (settings, browser profile, results): D:\JobRadar on a PC that has a D: drive
+const P = (...parts) => [S.base, ...parts].join(S.sep);
 
 // --- small UI helpers
 function log(msg) {
@@ -619,15 +621,38 @@ const FETCH_JS = `async ([method, url, headers, body]) => {
   return { status: r.status, text: await r.text() };
 }`;
 
+// GitHub's own pages forbid page scripts to call out (CSP default-src 'none'), so the calls run from
+// the radar's Pages site (as the phone page does), else from a blank page: the API allows CORS from anywhere.
+// Returns null when neither works; then curl does the GitHub part.
+const helperPage = () => {
+  if (S.cfg.helperPage) return S.cfg.helperPage;
+  const [owner, repo] = S.cfg.repo.split('/');
+  return `https://${String(owner).toLowerCase()}.github.io/${repo}/style.css`;
+};
+
 async function githubViaBrowser(browser) {
   const tab = await Tab.open(browser.cdp);
-  // from GitHub's own page the calls are same-origin: no CORS questions
-  try { await tab.goto(S.cfg.apiBase.replace(/\/$/, '') + '/', 30000); } catch (e) { log('GitHub page: ' + e.message); }
-  return async (method, url, headers, body) => {
-    try { return await tab.evaluate(FETCH_JS, [method, url, headers, body]); } catch (e) {
-      throw new Problem(/Failed to fetch|NetworkError|ERR_/i.test(e.message) ? "Couldn't reach GitHub - is the internet on?" : e.message);
+  const call = (method, url, headers, body) => tab.evaluate(FETCH_JS, [method, url, headers, body]);
+  const api = S.cfg.apiBase.replace(/\/$/, '');
+  const auth = { Authorization: `Bearer ${S.cfg.token}`, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' };
+  for (const page of [helperPage(), 'about:blank']) {
+    try { await tab.goto(page, 20000); } catch (e) { log(`helper page ${page}: ${e.message}`); continue; }
+    try {
+      // a real call with the token, so the CORS check for the later ones is covered too
+      const r = await call('GET', `${api}/repos/${S.cfg.repo}`, auth, null);
+      log(`GitHub calls go through the browser (from ${page}, test call ${r.status})`);
+      return async (method, url, headers, body) => {
+        try { return await call(method, url, headers, body); } catch (e) {
+          log(`GitHub call ${method} ${url.replace(api, '')} failed: ${e.message}`);
+          throw new Problem(/Failed to fetch|NetworkError|ERR_/i.test(e.message) ? "Couldn't reach GitHub - is the internet on?" : e.message);
+        }
+      };
+    } catch (e) {
+      log(`GitHub from the browser (${page}) didn't work: ${e.message}`);
     }
-  };
+  }
+  await tab.close().catch(() => {});
+  return null;
 }
 
 async function githubViaCurl() {
@@ -644,7 +669,10 @@ async function githubViaCurl() {
     const conf = Object.entries(headers).map(([k, val]) => `header = "${k}: ${val}"`).join('\n') + '\n';
     const r = await runProc(curl, args, conf);
     const m = r.stdout.match(/\n#status=(\d{3})\s*$/);
-    if (!m || m[1] === '000') throw new Problem("Couldn't reach GitHub - is the internet on? " + String(r.stderr || '').trim().slice(0, 160));
+    if (!m || m[1] === '000') {
+      log(`curl ${method} ${url}: code ${r.code}, ${String(r.stderr || '').trim().slice(0, 300) || 'no output'}`);
+      throw new Problem("Couldn't reach GitHub - is the internet on? " + String(r.stderr || '').trim().slice(0, 160));
+    }
     return { status: +m[1], text: r.stdout.slice(0, m.index) };
   };
 }
@@ -785,8 +813,12 @@ async function search() {
     log('browser program: ' + path);
     setStatus('Starting the browser in the background…');
     browser = await connectBrowser(path);
-    let request = browser ? await githubViaBrowser(browser) : await githubViaCurl();
-    if (!request) throw new Problem("The browser didn't connect and there's no other way to reach GitHub here. The log below says what happened.");
+    let request = browser ? await githubViaBrowser(browser) : null;
+    if (!request) {
+      request = await githubViaCurl();
+      if (request) log('GitHub calls go through curl');
+    }
+    if (!request) throw new Problem("Couldn't find a way to reach GitHub from this computer. The log below says what happened.");
     const gh = new GitHub(request);
 
     setStatus('Getting the list of sites…');
@@ -827,7 +859,9 @@ async function search() {
     await sendOutbox(gh);
     await mergeAndShow(gh, payload);
   } catch (e) {
-    const msg = e instanceof Problem ? e.message : `Something went wrong: ${e.message}`;
+    const msg = e instanceof Problem ? e.message
+      : /ENOSPC/.test(e.message) ? `The drive with ${S.base} is full - free some space and search again.`
+      : `Something went wrong: ${e.message}`;
     log('stopped: ' + (e.stack || e.message));
     setStatus(msg + ((await waitingFiles().catch(() => [])).length ? ' The jobs that were read are kept and go with the next search.' : ''));
     setProgress(0);
@@ -943,10 +977,33 @@ function gate(text, label, action) {
   b.onclick = action || null;
 }
 
+// C: is nearly full on his PC, so on Windows the data goes to D:\JobRadar when there is a D: drive;
+// otherwise (or if D: can't be written) to .job-radar in the home folder
+async function pickBase() {
+  const fs = S.desktop.fs;
+  const home = [S.home, '.job-radar'].join(S.sep);
+  if (S.platform !== 'win32') return home;
+  const d = 'D:\\JobRadar';
+  try {
+    if (!(await fs.exists('D:\\'))) return home;
+    await fs.mkdir(d, { recursive: true });
+    // settings from a start before this change come along
+    if (!(await fs.exists(d + '\\config.json')) && (await fs.exists(home + '\\config.json'))) {
+      await fs.copyFile(home + '\\config.json', d + '\\config.json');
+    }
+    return d;
+  } catch (e) {
+    log("D: isn't usable, keeping the data in the home folder: " + e.message);
+    return home;
+  }
+}
+
 async function boot() {
   const d = S.desktop;
   S.home = await d.os.homedir();
   S.sep = S.platform === 'win32' ? '\\' : '/';
+  S.base = await pickBase();
+  $('where').textContent = `The app keeps its data (settings, its own browser, the last results) in ${S.base}: about 100 MB at most.`;
   S.full = true;
   $('gate').hidden = true;
   await loadConfig();

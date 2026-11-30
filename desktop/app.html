@@ -172,6 +172,7 @@ footer p{margin:0}
           <small>Found by itself. Only fill this in if you want another Chrome or Edge.</small>
           <input type="text" id="f-browser" spellcheck="false">
         </label>
+        <p class="help" id="where"></p>
         <div class="controls"><button class="go" type="submit">Save</button><p class="saved" id="saved"></p></div>
       </form>
     </div>
@@ -194,7 +195,7 @@ footer p{margin:0}
   </footer>
 </main>
 
-<script type="application/json" id="embedded">{"sources": {"_readme": ["One entry per site. mode = single | pages | loadmore | scroll | capture | fetchhtml | workday.", "include/exclude are regexes tested against each link's full URL; only matching links count as jobs.", "kind: agency (step-up mostly), company (a lead's own site), board (job board/aggregator).", "optional: true = an unverified or often-empty page; an empty result is shown but not reported as a problem.", "Check a source by hand: python scraper/radar.py --only \u003cid> --dry-run --no-details -v", "note: why a source is set up the way it is. optional sources don't count as problems when empty, skipped or blocked.", "partial: true = only part of the list is read (e.g. page 1); its jobs are marked gone only after 30 days unseen.", "no_details: true = don't try to save the ad text (the ad pages are blocked too).", "The desktop app (desktop/app.html) reads every source on his own computer when he presses Search now, sends the result to docs/data/inbox/ and starts a run with only=inbox to merge it.", "app: settings that apply only in the desktop app, e.g. {\"max_pages\": 12} where GitHub's servers get blocked after page 1."], "defaults": {"max_pages": 40}, "sources": [{"id": "randstad", "name": "Randstad (50 km, logistiek/productie/techniek/ICT...)", "kind": "agency", "mode": "loadmore", "url": "https://www.randstad.nl/vacatures?locatie=Zwolle&afstand=50&vakgebied=Logistiek&vakgebied=Industrieel%20%2F%20Productie&vakgebied=Techniek&vakgebied=ICT&vakgebied=Engineering&vakgebied=Overig&vakgebied=Schoonmaak&vakgebied=Supply%20chain%20%26%20procurement", "include": ["randstad\\.nl/vacatures/\\d+/"], "loadmore_text": "^toon volgende", "max_clicks": 20}, {"id": "tempo-team", "name": "Tempo-Team (50 km)", "kind": "agency", "mode": "scroll", "url": "https://www.tempo-team.nl/vacatures?locatie=Zwolle&afstand=50", "include": ["tempo-team\\.nl/vacatures/\\d+"], "max_scrolls": 40}, {"id": "olympia", "name": "Olympia (50 km)", "kind": "agency", "mode": "pages", "url_template": "https://www.olympia.nl/zoeken?lat=52.5167747&lon=6.083021899999999&range=50&loc=Zwolle&page={page}", "include": ["olympia\\.nl/vacature/"], "exclude": ["/sollicitatie"], "max_pages": 45, "optional": true, "note": "blocks GitHub's servers and Claude's web reader (28 Nov). Filled from your own browser with the 'Send to radar' bookmark (docs/send-to-radar.js); the GitHub attempt stays in case the block lifts", "no_details": true}, {"id": "youngcapital", "name": "YoungCapital (Zwolle area)", "kind": "agency", "mode": "pages", "url": "https://www.youngcapital.nl/vacatures-in/zwolle", "url_template": "https://www.youngcapital.nl/vacatures-in/zwolle/{page}", "include": ["youngcapital\\.nl/vacatures/\\d+-"], "max_pages": 20}, {"id": "startpeople", "name": "Start People (50 km)", "kind": "agency", "mode": "pages", "url_template": "https://www.startpeople.nl/vacatures?page={page}&location=Zwolle&radius=50000", "include": ["startpeople\\.nl/vacatures/[a-z0-9-]+-\\d{6,}(?:[?#/]|$)"], "max_pages": 35}, {"id": "adecco", "name": "Adecco (50 km)", "kind": "agency", "mode": "capture", "url_template": "https://www.adecco.com/nl-nl/vacatures?jobLocation=Zwolle%2C+Netherlands&radius=50&pg={page}", "capture": {"url": "/api/data/jobs/summarized", "request_contains": "Zwolle", "items": "jobs", "link": "https://www.adecco.com/nl-nl/vacature/{slug:jobTitle}-{slug:cityName}/{lower:jobId}", "title": "jobTitle", "pay": {"min": "minsalary", "max": "maxsalary", "unit": "salaryTimeScale"}, "text": ["cityName", "workMinHours", "workMaxHours", "contractTypeTitle", "educationLevelTitle", "shiftTitles", "postedDate"]}, "max_pages": 15}, {"id": "manpower", "name": "Manpower (50 km)", "kind": "agency", "mode": "pages", "url_template": "https://www.manpower.nl/nl/zoek-vacatures?page={page}&latitude=52.5167747&longitude=6.083021899999999&place=Zwolle%2C+Netherlands&selectedDistance=50&ids=%7BselectedDistance%3A%5B0-50+km%5D%7D&sf=radius", "include": ["manpower\\.nl/nl/vacatures/\\d+/"], "max_pages": 35}, {"id": "otto", "name": "OTTO Work Force (50 km)", "kind": "agency", "mode": "single", "url": "https://www.ottoworkforce.eu/en/jobs?country=Netherlands&city=Zwolle&citySelected=1&distance=50&page=1&results=50", "include": ["ottoworkforce\\.eu/en/jobs/\\d+-"]}, {"id": "randstad-scania", "name": "Scania via Randstad", "kind": "company", "mode": "single", "url": "https://www.randstad.nl/werken-bij/scania", "include": ["randstad\\.nl/vacatures/\\d+/"]}, {"id": "randstad-fokker", "name": "GKN Fokker via Randstad (search 'fokker')", "kind": "company", "mode": "loadmore", "url": "https://www.randstad.nl/vacatures?zoekterm=fokker", "include": ["randstad\\.nl/vacatures/\\d+/"], "loadmore_text": "^toon volgende", "max_clicks": 5, "optional": true}, {"id": "topicus", "name": "Topicus (werkenbijtopicus.nl)", "kind": "company", "mode": "pages", "url": "https://www.werkenbijtopicus.nl/vacatures", "url_template": "https://www.werkenbijtopicus.nl/vacatures/page/{page}", "include": ["werkenbijtopicus\\.nl/vacature/\\d+/"], "max_pages": 12}, {"id": "sqills", "name": "Sqills careers", "kind": "company", "mode": "single", "url": "https://careers.sqills.com/vacancies", "include": ["careers\\.sqills\\.com/o/"]}, {"id": "careervalue", "name": "Career Value (junior / starter / trainee)", "kind": "board", "mode": "fetchhtml", "url": "https://www.careervalue.nl/vacatures/", "fetch_templates": ["/jm-ajax/get_listings/?per_page=100&page={page}&search_keywords=junior", "/jm-ajax/get_listings/?per_page=100&page={page}&search_keywords=starter", "/jm-ajax/get_listings/?per_page=100&page={page}&search_keywords=trainee"], "json_field": "html", "include": ["careervalue\\.nl/vacatures/[^/]+/[^/]+"], "max_pages": 4, "optional": true, "note": "Cloudflare 'Even geduld' page blocks GitHub's servers (28 Nov) - kept in case it lifts"}, {"id": "trainee-company", "name": "The Trainee Company", "kind": "company", "mode": "single", "url": "https://www.thetraineecompany.nl/vacatures", "include": ["thetraineecompany\\.nl/vacatures/[a-z0-9-]+(?:[?#]|/?$)"]}, {"id": "trinamics", "name": "Trinamics (technical, NL-wide)", "kind": "agency", "mode": "pages", "url_template": "https://www.trinamics.nl/nl/technische-vacatures?page={page}", "include": ["trinamics\\.nl/nl/vacancies/"], "max_pages": 25}, {"id": "rabobank-starters", "name": "Rabobank starters / Early Career", "kind": "company", "mode": "single", "url": "https://rabobank.jobs/nl/vacatures/?job_type[]=starters", "include": ["rabobank\\.jobs/nl/vacature/"], "optional": true, "note": "rabobank.jobs answers 403 to GitHub's servers (28 Nov): the morning review reads it instead; kept here in case it lifts"}, {"id": "science-at-work", "name": "Science at Work (lab / life sciences)", "kind": "agency", "mode": "pages", "url_template": "https://www.scienceatwork.nl/vacatures?page={page}", "include": ["scienceatwork\\.nl/job/"], "max_pages": 1, "note": "page 2+ gets a Cloudflare check from GitHub's servers (28 Nov): the GitHub run reads page 1, the desktop app reads them all", "partial": true, "optional": true, "app": {"max_pages": 12}}, {"id": "picnic-nl", "name": "Picnic (NL jobs)", "kind": "company", "mode": "loadmore", "url": "https://jobs.picnic.app/en/vacancies", "include": ["jobs\\.picnic\\.app/en/vacancies/[A-Z0-9]{6,}/.+/netherlands(?:[?#]|/?$)"], "loadmore_text": "^show (10 )?more$", "max_clicks": 40}, {"id": "demcon", "name": "Demcon (via Magnet.me)", "kind": "company", "mode": "single", "url": "https://magnet.me/nl-NL/bedrijf/demcon/vacatures?tags=job", "include": ["magnet\\.me/nl-NL/vacature/\\d+/"], "scrolls": 4, "optional": true}, {"id": "mploy", "name": "Mploy Associates (via Magnet.me)", "kind": "company", "mode": "single", "url": "https://magnet.me/nl-NL/bedrijf/mploy-associates/vacatures?tags=job", "include": ["magnet\\.me/nl-NL/vacature/\\d+/"], "scrolls": 4, "optional": true}, {"id": "laborie", "name": "Laborie (Jobvite)", "kind": "company", "mode": "single", "url": "https://jobs.jobvite.com/laborie/jobs", "include": ["jobs\\.jobvite\\.com/laborie/job/"], "optional": true}, {"id": "ats-global", "name": "ATS Global careers", "kind": "company", "mode": "single", "url": "https://jobs.ats-global.com/", "include": ["jobs\\.ats-global\\.com/.+/.+"], "exclude": ["/(login|register|privacy|cookie|contact|candidate|author|category|tag|page|feed)(/|$)"], "optional": true, "note": "28 Nov: only an /author/ link matched - excluded; empty is fine (optional)"}, {"id": "nedfinity", "name": "Nedfinity careers", "kind": "company", "mode": "single", "url": "https://www.nedfinity.com/careers", "include": ["nedfinity\\.com/.*(vacature|vacancies|vacancy|jobs?|careers)/.+"], "optional": true}]}, "extract": "(args) => {\n  const inc = (args.include || []).map(s => new RegExp(s, 'i'));\n  const exc = (args.exclude || []).map(s => new RegExp(s, 'i'));\n  const isJob = (href) => (!inc.length || inc.some(r => r.test(href))) && !exc.some(r => r.test(href));\n  const clean = (h) => { try { const u = new URL(h, location.href); u.hash = ''; return u.href; } catch (e) { return null; } };\n  const out = new Map();\n  for (const a of document.querySelectorAll('a[href]')) {\n    const href = clean(a.getAttribute('href'));\n    if (!href || !isJob(href)) continue;\n    // walk up to the card that holds the job's details, but stop before a box\n    // that also holds another job (that would be the whole list)\n    let card = a, text = (a.innerText || '').trim();\n    for (let i = 0; i \u003c 7 && card.parentElement; i++) {\n      const p = card.parentElement;\n      const t = (p.innerText || '').trim();\n      if (t.length > 1500) break;\n      let other = false;\n      for (const b of p.querySelectorAll('a[href]')) {\n        const h = clean(b.getAttribute('href'));\n        if (h && h !== href && isJob(h)) { other = true; break; }\n      }\n      if (other) break;\n      card = p; text = t;\n      if (t.length > 120 && /\\d/.test(t)) break;\n    }\n    // the card's own heading is the most reliable title (first lines are often badges like \"Technisch\" or \"Nieuw\")\n    let heading = '';\n    for (const h of card.querySelectorAll('h1, h2, h3, h4, h5, [role=heading]')) {\n      const t = (h.innerText || '').trim().split('\\n')[0];\n      if (t.length > 3) { heading = t; break; }\n    }\n    const title = (heading || (a.innerText || '').trim().split('\\n')[0] || text.split('\\n')[0] || '').slice(0, 160);\n    const prev = out.get(href);\n    if (!prev || text.length > prev.text.length) {\n      out.set(href, { url: href, title, text: text.replace(/\\s+\\n/g, '\\n').replace(/[ \\t]+/g, ' ').slice(0, 600) });\n    }\n  }\n  return [...out.values()];\n}\n", "relay": "# Job radar relay (Windows): passes DevTools messages between the app and the browser's socket,\n# because the app's page may not open the socket itself.\n#   in  (stdin):  one JSON message per line, plain ASCII (the app escapes anything else)\n#   out (stdout): '#ready' once connected, then one base64 line per message from the browser,\n#                 so the console code page can't mangle job titles with accents\n# Stops when the app closes stdin or the browser closes the socket.\n# Run as: powershell -NoLogo -NoProfile -NonInteractive -WindowStyle Hidden -ExecutionPolicy Bypass -File relay.ps1 -Url ws://...\nparam([Parameter(Mandatory = $true)][string]$Url)\n$ErrorActionPreference = 'Stop'\n$none = [System.Threading.CancellationToken]::None\n$utf8 = New-Object System.Text.UTF8Encoding($false)\n$stdin = New-Object System.IO.StreamReader([Console]::OpenStandardInput(), $utf8)\n$stdout = [Console]::OpenStandardOutput()\n\nfunction Send-Line([string]$text) {\n  $bytes = [System.Text.Encoding]::ASCII.GetBytes($text + \"`n\")\n  $stdout.Write($bytes, 0, $bytes.Length)\n  $stdout.Flush()\n}\n\n$ws = New-Object System.Net.WebSockets.ClientWebSocket\n# the browser is on this computer: never route it through a proxy\n$ws.Options.Proxy = $null\n$ws.Options.KeepAliveInterval = [TimeSpan]::FromSeconds(30)\n$ws.ConnectAsync([Uri]$Url, $none).GetAwaiter().GetResult()\nSend-Line '#ready'\n\n$buf = New-Object byte[] 1048576\n$msg = New-Object System.IO.MemoryStream\n$reading = $stdin.ReadLineAsync()\n$receiving = $ws.ReceiveAsync([ArraySegment[byte]]::new($buf), $none)\ntry {\n  while ($true) {\n    [void][System.Threading.Tasks.Task]::WaitAny([System.Threading.Tasks.Task[]]@($reading, $receiving), 1000)\n    if ($reading.IsCompleted) {\n      $line = $reading.GetAwaiter().GetResult()\n      if ($null -eq $line) { break }\n      if ($line.Length -gt 0) {\n        $bytes = $utf8.GetBytes($line)\n        $ws.SendAsync([ArraySegment[byte]]::new($bytes), [System.Net.WebSockets.WebSocketMessageType]::Text, $true, $none).GetAwaiter().GetResult()\n      }\n      $reading = $stdin.ReadLineAsync()\n    }\n    if ($receiving.IsCompleted) {\n      $r = $receiving.GetAwaiter().GetResult()\n      if ($r.MessageType -eq [System.Net.WebSockets.WebSocketMessageType]::Close) { break }\n      $msg.Write($buf, 0, $r.Count)\n      # a big answer comes in several frames: send it on only when it's whole\n      if ($r.EndOfMessage) {\n        Send-Line ([Convert]::ToBase64String($msg.GetBuffer(), 0, [int]$msg.Length))\n        $msg.SetLength(0)\n      }\n      $receiving = $ws.ReceiveAsync([ArraySegment[byte]]::new($buf), $none)\n    }\n  }\n} finally {\n  if ($ws.State -eq [System.Net.WebSockets.WebSocketState]::Open) {\n    try { [void]$ws.CloseAsync([System.Net.WebSockets.WebSocketCloseStatus]::NormalClosure, '', $none).Wait(2000) } catch { }\n  }\n}\n"}</script>
+<script type="application/json" id="embedded">{"sources": {"_readme": ["One entry per site. mode = single | pages | loadmore | scroll | capture | fetchhtml | workday.", "include/exclude are regexes tested against each link's full URL; only matching links count as jobs.", "kind: agency (step-up mostly), company (a lead's own site), board (job board/aggregator).", "optional: true = an unverified or often-empty page; an empty result is shown but not reported as a problem.", "Check a source by hand: python scraper/radar.py --only \u003cid> --dry-run --no-details -v", "note: why a source is set up the way it is. optional sources don't count as problems when empty, skipped or blocked.", "partial: true = only part of the list is read (e.g. page 1); its jobs are marked gone only after 30 days unseen.", "no_details: true = don't try to save the ad text (the ad pages are blocked too).", "The desktop app (desktop/app.html) reads every source on his own computer when he presses Search now, sends the result to docs/data/inbox/ and starts a run with only=inbox to merge it.", "app: settings that apply only in the desktop app, e.g. {\"max_pages\": 12} where GitHub's servers get blocked after page 1."], "defaults": {"max_pages": 40}, "sources": [{"id": "randstad", "name": "Randstad (50 km, logistiek/productie/techniek/ICT...)", "kind": "agency", "mode": "loadmore", "url": "https://www.randstad.nl/vacatures?locatie=Zwolle&afstand=50&vakgebied=Logistiek&vakgebied=Industrieel%20%2F%20Productie&vakgebied=Techniek&vakgebied=ICT&vakgebied=Engineering&vakgebied=Overig&vakgebied=Schoonmaak&vakgebied=Supply%20chain%20%26%20procurement", "include": ["randstad\\.nl/vacatures/\\d+/"], "loadmore_text": "^toon volgende", "max_clicks": 20}, {"id": "tempo-team", "name": "Tempo-Team (50 km)", "kind": "agency", "mode": "scroll", "url": "https://www.tempo-team.nl/vacatures?locatie=Zwolle&afstand=50", "include": ["tempo-team\\.nl/vacatures/\\d+"], "max_scrolls": 40}, {"id": "olympia", "name": "Olympia (50 km)", "kind": "agency", "mode": "pages", "url_template": "https://www.olympia.nl/zoeken?lat=52.5167747&lon=6.083021899999999&range=50&loc=Zwolle&page={page}", "include": ["olympia\\.nl/vacature/"], "exclude": ["/sollicitatie"], "max_pages": 45, "optional": true, "note": "blocks GitHub's servers and Claude's web reader (28 Nov). Filled from your own browser with the 'Send to radar' bookmark (docs/send-to-radar.js); the GitHub attempt stays in case the block lifts", "no_details": true}, {"id": "youngcapital", "name": "YoungCapital (Zwolle area)", "kind": "agency", "mode": "pages", "url": "https://www.youngcapital.nl/vacatures-in/zwolle", "url_template": "https://www.youngcapital.nl/vacatures-in/zwolle/{page}", "include": ["youngcapital\\.nl/vacatures/\\d+-"], "max_pages": 20}, {"id": "startpeople", "name": "Start People (50 km)", "kind": "agency", "mode": "pages", "url_template": "https://www.startpeople.nl/vacatures?page={page}&location=Zwolle&radius=50000", "include": ["startpeople\\.nl/vacatures/[a-z0-9-]+-\\d{6,}(?:[?#/]|$)"], "max_pages": 35}, {"id": "adecco", "name": "Adecco (50 km)", "kind": "agency", "mode": "capture", "url_template": "https://www.adecco.com/nl-nl/vacatures?jobLocation=Zwolle%2C+Netherlands&radius=50&pg={page}", "capture": {"url": "/api/data/jobs/summarized", "request_contains": "Zwolle", "items": "jobs", "link": "https://www.adecco.com/nl-nl/vacature/{slug:jobTitle}-{slug:cityName}/{lower:jobId}", "title": "jobTitle", "pay": {"min": "minsalary", "max": "maxsalary", "unit": "salaryTimeScale"}, "text": ["cityName", "workMinHours", "workMaxHours", "contractTypeTitle", "educationLevelTitle", "shiftTitles", "postedDate"]}, "max_pages": 15}, {"id": "manpower", "name": "Manpower (50 km)", "kind": "agency", "mode": "pages", "url_template": "https://www.manpower.nl/nl/zoek-vacatures?page={page}&latitude=52.5167747&longitude=6.083021899999999&place=Zwolle%2C+Netherlands&selectedDistance=50&ids=%7BselectedDistance%3A%5B0-50+km%5D%7D&sf=radius", "include": ["manpower\\.nl/nl/vacatures/\\d+/"], "max_pages": 35}, {"id": "otto", "name": "OTTO Work Force (50 km)", "kind": "agency", "mode": "single", "url": "https://www.ottoworkforce.eu/en/jobs?country=Netherlands&city=Zwolle&citySelected=1&distance=50&page=1&results=50", "include": ["ottoworkforce\\.eu/en/jobs/\\d+-"]}, {"id": "randstad-scania", "name": "Scania via Randstad", "kind": "company", "mode": "single", "url": "https://www.randstad.nl/werken-bij/scania", "include": ["randstad\\.nl/vacatures/\\d+/"]}, {"id": "randstad-fokker", "name": "GKN Fokker via Randstad (search 'fokker')", "kind": "company", "mode": "loadmore", "url": "https://www.randstad.nl/vacatures?zoekterm=fokker", "include": ["randstad\\.nl/vacatures/\\d+/"], "loadmore_text": "^toon volgende", "max_clicks": 5, "optional": true}, {"id": "topicus", "name": "Topicus (werkenbijtopicus.nl)", "kind": "company", "mode": "pages", "url": "https://www.werkenbijtopicus.nl/vacatures", "url_template": "https://www.werkenbijtopicus.nl/vacatures/page/{page}", "include": ["werkenbijtopicus\\.nl/vacature/\\d+/"], "max_pages": 12}, {"id": "sqills", "name": "Sqills careers", "kind": "company", "mode": "single", "url": "https://careers.sqills.com/vacancies", "include": ["careers\\.sqills\\.com/o/"]}, {"id": "careervalue", "name": "Career Value (junior / starter / trainee)", "kind": "board", "mode": "fetchhtml", "url": "https://www.careervalue.nl/vacatures/", "fetch_templates": ["/jm-ajax/get_listings/?per_page=100&page={page}&search_keywords=junior", "/jm-ajax/get_listings/?per_page=100&page={page}&search_keywords=starter", "/jm-ajax/get_listings/?per_page=100&page={page}&search_keywords=trainee"], "json_field": "html", "include": ["careervalue\\.nl/vacatures/[^/]+/[^/]+"], "max_pages": 4, "optional": true, "note": "Cloudflare 'Even geduld' page blocks GitHub's servers (28 Nov) - kept in case it lifts"}, {"id": "trainee-company", "name": "The Trainee Company", "kind": "company", "mode": "single", "url": "https://www.thetraineecompany.nl/vacatures", "include": ["thetraineecompany\\.nl/vacatures/[a-z0-9-]+(?:[?#]|/?$)"]}, {"id": "trinamics", "name": "Trinamics (technical, NL-wide)", "kind": "agency", "mode": "pages", "url_template": "https://www.trinamics.nl/nl/technische-vacatures?page={page}", "include": ["trinamics\\.nl/nl/vacancies/"], "max_pages": 25}, {"id": "rabobank-starters", "name": "Rabobank starters / Early Career", "kind": "company", "mode": "single", "url": "https://rabobank.jobs/nl/vacatures/?job_type[]=starters", "include": ["rabobank\\.jobs/nl/vacature/"], "optional": true, "note": "rabobank.jobs answers 403 to GitHub's servers (28 Nov): the morning review reads it instead; kept here in case it lifts"}, {"id": "science-at-work", "name": "Science at Work (lab / life sciences)", "kind": "agency", "mode": "pages", "url_template": "https://www.scienceatwork.nl/vacatures?page={page}", "include": ["scienceatwork\\.nl/job/"], "max_pages": 1, "note": "page 2+ gets a Cloudflare check from GitHub's servers (28 Nov): the GitHub run reads page 1, the desktop app reads them all", "partial": true, "optional": true, "app": {"max_pages": 12, "polite_ms": [4000, 8000]}}, {"id": "picnic-nl", "name": "Picnic (NL jobs)", "kind": "company", "mode": "loadmore", "url": "https://jobs.picnic.app/en/vacancies", "include": ["jobs\\.picnic\\.app/en/vacancies/[A-Z0-9]{6,}/.+/netherlands(?:[?#]|/?$)"], "loadmore_text": "^show (10 )?more$", "max_clicks": 40}, {"id": "demcon", "name": "Demcon (via Magnet.me)", "kind": "company", "mode": "single", "url": "https://magnet.me/nl-NL/bedrijf/demcon/vacatures?tags=job", "include": ["magnet\\.me/nl-NL/vacature/\\d+/"], "scrolls": 4, "optional": true}, {"id": "mploy", "name": "Mploy Associates (via Magnet.me)", "kind": "company", "mode": "single", "url": "https://magnet.me/nl-NL/bedrijf/mploy-associates/vacatures?tags=job", "include": ["magnet\\.me/nl-NL/vacature/\\d+/"], "scrolls": 4, "optional": true}, {"id": "laborie", "name": "Laborie (Jobvite)", "kind": "company", "mode": "single", "url": "https://jobs.jobvite.com/laborie/jobs", "include": ["jobs\\.jobvite\\.com/laborie/job/"], "optional": true}, {"id": "ats-global", "name": "ATS Global careers", "kind": "company", "mode": "single", "url": "https://jobs.ats-global.com/", "include": ["jobs\\.ats-global\\.com/.+/.+"], "exclude": ["/(login|register|privacy|cookie|contact|candidate|author|category|tag|page|feed)(/|$)"], "optional": true, "note": "28 Nov: only an /author/ link matched - excluded; empty is fine (optional)"}, {"id": "nedfinity", "name": "Nedfinity careers", "kind": "company", "mode": "single", "url": "https://www.nedfinity.com/werken-bij", "include": ["nedfinity\\.com/.*(vacature|vacancies|vacancy|jobs?|careers|werken-bij)/.+"], "optional": true, "note": "careers page moved from /careers to /werken-bij (28 Nov); it listed no openings then, only an open application"}]}, "extract": "(args) => {\n  const inc = (args.include || []).map(s => new RegExp(s, 'i'));\n  const exc = (args.exclude || []).map(s => new RegExp(s, 'i'));\n  const isJob = (href) => (!inc.length || inc.some(r => r.test(href))) && !exc.some(r => r.test(href));\n  const clean = (h) => { try { const u = new URL(h, location.href); u.hash = ''; return u.href; } catch (e) { return null; } };\n  const out = new Map();\n  for (const a of document.querySelectorAll('a[href]')) {\n    const href = clean(a.getAttribute('href'));\n    if (!href || !isJob(href)) continue;\n    // walk up to the card that holds the job's details, but stop before a box\n    // that also holds another job (that would be the whole list)\n    let card = a, text = (a.innerText || '').trim();\n    for (let i = 0; i \u003c 7 && card.parentElement; i++) {\n      const p = card.parentElement;\n      const t = (p.innerText || '').trim();\n      if (t.length > 1500) break;\n      let other = false;\n      for (const b of p.querySelectorAll('a[href]')) {\n        const h = clean(b.getAttribute('href'));\n        if (h && h !== href && isJob(h)) { other = true; break; }\n      }\n      if (other) break;\n      card = p; text = t;\n      if (t.length > 120 && /\\d/.test(t)) break;\n    }\n    // the card's own heading is the most reliable title (first lines are often badges like \"Technisch\" or \"Nieuw\")\n    let heading = '';\n    for (const h of card.querySelectorAll('h1, h2, h3, h4, h5, [role=heading]')) {\n      const t = (h.innerText || '').trim().split('\\n')[0];\n      if (t.length > 3) { heading = t; break; }\n    }\n    const title = (heading || (a.innerText || '').trim().split('\\n')[0] || text.split('\\n')[0] || '').slice(0, 160);\n    const prev = out.get(href);\n    if (!prev || text.length > prev.text.length) {\n      out.set(href, { url: href, title, text: text.replace(/\\s+\\n/g, '\\n').replace(/[ \\t]+/g, ' ').slice(0, 600) });\n    }\n  }\n  return [...out.values()];\n}\n", "relay": "# Job radar relay (Windows): passes DevTools messages between the app and the browser's socket,\n# because the app's page may not open the socket itself.\n#   in  (stdin):  one JSON message per line, plain ASCII (the app escapes anything else)\n#   out (stdout): '#ready' once connected, then one base64 line per message from the browser,\n#                 so the console code page can't mangle job titles with accents\n# Stops when the app closes stdin or the browser closes the socket.\n# Run as: powershell -NoLogo -NoProfile -NonInteractive -WindowStyle Hidden -ExecutionPolicy Bypass -File relay.ps1 -Url ws://...\nparam([Parameter(Mandatory = $true)][string]$Url)\n$ErrorActionPreference = 'Stop'\n$none = [System.Threading.CancellationToken]::None\n$utf8 = New-Object System.Text.UTF8Encoding($false)\n$stdin = New-Object System.IO.StreamReader([Console]::OpenStandardInput(), $utf8)\n$stdout = [Console]::OpenStandardOutput()\n\nfunction Send-Line([string]$text) {\n  $bytes = [System.Text.Encoding]::ASCII.GetBytes($text + \"`n\")\n  $stdout.Write($bytes, 0, $bytes.Length)\n  $stdout.Flush()\n}\n\n$ws = New-Object System.Net.WebSockets.ClientWebSocket\n# the browser is on this computer: never route it through a proxy\n$ws.Options.Proxy = $null\n$ws.Options.KeepAliveInterval = [TimeSpan]::FromSeconds(30)\n$ws.ConnectAsync([Uri]$Url, $none).GetAwaiter().GetResult()\nSend-Line '#ready'\n\n$buf = New-Object byte[] 1048576\n$msg = New-Object System.IO.MemoryStream\n$reading = $stdin.ReadLineAsync()\n$receiving = $ws.ReceiveAsync([ArraySegment[byte]]::new($buf), $none)\ntry {\n  while ($true) {\n    [void][System.Threading.Tasks.Task]::WaitAny([System.Threading.Tasks.Task[]]@($reading, $receiving), 1000)\n    if ($reading.IsCompleted) {\n      $line = $reading.GetAwaiter().GetResult()\n      if ($null -eq $line) { break }\n      if ($line.Length -gt 0) {\n        $bytes = $utf8.GetBytes($line)\n        $ws.SendAsync([ArraySegment[byte]]::new($bytes), [System.Net.WebSockets.WebSocketMessageType]::Text, $true, $none).GetAwaiter().GetResult()\n      }\n      $reading = $stdin.ReadLineAsync()\n    }\n    if ($receiving.IsCompleted) {\n      $r = $receiving.GetAwaiter().GetResult()\n      if ($r.MessageType -eq [System.Net.WebSockets.WebSocketMessageType]::Close) { break }\n      $msg.Write($buf, 0, $r.Count)\n      # a big answer comes in several frames: send it on only when it's whole\n      if ($r.EndOfMessage) {\n        Send-Line ([Convert]::ToBase64String($msg.GetBuffer(), 0, [int]$msg.Length))\n        $msg.SetLength(0)\n      }\n      $receiving = $ws.ReceiveAsync([ArraySegment[byte]]::new($buf), $none)\n    }\n  }\n} finally {\n  if ($ws.State -eq [System.Net.WebSockets.WebSocketState]::Open) {\n    try { [void]$ws.CloseAsync([System.Net.WebSockets.WebSocketCloseStatus]::NormalClosure, '', $none).Wait(2000) } catch { }\n  }\n}\n"}</script>
 <script type="module">
 // Job radar collector: drives a real Chrome/Edge on this computer through the DevTools protocol and
 // reads every source in scraper/sources.json the same way scraper/radar.py does on GitHub.
@@ -535,10 +536,12 @@ function b64ToText(b64) {
 
 class Tab {
   static async open(cdp, userAgent) {
-    const { targetId } = await cdp.send('Target.createTarget', { url: 'about:blank' });
+    // its own window: a tab behind another one counts as hidden, and hidden pages don't load more on scroll
+    const { targetId } = await cdp.send('Target.createTarget', { url: 'about:blank', newWindow: true });
     const { sessionId } = await cdp.send('Target.attachToTarget', { targetId, flatten: true });
     const tab = new Tab(cdp, targetId, sessionId);
     await tab.send('Page.enable');
+    await tab.send('Emulation.setFocusEmulationEnabled', { enabled: true }).catch(() => {});
     await tab.send('Network.enable');
     if (userAgent) await tab.send('Network.setUserAgentOverride', { userAgent, acceptLanguage: 'nl-NL,nl;q=0.9,en;q=0.8' });
     return tab;
@@ -603,10 +606,14 @@ class Tab {
 //                     messages between its stdin/stdout and the socket (PowerShell on Windows)
 // portFile + readFile: Chrome also writes its port into <profile>/DevToolsActivePort; reading it
 // covers a browser that keeps its stderr to itself. Delete the old file before calling.
-// the cache stays small (64 MB): this browser only ever visits the same two dozen job sites
+// the cache stays small (64 MB): this browser only ever visits the same two dozen job sites.
+// The three sites read side by side must all count as on screen, or pages that load more jobs as you
+// scroll stop after the first batch (Tempo-Team gave 15 of ~309): no throttling of background pages.
 const BROWSER_ARGS = ['--no-first-run', '--no-default-browser-check', '--disable-background-networking',
   '--disable-sync', '--disable-gpu', '--window-size=1366,900', '--lang=nl-NL',
-  '--disk-cache-size=67108864', '--disable-gpu-shader-disk-cache'];
+  '--disk-cache-size=67108864', '--disable-gpu-shader-disk-cache',
+  '--disable-background-timer-throttling', '--disable-renderer-backgrounding', '--disable-backgrounding-occluded-windows',
+  '--disable-features=CalculateNativeWinOcclusion'];
 
 async function launchBrowser(spawn, browserPath, profileDir, opts = {}) {
   const { headless = true, via = 'websocket', relay, portFile, readFile, timeoutMs = 30000 } = opts;
@@ -750,7 +757,15 @@ async function openPage(tab, url, cfg, signal) {
   }
   await sleep(400);
   if (await dismissCookies(tab)) await sleep(400);
-  const title = String(await tab.expr('document.title').catch(() => '') || '');
+  const titleNow = async () => String(await tab.expr('document.title').catch(() => '') || '');
+  let title = await titleNow();
+  // a "please wait" page (Science at Work's "Even geduld...") often clears by itself after a few seconds,
+  // as it does for a person: give it that time. Nothing gets clicked; if it stays, the site counts as blocked.
+  for (let i = 0; i < 10 && BLOCKED_TITLE.test(title); i++) {
+    await sleep(1500);
+    title = await titleNow();
+    if (!BLOCKED_TITLE.test(title)) { status = 200; await sleep(800); if (await dismissCookies(tab)) await sleep(400); }
+  }
   if (BLOCKED_TITLE.test(title)) throw new Blocked(`blocked/challenge page (${title.slice(0, 60)})`);
   if ([401, 403, 429].includes(status)) throw new Blocked(`HTTP ${status}`);
   if (status >= 500) throw new Error(`HTTP ${status} on ${url}`);
@@ -1167,14 +1182,15 @@ const DEFAULT_CFG = {
   reminders: ['08:15', '19:15'], remindersOn: true, last: null,
 };
 const S = {
-  desktop: null, platform: '', home: '', sep: '/', full: false, cfg: { ...DEFAULT_CFG },
+  desktop: null, platform: '', home: '', sep: '/', base: '', full: false, cfg: { ...DEFAULT_CFG },
   running: false, abort: null, merging: false,
   conf: EMBED.sources, sources: (EMBED.sources.sources || []).filter((s) => !s.disabled),
   states: {}, logLines: [], fired: new Set(), done: 0,
 };
 try { for (const k of JSON.parse(localStorage.getItem('jr-fired') || '[]')) S.fired.add(k); } catch (e) { /* no storage: reminders may repeat after a reload */ }
 
-const P = (...parts) => [S.home, '.job-radar', ...parts].join(S.sep);
+// S.base: where the app keeps its data (settings, browser profile, results): D:\JobRadar on a PC that has a D: drive
+const P = (...parts) => [S.base, ...parts].join(S.sep);
 
 // --- small UI helpers
 function log(msg) {
@@ -1571,15 +1587,38 @@ const FETCH_JS = `async ([method, url, headers, body]) => {
   return { status: r.status, text: await r.text() };
 }`;
 
+// GitHub's own pages forbid page scripts to call out (CSP default-src 'none'), so the calls run from
+// the radar's Pages site (as the phone page does), else from a blank page: the API allows CORS from anywhere.
+// Returns null when neither works; then curl does the GitHub part.
+const helperPage = () => {
+  if (S.cfg.helperPage) return S.cfg.helperPage;
+  const [owner, repo] = S.cfg.repo.split('/');
+  return `https://${String(owner).toLowerCase()}.github.io/${repo}/style.css`;
+};
+
 async function githubViaBrowser(browser) {
   const tab = await Tab.open(browser.cdp);
-  // from GitHub's own page the calls are same-origin: no CORS questions
-  try { await tab.goto(S.cfg.apiBase.replace(/\/$/, '') + '/', 30000); } catch (e) { log('GitHub page: ' + e.message); }
-  return async (method, url, headers, body) => {
-    try { return await tab.evaluate(FETCH_JS, [method, url, headers, body]); } catch (e) {
-      throw new Problem(/Failed to fetch|NetworkError|ERR_/i.test(e.message) ? "Couldn't reach GitHub - is the internet on?" : e.message);
+  const call = (method, url, headers, body) => tab.evaluate(FETCH_JS, [method, url, headers, body]);
+  const api = S.cfg.apiBase.replace(/\/$/, '');
+  const auth = { Authorization: `Bearer ${S.cfg.token}`, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' };
+  for (const page of [helperPage(), 'about:blank']) {
+    try { await tab.goto(page, 20000); } catch (e) { log(`helper page ${page}: ${e.message}`); continue; }
+    try {
+      // a real call with the token, so the CORS check for the later ones is covered too
+      const r = await call('GET', `${api}/repos/${S.cfg.repo}`, auth, null);
+      log(`GitHub calls go through the browser (from ${page}, test call ${r.status})`);
+      return async (method, url, headers, body) => {
+        try { return await call(method, url, headers, body); } catch (e) {
+          log(`GitHub call ${method} ${url.replace(api, '')} failed: ${e.message}`);
+          throw new Problem(/Failed to fetch|NetworkError|ERR_/i.test(e.message) ? "Couldn't reach GitHub - is the internet on?" : e.message);
+        }
+      };
+    } catch (e) {
+      log(`GitHub from the browser (${page}) didn't work: ${e.message}`);
     }
-  };
+  }
+  await tab.close().catch(() => {});
+  return null;
 }
 
 async function githubViaCurl() {
@@ -1596,7 +1635,10 @@ async function githubViaCurl() {
     const conf = Object.entries(headers).map(([k, val]) => `header = "${k}: ${val}"`).join('\n') + '\n';
     const r = await runProc(curl, args, conf);
     const m = r.stdout.match(/\n#status=(\d{3})\s*$/);
-    if (!m || m[1] === '000') throw new Problem("Couldn't reach GitHub - is the internet on? " + String(r.stderr || '').trim().slice(0, 160));
+    if (!m || m[1] === '000') {
+      log(`curl ${method} ${url}: code ${r.code}, ${String(r.stderr || '').trim().slice(0, 300) || 'no output'}`);
+      throw new Problem("Couldn't reach GitHub - is the internet on? " + String(r.stderr || '').trim().slice(0, 160));
+    }
     return { status: +m[1], text: r.stdout.slice(0, m.index) };
   };
 }
@@ -1737,8 +1779,12 @@ async function search() {
     log('browser program: ' + path);
     setStatus('Starting the browser in the background…');
     browser = await connectBrowser(path);
-    let request = browser ? await githubViaBrowser(browser) : await githubViaCurl();
-    if (!request) throw new Problem("The browser didn't connect and there's no other way to reach GitHub here. The log below says what happened.");
+    let request = browser ? await githubViaBrowser(browser) : null;
+    if (!request) {
+      request = await githubViaCurl();
+      if (request) log('GitHub calls go through curl');
+    }
+    if (!request) throw new Problem("Couldn't find a way to reach GitHub from this computer. The log below says what happened.");
     const gh = new GitHub(request);
 
     setStatus('Getting the list of sites…');
@@ -1779,7 +1825,9 @@ async function search() {
     await sendOutbox(gh);
     await mergeAndShow(gh, payload);
   } catch (e) {
-    const msg = e instanceof Problem ? e.message : `Something went wrong: ${e.message}`;
+    const msg = e instanceof Problem ? e.message
+      : /ENOSPC/.test(e.message) ? `The drive with ${S.base} is full - free some space and search again.`
+      : `Something went wrong: ${e.message}`;
     log('stopped: ' + (e.stack || e.message));
     setStatus(msg + ((await waitingFiles().catch(() => [])).length ? ' The jobs that were read are kept and go with the next search.' : ''));
     setProgress(0);
@@ -1895,10 +1943,33 @@ function gate(text, label, action) {
   b.onclick = action || null;
 }
 
+// C: is nearly full on his PC, so on Windows the data goes to D:\JobRadar when there is a D: drive;
+// otherwise (or if D: can't be written) to .job-radar in the home folder
+async function pickBase() {
+  const fs = S.desktop.fs;
+  const home = [S.home, '.job-radar'].join(S.sep);
+  if (S.platform !== 'win32') return home;
+  const d = 'D:\\JobRadar';
+  try {
+    if (!(await fs.exists('D:\\'))) return home;
+    await fs.mkdir(d, { recursive: true });
+    // settings from a start before this change come along
+    if (!(await fs.exists(d + '\\config.json')) && (await fs.exists(home + '\\config.json'))) {
+      await fs.copyFile(home + '\\config.json', d + '\\config.json');
+    }
+    return d;
+  } catch (e) {
+    log("D: isn't usable, keeping the data in the home folder: " + e.message);
+    return home;
+  }
+}
+
 async function boot() {
   const d = S.desktop;
   S.home = await d.os.homedir();
   S.sep = S.platform === 'win32' ? '\\' : '/';
+  S.base = await pickBase();
+  $('where').textContent = `The app keeps its data (settings, its own browser, the last results) in ${S.base}: about 100 MB at most.`;
   S.full = true;
   $('gate').hidden = true;
   await loadConfig();

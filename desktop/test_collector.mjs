@@ -9,7 +9,7 @@ import { readFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { collect, launchBrowser, gzipBase64, normalizeUrl, robotsAllows, parseRobots } from './collector.js';
+import { collect, launchBrowser, gzipBase64, normalizeUrl, robotsAllows, parseRobots, Tab } from './collector.js';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const root = join(here, '..');
@@ -60,6 +60,9 @@ const sources = [
   { id: 'pages', mode: 'pages', url_template: base + '/pages?page={page}', include: ['/job/'] },
   { id: 'loadmore', mode: 'loadmore', url: base + '/loadmore', include: ['/job/'], loadmore_text: '^toon volgende' },
   { id: 'scroll', mode: 'scroll', url: base + '/scroll', include: ['/job/'], max_scrolls: 10 },
+  // loads more only on a visible page: read side by side with the others, every tab has to count as on screen
+  { id: 'lazy', mode: 'scroll', url: base + '/lazy', include: ['/job/lz-'], max_scrolls: 10 },
+  { id: 'pleasewait', mode: 'single', url: base + '/pleasewait', include: ['/job/pw-'] },
   { id: 'capture', mode: 'capture', url_template: base + '/capture?pg={page}', capture: {
       url: '/api/jobs', request_contains: 'Zwolle', items: 'jobs', title: 'jobTitle',
       link: base + '/job/{slug:jobTitle}-{slug:cityName}/{lower:jobId}',
@@ -101,6 +104,9 @@ assert.equal(count('cookie'), 2);
 assert.deepEqual(s.badges.items.map((i) => i.title).sort(), ['Monteur 0', 'Monteur 1', 'Monteur 2']);
 assert.equal(s.flaky.status, 'ok'); assert.equal(count('flaky'), 2);
 assert.equal(s.blocked.status, 'blocked'); assert.equal(s.blocked.complete, false);
+assert.equal(s.lazy.items.length, 24, 'a page that loads more on scroll, read in a tab beside others');
+assert.equal(s.pleasewait.status, 'ok', 'a check page that clears by itself is waited for');
+assert.equal(s.pleasewait.items.length, 2);
 assert.equal(s.private.status, 'skipped');
 assert.equal(count('appconf'), 12, 'the app settings should override max_pages');
 assert.ok(!('off' in s), 'disabled sources are skipped');
@@ -121,6 +127,13 @@ assert.ok(robotsAllows(rules, 'https://x.nl/zoeken?page=2'));
 // the upload is gzip+base64 of the json
 const b64 = await gzipBase64(JSON.stringify(payload));
 assert.ok(b64.length > 100 && b64.length < JSON.stringify(payload).length);
+{
+  const b2 = await startBrowser('pipe', mkdtempSync(join(tmpdir(), 'jr-vis-')));
+  const tabs = await Promise.all([0, 1, 2].map(() => Tab.open(b2.cdp)));
+  const vis = await Promise.all(tabs.map((t) => t.expr('document.visibilityState')));
+  await b2.close();
+  assert.deepEqual(vis, ['visible', 'visible', 'visible'], 'tabs opened side by side all count as on screen');
+}
 console.log('collector OK (pipe)');
 
 // --- the other two ways to reach the browser, with the parts that lean on the connection most:
