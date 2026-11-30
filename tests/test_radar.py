@@ -68,6 +68,30 @@ class Handler(http.server.BaseHTTPRequestHandler):
                 }, 300);
               };"""
             return self.send(page(f"<ul>{jobs_html('lm', 5)}</ul><button id='more'>Toon volgende 5</button>", script=script))
+        if p == "/lazy":
+            # like real sites: more jobs when the bottom marker comes into view (only on a visible page)
+            script = """
+              let shown = 6;
+              const ul = document.querySelector('ul');
+              const io = new IntersectionObserver((es) => {
+                if (!es.some((e) => e.isIntersecting) || shown >= 24) return;
+                setTimeout(() => {
+                  for (let i = shown; i < shown + 6; i++) ul.insertAdjacentHTML('beforeend',
+                    `<li style="height:220px"><a href="/job/lz-${i}">Lazy job ${i}</a></li>`);
+                  shown += 6;
+                }, 250);
+              });
+              io.observe(document.getElementById('end'));"""
+            items = "".join(f'<li style="height:220px"><a href="/job/lz-{i}">Lazy job {i}</a></li>' for i in range(6))
+            return self.send(page(f"<ul>{items}</ul><div id='end'>end</div>", script=script))
+        if p == "/pleasewait":
+            # a check page that clears by itself after 2.5 s, like Science at Work's "Even geduld..."
+            script = """
+              setTimeout(() => {
+                document.title = 'Vacatures';
+                document.body.innerHTML = '<ul><li><a href="/job/pw-1">Analist 1</a></li><li><a href="/job/pw-2">Analist 2</a></li></ul>';
+              }, 2500);"""
+            return self.send(page("<p>Even geduld...</p>", title="Even geduld...", script=script))
         if p == "/scroll":
             script = """
               let shown = 6;

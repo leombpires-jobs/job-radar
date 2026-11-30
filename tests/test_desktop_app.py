@@ -194,6 +194,7 @@ class FakeGitHub(socketserver.ThreadingMixIn, http.server.HTTPServer):
         self.puts, self.dispatches, self.runs = [], [], []
         self.fail_puts = 0
         self.auth_seen = set()
+        self.cors = True     # off: browsers can't call it, so the app has to fall back to curl
 
     def merge(self, run):
         run["status"] = "in_progress"
@@ -213,8 +214,21 @@ class GHHandler(http.server.BaseHTTPRequestHandler):
         self.send_response(code)
         self.send_header("Content-Type", ctype)
         self.send_header("Content-Length", str(len(data)))
+        # like api.github.com: no page scripts on its own pages, but CORS for any origin
+        self.send_header("Content-Security-Policy", "default-src 'none'")
+        if self.server.cors:
+            self.send_header("Access-Control-Allow-Origin", "*")
         self.end_headers()
         self.wfile.write(data)
+
+    def do_OPTIONS(self):
+        self.send_response(204)
+        if self.server.cors:
+            self.send_header("Access-Control-Allow-Origin", "*")
+            self.send_header("Access-Control-Allow-Headers", "Authorization, Content-Type, Accept, X-GitHub-Api-Version")
+            self.send_header("Access-Control-Allow-Methods", "GET, POST, PUT, PATCH, DELETE")
+        self.send_header("Content-Length", "0")
+        self.end_headers()
 
     def authed(self):
         self.server.auth_seen.add(self.headers.get("Authorization", ""))
@@ -234,6 +248,8 @@ class GHHandler(http.server.BaseHTTPRequestHandler):
             return self.reply(404, "")
         if not self.authed():
             return
+        if u.path == "/repos/o/r":
+            return self.reply(200, '{"full_name":"o/r"}')
         m = re.fullmatch(r"/repos/o/r/contents/(.+)", u.path)
         if m:
             path = m.group(1)
@@ -320,7 +336,7 @@ def world(tmp_path):
     chrome = find_chrome()
     (home / ".job-radar" / "config.json").write_text(json.dumps(
         {"repo": "o/r", "apiBase": f"http://127.0.0.1:{gh.server_address[1]}", "reminders": ["08:15", "19:15"],
-         "browserPath": chrome}))
+         "browserPath": chrome, "helperPage": base + "/badges"}))
     desk = Desk(home, chrome)
     yield {"site": base, "gh": gh, "home": home, "desk": desk, "data": data}
     desk.stop_all()
@@ -375,6 +391,7 @@ def test_desktop_app_end_to_end(world):
         log = page.text_content("#log")
         assert status.startswith("Done: 3 of 3 sites read"), status + "\n" + log
         assert "connected via pipe" in log
+        assert "GitHub calls go through the browser" in log, log
 
         # what reached GitHub: one gzip v2 file, then a merge-only run
         assert len(gh.puts) == 1 and gh.puts[0]["name"].startswith("device-") and gh.puts[0]["branch"] == "main"
@@ -410,6 +427,14 @@ def test_desktop_app_end_to_end(world):
         assert status.startswith("Done:"), status + "\n" + page.text_content("#log")
         assert len(gh.puts) == 3 and not list((jr / "outbox").iterdir())
         assert len(gh.dispatches) == 2
+
+        # a GitHub the browser can't call: curl takes over and the search still gets through
+        gh.cors = False
+        status = search_and_wait(page)
+        log = page.text_content("#log")
+        assert status.startswith("Done:"), status + "\n" + log
+        assert "GitHub calls go through curl" in log, log
+        assert len(gh.puts) == 4 and len(gh.dispatches) == 3
     finally:
         b.close()
         pw.stop()
