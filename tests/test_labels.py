@@ -69,6 +69,11 @@ def test_every_field_has_a_track_and_the_dev_ones_include_other_it():
     ("Developer", "Minimaal 5 jaar ervaring met .NET", "senior"),
     ("Developer", "Geen ervaring nodig, wel motivatie", "junior"),
     ("Developer", "", "unknown"),
+    # ranges count from their lower end
+    ("Developer", "Utrecht · 0 - 2 jaar ervaring · HBO", "junior"),
+    ("Developer", "1 - 3 jaar ervaring", "junior"),
+    ("Developer", "3-5 years of experience", "medior"),
+    ("Developer", "5 - 10 jaar ervaring", "senior"),
 ])
 def test_level(title, text, level):
     assert L.level_of(title, text) == level
