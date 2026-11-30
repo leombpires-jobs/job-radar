@@ -34,7 +34,9 @@ its settings (Contents + Actions: read and write). Then it starts a `scrape` run
   after GitHub has them; whatever didn't get through goes with the next search.
 - Merging: a link found by both the app and the GitHub run is one job. Only a source read
   completely can mark jobs as gone, so the backup run never undoes the app's finds.
-- `app` in a source = settings for the app only (Science at Work: every page, not just page 1).
+- `app` in a source = settings for the app only, e.g. more pages. `"app": {"skip": "why"}` leaves a site out of
+  the app (shown as "left to GitHub"): Science at Work asks his computer for a robot check, so only the GitHub
+  run reads it (page 1). Nothing tries to get past such a check.
 - Claude reads every new ad (the artifact's `sample` capability, quick model): level, hours, shifts, pay, Dutch/English,
   diploma, experience, skills, contract, remote, place, car, heavy work and a one-line summary. The readings travel in
   the same inbox file (`agent`, by link); `radar.py` cleans them (`labels.clean_agent`), keeps them as `agent` on the job,
@@ -79,8 +81,9 @@ GitHub → Settings → Developer settings → Fine-grained tokens → only this
 | `workday` | Workday career sites |
 
 `include` = regex a job link must match. `optional: true` = may be empty or blocked
-without counting as a problem (it still shows in the Sources table). `polite_ms`
-slows one site down. `note` = why a source is set up that way.
+without counting as a problem (it still shows in the Sources table). `empty_text` = a regex for the
+site's own "no vacancies" text (Nedfinity: "Niets gevonden"): no links + that text = **none**,
+no openings right now. `polite_ms` slows one site down. `note` = why a source is set up that way.
 
 Check one source without saving anything:
 
@@ -94,6 +97,7 @@ python scraper/radar.py --only randstad --dry-run --no-details -v
 | status | meaning | jobs marked gone? |
 |---|---|---|
 | ok | normal | yes |
+| none | no links, and the site's own text says it has no openings (`empty_text`) | yes |
 | drop | under half the usual count | no |
 | empty | no job links found (layout changed?) | no |
 | blocked | captcha / "just a moment" page — not bypassed | no |
