@@ -74,8 +74,16 @@ MOCK_JS = r"""
     notification: { show: async (o) => { window.__notes.push(o.body); } },
     tray: { set: async (o) => { window.__tray = (o.menu || []).map((m) => m.label || ''); return true; }, remove: async () => {} },
   };
+  // Claude reading an ad: the same answer for every ad, counted
+  const sample = async () => ({ text: '{}', truncated: false });
+  sample.json = async (input, opts) => {
+    window.__reads = (window.__reads || 0) + 1;
+    if (!/Ad text:/.test(input) || !opts || opts.modelTier !== 'quick') throw { code: 'bad_request', message: 'unexpected call' };
+    return { level: 'junior', hours_min: 32, hours_max: 40, schedule: ['day'], pay_min: 3000, pay_max: 3400, pay_per: 'month',
+             dutch: 'not needed', english: 'required', diploma: 'hbo', skills: ['C#', 'SQL'], place: 'Zwolle', summary: 'Test job', extra: 1 };
+  };
   window.__notes = [];
-  window.claude = { use: async (n) => (n === 'desktop' ? desktop : null) };
+  window.claude = { use: async (n) => (n === 'desktop' ? desktop : n === 'sample' ? sample : null) };
 })();
 """
 
@@ -400,6 +408,10 @@ def test_desktop_app_end_to_end(world):
         assert len(sent["sources"]["pg"]["items"]) == 12 and sent["sources"]["pg"]["complete"] is True
         assert len(sent["sources"]["cap"]["items"]) == 6
         assert sum(1 for s in sent["sources"].values() for i in s["items"] if i.get("detail")) == 3
+        # Claude read the three ads that came with their text; its readings go along in the same file
+        with_text = {i["url"] for s in sent["sources"].values() for i in s["items"] if i.get("detail")}
+        assert set(sent["agent"]) == with_text and page.evaluate("window.__reads") == 3
+        assert sent["agent"][next(iter(with_text))]["level"] == "junior" and "extra" not in sent["agent"][next(iter(with_text))]
         assert gh.dispatches == [{"ref": "main", "inputs": {"only": "inbox"}}]
         assert gh.auth_seen == {f"Bearer {TOKEN}"}
 
@@ -410,6 +422,9 @@ def test_desktop_app_end_to_end(world):
         assert page.text_content("#big") == str(n)
         assert page.locator("#newlist li").count() == min(n, 40)
         assert not list((world["data"] / "inbox").iterdir()), "merged inbox files are cleared"
+        merged = {j["url"]: j for j in json.loads((world["data"] / "jobs.json").read_text())["jobs"]}
+        assert all(merged[u]["agent"]["dutch"] == "not needed" for u in with_text)
+        assert json.loads((home / ".job-radar" / "config.json").read_text())["checkOk"] is True
         assert any(f"{n} new jobs" in x for x in page.evaluate("window.__notes"))
         page.wait_for_function("window.__tray && window.__tray[0] === 'Search now'")
         assert page.evaluate("window.__badge") == str(n)

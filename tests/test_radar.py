@@ -391,7 +391,11 @@ def test_inbox_v2_from_desktop_app(tmp_path):
                                    "text": "Zwolle € 3.100 per maand", "detail": ad} for x in oly]},
             "saw": {"status": "ok", "complete": True, "pages": 6,
                     "items": [{"url": f"https://www.scienceatwork.nl/job/{x}", "title": f"Analist {x}", "text": "Lab"} for x in saw]},
-            "rabo": {"status": rabo_status, "complete": rabo_status == "ok", "pages": 0, "message": "HTTP 403", "items": []}}}
+            "rabo": {"status": rabo_status, "complete": rabo_status == "ok", "pages": 0, "message": "HTTP 403", "items": []}},
+            # what Claude read in an ad, in the app: kept (cleaned) and used on the map
+            "agent": {"https://www.olympia.nl/vacature/a": {"level": "junior", "pay_min": 15, "pay_per": "hour", "hours_max": 40,
+                                                              "dutch": "required", "place": "Kampen", "remote": "hybrid",
+                                                              "skills": ["forklift"], "english": "unknown", "bogus": "x"}}}
         (inbox / name).write_bytes(gzip.compress(json.dumps(payload).encode()))
 
     send("device-1.json.gz", ["a", "b"], ["s1", "s2"], rabo_status="blocked")
@@ -400,6 +404,15 @@ def test_inbox_v2_from_desktop_app(tmp_path):
     assert set(jobs) == {"a", "b", "s1", "s2"}
     assert jobs["a"]["detail"] and (data / "details" / f"{jobs['a']['id']}.txt").exists()   # ad text from the app
     assert jobs["a"]["hints"].get("dutch_required") is True
+    ag = jobs["a"]["agent"]
+    assert ag["level"] == "junior" and ag["dutch"] == "required" and ag["skills"] == ["forklift"]
+    assert "bogus" not in ag and "english" not in ag and "agent" not in jobs["b"]
+    ov = json.loads((data / "overview.json").read_text())
+    col = {c: i for i, c in enumerate(ov["columns"])}
+    row = next(r for r in ov["jobs"] if r[col["url"]].endswith("/a"))
+    assert ov["levels"][row[col["level"]]]["id"] == "junior" and row[col["checked"]] == 1
+    assert ov["places"][row[col["place"]]][0] == "Kampen" and row[col["remote"]] == 1
+    assert row[col["pay_month_min"]] == round(15 * 40 * 4.33)
     health = json.loads((data / "health.json").read_text())
     assert health["sources"]["rabo"]["status"] == "blocked"
     assert any("Rabobank" in p for p in health["problems"])

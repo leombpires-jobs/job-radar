@@ -47,6 +47,7 @@ def test_scope_keeps_board_jobs_out_of_step_up_fields():
     assert L.field_of("Business traineeship", scope="it") == "trainee"
     # a games board: everything is games; testing there is game QA
     assert L.field_of("QA Tester", scope="games") == "gameqa"
+    assert L.field_of("QA internship - 1st half 2027", scope="games") == "gameqa"
     assert L.field_of("Office Manager", scope="games") == "game"
     assert L.field_of("Software Developer", scope="games") == "game"
     # a bioinformatics list
