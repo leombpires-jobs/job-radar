@@ -191,9 +191,10 @@ async function load() {
   $('#source').innerHTML = '<option value="">All sources</option>' + sources
     .map(([id, s]) => `<option value="${esc(id)}">${esc(s.name || id)}</option>`).join('');
   $('#sourcesTable').innerHTML = sources.map(([id, s]) => {
-    const cls = s.status === 'ok' ? 'st-ok' : ['fail', 'blocked', 'empty'].includes(s.status) ? 'st-bad' : 'st-warn';
+    // "none" = the site itself says it has no openings right now: as fine as "ok"
+    const cls = ['ok', 'none'].includes(s.status) ? 'st-ok' : ['fail', 'blocked', 'empty'].includes(s.status) ? 'st-bad' : 'st-warn';
     return `<tr><td><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.name || id)}</a></td>
-      <td class="${cls}">${esc(s.status || '-')}</td><td>${esc(s.count ?? '')}</td><td class="small">${esc(s.message || '')}</td></tr>`;
+      <td class="${cls}">${esc(s.status === 'none' ? 'no openings' : s.status || '-')}</td><td>${esc(s.count ?? '')}</td><td class="small">${esc(s.message || '')}</td></tr>`;
   }).join('');
   render();
 }
