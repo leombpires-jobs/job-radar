@@ -322,7 +322,13 @@ def world(tmp_path):
                  "capture": {"url": "/api/jobs", "request_contains": "Zwolle", "items": "jobs", "title": "jobTitle",
                              "link": base + "/job/{slug:jobTitle}-{slug:cityName}/{lower:jobId}", "text": ["cityName"]}},
                 {"id": "badges", "name": "Company with badges", "kind": "company", "mode": "single",
-                 "url": base + "/badges", "include": ["/job/"]}]}
+                 "url": base + "/badges", "include": ["/job/"]},
+                # a careers page whose own list says "Niets gevonden": no openings, not a warning
+                {"id": "none", "name": "Company without openings", "kind": "company", "mode": "single",
+                 "url": base + "/noopenings", "include": ["/vacature/"], "empty_text": "Niets gevonden"},
+                # asks this computer for a robot check: the app leaves it to the GitHub run
+                {"id": "skip", "name": "Agency with a robot check", "kind": "agency", "mode": "single",
+                 "url": base + "/blocked", "include": ["/job/"], "app": {"skip": "asks this computer for a robot check"}}]}
     sp = tmp_path / "sources.json"
     sp.write_text(json.dumps(conf))
     data = tmp_path / "data"
@@ -397,14 +403,22 @@ def test_desktop_app_end_to_end(world):
 
         status = search_and_wait(page)
         log = page.text_content("#log")
-        assert status.startswith("Done: 3 of 3 sites read"), status + "\n" + log
+        assert status.startswith("Done: 4 of 4 sites read"), status + "\n" + log   # the skipped one isn't counted
         assert "connected via pipe" in log
         assert "GitHub calls go through the browser" in log, log
 
         # what reached GitHub: one gzip v2 file, then a merge-only run
         assert len(gh.puts) == 1 and gh.puts[0]["name"].startswith("device-") and gh.puts[0]["branch"] == "main"
         sent = json.loads(gzip.decompress(gh.puts[0]["raw"]))
-        assert sent["v"] == 2 and set(sent["sources"]) == {"pg", "cap", "badges"}
+        assert sent["v"] == 2 and set(sent["sources"]) == {"pg", "cap", "badges", "none"}
+        assert sent["sources"]["none"]["status"] == "none" and sent["sources"]["none"]["complete"] is True
+        # the site list: "no openings" and "left to GitHub" are notes in the quiet colour, nothing in the warning one
+        notes = page.evaluate("""[...document.querySelectorAll('#legend li')].map(li => [li.dataset.id,
+            li.querySelector('.dot').className, (li.querySelector('.why') || {}).className || '', (li.querySelector('.why') || {}).textContent || ''])""")
+        by = {n[0]: n for n in notes}
+        assert by["none"][1] == "dot s-none" and by["none"][2] == "why calm" and by["none"][3] == "no openings right now"
+        assert by["skip"][1] == "dot s-later" and by["skip"][2] == "why calm" and "robot check" in by["skip"][3]
+        assert not [n for n in notes if n[2] == "why"], notes
         assert len(sent["sources"]["pg"]["items"]) == 12 and sent["sources"]["pg"]["complete"] is True
         assert len(sent["sources"]["cap"]["items"]) == 6
         assert sum(1 for s in sent["sources"].values() for i in s["items"] if i.get("detail")) == 3

@@ -138,6 +138,15 @@ class Handler(http.server.BaseHTTPRequestHandler):
             return self.send(page("<ul>" + jobs_html("fl", 2) + "</ul>"))
         if p == "/blocked":
             return self.send(page("checking your browser", title="Just a moment..."))
+        if p == "/noopenings":
+            # a careers page with no openings right now, like Nedfinity's: its own list says so
+            return self.send(page("<h1>Werken bij</h1><a href='/solliciteer-nu'>Solliciteer nu</a>"
+                                  "<div class=filters>Filters</div><p>Niets gevonden</p>"))
+        if p == "/ajaxnone":
+            # WP Job Manager's answer when its location search finds nothing (ATS Global, Netherlands)
+            return self.send(json.dumps({"found_jobs": False, "html":
+                                         '<li class="no_job_listings_found">There are no listings matching your search.</li>'}),
+                             "application/json")
         if p == "/private":
             return self.send(page("<a href='/job/x-1'>x</a>"))
         if p.startswith("/job/"):
@@ -282,6 +291,23 @@ def test_empty_page_is_reported(site, browser):
     res, items = run(browser, {"id": "t", "mode": "single", "url": site + "/pages?page=9", "include": ["/job/"],
                                "wait_first_ms": 1500})
     assert res["status"] == "empty" and not items
+    # an empty_text that isn't on the page changes nothing: still "page layout may have changed"
+    res, _ = run(browser, {"id": "t", "mode": "single", "url": site + "/pages?page=9", "include": ["/job/"],
+                           "empty_text": "Niets gevonden"})
+    assert res["status"] == "empty"
+
+
+def test_empty_text_means_no_openings(site, browser):
+    # the site's own "nothing found" text: no openings right now, not a broken page
+    src = {"id": "t", "mode": "single", "url": site + "/noopenings", "include": ["/vacature/"]}
+    res, items = run(browser, src)
+    assert res["status"] == "empty" and not items
+    res, items = run(browser, dict(src, empty_text="Niets gevonden"))
+    assert res["status"] == "none" and not items and res["message"] == radar.NO_OPENINGS
+    # same for an ajax list (WP Job Manager's location search)
+    res, items = run(browser, {"id": "t", "mode": "fetchhtml", "url": site + "/ajaxlist", "fetch_template": "/ajaxnone?page={page}",
+                               "json_field": "html", "include": ["/job/"], "empty_text": "no listings matching your search"})
+    assert res["status"] == "none" and not items
 
 
 # --- full run: baseline, then new / gone / back --------------------------------
@@ -427,6 +453,41 @@ def test_inbox_v2_from_desktop_app(tmp_path):
     assert latest["new"][0].get("detail_excerpt")                     # the review sees the ad text
     health = json.loads((data / "health.json").read_text())
     assert health["sources"]["rabo"]["status"] == "ok" and not health["problems"]
+
+
+def test_inbox_no_openings_from_desktop_app(tmp_path):
+    # the app read a careers page and the site itself said "no openings": its old jobs go, and that's no problem
+    import gzip
+    conf = {"sources": [{"id": "ned", "name": "Nedfinity", "mode": "single", "url": "https://www.nedfinity.com/werken-bij",
+                         "include": ["nedfinity\\.com/werken-bij/.+"], "empty_text": "Niets gevonden"}]}
+    sp = tmp_path / "sources.json"
+    sp.write_text(json.dumps(conf))
+    data = tmp_path / "data"
+    (data / "inbox").mkdir(parents=True)
+
+    def send(name, status, slugs, at):
+        items = [{"url": f"https://www.nedfinity.com/werken-bij/{s}", "title": f"Developer {s}", "text": "Zwolle"} for s in slugs]
+        payload = {"v": 2, "device": "desktop-app", "collected_at": at, "sources": {
+            "ned": {"status": status, "complete": True, "pages": 1, "items": items,
+                    "message": radar.NO_OPENINGS if status == "none" else ""}}}
+        (data / "inbox" / name).write_bytes(gzip.compress(json.dumps(payload).encode()))
+        assert cli(["--sources", str(sp), "--data", str(data), "--only", "inbox"]) == 0
+
+    send("d1.json.gz", "ok", ["a", "b"], "2026-11-29T10:00:00Z")
+    send("d2.json.gz", "ok", ["a", "b"], "2026-11-29T22:00:00Z")     # two good reads: "usually 2"
+    send("d3.json.gz", "none", [], "2026-11-30T10:00:00Z")
+    latest = json.loads((data / "latest.json").read_text())
+    assert {g["url"].rsplit("/", 1)[1] for g in latest["gone"]} == {"a", "b"}   # not held back as a "drop"
+    health = json.loads((data / "health.json").read_text())
+    assert health["sources"]["ned"]["status"] == "none" and radar.NO_OPENINGS in health["sources"]["ned"]["message"]
+    assert not health["problems"]                                    # not optional, still no problem
+
+
+def test_find_problems_skips_no_openings():
+    by_id = {"a": {"name": "A"}, "b": {"name": "B"}, "c": {"name": "C", "optional": True}}
+    report = {"a": {"status": "none", "message": radar.NO_OPENINGS}, "b": {"status": "empty", "message": "x"},
+              "c": {"status": "empty", "message": "x"}}
+    assert radar.find_problems(report, by_id) == ["B: empty - x"]
 
 
 def test_only_fields_keeps_his_fields(tmp_path):
