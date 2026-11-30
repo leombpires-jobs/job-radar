@@ -1,0 +1,132 @@
+Alle foto’s bekijken
+Baker Tilly
+Accountancy
+850 werknemers
+Senior Data Engineer
+Baan
+•
+Utrecht, NL
+Geplaatst 6 nov. 2026
+Vacature delen
+Werkervaring
+4 tot 6 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 4.914 - € 6.553 per maand
+Opleidingsniveau
+WO master
+Taalvereiste
+Nederlands (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Ben jij een gedreven Senior Data Engineer en typeer jij jezelf als een echte bouwer? Ben je op zoek naar een functie waarin je impact kunt maken en bijdraagt aan een toekomstbestendig Azure dataplatform met als doel om slimmer en innovatiever data te ontsluiten? Dan is deze functie op jouw lijf geschreven!
+For this position we only consider Dutch native speakers.
+Wat ga je doen?
+Bij Baker Tilly bouwen we aan een modern, schaalbaar Azure-dataplatform dat de organisatie helpt om sneller en beter beslissingen te nemen én om data-producten te ontwikkelen voor collega’s en klanten.
+Ons platform staat stevig: de architectuur is uitgewerkt, de eerste bronnen zijn ontsloten en we zijn klaar voor de volgende fase. We zoeken een Senior Data Engineer die de technische lat hoog legt en meehelpt om data structureel waarde te laten leveren in de organisatie.
+Als Senior Data Engineer ontwerp, bouw en beheer je (samen met het team) het dataplatform en de data-infrastructuur. Je vertaalt businessbehoeften naar robuuste oplossingen en borgt dat governance, security en privacy “by design” zijn ingericht.
+Bouwen & doorontwikkelen van het platform
+Je ontwikkelt en optimaliseert data pipelines in PySpark (en waar passend SQL), van bronontsluiting tot curated datasets.
+Je breidt het platform uit met meerdere databronnen, datamodellen en herbruikbare componenten (standaarden, templates, libraries).
+Je levert datasets op als betrouwbare data-producten voor BI en andere toepassingen (data scientists, applicaties, procesautomatisering).
+CI/CD & engineering excellence
+Je richt CI/CD in voor Databricks-workloads en data-producten (tests, quality checks, deployment, versiebeheer).
+Je stimuleert engineering best practices: code reviews, branching strategy, testing, monitoring, documentatie, runbooks.
+Governance, security & compliance
+Je werkt nauw samen met stakeholders (business) én met Security/Privacy/Legal om af te stemmen wat kan en mag.
+Je implementeert maatregelen zoals row-level security, lineage/traceability, dataretentie, logging/auditing en toegangsbeheer.
+Advisory & samenwerking
+Je acteert als sparringpartner voor business stakeholders: je stelt de juiste vragen, maakt trade-offs expliciet en vertaalt dit naar toekomstbestendige technische keuzes.
+Je signaleert technologische ontwikkelingen en vertaalt deze naar verbeteringen/innovaties op het platform.
+De afdeling Data & Analytics draagt actief bij aan de transformatie van Baker Tilly. We ontwikkelen dataproducten en oplossingen voor onze interne organisatie ten behoeve van een efficiëntere bedrijfsvoering, maar daarnaast focussen we ook op dataproducten met als doel om deze in de markt te zetten ten behoeve van externe klanten. Deze functie biedt jou dan ook de unieke kans om vanaf de basis mee te denken, mee te bouwen én het verschil te maken in de groei van het team! Kortom: je maakt écht impact!
+Ben jij nieuwsgierig, ondernemend en heb je een passie voor data? Houd jij van technische uitdagingen, maar verlies je de business-impact nooit uit het oog? Lees dan gauw verder en check hieronder of deze functie matcht met jouw profiel.
+Dit krijg je van ons
+Jij gaat ervoor, elke werkdag weer. Voor je plezier én voor de volgende arbeidsvoorwaarden:
+Een maandsalaris dat past bij jou & Baker Tilly
+Een bruto maandsalaris tussen €4.914 en €6.553 met groeiperspectief. Daarnaast krijg je vakantiegeld van 8,33 procent van je bruto jaarsalaris.
+Variabel inkomen voor iedereen
+We geloven in de kracht van samenwerking. Daarom waarderen we collectieve prestaties met een variabel inkomen. Zo vieren we samen onze successen. Want samen bereiken we meer.
+Flexibiliteit in vrije tijd én geld
+Bij ons krijg je 32 vakantiedagen (op fulltime basis), waarvan je er 12 zelf samenstelt via je benefitsbudget. Wil je extra vrije dagen? Of liever laten uitbetalen? Jij beslist wat bij jou past.
+Mobiliteitsoplossing die bij jou past
+Afhankelijk van je functie kun je rekenen op een goede leaseregeling, mobiliteitsvergoeding of reiskostenvergoeding. Ook kun je gebruik maken van onze leasefietsregeling.
+Volop kansen om te groeien
+Zo hebben wij een breed aanbod van trainingen, waarmee je zelf de regie pakt over jouw eigen leer- en ontwikkelactiviteiten.
+Een laptop, de nieuwste iPhone en volledig ingerichte thuiswerkplek
+Zo ben je klaar om snel aan de slag te gaan.
+Gaat dit over jou?
+Vaardigheden die je goed kunt gebruiken voor deze job.
+Teamspeler
+Je bent een echte teamspeler, inspirerend en overtuigend.
+Klantgericht
+Jij geniet van klantcontact, stelt de juiste vragen en kunt goed luisteren.
+Nieuwsgierig
+Jij stelt de vraag achter de vraag. Zo weet je alles wat je moet weten.
+Analytisch
+Hoofdzaak of bijzaak? Dat verschil zie jij meteen en handelt ernaar.
+Oplosser
+Gaat niet, bestaat niet. Jij vindt voor ieder probleem een oplossing.
+Leergierig
+Jij wilt jezelf ontwikkelen en staat open voor nieuwe kansen.
+Dit breng je mee
+Je beschikt over WO werk- en denkniveau.
+Minimaal 4 tot 6 jaar ervaring in een rol als Data Engineer binnen een organisatie, die aan verandering en groei onderhevig is.
+Je hebt een visie op data en deelt deze graag om een data-gedreven cultuur te bevorderen.
+Ervaring met het ontsluiten van API’s, databases en andere databronnen.
+Ervaring met Azure Databricks of vergelijkbare technologieën.
+Kennis van CI/CD en versiebeheer (bijv. Git, Azure DevOps).
+Goede beheersing van de Nederlandse taal is een harde vereiste.
+Volledige vacaturetekst bekijken
+Baker Tilly
+Connecten
+Baker Tilly is een landelijke organisatie met 13 vestigingen, 850 medewerkers en een groot aantal specialismen. Onze kernactiviteiten zijn accountancy en belastingadvies. Wij hebben een diversiteit aan klanten, met name ondernemers in het mkb. Daarnaast komen we ook regelmatig over de vloer bij bijvoorbeeld woningcorporaties, zorginstellingen of de overheid.
+Wij zoeken altijd enthousiast talent!
+Accountancy
+Rotterdam
+Actief in 147 landen
+850 medewerkers
+60% mannen - 40% vrouwen
+Gemiddeld 36 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior Data Engineer
+Future Facts B.V.
+Amsterdam, NL
+Senior Data Engineer
+EIFFEL
+Arnhem, NL
+Senior Data Engineer
+Ministerie van Defensie
+Volkel, NL
+Senior Data Engineer
+Sogeti
+Groningen, NL
+Senior Data Engineer
+Rabobank
+Utrecht, NL
+Senior Data Engineer
+Nebius
+Amsterdam, NL
+Senior Data Engineer
+Deloitte
+Rotterdam, NL
+(Senior) Data Engineer
+Emixa
+Naarden, NL
+Senior Data Engineer
+Allseas
+Delft, NL
+Senior Data Engineer
+LINKIT
+Utrecht, NL
+Senior data engineer
+Ventolines
+Almere, NL
+Senior Data Engineer
+Capgemini
+Groningen, NL

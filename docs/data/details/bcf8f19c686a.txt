@@ -1,0 +1,108 @@
+Alle foto’s bekijken
+BeFrank
+Financieel & Banken
+100 werknemers
+Data Engineer
+Baan
+•
+Amsterdam, NL
+Geplaatst 29 okt. 2026
+Vacature delen
+Werkervaring
+2 tot 5 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 4.665 - € 6.665 per maand
+Opleidingsniveau
+HBO of WO
+Taalvereiste
+Nederlands (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+BeFrank is sinds een paar maanden live met haar dataplatform. Dit wordt gerund door een klein datateam. Om dat team compleet te maken, zoeken wij een Data Engineer. Voel jij je de zelfstandige ‘aannemer’ in dataland, die graag ons dataplatform wil bouwen en verrijken? Pak dan snel je gereedschapskist en we ontmoeten je graag!
+Please note: since BeFrank is a Dutch pension company, all our internal and external communication is in Dutch. It is therefore a strict requirement for applicants to speak and write fluent Dutch in order to qualify for a position at BeFrank.
+Jouw impact als Data Engineer
+Je bent verantwoordelijk voor het bouwen van de dataoplossingen op het platform. Je werkt in een klein team intensief samen met de overige teamleden. Je hebt daarbij een hoge mate van zelfstandigheid. Daarnaast heb je de vrijheid en verantwoordelijkheid om mee te denken met nieuwe toepassingen, die het dataplatform van BeFrank kunnen verrijken. Als Data Engineer ben je ook verantwoordelijk voor Quality Assurance en het zo veel mogelijk geautomatiseerd testen van de ontwikkelde oplossingen. Jouw rol in één zin: schaalbare software architectuur neerzetten die de ruwe data van BeFrank vanuit verschillende type bronnen transformeert naar data producten die business waarde leveren.
+Met wie je werkt
+In het datateam, dat verder bestaat uit de architect, product owner, data scientists en twee andere data engineers, ben jij een van de drie data engineers. Verder zijn er binnen BeFrank nog 5 andere IT teams waarmee je vaak in aanraking komt. Bij BeFrank I&T werken wij volgens de Agile Scrum methodiek.
+Wat je gaat doen
+Productiewaardige datapipelines schrijven in Python en PySpark volgens de medallion-architectuur (bronze, silver, gold) op Delta Lake.
+Het ontsluiten van data uit verschillende bronsystemen: relationele databases, NoSQL databases, Blob/S3 storage, REST API’s, SFTP servers etc.
+Tests schrijven op meerdere niveaus: unit tests, integratietests en BDD-tests voor datatransformaties, en deze integreren in het CI/CD proces in Azure DevOps.
+Datakwaliteit validaties ontwerpen en implementeren, zodat dataproblemen vroegtijdig worden gesignaleerd en afgevangen.
+Nauw samenwerken met data- en businessanalisten aan datamodellen en dataproducten die businesswaarde leveren.
+Zelfstandig technische oplossingen ontwerpen en weten te implementeren binnen de software/cloud architectuur van het dataplatform.
+Actief bijdragen aan het kennisniveau binnen het engineering team, waarbij je geregeld nieuwe ideeën/tools presenteert en feedback geeft op code van je collega engineers.
+Wat je meebrengt
+Je hebt HBO/WO werk- en denkniveau met relevante werkervaring als data engineer. Je schrijft productiewaardige Python-code — geen notebooks of low-code, maar software met een nette projectstructuur, herbruikbare componenten en foutafhandeling. Je hebt aantoonbare ervaring met het inrichten van een robuust schaalbare dataplatform met PySpark en Delta Lake, inclusief ervaring met het implementeren van partitionering, schema-evolutie, time travel en merge/upsert-patronen op grootschalige datasets. Je bent bekend met de medallion-architectuur of vergelijkbare gelaagde dataplatformprincipes. Je hebt ervaring met het aansluiten van uiteenlopende bronsystemen met verschillende type koppelingen. Datakwaliteit is voor jou geen bijzaak: je hebt ervaring met het inrichten van validaties en het borgen van datakwaliteit in het proces. Het schrijven van geautomatiseerde tests en het inrichten van CI/CD-pipelines is voor jou geen onbekend terrein. Je bent een teamspeler die logische modellen en businessdefinities weet te vertalen naar een gedegen fysiek datamodel. Ervaring met de Azure-datastack (Synapse, Data Factory, Azure Functions) is een pre.
+Arbeidsvoorwaarden die bij jou passen
+Behalve uitdagend werk binnen een omgeving waar jouw initiatief op prijs wordt gesteld, bieden wij jou een uitstekend arbeidsvoorwaardenpakket, dat bestaat uit:
+Passend salaris o.b.v. 40 uur (Salarisschaal € 4.665 – € 6.665 afhankelijk van je kennis en ervaring)
+Vaste eindejaarsuitkering
+Prestatiebonus
+Internetvergoeding
+NS Business Card, waarmee je ook privé vrij kan reizen, kilometervergoeding of een (elektrische) Swapfiets
+29 vakantiedagen + 1 persoonlijke feestdag
+Modern premievrij pensioen
+Goede opleidingsmogelijkheden
+Veel vrijheid en verantwoordelijkheid
+Hybride werken vanuit ons duurzaam verbouwde kantoor in Amsterdam! (Bij BeFrank werken we allemaal minstens 50% op kantoor, maar 100% op kantoor mag natuurlijk ook.)
+Over BeFrank
+Wij zijn een moderne, online pensioenuitvoerder en bieden bedrijven een collectieve pensioenoplossing. Onze missie is om pensioen weer dichter bij de mens te brengen. Dat doen we door begrijpelijk te communiceren en alles eenvoudig te houden. En door zowel werkgevers als werknemers 24/7 inzicht te geven in hun pensioen via een slimme en duidelijke online omgeving.
+Wij zijn B Corp!
+Sinds 2024 zijn we officieel een B Corp. Dat betekent dat we ondernemen met oog voor mens, maatschappij en milieu. We beleggen duurzaam, we doen vrijwilligerswerk en reizen zo bewust mogelijk. Ook ons kantoor is gebouwd met de toekomst in gedachten en is voor 80% circulair. Want pensioen gaat niet alleen over geld. Het gaat ook over de wereld waarin je straks leeft.
+Onze cultuur
+Onze cultuur kenmerkt zich door lef, innovatie en klantgericht denken. Omdat we een zelfstandig label zijn hebben we korte lijnen. We werken elke dag hard om het beste product te maken, met de beste service. En successen vieren we samen!
+Volledige vacaturetekst bekijken
+BeFrank
+Connecten
+Wij zijn BeFrank, een innovatieve, online pensioenuitvoerder. Opgericht in 2010 en onderdeel van NN Group. Onze missie is om pensioen dichter bij mensen te brengen en meer van deze tijd te maken, door pensioen eenvoudig en begrijpelijk te maken. Op deze manier hopen we Nederlanders bewuster te maken van het belang van dit belangrijke, zo niet belangrijkste, financiële product in hun leven. Helder, eenvoudig en online.
+Financieel & Banken
+Amsterdam
+Actief in 1 land
+100 medewerkers
+50% mannen - 50% vrouwen
+Gemiddeld 38 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Data Engineer
+Cimsolutions BV
+Vianen, NL
+Data Engineer
+BEEQUIP
+Rotterdam, NL
+Data Engineer
+Beter Bed
+Uden, NL
+Data Engineer
+HANOS Internationale Horecagroothandel
+Apeldoorn, NL
+Data Engineer
+Vattenfall
+Amsterdam, NL
+Data Engineer
+Gemeente Hollands Kroon
+Anna Paulowna, NL
+Data Engineer
+Vermaat Groep
+IJsselstein, NL
+Data Engineer
+ON THAT ASS
+Rosmalen, NL
+Data Engineer
+ANWB
+Den Haag, NL
+Data Engineer
+Ormer ICT
+Schiedam, NL
+Data Engineer
+EIFFEL
+Amsterdam, NL
+Data Engineer
+Swiss Sense
+Uden, NL

@@ -1,0 +1,100 @@
+Alle foto’s bekijken
+de Volksbank
+Financieel & Banken
+3.500 werknemers
+Senior Devops Engineer
+Baan
+•
+'s-Hertogenbosch, NL
+Geplaatst 23 okt. 2026
+Vacature delen
+Werkervaring
+5 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 5.180 - € 6.906 per maand
+Opleidingsniveau
+WO master
+Taalvereiste
+Nederlands (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Bij ASN Bank draag je als Senior Devops Engineer bij aan de kern van onze financiële activiteiten. Als DEVOPS Engineer in ons SAS Techleads team ligt je focus met name op de ontwikkeling van kritieke systemen die bankieren voor onze klanten mogelijk maken. Jouw technische oplossingen zijn cruciaal voor het veilig en efficiënt beheren van onze bancaire systemen.
+Magistratenlaan, 2, 5223 MB, 's-Hertogenbosch
+Werktijden: 32 - 36 uur
+Wat ga je doen?
+Primair bouw je mee aan ons kernsystem. Dit systeem is de front-end van ons banksysteem. Het heeft meer dan 3000 schermen en roept een vergelijkbaar aantal transacties op ons backend systeem aan. Om deze schaal mogelijk te maken bestaat de applicatie uit een framework en een eigen gebouwd ontwikkelomgeving. Hierbij is gebruik gemaakt van Eclipse- en Maven-plugins en een repository waarin de applicatie definities zijn opgeslagen. De applicatie zelf is gebouwd met behulp van een framework waarbij de business logica in JAVA wordt geprogrammeerd, terwijl het framework zorgt voor de presentatie laag in HTML, CSS en Javascript en gegevens opslag in een MS-SQLServer database. Verder biedt het alle transacties van ons backend systeem aan als REST services. Het wordt jouw taak om dit framework te onderhouden en de programmeurs die met het framework functionaliteit bouwen te ondersteunen. Daarnaast kan je hulp gevraagd worden bij onderhoud en beheer van andere Java applicaties, die wij onder ons beheer hebben. Je werkt samen met 3 andere DEVOPS engineers. Jullie zijn samen verantwoordelijk voor de benodigde code wijzigingen en release werkzaamheden. Verder loop je op roulatiebasis stand-by om de beheerders bij te staan bij productie verstoringen.
+Hier kom je te werken
+Het SAS Techleads team is onderdeel van het Bank Infra domein en is verantwoordelijk voor de ontwikkeling en het beheer van de applicatie, het framework en het platform waar ons bancaire systeem op draait. Je afdeling bestaat uit 24 collega’s. Het team waarin je gaat werken bestaat uit 8 medewerkers. Allen met hun eigen aandachtsgebied, maar ook bereid om elkaar bij te staan. De werkzaamheden liggen veelal bij development en beveiliging van de applicatie, maar je wordt verwacht ook je steentje bij te dragen bij het beheer van de applicatie.
+Jouw kwaliteiten
+Je kunt goed samenwerken maar bent niet bang om de lead te nemen. Je bent een betrokken collega met een groot verantwoordelijkheidsgevoel en initiatief. Je bent enthousiast om de werking van de applicatie, het framework en het platform goed te leren kennen. Je ziet een uitdaging in het oplossen van moeilijke technische problemen en bent bereid en in staat om je in te werken in nieuwe applicaties en het framework. Je kunt verder goed abstract denken. Een expert op het gebied van de financiële sector hoef je nog niet te zijn, dat leer je bij ons, maar je DevOps gereedschapskist is al wel gevuld.
+Verder heb je:
+WO werk- en denkniveau
+Kennis van Java, Maven, HTML, CSS, Javascript en SQL
+Kennis van beveiligingsprotocollen zoals TLS, SAML en OpenIDConnect en kennis van X.509 certificaten
+Kennis van standaard cryptografie-oplossingen zoals encryptie met AES en digitale handtekeningen met RSA/ECDSA
+Kennis van C++, Grafana, Eclipse, Jira, en Confluence zijn een pre
+Wat krijg je van ons?
+Deze functie valt in schaal 10, met een bruto maandsalaris tussen € 5.179,72 en € 6.906,29 op basis van 36 uur per week. Verder bieden wij:
+Een flexibel in te delen 36-urige werkweek, zoals 4x9 en thuiswerken
+8% vakantiegeld en een 13e maand, op een moment dat het jou goed uitkomt
+Op basis van een fulltime dienstverband: 208,8 uur verlofuren per jaar
+Een goede collectieve pensioenregeling
+€ 750,- per jaar om jezelf te blijven ontwikkelen (te sparen tot € 3.000,-)
+Elke 5 jaar € 900,- om je thuiswerkplek weer helemaal op orde te maken
+Een NS-Business Card en een kilometervergoeding voor als je op de fiets komt
+Over ons
+ASN Bank is een toegankelijke en vooruitstrevende bank met oog voor mens, maatschappij en de toekomst. We dragen op duurzame wijze bij aan financiële oplossingen voor onze klanten én aan maatschappelijke vraagstukken in Nederland. Daarbij hebben we bijzondere aandacht voor duurzaamheid, financieel welzijn en goed wonen. Als bank combineren we het gemak van veilig mobiel bankieren met de kracht van persoonlijk advies. Dankzij ons landelijk dekkend netwerk van kantoren zijn we ook fysiek dichtbij op de momenten die ertoe doen.
+Volledige vacaturetekst bekijken
+de Volksbank
+Connecten
+Wij zijn de Volksbank, het moederbedrijf van ASN Bank, BLG Wonen, RegioBank en SNS. Samen investeren wij in een beter Nederland. Zo helpen we met SNS mensen met hun geldzaken, ook als het even tegenzit. Financieren we met ASN duurzame projecten, zoals met zon- en windenergie. Stimuleren we met RegioBank lokaal ondernemerschap in de buurt. En zorgen we er met BLG Wonen voor dat bijvoorbeeld ook starters een woning kunnen kopen. Dit doen we samen met ruim 3.500 collega's.
+Financieel & Banken
+Utrecht
+Actief in 1 land
+3.500 medewerkers
+50% mannen - 50% vrouwen
+Gemiddeld 38 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior DevOps Engineer
+EIFFEL
+'s-Hertogenbosch, NL
+Senior DevOps Engineer
+Lefebvre Sdu
+Den Haag, NL
+Senior DevOps Engineer
+Ubiqu
+Delft, NL
+Senior DevOps Engineer
+ANWB
+Den Haag, NL
+GDD/BG - Senior DevOps Engineer NCM (M/F/D)
+BASF
+Arnhem, NL
+DevOps Engineer
+Deployteq
+Zeist, NL
+DevOps Engineer Akamai
+Schuberg Philis
+Schiphol-Rijk, NL
+DevOps Engineer
+CGI
+Rotterdam, NL
+DevOps Engineer
+Sterksen
+Den Haag, NL
+DevOps Engineer
+Nedap
+Groenlo, NL
+DevOps Engineer
+Rentman
+Utrecht, NL
+DevOps Engineer
+SkinVision
+Amsterdam, NL

@@ -1,0 +1,92 @@
+RET
+Transport & Logistiek
+2.321 werknemers
+Data Engineer
+Baan
+•
+Rotterdam, NL
+Geplaatst 14 nov. 2026
+Vacature delen
+Werkervaring
+5 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 4.725 - € 6.718 per maand
+Opleidingsniveau
+HBO
+Taalvereiste
+Nederlands (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+De Functie
+Data speelt een steeds belangrijkere rol in hoe wij beslissingen nemen, processen optimaliseren en waarde creëren. Om deze ambitie waar te maken, zoeken wij een Data Engineer die een sleutelrol wil spelen in de verdere ontwikkeling van ons dataplatform.
+In deze rol werk je mee aan het ontwerp, bouw en onderhoud van een robuust en schaalbaar dataplatform dat betrouwbare inzichten mogelijk maakt voor de hele organisatie. Je vertaalt complexe databronnen naar goed gestructureerde datasets en zorgt ervoor dat data veilig, toegankelijk en toekomstbestendig is. Samen met collega's uit verschillende teams draag je bij aan een moderne data-architectuur die innovatie versnelt en impact maakt.
+Het CREDO dataplatform is het centrale data- en analyticsplatform van de organisatie. Het ontsluit data uit diverse bronnen en ondersteunt analyses, rapportages en besluitvorming. Het platform is gebaseerd op een lakehouse-architectuur met een medallion-structuur (Bronze, Silver, Gold) en Delta Lake, waarbij Microsoft Fabric de doelarchitectuur vormt. Als Data Engineer ontwikkel je niet alleen data pipelines, maar draag je ook bij aan functionele datamodellen, datakwaliteit, schaalbaarheid en de verdere ontwikkeling van het platform. Je werkt volgens vastgestelde architectuurprincipes, ondersteunt de transitie van legacy-oplossingen naar Microsoft Fabric en helpt technische schuld te voorkomen. Daarnaast werk je nauw samen met business stakeholders, data-analisten en andere specialisten. Je bent in staat om businessprocessen en informatiebehoeften te vertalen naar conceptuele en logische datamodellen en je kunt technische datamodellen implementeren binnen het data platform.
+Wie zoeken we
+Wij zoeken een Data Engineer met HBO werk- en denkniveau, minimaal 5 jaar relevante werkervaring en aantoonbare ervaring met de ontwikkeling en het beheer van een dataplatform in de Azure Cloud, gebaseerd op een medallion lakehouse-architectuur. Beschikt over sterke communicatieve en analytische vaardigheden, is oplossingsgericht en weet complexe data- en technische vraagstukken te vertalen naar efficiënte, schaalbare oplossingen. Neemt proactief verantwoordelijkheid en initiatief voor de kwaliteit, continuïteit en verdere ontwikkeling van data-oplossingen.
+Verder beschik je over ruime kennis van en ervaring met:
+Microsoft Fabric en/of Azure Synapse Analytics
+Lakehouse-architectuur en medallion-principes
+SQL, query-optimalisatie en data warehousing
+Ontwikkeling en beheer van ETL-/ELT-pipelines
+PySpark, Spark SQL en Delta Lake
+Dimensioneel modelleren
+Azure DevOps, Git en CI/CD, Agile/Scrum-werkwijzen
+Ons Aanbod
+Bij RET investeren we graag in jou, zowel in werkplezier als in je toekomst. Daarom kun je rekenen op:
+Je verdient tussen € 4.725,- en € 6.718,- bruto per maand op basis van een 36-urige werkweek. Hoeveel je precies verdient, hangt af van je kennis en ervaring. Daarnaast krijg je ook 8% vakantiegeld en 8,33% eindejaarsuitkering. Ook kennen wij aantrekkelijke extra’s, zoals een jaarlijkse Rotterdam-uitkering en indien van toepassing een aanbrengbonus.
+Je start met een jaarcontract en gaat 36 uur per week werken (4x9 mogelijk). Ben jij tevreden en wij ook? Dan wordt je jaarcontract omgezet naar een contract voor onbepaalde tijd.
+Een goede pensioenregeling (circa 67% werkgeversbijdrage), een extra levensloopuitkering van 1,5% en bijdragen aan je zorgverzekering en zorgkosten.
+Binnen ons vervoersgebied reis je gratis en onbeperkt met het openbaar vervoer. Gezinsleden kunnen tegen een kleine bijdrage ook onbeperkt meereizen. Voor reizen buiten het vervoersgebied vergoeden wij de volledige OV-kosten of ontvang je een kilometervergoeding bij gebruik van de auto.
+Een screening of assessment kan deel uitmaken van de route die je aflegt tijdens de sollicitatieprocedure.
+Volledige vacaturetekst bekijken
+RET
+Connecten
+De RET N.V. is het dynamische openbaarvervoerbedrijf van de stadsregio Rotterdam. Ons bedrijf weerspiegelt de aard van de stad, is levendig, zakelijk en eerlijk. We steken graag de handen uit de mouwen en richten onze blik op de toekomst. De RET is al bijna 150 jaar een begrip in de stad en regio Rotterdam. Sinds juli 2007 verzorgen we het…
+Meer lezen
+Transport & Logistiek
+Rotterdam
+2.321 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Data Engineer
+Axians
+Zaltbommel, NL
+Data Engineer
+EIFFEL
+'s-Hertogenbosch, NL
+Data Engineer
+Vattenfall
+Amsterdam, NL
+Data Engineer
+HANOS Internationale Horecagroothandel
+Apeldoorn, NL
+Data Engineer
+CGI
+Rotterdam, NL
+Data Engineer
+BEEQUIP
+Rotterdam, NL
+Data Engineer
+ON THAT ASS
+Rosmalen, NL
+Data Engineer
+STACH-food
+IJsselstein, NL
+Data Engineer
+ANWB
+Den Haag, NL
+Data Engineer
+Van Lanschot Kempen
+Rotterdam, NL
+Data Engineer
+Den Hartogh Logistics
+Rotterdam, NL
+Data Engineer
+Gemeente Hollands Kroon
+Anna Paulowna, NL

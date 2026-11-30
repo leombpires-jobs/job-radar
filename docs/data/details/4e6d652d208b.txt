@@ -1,0 +1,115 @@
+Alle foto’s bekijken
+ON THAT ASS
+Retail
+100 werknemers
+Senior Backend Developer
+Baan
+•
+Rosmalen, NL
+Geplaatst 12 nov. 2026
+Vacature delen
+Werkervaring
+5 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 4.500 - € 6.800 per maand
+Opleidingsniveau
+HBO of WO
+Taalvereiste
+Nederlands (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Note: For this role, we are looking for a colleague who is fluent in Dutch (spoken and written)
+Ben jij een Backend developer die meer zoekt dan alleen code kloppen? Bij ON THAT ASS combineer je back-end development met moderne DevOps, Domain-Driven Design en event-driven integraties. Je werkt in een tech-gedreven organisatie waar schaalbaarheid, betrouwbaarheid en innovatie voorop staan.
+Over ON THAT ASS
+ON THAT ASS is een snelgroeiende internationale subscription-business. We bouwen zelf aan onze kernsoftware en leveren een digitale ervaring aan zo'n 700.000 actieve members. Ons platform draait in de cloud, is deels containerized en is volop in ontwikkeling: performance, modulariteit en integratie met externe systemen (CRM, payment, logistics) zijn key.
+Jouw rol
+Als back-end developer bij ON THAT ASS werk je aan robuuste Symfony-applicaties die ons platform dragen. Je denkt mee over architectuur, ontwikkelt volgens Domain-Driven Design en werkt met event-driven principes — met name richting onze CRM-integraties en externe services. Daarnaast heb je oog voor infrastructuur: je snapt hoe features presteren in productie, werkt aan CI/CD en schakelt waar nodig met infra/DevOps.
+Een greep uit je week:
+Je werkt aan een nieuwe bounded context binnen onze DDD-architectuur, waarbij events richting ons CRM worden uitgezonden bij bepaalde user-interacties;
+Je optimaliseert een bestaande Symfony service en koppelt deze losser via message queues (SQS);
+Je monitort performance via Datadog en ontdekt een spike in foutmeldingen — een snel fixbare misconfiguratie in een container;
+Je pitcht tijdens de tech meeting een verbetering voor onze EKS-deployment flow;
+Je overlegt met de product owner over businesslogica en vertaalt dit naar een duidelijke domain layer.
+Stack & Tools:
+Back-end: PHP 8+, Symfony, Doctrine, Domain-Driven Design
+Architectuur: Event-driven, modular, message-based (AWS SQS)
+Integraties: CRM, payment providers, leveranciers
+Database: MySQL, Redis
+CI/CD & Infra: Gitlab, AWS (EKS, S3, SQS, CloudFront), Docker, Terraform, Security (WAF, DDOS)
+Monitoring: Datadog
+Front-end (optioneel): Vue.js, TypeScript
+Wie ben jij?
+Je bent een senior backend developer met een sterk gevoel voor softwarearchitectuur en schaalbare systemen. Je denkt vanuit het domein en ziet de waarde van heldere businesslogica en duidelijke afbakening. Je voelt je comfortabel met DevOps tooling, event-driven development en het werken aan technische projecten die verder gaan dan alleen code.
+Overige skills en eigenschappen waar wij naar op zoek zijn:
+5+ jaar ervaring met PHP en Symfony
+Kennis van Domain-Driven Design (DDD)
+Ervaring met event-driven systemen (bijv. via queues)
+Begrip van schaalbaarheid en modulariteit
+Ervaring met MySQL, Docker, CI/CD en unit testing
+Je kunt zelfstandig werken, maar schakelt ook goed in een scrumteam
+Je speelt je extra in de kijker als je:
+Ervaring hebt met AWS services zoals EKS, SQS, S3, CloudFront
+Ervaring hebt met Kubernetes en infrastructuur management met Terraform
+Bekend bent met monitoring met Datadog
+Beschikt over beveiligingskennis (bijv. WAF, DDOS)
+Kennis hebt over Vue.js / TypeScript
+Wat bieden wij?
+Een fulltime rol met veel ruimte voor eigen initiatief en ownership.
+Legendarische teamuitjes en exclusieve OTA extra’s.
+Hybride werken: vanuit huis en minimaal 2 dagen per week op kantoor in Rosmalen;
+Wanneer je wel op kantoor werkzaam bent, dan kun je genieten van een heerlijke lunch!
+Volledige vacaturetekst bekijken
+ON THAT ASS
+Connecten
+ON THAT ASS is een internationaal subscription-based underwear merk dat elke maand meer dan 800k members verrast met unieke boxershorts of hipsters via een innovatief abonnementsmodel. Wat begon als een wild idee, is uitgegroeid tot een high-performance organisatie met ruim 100 collega’s, actief in 18 landen. Ook is het mogelijk om diverse add-on abonnementen, zoals sokken of undershirts, toe te voegen.
+Onze cultuur? Energiek, ambitieus, professioneel en altijd met een flinke dosis fun.
+Retail
+Rosmalen
+Actief in 18 landen
+100 medewerkers
+60% mannen - 40% vrouwen
+Gemiddeld 30 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior Backend developer
+Sanitairwinkel
+Rosmalen, NL
+Senior Backend Developer
+VWE Automotive
+Heerhugowaard, NL
+Backend Developer (Django)
+DeWarmte
+Utrecht, NL
+Backend developer MetadataHub (m/v/x)
+NPO
+Hilversum, NL
+Backend Developer
+Creative Clicks
+Amsterdam, NL
+Backend Developer
+Voys
+Groningen, NL
+Backend Developer
+Planetpod
+De Bilt, NL
+Backend Developer
+Skopei - We simplify sharing
+Rijswijk, NL
+Senior Backend Developer - Edge.os Hay 17
+Albert Heijn
+Zaandam, NL
+Senior Backend Engineer
+SendCloud
+Eindhoven, NL
+Senior Backend Engineer
+Nebius
+Amsterdam, NL
+Senior Backend Engineer
+ANWB
+Den Haag, NL
