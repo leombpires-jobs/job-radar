@@ -55,9 +55,12 @@ button{cursor:pointer}
 .key .nm{flex:1}
 .key .ct{font-variant-numeric:tabular-nums;color:var(--soft);white-space:nowrap}
 .key .why{display:block;font-size:13px;color:var(--brown)}
+.key .why.calm{color:var(--soft)}
 .dot{width:10px;height:10px;border-radius:50%;flex:none;transform:translateY(1px);background:var(--mute)}
 .s-running{background:var(--hot)}.s-ok{background:var(--ink)}
 .s-empty,.s-skipped,.s-stopped{background:transparent;box-shadow:inset 0 0 0 2px var(--brown)}
+.s-none{background:transparent;box-shadow:inset 0 0 0 2px var(--ink)}
+.s-later{background:transparent;box-shadow:inset 0 0 0 2px var(--mute)}
 .s-blocked,.s-fail{background:var(--brown)}
 .legend-note{display:flex;flex-wrap:wrap;gap:4px 14px;margin:8px 0 0;padding:8px 0 0;border-top:1px solid var(--line);font-size:13px;color:var(--soft)}
 .legend-note span{display:inline-flex;gap:6px;align-items:center}
@@ -99,6 +102,8 @@ footer p{margin:0}
 .pt.s-running{fill:var(--hot);animation:pulse .9s ease-in-out infinite alternate}
 .pt.s-ok{fill:var(--ink)}
 .pt.s-empty,.pt.s-skipped,.pt.s-stopped{fill:var(--sea);stroke:var(--brown);stroke-width:2.5}
+.pt.s-none{fill:var(--sea);stroke:var(--ink);stroke-width:2.5}
+.pt.s-later{fill:var(--sea);stroke:var(--mute);stroke-width:2.5}
 .pt.s-blocked,.pt.s-fail{fill:var(--brown)}
 .sweep{transform-box:view-box;transform-origin:200px 200px;opacity:0;transition:opacity .4s}
 .running .sweep{opacity:1;animation:spin 3.6s linear infinite}
@@ -136,7 +141,8 @@ footer p{margin:0}
           <ol id="legend"></ol>
           <p class="legend-note">
             <span><i class="dot"></i>waiting</span><span><i class="dot s-running"></i>reading</span>
-            <span><i class="dot s-ok"></i>read</span><span><i class="dot s-empty"></i>nothing found</span>
+            <span><i class="dot s-ok"></i>read</span><span><i class="dot s-none"></i>no openings</span>
+            <span><i class="dot s-later"></i>left to GitHub</span><span><i class="dot s-empty"></i>nothing found</span>
             <span><i class="dot s-blocked"></i>blocked or failed</span>
           </p>
         </div>
@@ -270,10 +276,14 @@ function fmtWhen(iso) {
   return (today ? 'today ' : d.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' }) + ' ') + `${pad(d.getHours())}:${pad(d.getMinutes())}`;
 }
 const sourceName = (id) => (S.sources.find((s) => s.id === id) || {}).name || id;
+// the sites this app reads itself ("app": {"skip": ...} ones are left to the GitHub run)
+const ownSources = () => S.sources.filter((s) => !(s.app && s.app.skip));
 
 // --- the scope and the key
 const STATE_WORD = { wait: 'waiting', running: 'reading', ok: 'read', empty: 'nothing found', skipped: 'robots.txt says no',
-  blocked: 'blocked', fail: 'failed', stopped: 'stopped', later: 'left to GitHub' };
+  blocked: 'blocked', fail: 'failed', stopped: 'stopped', later: 'left to GitHub', none: 'no openings' };
+// these two are fine as they are: their note is shown in the quiet colour, not the warning one
+const CALM_STATES = ['none', 'later'];
 
 function renderScope() {
   const inner = S.sources.filter((s) => s.kind === 'agency');
@@ -316,10 +326,11 @@ function renderLegend() {
     const nm = document.createElement('span');
     nm.className = 'nm';
     nm.textContent = s.name || s.id;
-    if (['blocked', 'fail', 'skipped', 'empty', 'later'].includes(st.state) && st.message) {
+    if (['blocked', 'fail', 'skipped', 'empty', 'later', 'none'].includes(st.state) && st.message) {
       const why = document.createElement('span');
-      why.className = 'why';
-      why.textContent = `${STATE_WORD[st.state] || st.state}: ${st.message}`.slice(0, 120);
+      why.className = CALM_STATES.includes(st.state) ? 'why calm' : 'why';
+      // "none" already says it all ("no openings right now"); the others get their state word first
+      why.textContent = (st.state === 'none' ? st.message : `${STATE_WORD[st.state] || st.state}: ${st.message}`).slice(0, 120);
       nm.append(why);
     }
     const ct = document.createElement('span');
@@ -1074,8 +1085,8 @@ async function search(opts = {}) {
     for (const [id, x] of Object.entries(payload.sources)) if (x.status === 'stopped' && !x.items.length) delete payload.sources[id];
     const parts = Object.values(payload.sources);
     const links = parts.reduce((n, x) => n + x.items.length, 0);
-    const ok = parts.filter((x) => x.status === 'ok').length;
-    log(`read ${ok} of ${S.sources.length} sites, ${links} job links`);
+    const ok = parts.filter((x) => ['ok', 'none'].includes(x.status)).length;
+    log(`read ${ok} of ${ownSources().length} sites, ${links} job links`);
     if (!links) throw new Problem(S.abort.signal.aborted ? 'Stopped before anything was found.' : "Couldn't read any site - is the internet on? The log below has the details.");
 
     await checkAds(payload, site.unread, gh);
@@ -1102,8 +1113,8 @@ async function search(opts = {}) {
 
 async function mergeAndShow(gh, payload) {
   const parts = Object.values(payload.sources);
-  const ok = parts.filter((x) => x.status === 'ok').length;
-  const total = S.sources.length;
+  const ok = parts.filter((x) => ['ok', 'none'].includes(x.status)).length;
+  const total = ownSources().length;
   const since = Date.now();
   try {
     await gh.dispatchMerge();

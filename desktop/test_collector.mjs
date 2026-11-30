@@ -9,7 +9,7 @@ import { readFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { collect, launchBrowser, gzipBase64, normalizeUrl, robotsAllows, parseRobots, Tab } from './collector.js';
+import { collect, launchBrowser, gzipBase64, normalizeUrl, robotsAllows, parseRobots, Tab, NO_OPENINGS } from './collector.js';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const root = join(here, '..');
@@ -76,6 +76,14 @@ const sources = [
   { id: 'private', mode: 'single', url: base + '/private', include: ['/job/'] },
   { id: 'appconf', mode: 'pages', url_template: base + '/pages?page={page}', include: ['/job/'], max_pages: 1, app: { max_pages: 10 } },
   { id: 'off', disabled: true, mode: 'single', url: base + '/pages', include: ['/job/'] },
+  // the site's own "nothing found" text: no openings right now, not a broken page
+  { id: 'noopen', mode: 'single', url: base + '/noopenings', include: ['/vacature/'], empty_text: 'Niets gevonden' },
+  { id: 'noopenajax', mode: 'fetchhtml', url: base + '/ajaxlist', include: ['/job/'], json_field: 'html',
+    fetch_template: '/ajaxnone?page={page}', empty_text: 'no listings matching your search' },
+  // no links and no such text is still a warning
+  { id: 'emptypage', mode: 'single', url: base + '/pages?page=9', include: ['/job/'], empty_text: 'Niets gevonden' },
+  // left out of the app (e.g. a robot check on this computer): only the GitHub run reads it
+  { id: 'skipme', mode: 'single', url: base + '/blocked', include: ['/job/'], app: { skip: 'robot check here' } },
 ];
 
 const seen = {};
@@ -111,6 +119,12 @@ assert.equal(s.private.status, 'skipped');
 assert.equal(count('appconf'), 12, 'the app settings should override max_pages');
 assert.ok(!('off' in s), 'disabled sources are skipped');
 assert.equal(seen.pages.state, 'ok');
+assert.equal(s.noopen.status, 'none', 'the site says it has no openings');
+assert.equal(s.noopen.complete, true); assert.equal(s.noopen.message, NO_OPENINGS);
+assert.equal(s.noopenajax.status, 'none', 'same for an ajax list that answers "no listings"');
+assert.equal(s.emptypage.status, 'empty', 'no links and no "nothing found" text stays a warning');
+assert.ok(!('skipme' in s), 'a source the app skips stays out of the payload, so GitHub\'s result stands');
+assert.equal(seen.skipme.state, 'later'); assert.equal(seen.skipme.message, 'robot check here');
 // ad text only for jobs the radar didn't know, at most detail_max
 const withDetail = [...new Map(Object.values(s).flatMap((x) => x.items).filter((i) => i.detail).map((i) => [i.url, i])).values()];
 assert.equal(withDetail.length, 5);
@@ -184,6 +198,7 @@ site.kill();
     p.on('exit', () => resolve(out));
     p.on('error', reject);
   });
+  const seenB = {};
   const simple = await collectSimple({
     dump, cfg: { polite_ms: [0, 10] },
     sources: [
@@ -192,7 +207,11 @@ site.kill();
       { id: 'loadmore', mode: 'loadmore', url: b2 + '/loadmore', include: ['/job/'], loadmore_text: 'x' },
       { id: 'blocked', mode: 'single', url: b2 + '/blocked', include: ['/job/'] },
       { id: 'private', mode: 'single', url: b2 + '/private', include: ['/job/'] },
+      { id: 'noopen', mode: 'single', url: b2 + '/noopenings', include: ['/vacature/'], empty_text: 'Niets gevonden' },
+      { id: 'emptypage', mode: 'single', url: b2 + '/pages?page=9', include: ['/job/'], empty_text: 'Niets gevonden' },
+      { id: 'skipme', mode: 'single', url: b2 + '/blocked', include: ['/job/'], app: { skip: 'robot check here' } },
     ],
+    onProgress: (id, p) => { seenB[id] = p; },
   });
   site2.kill();
   rmSync(prof2, { recursive: true, force: true });
@@ -203,5 +222,8 @@ site.kill();
   assert.ok(!('loadmore' in ss), 'a source plan B cannot read stays out of the payload');
   assert.equal(ss.blocked.status, 'blocked');
   assert.equal(ss.private.status, 'skipped');
+  assert.equal(ss.noopen.status, 'none'); assert.equal(ss.noopen.complete, true);
+  assert.equal(ss.emptypage.status, 'empty');
+  assert.ok(!('skipme' in ss)); assert.equal(seenB.skipme.state, 'later');
   console.log('plan B OK');
 }

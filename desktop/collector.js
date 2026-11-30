@@ -22,6 +22,17 @@ const cleanText = (s, n = 600) => String(s || '').replace(/[ \t ]+/g, ' ').repl
 
 const TRACKING = /^(utm_|gclid$|fbclid$|mc_|_hs|trk|cmp$|campaign$|referrer$|ref$|source$|src$|from$|sort$)/i;
 const BLOCKED_TITLE = /just a moment|attention required|access denied|verify you are human|additional verification|are you a robot|captcha|request blocked|^forbidden|security check|even geduld/i;
+
+// "none" = read fine, and the site's own text (the source's empty_text) says there are no openings right now.
+// Unlike "empty" it isn't a warning, and the radar may mark that source's old jobs gone.
+export const NO_OPENINGS = 'no openings right now';
+const COMPLETE = new Set(['ok', 'none']);
+export function emptyTextSays(pattern, text) {
+  try { return new RegExp(pattern, 'i').test(String(text || '')); } catch (e) { return false; }
+}
+// visible text of a dumped page, for the empty_text check in plan B
+const htmlText = (html) => String(html || '').replace(/<(script|style|noscript|template)\b[\s\S]*?<\/\1>/gi, ' ')
+  .replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ');
 const COOKIE_SELECTORS = ['#onetrust-reject-all-handler', '#CybotCookiebotDialogBodyButtonDecline',
   '#CybotCookiebotDialogBodyLevelButtonLevelOptinDeclineAll', '#didomi-notice-disagree-button',
   'button[data-testid=uc-deny-all-button]', '.cc-deny', 'button.cookie-decline'];
@@ -775,6 +786,11 @@ async function runSource(browser, src, cfg, robots, extractJs, onProgress, signa
     } else {
       onProgress(src.id, { state: 'running', count: 0, pages: 0 });
       await RUNNERS[source.mode || 'single']({ tab, src: source, cfg, res, add, progress, extractJs, signal });
+      // no links: if the site's own "no vacancies" text is there, the list is just empty right now
+      if (!items.size && source.empty_text) {
+        const txt = String(await tab.expr('document.body ? document.body.innerText : ""').catch(() => '') || '');
+        res.none = emptyTextSays(source.empty_text, txt);
+      }
     }
   } catch (e) {
     if (e instanceof Cancelled) { res.status = 'stopped'; res.message = 'stopped'; }
@@ -786,9 +802,15 @@ async function runSource(browser, src, cfg, robots, extractJs, onProgress, signa
   res.count = items.size;
   res.duration_s = Math.round((Date.now() - t0) / 100) / 10;
   if (res.status === 'ok' && !items.size) {
-    res.status = 'empty';
-    res.message = res.message || 'no job links found - page layout may have changed';
+    if (res.none) {
+      res.status = 'none';
+      res.message = NO_OPENINGS + (res.message ? ` (${res.message})` : '');
+    } else {
+      res.status = 'empty';
+      res.message = res.message || 'no job links found - page layout may have changed';
+    }
   }
+  delete res.none;
   onProgress(src.id, { state: res.status, count: res.count, pages: res.pages, message: res.message });
   return { res, items: [...items.values()] };
 }
@@ -824,8 +846,12 @@ async function fetchDetails(browser, jobs, cfg, robots, onDetail, signal) {
 export async function collect({ browser, sources, extractJs, knownUrls = new Set(), cfg: userCfg = {},
   onProgress = () => {}, onDetail = () => {}, signal } = {}) {
   const cfg = { ...DEFAULTS, ...userCfg };
-  // a source can have its own settings for the app ("app": {...}), e.g. Science at Work reads every page here
-  const todo = sources.filter((s) => !s.disabled).map((s) => ({ ...s, ...(s.app || {}) }));
+  // a source can have its own settings for the app ("app": {...}), e.g. more pages or a slower pace here
+  const all = sources.filter((s) => !s.disabled).map((s) => ({ ...s, ...(s.app || {}) }));
+  // "app": {"skip": "why"} = left out here (e.g. the site asks this computer for a robot check);
+  // it's not in the payload at all, so the radar keeps what the GitHub run says about it
+  for (const s of all.filter((x) => x.skip)) onProgress(s.id, { state: 'later', count: 0, pages: 0, message: String(s.skip) });
+  const todo = all.filter((s) => !s.skip);
   const robots = new Robots();
   const results = {};
   const queue = [...todo];
@@ -855,7 +881,8 @@ export async function collect({ browser, sources, extractJs, knownUrls = new Set
   const payload = { v: 2, device: 'desktop-app', collected_at: new Date().toISOString(), sources: {} };
   for (const [id, { res, items }] of Object.entries(results)) {
     payload.sources[id] = {
-      status: res.status, complete: res.status === 'ok', pages: res.pages, count: res.count,
+      // "none" is a complete read too: the site itself says there are no openings
+      status: res.status, complete: COMPLETE.has(res.status), pages: res.pages, count: res.count,
       message: res.message, duration_s: res.duration_s,
       items: items.map((it) => (details.has(it.url) ? { ...it, detail: details.get(it.url) } : it)),
     };
@@ -914,6 +941,10 @@ export async function collectSimple({ dump, parse = parseLinksRegex, sources, cf
   const payload = { v: 2, device: 'desktop-app-dump', collected_at: new Date().toISOString(), sources: {} };
   for (const s0 of sources.filter((s) => !s.disabled)) {
     const src = { ...s0, ...(s0.app || {}) };
+    if (src.skip) {
+      onProgress(src.id, { state: 'later', count: 0, pages: 0, message: String(src.skip) });
+      continue;
+    }
     if (!['single', 'pages'].includes(src.mode || 'single')) {
       // not in the payload at all, so the radar keeps what the GitHub run says about it
       onProgress(src.id, { state: 'later', count: 0, pages: 0, message: 'needs the live browser connection (left to the GitHub run)' });
@@ -923,6 +954,7 @@ export async function collectSimple({ dump, parse = parseLinksRegex, sources, cf
     const t0 = Date.now();
     const res = { status: 'ok', pages: 0, message: '' };
     const items = new Map();
+    let firstText = '';
     const add = (found) => {
       let added = 0;
       for (const it of found) {
@@ -948,6 +980,7 @@ export async function collectSimple({ dump, parse = parseLinksRegex, sources, cf
           const html = await dump(url);
           const title = (html.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [, ''])[1];
           if (BLOCKED_TITLE.test(title)) throw new Blocked(`blocked/challenge page (${clean(title, 60)})`);
+          if (i === 0 && src.empty_text) firstText = htmlText(html);
           const found = parse(html, url, src.include || [], src.exclude || []);
           res.pages += 1;
           onProgress(src.id, { state: 'running', count: items.size, pages: res.pages });
@@ -960,9 +993,12 @@ export async function collectSimple({ dump, parse = parseLinksRegex, sources, cf
       else if (e instanceof Blocked) { res.status = 'blocked'; res.message = e.message; }
       else { res.status = 'fail'; res.message = String(e.message || e).slice(0, 300); }
     }
-    if (res.status === 'ok' && !items.size) { res.status = 'empty'; res.message = 'no job links found'; }
+    if (res.status === 'ok' && !items.size) {
+      if (src.empty_text && emptyTextSays(src.empty_text, firstText)) { res.status = 'none'; res.message = NO_OPENINGS; }
+      else { res.status = 'empty'; res.message = 'no job links found'; }
+    }
     onProgress(src.id, { state: res.status, count: items.size, pages: res.pages, message: res.message });
-    payload.sources[src.id] = { status: res.status, complete: res.status === 'ok', pages: res.pages, count: items.size,
+    payload.sources[src.id] = { status: res.status, complete: COMPLETE.has(res.status), pages: res.pages, count: items.size,
       message: res.message, duration_s: Math.round((Date.now() - t0) / 100) / 10, items: [...items.values()] };
   }
   return payload;
