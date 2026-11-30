@@ -31,6 +31,7 @@ from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import hints  # noqa: E402
+import labels  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -854,6 +855,74 @@ def write_outputs(data_dir, jobs, sources, run, new_ids, gone_ids, back_ids):
     runs = load_json(data_dir / "runs.json", [])
     runs.append({k: run[k] for k in ("run_at", "duration_s", "problems")} | latest["counts"])
     save_json(data_dir / "runs.json", runs[-90:])
+    write_overview(data_dir, jobs, names, run["run_at"], {s["id"]: s.get("scope", "") for s in sources})
+
+
+OVERVIEW_DAYS = 60   # gone jobs and the day-by-day counts go back this far
+
+
+def write_overview(data_dir, jobs, names, run_at, scopes=None):
+    """overview.json: every job with its field, level, place and remote/hybrid label, plus how many
+    appeared and disappeared each day. The phone page's and the app's map and charts read only this.
+    Rows are arrays to keep the file small: see "columns"."""
+    data_dir = Path(data_dir)
+    fields, levels = labels.field_info(), labels.level_info()
+    fidx = {f["id"]: i for i, f in enumerate(fields)}
+    lidx = {lv["id"]: i for i, lv in enumerate(levels)}
+    sources = sorted({j["source"] for j in jobs.values()})
+    sidx = {sid: i for i, sid in enumerate(sources)}
+    today = run_at[:10]
+    since = (datetime.fromisoformat(run_at) - timedelta(days=OVERVIEW_DAYS)).date().isoformat()
+    places, pidx, rows = [], {}, []
+    new_by_day, gone_by_day = {}, {}
+    for j in sorted(jobs.values(), key=lambda j: j.get("first_seen", ""), reverse=True):
+        first = (j.get("first_seen") or "")[:10]
+        gone = (j.get("gone_since") or "")[:10] if j.get("status") != "active" else ""
+        if gone and gone < since:
+            continue
+        detail = ""
+        if j.get("detail"):
+            try:
+                detail = (data_dir / "details" / f"{j['id']}.txt").read_text(encoding="utf-8")[:4000]
+            except OSError:
+                pass
+        lab = labels.label(j.get("title", ""), j.get("text", ""), detail, (scopes or {}).get(j["source"], ""))
+        f = fidx[lab["field"]]
+        if first >= since and not j.get("baseline"):
+            new_by_day.setdefault(first, [0] * len(fields))[f] += 1
+        if gone:
+            gone_by_day.setdefault(gone, [0] * len(fields))[f] += 1
+        p = -1
+        if lab["place"]:
+            if lab["place"] not in pidx:
+                pidx[lab["place"]] = len(places)
+                places.append([lab["place"], lab["lat"], lab["lon"]])
+            p = pidx[lab["place"]]
+        h = j.get("hints") or {}
+        rows.append([j["id"], (j.get("title") or "")[:140], sidx[j["source"]], f, lidx[lab["level"]], p,
+                     {"": 0, "hybrid": 1, "remote": 2}[lab["remote"]], 0 if j.get("status") == "active" else 1,
+                     first, gone or None, h.get("pay_month_min"), h.get("pay_month_max"), j.get("url", ""),
+                     1 if j.get("baseline") else 0])
+    # the timeline starts at the radar's first day (or 60 days back once it's older than that)
+    firsts = [(j.get("first_seen") or "")[:10] for j in jobs.values() if j.get("first_seen")]
+    d = datetime.fromisoformat(max(since, min(firsts or [today])))
+    days = []
+    while d.date().isoformat() <= today:
+        days.append(d.date().isoformat())
+        d += timedelta(days=1)
+    zero = [0] * len(fields)
+    save_json(data_dir / "overview.json", {
+        "updated": run_at,
+        "columns": ["id", "title", "source", "field", "level", "place", "remote", "gone", "first_seen", "gone_since",
+                    "pay_month_min", "pay_month_max", "url", "baseline"],
+        "fields": fields, "levels": levels,
+        "sources": [{"id": sid, "name": names.get(sid, sid)} for sid in sources],
+        "places": places,
+        "places_credit": "Place coordinates: GeoNames (geonames.org), CC BY 4.0",
+        "jobs": rows,
+        "timeline": {"days": days, "new": [new_by_day.get(x, zero) for x in days],
+                     "gone": [gone_by_day.get(x, zero) for x in days]},
+    })
 
 
 def read_inbox_file(f):

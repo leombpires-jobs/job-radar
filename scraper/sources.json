@@ -9,7 +9,8 @@
     "partial: true = only part of the list is read (e.g. page 1); its jobs are marked gone only after 30 days unseen.",
     "no_details: true = don't try to save the ad text (the ad pages are blocked too).",
     "The desktop app (desktop/app.html) reads every source on his own computer when he presses Search now, sends the result to docs/data/inbox/ and starts a run with only=inbox to merge it.",
-    "app: settings that apply only in the desktop app, e.g. {\"max_pages\": 12} where GitHub's servers get blocked after page 1."
+    "app: settings that apply only in the desktop app, e.g. {\"max_pages\": 12} where GitHub's servers get blocked after page 1.",
+    "scope: \"it\" | \"games\" | \"bio\" = every job on this list is about that (NL-wide boards): the map and charts never put them in a step-up field, e.g. an IT board's \"Solution Architect\" counts as IT."
   ],
   "defaults": {
     "max_pages": 40
@@ -52,7 +53,7 @@
       ],
       "max_pages": 45,
       "optional": true,
-      "note": "blocks GitHub's servers and Claude's web reader (28 Nov). Filled from your own browser with the 'Send to radar' bookmark (docs/send-to-radar.js); the GitHub attempt stays in case the block lifts",
+      "note": "blocks GitHub's servers and Claude's web reader (28 Nov): read by the desktop app on his PC",
       "no_details": true
     },
     {
@@ -319,6 +320,74 @@
       ],
       "optional": true,
       "note": "careers page moved from /careers to /werken-bij (28 Nov); it listed no openings then, only an open application"
+    },
+    {
+      "id": "magnet-it-traineeships",
+      "name": "Magnet.me IT traineeships (NL-wide)",
+      "kind": "board",
+      "mode": "pages",
+      "url": "https://magnet.me/nl-NL/traineeships/nederland/it",
+      "url_template": "https://magnet.me/nl-NL/traineeships/nederland/it?page={page}",
+      "include": [
+        "magnet\\.me/nl-NL/vacature/\\d+/"
+      ],
+      "max_pages": 10,
+      "scope": "it",
+      "note": "robots.txt (30 Nov) only forbids query= and country= on these lists; page= is fine. Crawl-delay 1 s: the normal pause covers it"
+    },
+    {
+      "id": "rijksoverheid-ict",
+      "name": "Rijksoverheid ICT jobs and traineeships (werkenvoornederland.nl)",
+      "kind": "board",
+      "mode": "pages",
+      "url": "https://www.werkenvoornederland.nl/vacatures?vakgebied=CVG.08",
+      "url_template": "https://www.werkenvoornederland.nl/vacatures?vakgebied=CVG.08&pagina={page}",
+      "include": [
+        "werkenvoornederland\\.nl/vacatures/[a-z0-9-]+-[A-Z0-9]+-\\d{4}-\\d+"
+      ],
+      "max_pages": 30,
+      "scope": "it",
+      "note": "vakgebied CVG.08 = ICT (about 280 on 30 Nov), incl. the Rijks I-traineeship and Belastingdienst IT traineeships"
+    },
+    {
+      "id": "dutch-games",
+      "name": "Dutch Games Industry job board",
+      "kind": "board",
+      "mode": "single",
+      "url": "https://www.dutchgamesindustry.nl/jobs",
+      "include": [
+        "dutchgamesindustry\\.nl/job/job_[0-9a-f]+"
+      ],
+      "scope": "games",
+      "note": "the Dutch Games Association's board: every game studio in NL can post there (116 jobs on 30 Nov, all on one page)"
+    },
+    {
+      "id": "academictransfer-bioinf",
+      "name": "AcademicTransfer: bioinformatics",
+      "kind": "board",
+      "mode": "single",
+      "url": "https://www.academictransfer.com/en/jobs/?q=bioinformatics",
+      "include": [
+        "academictransfer\\.com/en/jobs/\\d+/"
+      ],
+      "scope": "bio",
+      "optional": true,
+      "no_details": true,
+      "note": "universities and institutes; mostly PhD and research posts. robots.txt asks 10 s between pages, so no ad texts"
+    },
+    {
+      "id": "magnet-ict",
+      "name": "Magnet.me ICT jobs (NL-wide, every level)",
+      "kind": "board",
+      "mode": "pages",
+      "url": "https://magnet.me/nl-NL/banen/nederland/it",
+      "url_template": "https://magnet.me/nl-NL/banen/nederland/it?page={page}",
+      "include": [
+        "magnet\\.me/nl-NL/vacature/\\d+/"
+      ],
+      "max_pages": 200,
+      "scope": "it",
+      "note": "the big one: about 3,700 ICT jobs in 186 pages (30 Nov), mostly hbo/wo employers. Its first read is a baseline, not 3,700 'new'"
     }
   ]
 }
