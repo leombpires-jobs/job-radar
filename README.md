@@ -1,18 +1,19 @@
 # job-radar
 
-Snapshot of job ads near Zwolle (step-up jobs + developer/IT starter jobs).
-The **Job radar desktop app** reads every source on my own PC when I press **Search now**
-(reminders at 08:15 and 19:15); a GitHub Actions run merges what it found, keeps track of
-what is **new**, **still there** and **gone**, and publishes the phone page. A backup run
-on GitHub reads the sites it can reach every morning, so a day without pressing still
-gets the big agencies.
+Job ads near Zwolle (step-up jobs) and across the Netherlands (software, testing, data,
+bioinformatics, games and IT support jobs at every level, and IT traineeships).
+The **Job radar desktop app** reads every source on my own PC, by itself at 11:00 and 23:00
+and whenever I press **Search now**; a GitHub Actions run merges what it found, keeps track of
+what is **new**, **still there** and **gone**, and publishes the phone page with a **Map & charts**
+tab. A backup run on GitHub reads the sites it can reach every morning, so a day with the PC off
+still gets the big agencies.
 
 ```
-Search now in the desktop app (my PC, my own Chrome/Edge in the background)
-  └─ desktop/collector.js ── all 23 sources ──> docs/data/inbox/ ──┐
+Desktop app at 11:00 / 23:00 or Search now (my PC, my own Chrome/Edge in the background)
+  └─ desktop/collector.js ── all 28 sources ──> docs/data/inbox/ ──┐
 05:17 backup run on GitHub (sites that don't block GitHub)          │
   └─ scraper/radar.py ──────────────────────────────────────────────┴─> docs/data/*.json ──> phone page
-                                       └─> review by Claude at 08:45 / 19:45 ──> shortlist sheet + phone notification
+                                       └─> review by Claude at 13:45 ──> shortlist sheet + phone notification
 ```
 
 ## Desktop app
@@ -97,9 +98,27 @@ python scraper/radar.py --only randstad --dry-run --no-details -v
 A broken source never makes its jobs disappear; they stay "active" until the
 source works again.
 
+## Map & charts
+
+Every run writes `docs/data/overview.json`: one row per job (open, or gone in the last 60 days) with
+a **field** (software, test automation, testing & QA, data & BI, bioinformatics, lab & scientific
+software, IT support & application management, game development, game QA & localisation, other IT,
+IT traineeship, and the step-up fields), a **level** (internship, traineeship, junior, medior, senior,
+not stated), a **place** and **remote/hybrid**, plus how many jobs appeared and disappeared each day.
+`docs/overview.js` draws it: a map of the Netherlands with rings at 25/50/100 km around Zwolle,
+counts per field and level, pay ranges, the daily appear/disappear chart and the job list, with
+field and level checkboxes that apply live. The phone page shows it in its **Map & charts** tab,
+the desktop app below its results (from its own copy, refreshed after every search).
+
+- Labels are guesses from the title (then the card and ad text), in `scraper/labels.py`; they only
+  sort and colour, nothing is dropped because of them. `tests/test_labels.py` pins the rules.
+- `scope` in a source (`it`, `games`, `bio`) says what every job on that list is about, so an IT
+  board's "Solution Architect" is IT, not building work.
+- A source's first read is a baseline: its jobs count as already there, not as appearing that day.
+
 ## House rules
 
-- robots.txt is respected, one page at a time per site with pauses; the app at most twice a day by hand, plus one backup run.
+- robots.txt is respected, one page at a time per site with pauses; the app twice a day (plus Search now by hand), plus one backup run.
 - Captchas/verification pages are reported, never bypassed.
 - Indeed and LinkedIn are not scraped (their terms forbid it); their own job-alert
   emails cover them.
@@ -112,11 +131,13 @@ source works again.
 scraper/radar.py      runner: browser, modes, robots, diff, details, outputs
 scraper/extract.js    link + card text extraction (same code works in a browser console)
 scraper/hints.py      pay / language / shifts / track guesses
+scraper/labels.py     field / level / place / remote labels for the map & charts
+scraper/nl_places.json  Dutch places with coordinates (GeoNames, CC BY 4.0)
 scraper/sources.json  the sites
 desktop/app-src.html  the desktop app's page; build.py puts collector.js & co. inside -> app.html
 desktop/collector.js  the same reading in the app (DevTools protocol), plus plan B (--dump-dom)
 desktop/relay.ps1     Windows: passes DevTools messages between the app and Chrome
-docs/                 phone page (index.html, app.js, style.css), reminders.ics
+docs/                 phone page (index.html, app.js, style.css); overview.js = map & charts (also inside the app)
 docs/data/            jobs.json, latest.json, health.json, runs.json, days/, details/, inbox/
 tests/                fake job site + tests (pytest), incl. the desktop app end to end
 ```
