@@ -13,7 +13,7 @@ IT_WORDS = (r"(ict|\bit\b|software|developer|ontwikkelaar|programmeur|data|test|
 FIELDS = [
     ("trainee", "IT traineeship / career switch", "dev",
      r"\b(trainee\w*|traineeship|omscholing\w*|zij-?instro\w*|career[- ]?switch\w*|carri[eè]re ?switch\w*|young professional|"
-     r"academy|bootcamp|leer-?werktraject|opleidingstraject)\b"),
+     r"academy|bootcamp|leer-?werktraject|opleidingstraject|graduate (program\w*|scheme)|\w+ graduate$)\b"),
     ("gameqa", "Game QA & localisation", "dev",
      r"\b(game|games|gaming)\b.*\b(qa|tester|testing|quality|locali[sz]\w*|lokali\w*|linguist\w*|vertal\w*|lqa)\b|"
      r"\b(qa|tester|testing|locali[sz]\w*|lqa)\b.*\b(game|games|gaming)\b|\blocali[sz]ation (tester|qa|specialist)\b"),
@@ -36,7 +36,8 @@ FIELDS = [
     ("data", "Data, BI & analysis", "dev",
      r"\b(data[- ]?anal(ist|yst)|business intelligence|bi[- ](developer|specialist|consultant|anal(ist|yst)|engineer)|"
      r"data ?engineer|data ?scientist|data ?specialist|power ?bi|analytics engineer|data ?consultant|data ?steward|"
-     r"reporting anal\w*|machine learning|ml engineer|ai engineer|business anal(ist|yst)|informatieanal\w*|functioneel ontwerper)\b"),
+     r"reporting anal\w*|machine learning|ml engineer|ai engineer|business anal(ist|yst)|informatieanal\w*|functioneel ontwerper|"
+     r"data[- ]?scien\w*|data[- ]?analy\w*|business analytics|data ?management)\b"),
     ("itsup", "IT support & application management", "dev",
      r"\b(service ?desk|help ?desk|it[- ]support|ict[- ]support|support engineer|technical support|applicatiebeheer\w*|"
      r"functioneel (applicatie)?beheer\w*|application (manager|specialist|consultant|beheerder)|systeembeheer\w*|"

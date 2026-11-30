@@ -10,7 +10,8 @@
     "no_details: true = don't try to save the ad text (the ad pages are blocked too).",
     "The desktop app (desktop/app.html) reads every source on his own computer when he presses Search now, sends the result to docs/data/inbox/ and starts a run with only=inbox to merge it.",
     "app: settings that apply only in the desktop app, e.g. {\"max_pages\": 12} where GitHub's servers get blocked after page 1.",
-    "scope: \"it\" | \"games\" | \"bio\" = every job on this list is about that (NL-wide boards): the map and charts never put them in a step-up field, e.g. an IT board's \"Solution Architect\" counts as IT."
+    "scope: \"it\" | \"games\" | \"bio\" = every job on this list is about that (NL-wide boards): the map and charts never put them in a step-up field, e.g. an IT board's \"Solution Architect\" counts as IT.",
+    "only_fields: [\"sw\", \"data\", ...] = this list covers every field (all of Magnet.me's traineeships): only jobs whose field (scraper/labels.py) is one of these are kept, here and from the desktop app."
   ],
   "defaults": {
     "max_pages": 40
@@ -401,6 +402,62 @@
       "scrolls": 6,
       "optional": true,
       "note": "traineeships for graduates, incl. 'IT zonder vooropleiding in IT' (no IT degree needed), data science and business analyst. Its IT traineeships are on Magnet.me's IT lists too; the others aren't (30 Nov)"
+    },
+    {
+      "id": "magnet-traineeships",
+      "name": "Magnet.me traineeships, all fields (NL-wide; his fields only)",
+      "kind": "board",
+      "mode": "pages",
+      "url": "https://magnet.me/nl-NL/traineeships/nederland",
+      "url_template": "https://magnet.me/nl-NL/traineeships/nederland?page={page}",
+      "include": [
+        "magnet\\.me/nl-NL/vacature/\\d+/"
+      ],
+      "max_pages": 40,
+      "only_fields": [
+        "trainee",
+        "sw",
+        "game",
+        "gameqa",
+        "testauto",
+        "test",
+        "data",
+        "bio",
+        "labsw",
+        "itsup"
+      ],
+      "app": {
+        "no_details": true
+      },
+      "note": "every traineeship in NL (about 600 in 31 pages, 30 Nov), of which only his fields are kept: data, testing, software, IT support, bio, games and IT traineeships. Catches DNB, Booking.com, EMA, TenneT, FrieslandCampina, Talent&Pro and Ormit when they open. The app skips ad texts here: most of the list is left out anyway"
+    },
+    {
+      "id": "youngcapital-traineeships",
+      "name": "YoungCapital traineeships (NL-wide; his fields only)",
+      "kind": "agency",
+      "mode": "pages",
+      "url": "https://www.youngcapital.nl/traineeships",
+      "url_template": "https://www.youngcapital.nl/traineeships/{page}",
+      "include": [
+        "youngcapital\\.nl/vacatures/\\d+-"
+      ],
+      "max_pages": 10,
+      "only_fields": [
+        "trainee",
+        "sw",
+        "game",
+        "gameqa",
+        "testauto",
+        "test",
+        "data",
+        "bio",
+        "labsw",
+        "itsup"
+      ],
+      "app": {
+        "no_details": true
+      },
+      "note": "incl. YoungCapital NEXT's data and IT traineeships (about 70 traineeships in all, 30 Nov)"
     }
   ]
 }

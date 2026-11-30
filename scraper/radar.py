@@ -941,6 +941,15 @@ def write_overview(data_dir, jobs, names, run_at, scopes=None):
     })
 
 
+def keep_his_fields(src, items):
+    """A list that covers every field (all of Magnet.me's traineeships) keeps only the fields he asked for: "only_fields"."""
+    want = src.get("only_fields")
+    if not want:
+        return items
+    scope = src.get("scope", "")
+    return [it for it in items if labels.field_of(it.get("title", ""), it.get("text", ""), scope) in want]
+
+
 def read_inbox_file(f):
     try:
         raw = Path(f).read_bytes()
@@ -1056,6 +1065,10 @@ def main(argv=None):
         for src in todo:
             log(f"[{src['id']}] {src.get('mode', 'single')} {first_url(src)}")
             res, items = run_source(browser, src, cfg, robots)
+            kept = keep_his_fields(src, items)
+            if len(kept) != len(items):
+                res["message"] = (res.get("message", "") + f" ({len(items) - len(kept)} outside his fields left out)").strip()
+                items, res["count"] = kept, len(kept)
             res = judge_health(src["id"], res, health, cfg)
             results[src["id"]] = items
             report[src["id"]] = res
@@ -1066,7 +1079,7 @@ def main(argv=None):
 
         # what his computer collected counts like a run of that source; a link found by both is one job
         for sid in set(imported) | set(imeta):
-            items = imported.get(sid, [])
+            items = keep_his_fields(by_id.get(sid, {}), imported.get(sid, []))
             ran_here = sid in results and report.get(sid, {}).get("status") == "ok"
             merged = {it["url"]: it for it in results.get(sid, [])}
             for it in items:
