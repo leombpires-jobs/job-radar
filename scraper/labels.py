@@ -132,7 +132,9 @@ def field_of(title, text="", scope=""):
         if found != OTHER[0]:
             break
     if scope == "games":
-        return "gameqa" if found in ("gameqa", "test", "testauto") else "game"
+        qa = found in ("gameqa", "test", "testauto") or re.search(r"\b(qa|quality assurance|tester|testing|locali[sz]\w*|lqa)\b",
+                                                                   title or "", re.I)
+        return "gameqa" if qa else "game"
     if scope in SCOPE_FALLBACK and _TRACK.get(found, "stepup") != "dev":
         return SCOPE_FALLBACK[scope]
     return found
@@ -186,6 +188,14 @@ class Places:
 _places = None
 
 
+def place_of(text):
+    """A Dutch place named in a short text (e.g. the work location Claude read in the ad), or None."""
+    global _places
+    if _places is None:
+        _places = Places()
+    return _places.find(text or "")
+
+
 def label(title, text="", detail="", scope=""):
     """Everything the overview needs about one job. scope: the source's "scope" from sources.json, if any."""
     global _places
@@ -200,6 +210,83 @@ def label(title, text="", detail="", scope=""):
         "lat": place[1] if place else None,
         "lon": place[2] if place else None,
     }
+
+
+# --- what Claude read in the ad itself (the desktop app asks it for every new job) ---------------
+AGENT_ENUMS = {
+    "level": ("intern", "trainee", "junior", "medior", "senior"),
+    "dutch": ("required", "preferred", "not needed"),
+    "english": ("required", "preferred", "not needed"),
+    "diploma": ("none", "mbo", "hbo", "wo", "phd"),
+    "contract": ("permanent", "temporary", "agency", "traineeship", "internship", "freelance"),
+    "remote": ("remote", "hybrid", "onsite"),
+    "pay_per": ("hour", "month", "year"),
+}
+AGENT_SCHEDULE = ("day", "shifts", "evening", "night", "weekend", "flexible", "irregular")
+
+
+def clean_agent(raw):
+    """Keeps only known fields with sane values; "unknown" and empty values are left out. None if nothing is left."""
+    if not isinstance(raw, dict):
+        return None
+    out = {}
+    for k, allowed in AGENT_ENUMS.items():
+        v = str(raw.get(k) or "").strip().lower()
+        if v in allowed:
+            out[k] = v
+
+    def num(k, lo, hi):
+        try:
+            v = float(raw.get(k))
+        except (TypeError, ValueError):
+            return
+        if lo <= v <= hi:
+            out[k] = round(v, 2) if v % 1 else int(v)
+
+    num("hours_min", 1, 60)
+    num("hours_max", 1, 60)
+    num("pay_min", 1, 500000)
+    num("pay_max", 1, 500000)
+    num("experience_years", 0, 40)
+    sched = raw.get("schedule")
+    if isinstance(sched, list):
+        sched = [x for x in dict.fromkeys(str(v).strip().lower() for v in sched) if x in AGENT_SCHEDULE]
+        if sched:
+            out["schedule"] = sched
+    for k, n, size in (("skills", 8, 40), ("other_languages", 4, 20)):
+        v = raw.get(k)
+        if isinstance(v, list):
+            v = [str(x).strip()[:size] for x in v if str(x).strip()][:n]
+            if v:
+                out[k] = v
+    for k, size in (("place", 60), ("diploma_field", 60), ("summary", 200)):
+        v = str(raw.get(k) or "").strip()
+        if v and v.lower() not in ("unknown", "none", "n/a", "-"):
+            out[k] = v[:size]
+    for k in ("car", "lifting"):
+        if raw.get(k) is True:
+            out[k] = True
+    if "pay_min" in out or "pay_max" in out:
+        out.setdefault("pay_per", "month")
+    return out or None
+
+
+def agent_pay_month(a):
+    """Gross per month from what the ad states: hourly x hours a week x 4.33, yearly / 12."""
+    lo, hi = a.get("pay_min"), a.get("pay_max")
+    if not lo and not hi:
+        return None, None
+    lo, hi = lo or hi, hi or lo
+    per = a.get("pay_per", "month")
+    if per == "hour":
+        hours = a.get("hours_max") or a.get("hours_min") or 40
+        lo, hi = lo * hours * 4.33, hi * hours * 4.33
+    elif per == "year":
+        lo, hi = lo / 12, hi / 12
+    # a "monthly" figure under 100 or over 25,000 is a misread, not a salary
+    if not 100 <= lo <= 25000:
+        return None, None
+    return round(lo), round(min(hi, 25000))
 
 
 def field_info():

@@ -388,6 +388,19 @@
       "max_pages": 200,
       "scope": "it",
       "note": "the big one: about 3,700 ICT jobs in 186 pages (30 Nov), mostly hbo/wo employers. Its first read is a baseline, not 3,700 'new'"
+    },
+    {
+      "id": "house-of-beta",
+      "name": "House of Bèta traineeships (via Magnet.me)",
+      "kind": "company",
+      "mode": "single",
+      "url": "https://magnet.me/nl-NL/bedrijf/house-of-beta/vacatures",
+      "include": [
+        "magnet\\.me/nl-NL/vacature/\\d+/"
+      ],
+      "scrolls": 6,
+      "optional": true,
+      "note": "traineeships for graduates, incl. 'IT zonder vooropleiding in IT' (no IT degree needed), data science and business analyst. Its IT traineeships are on Magnet.me's IT lists too; the others aren't (30 Nov)"
     }
   ]
 }

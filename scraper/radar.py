@@ -808,6 +808,8 @@ def review_item(job, data_dir):
     d = {k: job.get(k) for k in ("id", "source", "title", "url", "first_seen")}
     d["card"] = job.get("text", "")
     d["hints"] = job.get("hints", {})
+    if job.get("agent"):
+        d["agent"] = job["agent"]
     if job.get("detail"):
         try:
             d["detail_excerpt"] = hints.excerpt((Path(data_dir) / "details" / f"{job['id']}.txt").read_text())
@@ -887,6 +889,17 @@ def write_overview(data_dir, jobs, names, run_at, scopes=None):
             except OSError:
                 pass
         lab = labels.label(j.get("title", ""), j.get("text", ""), detail, (scopes or {}).get(j["source"], ""))
+        # what Claude read in the ad beats the guesses from the title
+        ag = j.get("agent") or {}
+        if ag.get("level"):
+            lab["level"] = ag["level"]
+        if ag.get("remote") in ("remote", "hybrid"):
+            lab["remote"] = ag["remote"]
+        elif ag.get("remote") == "onsite":
+            lab["remote"] = ""
+        spot = labels.place_of(ag.get("place")) if ag.get("place") else None
+        if spot:
+            lab["place"], lab["lat"], lab["lon"] = spot
         f = fidx[lab["field"]]
         if first >= since and not j.get("baseline"):
             new_by_day.setdefault(first, [0] * len(fields))[f] += 1
@@ -899,10 +912,13 @@ def write_overview(data_dir, jobs, names, run_at, scopes=None):
                 places.append([lab["place"], lab["lat"], lab["lon"]])
             p = pidx[lab["place"]]
         h = j.get("hints") or {}
+        pay_lo, pay_hi = labels.agent_pay_month(ag) if ag else (None, None)
+        if pay_lo is None:
+            pay_lo, pay_hi = h.get("pay_month_min"), h.get("pay_month_max")
         rows.append([j["id"], (j.get("title") or "")[:140], sidx[j["source"]], f, lidx[lab["level"]], p,
                      {"": 0, "hybrid": 1, "remote": 2}[lab["remote"]], 0 if j.get("status") == "active" else 1,
-                     first, gone or None, h.get("pay_month_min"), h.get("pay_month_max"), j.get("url", ""),
-                     1 if j.get("baseline") else 0])
+                     first, gone or None, pay_lo, pay_hi, j.get("url", ""),
+                     1 if j.get("baseline") else 0, 1 if ag else 0])
     # the timeline starts at the radar's first day (or 60 days back once it's older than that)
     firsts = [(j.get("first_seen") or "")[:10] for j in jobs.values() if j.get("first_seen")]
     d = datetime.fromisoformat(max(since, min(firsts or [today])))
@@ -914,7 +930,7 @@ def write_overview(data_dir, jobs, names, run_at, scopes=None):
     save_json(data_dir / "overview.json", {
         "updated": run_at,
         "columns": ["id", "title", "source", "field", "level", "place", "remote", "gone", "first_seen", "gone_since",
-                    "pay_month_min", "pay_month_max", "url", "baseline"],
+                    "pay_month_min", "pay_month_max", "url", "baseline", "checked"],
         "fields": fields, "levels": levels,
         "sources": [{"id": sid, "name": names.get(sid, sid)} for sid in sources],
         "places": places,
@@ -938,13 +954,18 @@ def read_inbox_file(f):
 def load_inbox(inbox_dir, by_id):
     """Jobs collected on his own computer: the desktop app (one file with every source, v2)
     or an older single-source send (v1). Only links that match a source's include patterns count.
-    Returns (items per source, meta per source, ad texts by url, files)."""
-    out, meta, details, files = {}, {}, {}, []
+    Returns (items per source, meta per source, ad texts by url, files, Claude's readings by url)."""
+    out, meta, details, files, agent = {}, {}, {}, [], {}
     for f in sorted(list(Path(inbox_dir).glob("*.json")) + list(Path(inbox_dir).glob("*.json.gz"))):
         files.append(f)
         data = read_inbox_file(f)
         if not isinstance(data, dict):
             continue
+        # what Claude read in each new ad, by link (the app's reading of jobs found here or on GitHub)
+        for url, tags in (data.get("agent") or {}).items() if isinstance(data.get("agent"), dict) else []:
+            tags = labels.clean_agent(tags)
+            if tags and isinstance(url, str):
+                agent[url] = {**tags, "at": str(data.get("collected_at") or "")[:19]}
         if data.get("v") == 2 and isinstance(data.get("sources"), dict):
             parts = data["sources"].items()
         elif data.get("source"):
@@ -973,7 +994,7 @@ def load_inbox(inbox_dir, by_id):
             at = str(part.get("collected_at") or data.get("collected_at") or "")
             if at >= m["at"]:
                 m["at"], m["status"], m["message"] = at, str(part.get("status") or ""), str(part.get("message") or "")
-    return {k: list(v.values()) for k, v in out.items()}, meta, details, files
+    return {k: list(v.values()) for k, v in out.items()}, meta, details, files, agent
 
 
 # ---------------------------------------------------------------------------
@@ -1010,7 +1031,7 @@ def main(argv=None):
 
     data_dir = Path(args.data)
     by_id = sources_by_id(sources)
-    imported, imeta, idetails, inbox_files = load_inbox(data_dir / "inbox", by_id)
+    imported, imeta, idetails, inbox_files, iagent = load_inbox(data_dir / "inbox", by_id)
     if inbox_only and not inbox_files:
         log("inbox is empty - nothing to merge")
         return 0
@@ -1071,6 +1092,12 @@ def main(argv=None):
         # a source read only partly here (page 1) but read completely on his computer is complete
         partial = {s["id"] for s in sources if s.get("partial")} - {sid for sid, m in imeta.items() if m["complete"]}
         jobs, new_ids, gone_ids, back_ids = merge(prev_jobs, results, trusted, known, run_at, first_run, partial)
+
+        # Claude's reading of the ad, done in the app: kept with the job, it beats the guesses on the map
+        for j in (jobs.values() if not args.dry_run else []):
+            tags = iagent.get(j["url"])
+            if tags:
+                j["agent"] = tags
 
         # ad texts his computer already fetched for new jobs
         for j in (jobs.values() if not args.dry_run else []):
