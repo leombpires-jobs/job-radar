@@ -35,6 +35,11 @@ its settings (Contents + Actions: read and write). Then it starts a `scrape` run
 - Merging: a link found by both the app and the GitHub run is one job. Only a source read
   completely can mark jobs as gone, so the backup run never undoes the app's finds.
 - `app` in a source = settings for the app only (Science at Work: every page, not just page 1).
+- Claude reads every new ad (the artifact's `sample` capability, quick model): level, hours, shifts, pay, Dutch/English,
+  diploma, experience, skills, contract, remote, place, car, heavy work and a one-line summary. The readings travel in
+  the same inbox file (`agent`, by link); `radar.py` cleans them (`labels.clean_agent`), keeps them as `agent` on the job,
+  and they overrule the guessed level, place, remote and pay on the map. Up to 150 a search; the rest waits in
+  `to-check.json`. The first reading asks for consent, so automatic searches skip it until Search now was pressed once.
 - Build after changing `collector.js`, `relay.ps1`, `sources.json` or `extract.js`:
   `python3 desktop/build.py`, then republish `desktop/app.html`.
 - Tests: `node desktop/test_collector.mjs` (collector over the pipe, the relay protocol and a
