@@ -429,6 +429,28 @@ def test_inbox_v2_from_desktop_app(tmp_path):
     assert health["sources"]["rabo"]["status"] == "ok" and not health["problems"]
 
 
+def test_only_fields_keeps_his_fields(tmp_path):
+    # a list of every traineeship keeps only the fields he asked for, also when the app sent it
+    import gzip
+    conf = {"sources": [{"id": "trainees", "name": "All traineeships", "mode": "pages", "optional": True,
+                         "url_template": "https://magnet.me/t?page={page}", "include": ["magnet\\.me/v/"],
+                         "only_fields": ["trainee", "data", "test", "sw"]}]}
+    sp = tmp_path / "sources.json"
+    sp.write_text(json.dumps(conf))
+    data = tmp_path / "data"
+    (data / "inbox").mkdir(parents=True)
+    titles = ["Traineeship Data Science", "Finance Traineeship", "Software Tester", "HR traineeship", "Data Analist",
+              "Traineeship Actuarieel Specialist"]
+    payload = {"v": 2, "device": "desktop-app", "collected_at": "2026-11-30T11:00:00Z", "sources": {
+        "trainees": {"status": "ok", "complete": True, "pages": 2,
+                     "items": [{"url": f"https://magnet.me/v/{i}", "title": t, "text": t} for i, t in enumerate(titles)]}}}
+    (data / "inbox" / "device-1.json.gz").write_bytes(gzip.compress(json.dumps(payload).encode()))
+    assert cli(["--sources", str(sp), "--data", str(data), "--only", "inbox"]) == 0
+    kept = sorted(j["title"] for j in json.loads((data / "jobs.json").read_text())["jobs"])
+    assert kept == ["Data Analist", "Software Tester", "Traineeship Data Science"]
+    assert json.loads((data / "health.json").read_text())["sources"]["trainees"]["count"] == 3
+
+
 # --- pure functions -----------------------------------------------------------
 
 def test_merge_does_not_mark_gone_for_untrusted_source():

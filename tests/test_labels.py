@@ -25,6 +25,11 @@ import labels as L  # noqa: E402
     ("Solution Architect", "itother"),
     ("Cybersecurity Adviseur", "itother"),
     ("Scrum Master", "itother"),
+    # traineeship lists: data science / analytics titles and graduate programmes are his fields too
+    ("Data Science and Data Analytics Graduate", "trainee"),
+    ("Traineeship Business Analytics & Management", "data"),
+    ("Data science consultant", "data"),
+    ("Traineeship Actuarieel Specialist", "other"),
     ("Magazijnmedewerker", "logistics"),
     ("Operator 3-ploegendienst", "production"),
     ("Analist QC laboratorium", "lab"),
