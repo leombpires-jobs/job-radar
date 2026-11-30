@@ -1,0 +1,129 @@
+Naar overzicht
+DevOps Engineer - Team CPT
+Logius (Ministerie van BZK)
+Den Haag
+- route
+Wo bachelor, Hbo
+36 uur
+Schaal 11 / €4.132 - €6.275 (bruto)
+ICT, Beheer
+Solliciteren
+Bewaar vacature: DevOps Engineer - Team CPT
+Print
+Kenmerk: 5467, Plaatsingsdatum: 16 november 2026
+Solliciteer voor 7 december 2026
+Nog 7 dagen
+DevOps Engineer - Team CPT
+Logius (Ministerie van BZK)
+Bewaar vacature: DevOps Engineer - Team CPT
+Solliciteren
+voor 7 december 2026
+Op deze pagina:
+Dit ga je doen
+Dit krijg je
+Dit bieden we nog meer
+Dit vragen wij
+Hier kom je te werken
+Bijzonderheden
+Over de functiegroep
+Stel gerust je vraag
+Dit ga je doen
+Zorg jij er als DevOps Engineer voor dat belangrijke digitale overheidsvoorzieningen betrouwbaar blijven draaien én klaar zijn voor de toekomst?
+Hoe zorg je ervoor dat applicaties stabiel draaien in productie, incidenten snel worden opgelost en nieuwe releases veilig kunnen worden uitgerold? Als DevOps Engineer bij Logius werk je aan precies die vraagstukken. Je combineert operationeel beheer met infrastructuur, automatisering en softwareontwikkeling. Daarbij krijg je de ruimte om niet alleen de bestaande omgeving te beheren, maar deze ook verder te verbeteren.
+Binnen team CPT, waar deze positie vacant is, werk je aan een voorziening die bijdraagt aan een veilige digitale overheidsdienstverlening. De applicatie is gebaseerd op Java en draait binnen een Kubernetes-omgeving. Het beheer van deze voorziening is relatief recent bij het team ondergebracht. Er is dus al veel opgebouwd, maar er ligt ook werk om het beheer verder te structureren, te automatiseren en te professionaliseren.
+Om die ambitie kracht bij te zetten zijn we op zoek naar een DevOps Engineer die graag verantwoordelijkheid neemt, technische problemen grondig analyseert en kansen ziet om de omgeving steeds beter te maken. Je hebt een sterke focus op Operations, maar beschikt ook over voldoende kennis om tevens aan de verdere ontwikkeling van de applicatie bij te dragen. Er is reeds veel werk verricht, maar de omgeving is ook nog volop in ontwikkeling. Je komt daarom niet in een gespreid bedje terecht. Wij zoeken dan ook een echte teamspeler, die initiatief neemt, eigenaarschap toont, buiten de kaders kan denken en een stapje extra wil zetten. Omdat je met vele disciplines samenwerkt, ook buiten jouw eigen team, is het belangrijk dat je communicatief vaardig bent en goed kan samenwerken.
+In jouw rol als DevOps Engineer zorg je ervoor dat de applicaties waarvoor team CPT verantwoordelijk is veilig, stabiel en beheersbaar in productie draaien. Je werkt daarbij nauw samen met andere DevOps Engineers, testers, architecten en externe partijen. Samen zorgen jullie voor betrouwbaar beheer en een omgeving die klaar is voor verdere ontwikkeling.
+Je houdt je onder andere bezig met
+Beheer en infrastructuur: je beheert containerapplicaties en Kubernetes-omgevingen, waaronder omgevingen op basis van Rancher en OpenShift;
+Monitoring en logging: je richt monitoring en logging in en verbetert deze, onder andere met ELK, zodat problemen tijdig zichtbaar worden en effectief kunnen worden onderzocht;
+CI/CD en deployments: je werkt aan pipelines in GitLab en zorgt ervoor dat releases gecontroleerd en betrouwbaar naar productie worden gebracht;
+Incidenten en probleemoplossing: je analyseert verstoringen, onderzoekt de onderliggende oorzaak en werkt aan structurele oplossingen;
+Applicatiebeheer en development: je ondersteunt Java-gebaseerde applicaties en draagt, waar nodig, bij aan ontwikkelwerkzaamheden;
+Automatisering en verbetering: je gebruikt onder andere Infrastructure as Code om beheerprocessen efficiënter, consistenter en beter reproduceerbaar te maken;
+Documentatie en professionalisering: je legt procedures en configuraties vast en helpt het team om beheerafspraken en werkwijzen verder te ontwikkelen.
+De nadruk ligt in eerste instantie op operationeel beheer. Naarmate de voorzieningen verder in gebruik worden genomen, verwachten we dat de behoefte aan developmentwerkzaamheden toeneemt. Je krijgt daarmee te maken met zowel de dagelijkse continuïteit als de verdere ontwikkeling van de voorzieningen.
+Jouw uitdaging
+Bij team CPT kom je terecht in een omgeving die nog volop in ontwikkeling is. Niet alle beheerprocessen zijn al volledig ingericht en niet ieder vraagstuk heeft een kant-en-klare oplossing. Juist daarin ligt jouw toegevoegde waarde. Je krijgt de mogelijkheid om mee te denken over hoe het beheer slimmer kan, technische verbeteringen aan te dragen en samen met je collega's de kwaliteit van de dienstverlening naar een hoger niveau te brengen. Je bent niet alleen bezig met het oplossen van problemen, maar helpt ook voorkomen dat ze opnieuw ontstaan.
+Daarnaast werk je aan voorzieningen die een rol spelen in de digitale dienstverlening van de overheid. Zo combineer je technische inhoud met maatschappelijke relevantie.
+Binnen Logius werk je in een SAFe Agile-omgeving. Je stemt werkzaamheden af met je team en andere betrokkenen en werkt gezamenlijk aan verbeteringen. Daarbij is ruimte voor eigen initiatief, inhoudelijke discussie en het verder ontwikkelen van je technische kennis.
+Dit krijg je
+Schaal 11
+€4.132 - €6.275 (bruto)
+Arbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd
+Vaste dienst voorafgegaan door een jaarcontract
+36 uur
+Het salaris is gebaseerd op een werkweek van 36 uur.
+Dit bieden we nog meer
+Naast het salaris ontvang je een Individueel Keuzebudget (IKB). Het IKB bestaat uit geld (16,50% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorwaarden zelf samenstellen. Je kunt er bijvoorbeeld voor kiezen om een deel van je maandinkomen te laten uitbetalen wanneer jij dat wenst. Ook kun je dit budget omzetten in verlof en andersom of besteden aan fiscaal vriendelijke doelen. De Rijksoverheid hecht sterk aan persoonlijke groei en loopbaanontwikkeling en biedt daarvoor tal van mogelijkheden. Tot de secundaire arbeidsvoorwaarden behoren onder meer verschillende studiefaciliteiten, bedrijfsfitness, volledige vergoeding van je OV-reiskosten woon-werkverkeer en gedeeltelijk betaald ouderschapsverlof.
+Dit vragen wij
+Je bent een hands-on DevOps engineer die graag de verantwoordelijkheid neemt voor applicaties en infrastructuur in productie. Je werkt analytisch en pragmatisch, houdt overzicht wanneer er meerdere zaken tegelijk spelen en zoekt naar oplossingen die niet alleen vandaag werken, maar ook op langere termijn betrouwbaar blijven.
+Daarnaast beschik je over:
+Minimaal 2 jaar aantoonbare werkervaring met operationeel IT-beheer, infrastructuur en applicaties in productieomgevingen;
+Minimaal 2 jaar aantoonbare ervaring met Kubernetes en containerapplicaties, bij voorkeur in Rancher- en/of OpenShift-omgevingen;
+Minimaal 2 jaar antoonbare werkervaring met applicatiebeheer en development, zodat je ook kunt bijdragen aan developmentwerkzaamheden;
+Ervaring met CI/CD en GitLab of vergelijkbare tooling;
+Kennis van monitoring en logging, bijvoorbeeld met Elastic en Kibana;
+Goede beheersing van de Nederlandse taal, bij voorkeur als moedertaal of minimaal C1/C2 niveau /
+De Rijksoverheid streeft ernaar een werkgever te zijn waar iedere medewerker, ongeacht leeftijd, sekse, geaardheid, etnische afkomst of arbeidsbeperking, graag wil werken. Werken aan maatschappelijke vraagstukken in divers samengestelde teams maakt ons effectiever en innovatiever. Bij Logius is daarom iedereen welkom!
+Hier kom je te werken
+Meer over Directie Productiehuis
+Je gaat aan de slag binnen team CPT, onderdeel van een releasetrain binnen Logius. Het team beheert en ontwikkelt drie voorzieningen:
+CMB – Centrale Misbruik Bestrijding: ondersteunt de analyse en bestrijding van fraude en misbruik van digitale overheidsvoorzieningen;
+DigiD Zakelijk (PMZ): ondersteunt digitale toegang voor organisaties die gebruikmaken van overheidsdienstverlening;
+TRR – Tijdelijke Registratie Restgroepen: biedt specifieke personen en organisaties de mogelijkheid om via DigiD in te loggen.
+De voorzieningen zijn recent binnen de releasetrain in beheer genomen. De komende periode ligt de nadruk op het verder inrichten en professionaliseren van het beheer en het voorbereiden van de omgeving op verdere ontwikkeling en ingebruikname.
+Je werkt samen met andere DevOps Engineers en verschillende technische disciplines aan de betrouwbaarheid, veiligheid en toekomstbestendigheid van deze voorzieningen.
+Wil jij jouw kennis van Operations, infrastructuur en development inzetten voor betrouwbare digitale overheidsdienstverlening? En krijg je energie van een omgeving waarin je zelf kunt bijdragen aan verbetering en professionalisering? Dan maken we graag kennis met je.
+Over Logius (Ministerie van BZK)
+Logius is misschien (nog) niet de naam die een belletje doet rinkelen, maar onze producten doen dat wel. DigiD en MijnOverheid zijn e-diensten die vrijwel iedereen in Nederland gebruikt. Ze worden door ons als dienst digitale overheid, onderdeel van het ministerie van Binnenlandse Zaken en Koninkrijksrelaties, ontwikkeld en beheerd. We ontwikkelen nog heel wat andere producten en diensten voor de digitale overheid en beheren complexe digitale overheidsstandaarden. We zijn actief betrokken bij belangrijke afsprakenstelsels, zoals eHerkenning. Meer weten over onze producten? Neem een kijkje op logius.nl!
+Logius werkt in het hart van de digitale overheid. En daar zijn we met zijn allen behoorlijk trots op. Iedere dag opnieuw zorgen we ervoor dat onze digitale dienstverlening partijen met elkaar in verbinding brengt; de overheid, burgers en bedrijven. We werken met ICT, maar alles draait uiteindelijk om mensen. We denken na over nieuwe kansen die het digitale tijdperk biedt. Dat doen we door in gesprek te blijven met opdrachtgevers, afnemers en ook met burgers en bedrijven. En vooral door als team Logius te leren van elkaar, kansen te zien en goede initiatieven een podium te geven. Waarom zijn we koploper in het ontwikkelen van digitale producten? Omdat Logius collega’s gedreven zijn en alle kans krijgen om te groeien. Omdat we samenwerken. Wij werken voor Nederland.
+Logius (Ministerie van BZK)
+Bijzonderheden
+Inschaling vindt plaats op basis van je opleiding, kennis en werkervaring (Schaal 11, €4.133 - €6.276);
+Voor deze functie is een veiligheidsonderzoek voor een Verklaring van Geen Bezwaar, VGB, vereist;
+Een assessment kan onderdeel uitmaken van de sollicitatieprocedure;
+Referenties kunnen worden opgevraagd, maar dit gebeurt altijd in overleg met jou;
+Vanwege de aard van de dienstverlening kan het incidenteel nodig zijn om buiten reguliere werktijden ondersteuning te bieden;
+Logius is continu in ontwikkeling. We verbeteren onze manier van samenwerken en richten onze organisatie toekomstbestendiger in. Voor de meeste functies heeft dit geen invloed op het werk zelf, maar de positie van teams binnen de organisatie kan veranderen. Tijdens het sollicitatiegesprek vertellen we je hier graag meer over.
+Over de functiegroep Expert Iv
+Door het Functiegebouw Rijk worden medewerkers en leidinggevenden geholpen bij het maken van resultaat- en ontwikkelafspraken in functioneringsgesprekken en krijgt men inzicht in de loopbaanmogelijkheden binnen de Rijksoverheid.
+Meer informatie op Functiegebouw Rijksoverheid
+Stel gerust je vraag
+Meer informatie over deze vacature
+Kimberley van der Weijden
+kimberley.weijden@logius.nl
+0611915553
+Meer informatie over de sollicitatieprocedure
+Lorenzo Schenk
+lorenzo.schenk@logius.nl
++31 629184377
+Solliciteren
+Logius (Ministerie van BZK) nodigt je uit op hun site te solliciteren. Via onderstaande knop verlaat je deze site en ga je direct naar het sollicitatieformulier. Het Rijk hecht waarde aan een diverse en inclusieve organisatie. Werken in divers samengestelde teams maakt ons effectiever, innovatiever en het werk leuker. Eenieder wordt daarom uitgenodigd te solliciteren.
+Solliciteren op externe site
+Relevante vacatures
+Junior Java Developer - BSNK
+Logius (Ministerie van BZK)
+Den Haag
+Wo
+Hbo
+36 uur
+Schaal 10
+€3.496 - €5.535 (bruto)
+Bekijk de vacature
+Platform engineer generieke IT Diensten
+Logius (Ministerie van BZK)
+Den haag
+Wo
+36 uur
+Schaal 11
+€4.132 - €6.275 (bruto)
+Bekijk de vacature
+DevOps Engineer - Team Wallet
+Logius (Ministerie van BZK)
+Den Haag
+Hbo
+36 uur
+Schaal 11
+€4.132 - €6.275 (bruto)
+Bekijk de vacature
+Scroll naar de top van de pagina

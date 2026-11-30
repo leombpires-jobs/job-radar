@@ -1,0 +1,122 @@
+Alle foto’s bekijken
+Conclusion
+ICT
+3.000 werknemers
+Data Azure Cloud Engineer
+Baan
+•
+Amsterdam, NL
+Geplaatst 9 okt. 2026
+Vacature delen
+Werkervaring
+5 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 4.300 - € 6.500 per maand
+Opleidingsniveau
+HBO
+Taalvereiste
+Nederlands (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Ziekenhuizen staan momenteel aan het begin van een digitale transitie naar de cloud. Om haar klanten in de zorgsector optimaal te kunnen adviseren en ondersteunen legt Furore de focus op een overgang naar de Azure Cloud. Als Azure cloud engineer ben jij de spil in deze verandering.
+Jouw rol omvat het ontwikkelen van nieuwe cloud dataplatformen voor gebruik in de zorg en het meenemen van collega’s in deze transitie, een uiterst uitdagende taak waar we razend enthousiast over zijn. Met een baan bij Furore kun jij een belangrijke bijdrage leveren binnen het maatschappelijke werkveld.
+Furore is een specialist in de ZorgICT en realiseert voor tal van ziekenhuizen (realtime) dataplatformen, meestal gebouwd op basis van Microsoft-technologie (SQL Server, SSAS, SSRS en PowerBI). In deze platformen worden alle relevante databronnen ontsloten: het patiëntendossier (EPD), diverse klinische systemen, HR-systemen, financiële systemen, etc. De datamodellering wordt met (inter)nationale standaarden opgezet. Denk daarbij aan ZIB's (zorginformatiebouwstenen) en HL7 FHIR.
+Binnen de ziekenhuizen ontstaat nu een focus op de cloud. Nieuwe dataplatformen worden niet meer on premise ontwikkeld, en bestaande on premise dataplatformen staan voor een cloud migratie. Furore ondersteunt de ziekenhuizen met advies en implementatie. Om deze transitie een succes te laten zijn hebben we mensen als jij nodig, met kennis en ervaring van het ontwikkelen en migreren van dataoplossingen in Azure.
+Als cloud engineer ben je verantwoordelijk voor het ontwikkelen van een realtime dataplatform dat datagedreven applicaties en rapportages ondersteunt voor patiëntenzorg, bedrijfsvoering en wetenschappelijk onderzoek. Of het nu gaat om een realtime dataplatform dat dashboards in de zorg ondersteunt, een data infrastructuur voor AI-toepassingen of een BI datawarehouse: jij bent degene die er samen met collega's voor zorgt dat zorginstellingen kunnen beschikken over de juiste datavoorziening.
+Bij Furore werk je samen met ervaren professionals aan uitdagende projecten. Veel zorgprofessionals zijn voor hun werkzaamheden afhankelijk van ons platform en dit aantal blijft groeien. Aan jou de uitdaging om deze groei mede te helpen realiseren. In ons team krijg je veel inspraak bij het ontwerpen en implementeren van passende oplossingen, er is genoeg ruimte om te experimenteren en er zijn uiteenlopende kansen om jezelf te ontwikkelen.
+Voordelen voor jou
+Migratie van on-premise naar cloud.
+Samenwerking en groeimogelijkheden.
+Projecten die ertoe doen
+Waarom wij?
+Bijdragen aan zorgtransformatie vanuit de inhoud
+Maatschappelijke impact maken in projecten die ertoe doen
+Aandacht voor professionele groei en persoonlijke ontwikkeling
+Voorbeelden van recente projecten:
+On premise near realtime dataplatform met verschillende ziekenhuizen, met cloud transitie op de roadmap.
+Planfase van een Azure cloud dataplatform voor een ziekenhuis, inclusief de architectuur, het devops proces, datamodellering, etc.
+Eigen Azure producten ontwikkelen binnen Furore met opleiding en kennisdeling.
+Jouw vaardigheden
+De moeilijkheidsfactor in deze rol? Die zit in de aansluiting en samenwerking met het bestaande BI-platform, de samenwerking met het ziekenhuis en het juist vastleggen van alle metadata voor governance. Als Data Cloud Engineer houd je je daarnaast bezig met het realiseren van uitstekende performance, het koppelen van bronsystemen met tal van applicaties en het bewaken van consistentie en schaalbaarheid van development en modellering. Zo ben jij van betekenis.
+Je krijgt in de rol van Data Azure Cloud Engineer onder meer te maken met de volgende actuele uitdagingen:
+Analytics requirements vertalen naar passende oplossingen en services op Azure, zodat datagedreven applicaties hun weg naar productie vinden;
+Data near real time laten stromen met optimale performance voor eindgebruikers;
+Op efficiënte wijze de toenemende vraag naar data opvangen in schaalbare oplossingen;
+De complexiteit van zorgdata vangen in de juiste informatiemodellen en technologische oplossingen;
+Infra-as-code en CI/CD pipelines gebruiken om deployments op Azure te implementeren en te onderhouden;
+Monitoren van gebruik, performance en load van het analytics platform;
+Developers ondersteunen, bijvoorbeeld bij het in productie nemen van applicaties of bouwen van pipelines.
+Jij bent te herkennen aan je uitstekende kennis van data(processing), hebt aantoonbare ervaring met Azure Dataplatform projecten en je hebt talent om de kern uit de boodschap te halen.
+Vinden mensen je eigenzinnig en recht door zee? Of juist doordacht in je aanpak? Mag allebei, want verschil moet er zijn. Voor deze functie ben je vooral kwaliteits- en servicegericht, communicatief vaardig en strategisch. Als Azure cloud engineer heb je natuurlijk verstand van zaken, waaronder:
+Je hebt aantoonbare werkervaring in het ontwikkelen van datagedreven oplossingen in de Cloud (waarbij Azure uiteraard een grote pré is);
+Je hebt aantoonbare kennis van infrastructure-as-code (b.v. Terraform, Bicep), containerisatie (Docker, Kubernetes), CI/CD- en GIT-versiebeheer;
+Je weet hoe je oplossingen bouwt die voldoen aan gestelde eisen op het gebied van bruikbaarheid, schaalbaarheid, veiligheid en onderhoud;
+Je bent resultaatgericht met een analytische mindset en kan je keuzes en overwegingen goed overbrengen binnen het team;
+Kennis van de zorg- of wetenschapssector is een pré;
+Een goede beheersing van de Nederlandse taal, in woord en geschrift.
+Voor deze functie heb je minstens een hbo-diploma, aangevuld met 5 jaar werkervaring als Senior Developer of Azure Specialist.
+Wat krijg je van ons?
+Een uitstekend salaris en secundaire arbeidsvoorwaarden dat past bij jouw relevante kennis en werkervaring;
+Een vergoeding van € 1.000,- voor het inrichten van jouw thuiswerkplek, waarmee je een bureau, stoel, beeldscherm, headset etc. kunt aanschaffen. Je krijgt een telefoon en laptop in bruikleen;
+Voor onze collega’s zijn er veel mogelijkheden om kennis uit te bouwen via cursussen, trainingen en opleidingen, waaronder een ontwikkelprogramma voor medioren en teamleidersprogramma;
+Naast de aandacht voor het werk hebben we ook aandacht voor elkaar; zo doen we graag sportieve activiteiten, organiseren we spelletjesmiddagen en kun je gebruikmaken van onze stoelmasseur en een persoonlijke coach
+De mogelijkheid om nieuwe technieken eigen te maken en te onderzoeken hoe die toegepast kunnen worden.
+Voor woon-werkverkeer is er een mobiliteitsregeling, een OV jaarkaart (1e klas) of mobiliteitsvergoeding.
+Bij Furore gaat het om meer dan alleen een baan. Het gaat om een kans om impact te maken en een bijdrage te leveren aan de zorg en wetenschap.
+Over Furore Conclusion
+Furore Conclusion werkt ruim 30 jaar als ICT-specialist in de gezondheidszorg en wetenschap. Onze opdrachtgevers zijn ziekenhuizen en onderzoeksfinanciers. Wij bouwen maatwerkapplicaties, zijn gespecialiseerd in data en kennen de EPD’s in de Nederlandse markt. We adviseren, we begeleiden en belangrijkst we bouwen.
+Volledige vacaturetekst bekijken
+Conclusion
+Connecten
+Verschil moet er zijn. Werken bij Conclusion is nét even anders. Dat voel je vanaf dag één. Wat ons bindt? Onze drive om met betere, slimmere oplossingen te komen door nét even anders naar zaken te kijken.
+Als dit je aanspreekt, is Conclusion misschien wel wat voor jou. We zoeken pro’s die van nature nét even anders denken en doen: slagvaardiger, eigenzinniger, ondernemender. Herkenbaar?
+ICT
+Utrecht
+Actief in 1 land
+3.000 medewerkers
+60% mannen - 40% vrouwen
+Gemiddeld 35 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Azure Cloud Engineer
+CGI
+Rotterdam, NL
+Azure Cloud Engineer
+PGGM
+Utrecht, NL
+Azure cloud engineer
+IVO Rechtspraak
+Utrecht, NL
+Azure cloud engineer
+De Rechtspraak
+Utrecht, NL
+Azure Cloud Engineer
+Capgemini
+Utrecht, NL
+Azure Cloud Engineer
+Sogeti
+Utrecht, NL
+Azure Cloud Engineer
+Exact Software
+Delft, NL
+Azure Cloud Engineer/Architect
+Accenture
+Amsterdam, NL
+Junior/Medior Azure Cloud Engineer
+parsionate
+Amsterdam, NL
+Cloud engineer
+Enexis Groep B.V.
+'s-Hertogenbosch, NL
+Cloud Engineer
+Info Support Nederland
+Veenendaal, NL
+Cloud Engineer
+Cegeka
+Zoetermeer, NL

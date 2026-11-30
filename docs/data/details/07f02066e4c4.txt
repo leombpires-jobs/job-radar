@@ -1,0 +1,115 @@
+Naar overzicht
+DevOps Engineer ODC-Noord
+SSO Noord
+Groningen
+- route
+Hbo bachelor
+32 - 36 uur
+Schaal 11 / €4.132 - €6.275 (bruto)
+ICT
+Solliciteren
+Bewaar vacature: DevOps Engineer ODC-Noord
+Print
+Kenmerk: 83361, Plaatsingsdatum: 16 november 2026
+Solliciteer voor 1 december 2026
+Nog 1 dag
+DevOps Engineer ODC-Noord
+SSO Noord
+Bewaar vacature: DevOps Engineer ODC-Noord
+Solliciteren
+voor 1 december 2026
+Op deze pagina:
+Dit ga je doen
+Dit krijg je
+Dit bieden we nog meer
+Dit vragen wij
+Hier kom je te werken
+Bijzonderheden
+Over de functiegroep
+Stel gerust je vraag
+Dit ga je doen
+Een Splunk-omgeving die betrouwbaar draait, toegangssystemen die veilig blijven en infrastructuur die je steeds slimmer automatiseert. Als DevOps Engineer bij ODC-Noord werk je aan de centrale IT-platformen waarop overheidsorganisaties vertrouwen. Je krijgt te maken met complexe Linux-omgevingen en technische vraagstukken die verder gaan dan dagelijks beheer. Samen met je collega's van het IT4IT-team zorg je dat deze omgeving stabiel blijft én technisch vooruitgaat.
+Dit ga je doen
+Binnen het IT4IT-team werk je aan de applicaties en platformen die nodig zijn om de IT-dienstverlening van ODC-Noord goed te laten functioneren. Je beheert en ontwikkelt onder andere de Splunk-omgeving door en werkt met oplossingen voor veilige toegang, zoals multi-factor authenticatie, Keycloak en Guacamole.
+Een belangrijk deel van je werk draait om Linux en automatisering. Met Ansible verbeter je de manier waarop systemen worden ingericht en beheerd, zodat handmatige werkzaamheden afnemen en configuraties betrouwbaar en voorspelbaar blijven. Je kijkt daarbij steeds hoe bestaande processen eenvoudiger en slimmer kunnen.
+Wanneer monitoring afwijkingen laat zien of een applicatie niet goed presteert, onderzoek je waar het probleem zit. Je kijkt verder dan de directe oplossing: wat veroorzaakt de storing, hoe voorkom je herhaling en wat kan er structureel beter? Diezelfde kritische blik gebruik je om bestaande configuraties en beheerwerkzaamheden te verbeteren.
+Als DevOps Engineer neem je initiatief en denk je actief mee over technische verbeteringen. Je werkt nauw samen met je collega's binnen het IT4IT-team, deelt je kennis en helpt elkaar bij het oplossen van vraagstukken. Ook collega's buiten het team kunnen bij je terecht met technische vragen. Je luistert, denkt mee en zoekt samen naar een passende oplossing. Zo draag je niet alleen bij aan betrouwbare systemen, maar ook aan een IT-dienstverlening waar collega's op kunnen rekenen. Je draait ongeveer eens per vijf à zes weken een consignatiedienst.
+Dit krijg je
+Schaal 11
+€4.132 - €6.275 (bruto)
+Arbeidsovereenkomst voor onbepaalde tijd
+32 - 36 uur
+Het salaris is gebaseerd op een werkweek van 36 uur.
+Dit bieden we nog meer
+Wij vinden het belangrijk dat je jouw werk goed met jouw privéleven kunt combineren. Diverse verlofregelingen, zoals ouderschapsverlof, en flexibele werktijden dragen bij aan een goede balans. Daarnaast bieden we je ook andere aantrekkelijke arbeidsvoorwaarden, zoals:
+een Individueel Keuzebudget (IKB) van 16,5% van je bruto jaarsalaris, voor bijvoorbeeld de aflossing van je studieschuld, een (elektrische) fiets inclusief accessoires, verduurzaming van je woning, extra verlof of andere fiscaalvriendelijke doelen
+omruilen van belangrijke feestdagen zonder dat je daar een vrije dag voor hoeft op te nemen
+volledige vergoeding van je ov-reiskosten. Reis je met de auto? Dan geldt een kilometervergoeding
+een pensioenregeling bij ABP
+studiemogelijkheden voor je ontwikkeling
+de mogelijkheid om te sporten via bedrijfsfitness
+Dit vragen wij
+Je hebt ervaring met Linux-infrastructuur en vindt het interessant om systemen niet alleen draaiend te houden, maar ook eenvoudiger en betrouwbaarder te maken. Je neemt initiatief, onderzoekt technische problemen grondig en ziet waar zaken beter kunnen. Daarbij werk je graag samen, deel je je kennis en help je collega's verder. Je bent toegankelijk, staat open voor andere ideeën en begrijpt dat goede IT-dienstverlening niet alleen om techniek draait.
+Daarnaast heb je:
+• Ervaring met het ontwerpen, bouwen en beheren van Linux-gebaseerde IT-infrastructuur.
+• Ervaring met Splunk of een vergelijkbare oplossing voor monitoring, logging en observability.
+• Ervaring met het automatiseren van configuratie- en beheerwerkzaamheden, bijvoorbeeld met Ansible.
+• Kennis van DevOps-werkwijzen en ervaring met Git en CI/CD-tooling, zoals GitLab CI.
+• Basiskennis van Python of Go, bijvoorbeeld voor het schrijven of aanpassen van scripts.
+Ervaring met Salt, ArgoCD en containerplatformen zoals Kubernetes of OpenShift is mooi meegenomen, maar geen vereiste.
+Hier kom je te werken
+Meer over DUO/DFS-SSO
+ODC-NoordODC-Noord is de cloud service provider van en voor de Rijksoverheid en valt onder de Dienst Uitvoering Onderwijs. Vanuit Groningen leveren ruim 200 collega’s infrastructuur- en platformdiensten aan ministeries en overheidsorganisaties.
+De dienstverlening varieert van housing en hosting tot IaaS- en PaaS-oplossingen voor meer dan 50 afnemers binnen elf ministeries. De organisatie combineert technische diepgang met een sterke focus op samenwerking en continuïteit.
+Hoewel technologie de basis vormt, draait het in de praktijk om de kwaliteit van de mensen. Teams zijn betrokken, kennen elkaar goed en werken samen aan betrouwbare en veilige digitale dienstverlening.
+Over SSO Noord
+SSO-Noord bundelt rijksbrede dienstverlening op het gebied van inkoop, IT en datacenters. Onder SSO-Noord vallen ODC-Noord (Overheidsdatacenter Noord) en IUC-Noord (Inkoop Uitvoeringscentrum Noord). Vanuit deze onderdelen ondersteunen we ruim veertig rijksorganisaties bij hun bedrijfsvoering.
+SSO-Noord is onderdeel van DUO (Dienst Uitvoering Onderwijs). We zorgen ervoor dat systemen van de overheid blijven draaien, data veilig wordt opgeslagen en rijksorganisaties professioneel en verantwoord inkopen.
+Werken bij SSO-Noord betekent werken in een organisatie waar veel kennis samenkomt en waar vakmanschap centraal staat. Je werkt met collega’s die trots zijn op hun vak, je krijgt ruimte om je te ontwikkelen en draagt bij aan dienstverlening waar dagelijks veel rijksorganisaties op vertrouwen. Een plek waar je werk ertoe doet en waar je graag wilt werken.
+Bijzonderheden
+• We vinden gelijke kansen belangrijk. Daarom vragen we geen motivatiebrief. Alle kandidaten beantwoorden dezelfde vragen in het sollicitatieformulier. Zo beoordelen we iedereen op een eerlijke en vergelijkbare manier, op basis van CV en antwoorden.
+• Bij de Rijksoverheid beschrijft het Kwaliteitsraamwerk Informatievoorziening (KWIV) eenduidige kwaliteitsprofielen voor alle IV-professionals. KWIV bestaat uit een aantal kwaliteiten (KWIV)-profielen, waarbij per KWIV-profiel specifieke competenties, kennis en trainingen zijn geformuleerd. Elke IV-functie is te koppelen aan één (best passend) KWIV-profiel, dat beschrijft wat de IV-professional zou moeten kunnen en kennen. Het KWIV profiel van deze functie is Systeemontwikkeling. De inhoud van de functie wijkt niet af van wat er in de vacaturetekst is opgenomen.
+• We ontvangen graag je reactie uiterlijk op 30 november 2026. De gesprekken vinden plaats in overleg.
+• Na de sluitingsdatum zijn de vacaturetekst en de gegevens van de contactpersonen online niet meer zichtbaar. Om te voorkomen dat je deze moet opvragen, vragen wij je de vacaturetekst te downloaden en te bewaren.
+• Controleer regelmatig je ongewenste/spam e-mailmap. Het kan voorkomen dat mailwisseling vanuit DUO in deze map(pen) terechtkomt.
+• Ben je een intermediair? Wij werven zelf of met onze vaste partners via het Rijksinkoopstelsel. Acquisitie is niet gewenst.
+Over de functiegroep Senior Medewerker Iv
+Door het Functiegebouw Rijk worden medewerkers en leidinggevenden geholpen bij het maken van resultaat- en ontwikkelafspraken in functioneringsgesprekken en krijgt men inzicht in de loopbaanmogelijkheden binnen de Rijksoverheid.
+Meer informatie op Functiegebouw Rijksoverheid
+Stel gerust je vraag
+Meer informatie over deze vacature
+Andre van Beuzekom
+andre.vanbeuzekom@odc-noord.nl
+Meer informatie over de sollicitatieprocedure
+Ruth Collé
+ruth.colle@duo.nl
++31621461559
+Solliciteren
+SSO Noord nodigt je uit op hun site te solliciteren. Via onderstaande knop verlaat je deze site en ga je direct naar het sollicitatieformulier. Het Rijk hecht waarde aan een diverse en inclusieve organisatie. Werken in divers samengestelde teams maakt ons effectiever, innovatiever en het werk leuker. Eenieder wordt daarom uitgenodigd te solliciteren.
+Solliciteren op externe site
+Relevante vacatures
+Business Consultant ODC-Noord
+Shared Service Organisatie Noord (SSO-Noord)
+Groningen
+Wo
+32 - 36 uur
+Schaal 12
+€4.818 - €7.094 (bruto)
+Bekijk de vacature
+Accountregisseur IT & Clouddienstverlening
+SSO-Noord
+Groningen
+Wo
+32 - 36 uur
+Schaal 13
+€5.353 - €7.956 (bruto)
+Bekijk de vacature
+Medior DevOps Engineer Linux en Java - Facet (digitale examens)
+Dienst Uitvoering Onderwijs (DUO)
+Groningen
+Hbo
+32 - 36 uur
+Schaal 10
+€3.496 - €5.535 (bruto)
+Bekijk de vacature
+Scroll naar de top van de pagina

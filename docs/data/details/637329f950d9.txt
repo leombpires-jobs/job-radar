@@ -1,0 +1,118 @@
+Pathé
+Entertainment
+776 werknemers
+Senior Software Engineer (Apps)
+Baan
+•
+Amsterdam, NL
+Geplaatst 30 sep. 2026
+Vacature delen
+Werkervaring
+5 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 5.000 - € 6.500 per maand
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereisten
+Engels (Vloeiend)
+Nederlands (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Binnen het Global VOD platform team ontwikkelen we Pathé Thuis voor Nederland en Pathé Home voor Frankrijk en hebben we de ambitie om verder op te schalen. Onze gebruikers huren en kopen films en kijken die op web, mobiel, Smart TV en Games Consoles. Achter al die user interfaces zit één VOD app team met nu twee engineers en straks drie.
+Als Senior Software Engineer (Apps) word je medeverantwoordelijk voor alles wat onze gebruikers zien en bedienen. Van website, mobiele apps, SmartTV apps tot Chromecast receiver. Het grootste deel daarvan leeft in één monorepo. Ook onze mobiele apps (IOS en Android) in React Native gaan daar op termijn onderdeel van worden.
+Amsterdam Hoofdkantoor
+32-40 uur
+€ 5.000 - € 6.500 per maand o.b.v. fulltime
+"Ik breng de filmmagie naar elk scherm, en zie het als er iets nét niet klopt."
+Het script
+Technisch is dit een brede rol en wat hem echt interessant maakt, is hoe we software ontwikkelen. We produceren het grootste deel van onze code niet meer zelf. AI Coding agents doen veel van het uitvoerende werk. Wij bepalen wat er gebouwd wordt, hoe de oplossing eruit moet zien en vooral dat wat de AI coding agent produceert aan onze kwaliteitseisen voldoet. Daarvoor zoeken we geen engineer die zo snel mogelijk code produceert. We zoeken iemand die de “oude” software development school heeft doorlopen en weet hoe je goede software ontwerpt en ontwikkelt. Iemand met genoeg ervaring om kwaliteit te herkennen. Iemand die architectuur overziet, scherpe reviews doet en ziet waar een AI coding agent overtuigend klinkt, maar technisch toch de verkeerde afslag neemt. Je opent dus nog steeds je editor. Alleen zijn de regels die je zelf schrijft steeds vaker precies de regels waar de AI coding agent het mis had.
+De Casting
+Je hoeft niet iedere technologie uit onze stack al te kennen. We zoeken vooral een ervaren engineer die kwaliteit herkent, zelfstandig keuzes maakt en weet wanneer techniek beter kan. Dit heb je nodig om in deze rol succesvol te zijn:
+Ervaring: je hebt minimaal 5 jaar ervaring met het ontwerpen en ontwikkelen van productiesoftware.
+Agentic coding: AI coding agents zijn al onderdeel van jouw dagelijkse manier van werken. Je kent hun kracht én hun beperkingen en kunt uitleggen hoe je daarmee omgaat.
+Review als vak: je beoordeelt code snel en grondig. Je herkent technische risico’s, stelt scherpe vragen en ziet code review als een belangrijk onderdeel van goed engineeringwerk.
+UI-stack: je hebt diepgaande ervaring met minimaal één UI-stack. Ervaring met React of React Native helpt je snel op weg, maar Vue, Angular of Flutter is ook een goed vertrekpunt.
+Zelfstandig én transparant: je voelt je prettig bij veel vrijheid en je kunt je werk dan ook goed zelfstandig organiseren. Je maakt voortgang zichtbaar voor het team, bent bereikbaar tijdens werkuren en geeft het aan als je vastloopt. Je zegt liever dat je iets nog niet weet dan dat je gokt.
+Remote werken: je hebt eerder in een remote team gewerkt en weet wat dat vraagt als het gaat om bereikbaarheid, zichtbaarheid van voortgang en communicatie.
+Oog voor de ervaring: je wilt dat user interfaces tot in detail kloppen en goed werken op verschillende devices. Je schakelt makkelijk tussen verschillende technische vraagstukken en werkt in zowel Nederlands als Engels.
+Ervaring met Smart TV- of set-top-platforms zoals Tizen, webOS, TitanOS, Android TV, tvOS of PlayStation is een plus. Dat geldt ook voor videoplayback en DRM, Swift of Kotlin en technologieën als Next.js, XState en TanStack Query.
+De rol
+Als Senior Software Engineer (Apps):
+Breng je features van een productidee van één regel naar een uitgerolde, gemeten release op web en tv. Jij bepaalt hoeveel een AI coding agent doet en hoeveel jijzelf.
+Review je het grootste deel van wat gemerged wordt: PR’s van AI coding agents, van collega's, van jezelf.
+Bouw en onderhoud je waar nodig native oplossingen in Swift en Kotlin.
+Bewaak en verbeter je de performance op verschillende soorten TV-hardware: lijst-recycling, animatie op transforms, image-decodebudgetten, frame-rate matching.
+Houd je grip op delivery, van CI/CD en packaging tot platform submissions.
+Verbeter je continu onze manier van werken met coding agents en de bijbehorende tooling.
+Werk je in een team dat volledig remote werkt. Geef jij de voorkeur aan hybride werken dan is dat ook prima mogelijk op ons kantoor in Amsterdam waar ook het bredere VOD-team: product, marketing, content, platform, traffic en video geregeld aanwezig is.
+De Trailer
+Stel je een verenigd Pathé-universum voor waarin mensen het Pathé-merk beleven in de bioscoop, of thuis een film kijken. Beide met een eersteklas filmervaring. Dat is onze missie en onze dagelijkse drijfveer. Ons team bestaat uit professionals op het gebied van technologie, product, marketing en content. We zijn een divers en internationaal team en werken vanuit de Pathé-bioscopen en het hoofdkantoor van Pathé in Amsterdam.
+Word onderdeel van Pathé en sluit je aan bij het team achter Pathé Thuis, marktleider in de Nederlandse TVOD-markt, en Pathé Home, onze streamingdienst in Frankrijk, met uitbreiding naar nieuwe markten op de planning. Het doel is helder: films in UHD 4K, Dolby Vision en Dolby Atmos op elk scherm. Zo zorg jij ervoor dat onze techniek niet alleen slim wordt gebouwd, maar vooral doet wat hij moet doen: mensen thuis een bijzondere filmervaring geven.
+De Beloning
+Je krijgt ruimte om jezelf verder te ontwikkelen:
+Je leert van ervaren professionals in de industrie.
+Je krijgt een zelfontwikkelingsbudget voor trainingen en cursussen.
+Je werkt met moderne technologie en hoge standaarden aan een toekomstgericht platform.
+Een goede invulling van de rol wordt uiteraard ook goed beloond:
+€ 5.000 tot € 6.500 per maand op basis van 40 uur.
+25 vakantiedagen.
+Reiskostenvergoeding (NS Business Card of kilometervergoeding).
+Onbeperkt films kijken bij Pathé Thuis, en een Moviecard: onbeperkt naar de film, met eventueel een +1.
+Pensioenregeling via PNO Media.
+Jaarlijkse bonus op basis van de prestaties van Pathé VOD.
+Een werkplek in Amsterdam naast station Amsterdam RAI, met parkeermogelijkheid.
+Hybride: 1 tot 2 dagen per week op kantoor, de rest remote.
+15 werkdagen per jaar vanaf elke plek.
+Budget om je thuiswerkplek in te richten.
+Een Social Calendar vol activiteiten, zoals padellen en karaoke.
+Volledige vacaturetekst bekijken
+Pathé
+Connecten
+Pathé is a leading cinema chain in the Netherlands, offering a wide range of films and entertainment experiences. With a focus on providing high-quality cinematic experiences, Pathé operates numerous theaters across the country, showcasing the latest blockbusters, independent films, and special events.
+Entertainment
+Amsterdam
+Actief in 1 land
+776 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior Software Engineer
+Allseas
+Delft, NL
+Senior Software Engineer
+CBYTE Digital
+'s-Hertogenbosch, NL
+Senior Software Engineer
+Atlassian
+Amsterdam, NL
+Senior Software Engineer
+ML6
+Eindhoven, NL
+Senior software engineer
+Demcon
+Groningen, NL
+Senior Software Engineer (C++)
+Nebius
+Amsterdam, NL
+Senior Software Engineer RiskShield
+de Volksbank
+Utrecht, NL
+Senior Software Engineer
+Takeaway.com
+Amsterdam, NL
+Senior Software Engineer- Governance
+Mendix
+Rotterdam, NL
+Senior Software Engineer, Customs
+Flexport
+Amsterdam, NL
+Senior Software Engineer, Insurance Platform
+Insify
+Amsterdam, NL
+Software engineer
+jem-id

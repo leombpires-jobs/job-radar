@@ -1,0 +1,146 @@
+Naar overzicht
+Senior Splunk developer
+Rijkswaterstaat
+Delft
+- route
+Hbo
+32 - 36 uur
+Schaal 11 / €4.132 - €6.275 (bruto)
+Development en testing, Beheer
+Solliciteren
+Bewaar vacature: Senior Splunk developer
+Print
+Kenmerk: 6346, Plaatsingsdatum: 16 november 2026
+Solliciteer voor 1 december 2026
+Nog 1 dag
+Senior Splunk developer
+Rijkswaterstaat
+Bewaar vacature: Senior Splunk developer
+Solliciteren
+voor 1 december 2026
+Op deze pagina:
+Dit ga je doen
+Dit krijg je
+Dit bieden we nog meer
+Dit vragen wij
+Hier kom je te werken
+Bijzonderheden
+Over de functiegroep
+Stel gerust je vraag
+Dit ga je doen
+Wil jij als Splunk developer bouwen aan een platform dat helpt om storingen in de vitale systemen van Rijkswaterstaat sneller te signaleren en op te lossen? Binnen Missie Kritieke Ondersteuning (MKO) ontwikkelen we ASA (Automatische Storings-Analyse), een centraal monitoringsplatform dat informatie uit verschillende systemen samenbrengt. Jij zorgt ervoor dat dit platform betrouwbaar functioneert, verder groeit en steeds meer waarde biedt aan onze incidentcoördinatoren. Wil jij jouw technische expertise inzetten voor een veilig en bereikbaar Nederland? Lees dan verder!
+Hoe jij bijdraagt
+Rijkswaterstaat beheert infrastructuur en systemen die essentieel zijn voor de veiligheid en bereikbaarheid van Nederland. Om verstoringen tijdig te signaleren en snel te kunnen handelen, is betrouwbare monitoring onmisbaar. Binnen de afdeling Missie Kritieke Ondersteuning (MKO) werken we daarom aan een toekomstbestendig, datagedreven monitoringsplatform.
+Dit platform, ASA (Automatische Storings-Analyse), brengt informatie uit verschillende systemen samen. Hierdoor beschikken incidentcoördinatoren over één centraal overzicht van meldingen en storingen. Zij kunnen sneller analyseren wat er aan de hand is en direct de juiste acties bij de juiste personen uitzetten.
+Als Splunk developer ben je verantwoordelijk voor het technisch beheren, ontwikkelen en verder uitbreiden van ASA. Je sluit nieuwe databronnen aan, ontwikkelt monitoringfunctionaliteiten en zorgt ervoor dat gegevens betrouwbaar en actueel beschikbaar blijven. Ook los je technische problemen op en bewaak je de stabiliteit en continuïteit van het platform.
+Je werkt aan een platform dat volop in ontwikkeling is. Dat betekent dat je niet alleen bestaande functionaliteiten onderhoudt, maar ook meedenkt over nieuwe mogelijkheden en verbeteringen. Je krijgt veel ruimte om jouw technische kennis en ideeën in te zetten en draagt direct bij aan de verdere professionalisering van de monitoring binnen Rijkswaterstaat.
+Jouw werkzaamheden
+Je ontwerpt, ontwikkelt en implementeert Splunk-architecturen en monitoringoplossingen binnen het ASA-platform.
+Je ontwikkelt dashboards, rapportages en realtime monitoringfunctionaliteiten waarmee incidentcoördinatoren snel inzicht krijgen in meldingen en storingen.
+Je bouwt en onderhoudt API-koppelingen met interne en externe databronnen en integreert verschillende dataplatformen binnen het monitoringslandschap.
+Je richt data-ingest via Cribl in en optimaliseert deze om gegevens betrouwbaar en efficiënt beschikbaar te maken.
+Je ontwikkelt en verbetert functionaliteiten met Splunk UI Toolkit, React en Python.
+Je automatiseert deployments en configuraties met GitLab en CI/CD-pipelines en zorgt ervoor dat nieuwe releases gecontroleerd worden uitgerold naar test- en productieomgevingen.
+Je beheert en onderhoudt de MKO-omgeving, verhelpt bugs en technische verstoringen en draagt bij aan de continuïteit van het platform.
+Je adviseert stakeholders over monitoringoplossingen, datagebruik en businesscases en vertaalt informatiebehoeften naar technische oplossingen.
+Je draagt bij aan de verdere ontwikkeling van MKO als centraal informatie- en monitoringsknooppunt binnen Rijkswaterstaat.
+Jouw team
+Je komt terecht binnen de afdeling Missie Kritieke Ondersteuning (MKO), waar we werken aan de monitoring en ondersteuning van systemen en processen die belangrijk zijn voor de dagelijkse dienstverlening van Rijkswaterstaat.
+Je werkt in een klein en hecht team waarin technische expertise, samenwerking en eigen initiatief centraal staan. Samen met incidentcoördinatoren, technische specialisten en andere stakeholders werk je aan de verdere ontwikkeling van ASA.
+De afdeling staat voor een belangrijke ontwikkelopgave. Het monitoringsplatform wordt verder uitgebreid, zodat steeds meer objecten en systemen binnen Rijkswaterstaat centraal gemonitord kunnen worden. Daarmee neemt ook het belang van betrouwbare data, slimme koppelingen en goede monitoringfunctionaliteiten toe.
+Je vervult een technische rol waarin je veel verantwoordelijkheid krijgt voor de ontwikkeling, het beheer en de betrouwbaarheid van het platform. Jouw ideeën en voorstellen worden actief meegenomen in de verdere ontwikkeling van de dienstverlening.
+Je standplaats is Helmond. Het is echter ook mogelijk om deels vanuit het CIV kantoor in Delft te werken. Belangrijk is dat je openstaat om samen te werken met collega's en met de betrokken stakeholders.
+Dit krijg je
+Schaal 11
+€4.132 - €6.275 (bruto)
+Arbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd
+12 maanden
+32 - 36 uur
+Het salaris is gebaseerd op een werkweek van 36 uur.
+Dit bieden we nog meer
+Bij ons werk je aan mooie en betekenisvolle projecten voor heel Nederland, in een organisatie die jouw ontwikkeling serieus neemt en je waardeert als professional. Dat zie je ook terug in de arbeidsvoorwaarden.
+Arbeidsvoorwaarden
+144 vakantie-uren per jaar (bij 36 uur per week)
+volledige OV-vergoeding of een km-vergoeding van € 0,07 of € 0,23 p/km (zie voorwaarden)
+mobiele telefoon en laptop
+budget van € 750 voor inrichting thuiswerkplek + thuiswerkvergoeding van € 2,45 p/dag
+pensioenregeling via ABP
+Een omgeving die jou ondersteunt en kansen biedt
+hybride werken is mogelijk, afgestemd op jouw werkzaamheden en in samenspraak met je leidinggevende
+persoonlijke groei – opleidingen en loopbaanbegeleiding
+Stel je arbeidsvoorwaarden zelf samen, passend bij jouw leven
+Individueel Keuzebudget (IKB) gebruik je IKB-budget van 16,5% van je salaris voor bijvoorbeeld de aflossing van je studieschuld, een (elektrische) fiets inclusief accessoires, bedrijfsfitness, verduurzaming van je woning of andere fiscaalvriendelijke doelen
+flexibele verlofregelingen (zorg-, ouderschaps-, adoptie- en pleegzorgverlof)
+Bekijk hier de volledige CAO van het Rijk.
+Dit vragen wij
+een Splunk Architect-certificering
+minimaal 6 jaar aantoonbare ervaring met Splunk
+minimaal 3 jaar ervaring met API-ontwikkeling
+minimaal 3 jaar ervaring met dataplatformintegraties
+minimaal 3 jaar ervaring met Cribl
+ervaring met Splunk Enterprise en geavanceerde kennis van Splunk Search Processing Language (SPL)
+kennis van en ervaring met React, Python en Splunk UI Toolkit
+ervaring met GitLab, CI/CD en het automatiseren van deployments
+ervaring met stakeholdermanagement en het ontwikkelen van businesscases
+Aan competenties breng je mee
+Analytisch vermogen: Je doorgrondt complexe technische vraagstukken en vertaalt deze naar praktische en betrouwbare oplossingen.
+Initiatief: Je signaleert verbeterkansen en neemt zelfstandig actie om het platform verder te ontwikkelen.
+Samenwerken: Je zoekt actief de samenwerking op met technische specialisten, gebruikers en andere stakeholders.
+Communicatieve vaardigheden: Je weet technische informatie begrijpelijk over te brengen en verschillende belangen bij elkaar te brengen.
+Hier kom je te werken
+Over Rijkswaterstaat
+Rijkswaterstaat
+Rijkswaterstaat is de uitvoeringsorganisatie van het ministerie van Infrastructuur en Waterstaat en bestaat uit 6 landelijke en 7 regionale organisatieonderdelen. Al meer dan 225 jaar werken we dagelijks aan een veilig, leefbaar en bereikbaar Nederland. We beheren en ontwikkelen de rijkswegen, -vaarwegen en -wateren en zetten in op een duurzame leefomgeving. Samen met anderen werken we aan een land dat beschermd is tegen overstromingen. Waar voldoende groen is, en voldoende en schoon water. En waar je vlot en veilig van A naar B kunt. Samenwerken aan een veilig, leefbaar en bereikbaar Nederland: dat is werken bij Rijkswaterstaat.
+Talent als basis, diversiteit als kracht
+Rijkswaterstaat is een inclusieve organisatie. Een organisatie die ruimte biedt aan iedereen en die de kracht van de diversiteit van medewerkers gebruikt om samen betere resultaten te halen voor Nederland. Inclusief betekent dat iedereen zich betrokken en gewaardeerd voelt; niet ondanks, maar dankzij de verschillen. Daarom nodigen wij jou graag uit, als jij je herkent in deze vacature, om te solliciteren.
+Rijkswaterstaat Centrale Informatievoorziening
+Wil jij werken bij Rijkswaterstaat binnen de Centrale Informatievoorziening (CIV)? Dit organisatieonderdeel is verantwoordelijk voor alles op het gebied van informatievoorziening (IV). In een wereld waarin big data nieuwe informatie uit een grote hoeveelheid gegevens kan genereren, vindt CIV nieuwe oplossingen om onze infrastructuur beter te benutten en waarin gezorgd wordt voor een slim, veilig en duurzaam (water)wegennet. Zowel binnen als buiten Rijkswaterstaat is de CIV actief en streeft ernaar een gewilde partner te zijn in de IV-dienstverlening. In totaal werken er ruim 1.200 mensen binnen de CIV, verspreid over 4 directies: Ontwikkeling & Services, Inwinning & Gegevensanalyse, Informatievoorziening Netwerken en Bedrijfsvoering & Inkoop.
+Talent als basis, diversiteit als kracht
+Rijkswaterstaat is een inclusieve organisatie. Een organisatie die ruimte biedt aan iedereen en die de kracht van de diversiteit van medewerkers gebruikt om samen betere resultaten te halen voor Nederland. Inclusief betekent dat iedereen zich betrokken en gewaardeerd voelt; niet ondanks, maar dankzij de verschillen. Daarom nodigen wij jou graag uit, als jij je herkent in deze vacature, om te solliciteren.
+Bijzonderheden
+Bij voldoende geschikte reacties kan de vacature eerder sluiten.
+Om bij ons te werken, moet je een Verklaring Omtrent Gedrag (VOG) kunnen overhandigen, ook als je een interdepartementale transfer maakt. De kosten voor het aanvragen van een VOG worden door ons vergoed.
+Je wordt ingeschaald op basis van ervaring.
+Het inwinnen van referenties kan deel uitmaken van het sollicitatieproces, dit doen we altijd in overleg met jou.
+Een AIVD-B screening zou onderdeel uit kunnen maken van de procedure.
+Het maken van een casus en (online) screening via onder meer databanken kan deel uitmaken van het sollicitatieproces.
+Acquisitie naar aanleiding van deze vacature stellen wij niet op prijs.
+Over de functiegroep Senior Medewerker Iv
+Door het Functiegebouw Rijk worden medewerkers en leidinggevenden geholpen bij het maken van resultaat- en ontwikkelafspraken in functioneringsgesprekken en krijgt men inzicht in de loopbaanmogelijkheden binnen de Rijksoverheid.
+Meer informatie op Functiegebouw Rijksoverheid
+Stel gerust je vraag
+Meer informatie over deze vacature
+Edwin Joosten
++31 6 21275180
+Meer informatie over de sollicitatieprocedure
+Joseph Otto
++31 6 45089675
+Solliciteren
+Rijkswaterstaat nodigt je uit op hun site te solliciteren. Via onderstaande knop verlaat je deze site en ga je direct naar het sollicitatieformulier. Het Rijk hecht waarde aan een diverse en inclusieve organisatie. Werken in divers samengestelde teams maakt ons effectiever, innovatiever en het werk leuker. Eenieder wordt daarom uitgenodigd te solliciteren.
+Solliciteren op externe site
+Relevante vacatures
+Platformmanager GIS
+Rijkswaterstaat
+Delft
+Hbo
+32 - 36 uur
+Schaal 11
+€4.132 - €6.275 (bruto)
+Bekijk de vacature
+Senior inkoopadviseur
+Rijkswaterstaat
+Delft, Rijswijk
+Wo
+32 - 36 uur
+Schaal 12
+€4.818 - €7.094 (bruto)
+Bekijk de vacature
+Projectmanager Geo Informatie
+Rijkswaterstaat
+Delft
+Hbo
+36 uur
+Schaal 12
+€4.818 - €7.094 (bruto)
+Bekijk de vacature
+Scroll naar de top van de pagina
