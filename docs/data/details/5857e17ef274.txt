@@ -1,0 +1,123 @@
+Alle foto’s bekijken
+Rabobank
+Financieel & Banken
+43.000 werknemers
+GEO Data Engineer
+Baan
+•
+Utrecht, NL
+Geplaatst 25 nov. 2026
+Vacature delen
+Werkervaring
+5 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 5.030 - € 7.183 per maand
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Build trusted nature data products for the GEO Data Engineer role. As Senior Data Engineer, you know the secrets of building and deploying scalable big data pipelines in the cloud. You transform complex environmental data into reliable, reusable data products. Using internal and external sources, you make insights about deforestation, protected areas, natural coverage and water scarcity accessible for sustainability performance, policy compliance and risk management.
+Utrecht (NL)
+Hybrid working: a balance between home and office work (possible for most roles).
+36 uur
+36 – 40 hours per week.
+Fulltime
+Gross monthly salary between EUR 5,030 and EUR 7,183 (scale 09) for a 36-hour work week.
+This is what we offer you
+Salary: Gross monthly salary between EUR 5,030 and EUR 7,183 (scale 09) for a 36-hour work week.
+Extras: a thirteenth month, 8% holiday allowance, and a 10% Employee Benefit Budget.
+Development budget: EUR 1,400 development budget per year for your growth and development.
+Hybrid working: a balance between home and office work (possible for most roles).
+Pension: decide for yourself the amount of your personal contribution.
+Examples from practice
+Combine structured, semi-structured and geospatial nature data from internal and external sources.
+Build reusable ingestion and transformation patterns for batch data pipelines and, where relevant, streaming data.
+Solve pipeline failures and performance issues using execution plans, logs and monitoring metrics.
+Top 3 responsibilities
+Design, build and operate scalable data pipelines using Azure Databricks, Python and PySpark.
+Create analytical, operational and enterprise data models, including optimized Delta Lake tables and incremental-loading strategies.
+Implement automated data-quality controls and engineering standards, including testing, continuous integration, continuous delivery and infrastructure as code.
+Together we achieve more than alone
+The colleagues create reliable nature data products that support business decisions across Rabobank. Collaboration is our way of working as one data-minded team within Rabobank. You work closely with different roles in the Scrum team, share your knowledge and take ownership of the build, run and change process.
+Work on yourself & the world around you
+This is reflected in your personal development budget, our hybrid work environment and a good work-life balance. You also contribute to social issues such as the food and energy transitions. The data solutions you build help turn nature-related ambitions into measurable insights and informed decisions.
+You & your talent
+Bachelor level, at least 5 years of experience in a similar role.
+Strong Python and PySpark skills.
+Practical Delta Lake experience, including:
+Incremental loading and MERGE operations.
+Schema enforcement and schema evolution.
+Change Data Feed or comparable change-processing patterns.
+Table optimization and file-size management.
+Handling duplicate records and late-arriving data.
+Good understanding of Spark execution concepts, including partitioning, shuffles, data skew, caching, broadcast joins, adaptive query execution, and small-file problems.
+Experience developing parameterized, reusable pipelines rather than solutions that depend on manually executed notebooks.
+Experience with Git, pull requests, automated testing, and CI/CD using Azure DevOps or GitHub Actions.
+Clear communication and knowledge-sharing skills.
+Collaborative mindset and ownership of the build, run and change process.
+Preferred Geospatial Experience
+Practical understanding of spatial data types, including points, lines, polygons, and multipolygons.
+Experience working with common geospatial formats such as GeoJSON, Shapefile, NetCDF, GeoTiff, WKB, or GeoParquet.
+Understanding of coordinate reference systems, EPSG codes, map projections, coordinate transformations, and geographic versus projected coordinates.
+Familiarity with spatial operations such as point-in-polygon queries, spatial joins, and intersections.
+Experience with one geospatial technology, such as Apache Sedona, Databricks Mosaic, GeoPandas, Shapely, or GDAL.
+Facts & figures
+7.1 million customers across 40 countries.
+Over 48,000 Rabobank colleagues worldwide.
+A reliability assessment is part of the procedure.
+Volledige vacaturetekst bekijken
+Rabobank
+Connecten
+Rabobank is a cooperative bank with a mission. Our goal is to help our customers achieve their goals. As an international financial institution, we contribute to the well-being and welfare of millions of people. In the Netherlands we serve retail and corporate clients. Internationally we focus on the food and agri sector. We have been facing societal challenges head on for more than 125 years and are dedicated to creating a future-proof society.
+Financieel & Banken
+Utrecht
+Actief in 35 landen
+43.000 medewerkers
+50% mannen - 50% vrouwen
+Gemiddeld 31 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Data engineer Geo Analytics & KLIC
+Enexis Groep B.V.
+'s-Hertogenbosch, NL
+Data Engineer
+ilionx
+Woerden, NL
+Data Engineer
+Croonwolter&dros
+Rotterdam, NL
+Data Engineer
+ANWB
+Harderwijk, NL
+Data Engineer
+LINKIT
+Utrecht, NL
+Data Engineer Utrecht
+Capgemini
+Utrecht, NL
+Data Engineer
+Happy Horizon
+Nijmegen, NL
+Data Engineer
+BeFrank
+Amsterdam, NL
+Data engineer
+PostNL
+Hoofddorp, NL
+Data Engineer
+Axians
+Laren, NL
+Data engineer
+Witteveen+Bos
+Deventer, NL
+Data Engineer
+Klimaatroute
+Amsterdam, NL

@@ -48,5 +48,17 @@
   "gone": 20,
   "back": 111,
   "baseline": 332
+ },
+ {
+  "run_at": "2026-11-30T02:10:32+00:00",
+  "duration_s": 1533,
+  "problems": [
+   "Tempo-Team (50 km): drop - only 15 jobs, usually ~309 - not marking anything gone"
+  ],
+  "active": 6669,
+  "new": 0,
+  "gone": 0,
+  "back": 0,
+  "baseline": 4165
  }
 ]

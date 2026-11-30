@@ -1,0 +1,127 @@
+Alle foto’s bekijken
+Eneco
+Energie
+3.000 werknemers
+Staff Full-Stack Data Engineer
+Baan
+•
+Rotterdam, NL
+Geplaatst 15 nov. 2026
+Vacature delen
+Werkervaring
+8 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 95.000 - € 153.000 per jaar
+Opleidingsniveau
+WO master
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+At Eneco, we are committed to accelerating the energy transition. Through our One Planet strategy, we aim to become climate neutral by 2035 – together with our customers.
+As a Staff Full-Stack Data Engineer, you’ll play a key role in making this ambition a reality. By building and modernizing the data platforms that power energy trading, forecasting and critical business operations, you’ll help shape the technology behind a more sustainable energy system. You’ll work on complex, large-scale engineering challenges, collaborate across teams and have the technical influence to drive lasting improvements in how we build and operate data systems.
+Eneco - Rotterdam
+> 5 jaar
+What you’ll do
+Eneco is accelerating the energy transition, and resilient, high-quality data systems are foundational to that mission. Across Eneco, business-critical activities—from managing energy and serving customers to supporting corporate functions—rely on reliable, well-architected, and scalable data platforms.
+As a Staff Data Engineer, you will operate across multiple engineering domains, collaborating with various platform teams and supporting business-critical initiatives. You will tackle some of the most complex technical challenges in the energy value chain: stabilizing and re-architecting critical data systems, coordinating large engineering projects, improving data lineage and governance, and unblocking projects that impact multiple engineering and business teams.
+This is a hands-on technical leadership role, not a conceptual “architect”. You will design, build, review, decide, and guide. You will work closely with Engineering Managers, Staff Engineers, and Product Managers to drive technical clarity and consistent engineering practices across the organization.
+Technical Leadership Across Domains
+Driving large-scale system and architecture initiatives across long-term energy planning, long- and short-term trading, including data flows, integration with neighboring systems (provisioning, asset management, reporting), and the ongoing evolution of the data landscape.
+Stepping in to unblock or lead complex engineering efforts—for example, clarifying and redesigning lineage for datasets in a domain, fixing systemic data quality issues, and improving cross-team integrations.
+Shaping and reviewing technical designs, ensuring robustness, scalability, and alignment with Eneco’s enterprise architecture.
+Hands-On Engineering & System Design
+Leading the design and implementation of data and ML platforms and pipelines using Databricks, Delta/Unity Catalog, Airflow, dbt, Snowflake, Azure, and related services, applying best practices in data modeling, orchestration, storage, and streaming.
+Modernizing and refactoring legacy data and ML workflows to enhance reliability, transparency in data lineage, maintainability, and management of metadata, lineage, content, and master data.
+Designing and building systems that integrate data and ML pipelines with other platforms and user-facing products, while applying engineering best practices in DevOps, CI/CD, infrastructure as code, observability, and incident management.
+Building, deploying, and running AI agents as part of engineering workflows, extending your own and teams’ delivery capacity through task delegation and automation, while ensuring reliable results.
+Platform & Governance Alignment
+Improving coherence and standardization across teams by promoting common patterns for ingestion, modeling, streaming/batch processing, feature engineering, ML model development, experimentation, testing, and serving.
+Ensuring solutions meet Eneco’s standards for security, compliance, and operational resilience.
+Mentorship, Enablement & Cross-Team Collaboration
+Advising and supporting Engineering Managers and Senior Engineering Managers in technical decision-making (e.g., framework selection, architectural direction, build-vs-buy decisions).
+Assisting with planning topics such as team sizing, hiring needs, and sequencing of technical roadmap items.
+Sharing best practices, running design reviews, and coaching engineers to level up the engineering bar across eneco.
+Is this about you?
+Must-Haves
+8+ years of experience in data engineering or software engineering, with at least 3 years in a senior or staff role driving multi-team technical decisions.
+Deep hands-on expertise with Databricks, Delta Lake/Unity Catalog, Airflow, Snowflake, dbt, and Azure cloud services.
+Demonstrable experience designing, operating, and stabilizing mission-critical, distributed data systems where reliability, correctness, and continuity are essential requirements. Including end-to-end data pipelines, event-driven architectures, and platform integrations.
+Strong understanding of data architecture, data modeling, streaming, data lineage, data quality frameworks, and metadata management.
+Good knowledge across ML engineering, including feature engineering, model lifecycle management, experimentation, performance monitoring, and MLOps.
+Solid knowledge of software engineering and DevOps fundamentals, including CI/CD, infrastructure as code, observability, containerization, API design, and operational excellence.
+Hands-on experience building, deploying, and running AI agents to accelerate engineering work. Ability to scale this impact through reusable agent workflows, AI-ready data models, and integration patterns.
+Experience with timeseries analytics environment (databases, analytics, processing and modelling).
+Ability to drive alignment across engineering and product teams, especially in ambiguous or high-impact problem spaces.
+Excellent written and verbal communication skills, with the ability to translate technical topics for both engineering and business stakeholders.
+Nice to have
+Experience in energy markets, commodity trading, or near-real-time operational systems.
+Experience with forecasting platforms, ML lifecycle design, and integrating data & ML systems into production.
+Familiarity with high-frequency or low-latency data processing patterns.
+This is where you’ll work
+You’ll join Eneco’s Data & AI organisation, working across our energy trading and forecasting domains. You’ll provide technical leadership in designing, building and improving the data platforms and pipelines that power energy trading, forecasting and long-term energy planning. Working closely with engineering and product teams, you’ll ensure critical data flows are reliable, scalable and well-integrated, while driving technical improvements across multiple domains.
+What we have to offer
+Gross annual salary between €95.000 and €153.000
+Including FlexBudget, 8% holiday allowance, and depending on your role a bonus or collective profit sharing.
+FlexBudget
+Have it paid out, use it to buy extra holiday days or save it up for something nice, it's up to you.
+Personal and professional growth
+Eneco is fully committed to help you in your personal and professional development.
+Hybrid working: home, office or abroad
+Work 40% at the office, 40% from home, and 20% flexibly. With manager approval, you may work abroad (within approved countries) up to 3 weeks/year, max 2 consecutively.
+Work Where Everyone Matters
+When you choose a career at Eneco, you choose ambition, growth, and opportunity in an environment where everyone matters. You’re given the space to develop yourself and to do your work in a way that suits you. Naturally, we also prioritize a healthy work-life balance, flexible working hours, and the option to work from home when your role allows it. This is how you build your own future and a sustainable future at the same time. Together with 4,000 colleagues, each with their own talents and ideas, you work on our shared mission: speeding up the energy transition.
+Volledige vacaturetekst bekijken
+Eneco
+Connecten
+Eneco heeft als missie 'duurzame energie van iedereen'. Samen met onze klanten en partners versnellen we de energietransitie en zorgen we ervoor dat mensen zelf hun eigen duurzame energie kunnen opwekken, gebruiken, opslaan of delen. We lopen voorop in duurzaamheid en innovatie. Dat maakt het werken bij Eneco afwisselend en uitdagend.
+Energie
+Rotterdam
+Actief in 4 landen
+3.000 medewerkers
+50% mannen - 50% vrouwen
+Gemiddeld 35 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Full-stack engineer
+SOUS
+Amsterdam, NL
+Full stack Engineer
+ANWB
+Den Haag, NL
+Full Stack Engineer (AI)
+CBYTE Digital
+'s-Hertogenbosch, NL
+Full Stack Developer
+Planetpod
+De Bilt, NL
+Full Stack Developer
+Portbase
+Rotterdam, NL
+Full Stack Developer
+Oegema Transport
+Dedemsvaart, NL
+Full Stack Developer
+Conclusion
+Nieuwegein, NL
+Full-Stack Developer
+Easygenerator
+Utrecht, NL
+Full-Stack Developer
+Nedap
+Utrecht, NL
+Full-stack Developer
+Van der Valk Service Center
+Breukelen, NL
+SEO Full Stack Engineer
+Treatwell
+Amsterdam, NL
+Full Stack Engineer - HR domein
+HEMA
+Amsterdam, NL

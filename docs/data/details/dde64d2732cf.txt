@@ -1,0 +1,113 @@
+Alle foto’s bekijken
+Insify
+Verzekeringen
+62 werknemers
+Data Engineering & Analytics Manager
+Baan
+•
+Amsterdam, NL
+Geplaatst 29 okt. 2026
+Vacature delen
+Werkervaring
+7 tot 15 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 85.000 - € 110.000 per jaar
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Data Engineering & Analytics Manager — AmsterdamTech / Full-time / Hybrid
+Insurance is a numbers business, and most of those numbers are harder to trust than they look. You would lead the team that defines the numbers Insify runs on, from the event a customer fires on our website to the report a risk carrier audits months later.
+About the Role
+You would lead our Data & Analytics team of 3-4 engineers end to end: ingestion, the warehouse and its models, the metric layer, and the analysis and reporting built on top of it. It is a small team with a big surface, so there is nowhere to hide and nothing you can't reach.
+We are deliberately not splitting data engineering from analytics. At our size the hard problems sit in the handover between the two, and we want one person who enjoys that whole puzzle.
+The team serves four groups with genuinely different needs. Growth wants hourly to daily signals and can live with approximately right. Carrier reporting and corporate finance are calendar-locked and need numbers that reconcile and survive an audit months later. Actuarial needs depth and lineage over speed. Prioritising here is arbitration between things that fail in different ways, and the arbitration is yours.
+It's a hands-on role. You can open the warehouse and read the models, you review a new data model before it ships, and your team trusts your technical judgement because you still use it. The job is still the team: its own game, its communication, and each person in it. When something slips, hands-on work is the first thing that yields.
+What you'll be doing
+Leading a team of 3-4 data engineers and analysts end to end: what it builds, how it runs in production, and who you hire and grow to get there
+Running discovery with the teams we serve: understanding what they need from data, and bringing the platform and datasets that enable them
+Owning the trade-offs between Growth, carrier reporting, finance and actuarial: deciding what the team works on, driving alignment with key partners across other teams, and saying no when the answer is no
+Making the platform scale: a new country, carrier or product should mean configuration and reused models, and recurring manual work, like carrier reporting and cash reconciliation, should turn into automation
+Bringing engineering excellence to how the team works: data contracts with product teams, testing in CI, alerts that get resolved, a way to try changes before they hit production
+Challenging our ideas and bringing your own. We encourage each other to act this way, so you can expect the same from others
+What you'll need
+You've managed or led a data team before, including hiring, feedback and growing people. It doesn't have to be for long, but it has to be real and you have to want more of it
+Depth on one side of the data stack and working fluency on the other. You still love shipping, you review your team's work, and they trust your judgement on it
+A track record of shaping what gets built, not only how: you've turned business problems into data priorities, cut scope, and can show the decisions that followed
+Ownership & impact instinct - when needed you go beyond your team's boundaries to get to results
+You get real leverage out of AI in your daily work, and you can say where it helped, and where it hurt. Your team gets that from you: you try new tools and ways of working first, and bring the ones that stick
+Nice to have
+Experience with reporting that has to reconcile: bordereaux, revenue, cash, ledger
+Experience building B2B products, especially in insurance & fintech
+Experience working on a product distributed across different country markets
+Experience with Databricks, dbt and event tracking (Snowplow or similar)
+Our stack
+Databricks with Unity Catalog, dbt with SQL-based transformation, running on AWS.
+None of this is a hard requirement, and you don't need to know all of our stack. We care more about how you reason about data, systems and teams than which tools you have used.
+We offer
+Competitive compensation. We offer a salary in the range of 85k-110k EUR plus performance-based equity grants
+Hybrid. 3 days in the office, 2 from home, up to 4 weeks a year from abroad, 25 holiday days
+Pension. 6% employer contribution
+Wellbeing budget. €50 net a month via Epassi, from the gym to takeaway, rolls over
+Learning and coaching. Internal leadership programs and coaching
+Central Amsterdam office. Shared lunches, dogs, Friday drinks, high-spec MacBook Pro
+About Insify
+Insify is a high-growth scale-up. Our mission: become the European leader in AI-powered SME insurance.
+Our culture is intense, high-stakes, and mission-driven. We hire smart, ambitious "owners" who possess a relentless drive to win. This is an environment for those who thrive on challenges, value intellectual honesty, and share our mindset of becoming a global category leader.
+Volledige vacaturetekst bekijken
+Insify
+Connecten
+For entrepreneurs, by entrepreneurs, 100% online. Insify transforms business insurance to make it fast, simple and fair for entrepreneurs.
+Our company values:
+💪 GRIT - We work passionately towards a common goal, never giving up!
+💥 IMPACT - We are innovative and fast, making impact every day.
+⛏ ENTREPRENEURSHIP - We are optimists, see opportunities and think big.
+💙 CARE - We care deeply about each-other, and the entrepreneurs we support.
+Live vacancies:
+https://careers.insify.nl/
+Verzekeringen
+Amsterdam
+Actief in 3 landen
+62 medewerkers
+70% mannen - 30% vrouwen
+Gemiddeld 31 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Data Engineering Associate
+Metyis
+Amsterdam, NL
+Data Engineering & Platforms Lead
+Jacobs Douwe Egberts UK
+Utrecht, NL
+Data Engineering & Platforms Lead
+JDE Peet's
+Utrecht, NL
+Senior Consultant Data Engineering
+BearingPoint
+Amsterdam, NL
+Data Engineering AWS/GCP
+parsionate
+Amsterdam, NL
+Data Engineering AWS/GCP
+Accenture
+Amsterdam, NL
+Afstudeerstage Data Engineering
+Capgemini
+Utrecht, NL
+Senior Manager – Data Engineering & Machine Learning
+Catawiki
+Amsterdam, NL
+Werkondernemer Analytics
+EIFFEL
+Amsterdam, NL
+Specialist Solutions Architect - Data Engineering
+Databricks
+Amsterdam, NL

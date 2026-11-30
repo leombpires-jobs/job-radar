@@ -1,0 +1,117 @@
+Alle foto’s bekijken
+Aquablu
+Voedsel
+35 werknemers
+Embedded & Firmware QA Engineer
+Baan
+•
+Amsterdam, NL
+Geplaatst 17 nov. 2026
+Vacature delen
+Werkervaring
+6 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 70.000 - € 98.000 per jaar
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+🌊 Who are we?
+We're a smart hydration company rebuilding an industry that still runs on sugar water and single-use packaging.
+Filtered water, functional flavors, zero bottles. Still, sparkling, cold, and hot. All poured from one tap. We create hydration people want to reach for, starting with the workplace where we help teams thrive.
+As an AI-native company, we build at speed. In 2025, Aquablu ranked 2nd in the Deloitte Technology Fast 50 (Netherlands) and 30th in the Sifted 250 (Europe), both rankings of the fastest-growing companies by revenue growth. In 2026 we were named a winner of Maya's Culture 100 Europe Awards as one of the best workplaces to thrive in.
+Growing that fast and thriving comes down to our people. Our team is our biggest asset and one that we're proud of. We're committed to maintaining our vibrant culture as we continue to grow.
+Amsterdam, Netherlands
+The Role
+As an Embedded & Firmware QA Engineer, you'll own the quality of the firmware and embedded systems across our physical product portfolio. That means making sure every firmware release is tested, reliable, and ready for the field, and that defects are caught before they reach a client.
+This is a senior, hands-on role. You understand electronics and embedded systems well enough to reproduce and diagnose issues yourself, read a schematic, and build your own test kits and jigs. You don't wait for an engineer to set things up for you. You run your area independently.
+Over the past year, we've built a validation framework that changed how we release firmware. We now ship on evidence instead of gut feel: structured test cycles across our product generations, tracked defects across release candidates, formal release reviews, and controlled rollouts to the fleet. Your first job is to own that framework and keep it strong.
+Your bigger job is to take it further. Today, testing mostly happens once a release is nearly done. We want to catch risk earlier, inside the firmware stage-gate process, through integration testing, corner cases, and tests at the edges of the operating envelope. You'll move firmware QA from reacting to preventing.
+What You'll Do
+Embedded & Firmware Testing
+Own test strategy and execution for firmware and embedded systems across our physical products.
+Reproduce field and development issues independently, using your electrical and embedded understanding.
+Develop diagnostic and validation methods for firmware features, aligned with our stage-gate process.
+Define and run regression testing ahead of every firmware release.
+Test at the system-integration and interface level, including the edges of the operating envelope where real risk sits.
+Reliability & Field Quality
+Support containment and root-cause analysis for firmware and embedded field issues.
+Feed field learnings back into the test suite. Every field issue is a missing test.
+Contribute embedded input to DFMEA and PFMEA and to our stage-gate quality gates.
+What You Bring
+Experience building embedded test capability from an early stage, a background that bridges electronics and firmware, or exposure to a stage-gate release process for embedded products sets you apart.
+6+ years in embedded or Firmware QA
+A strong electrical and embedded background: you read schematics, understand PCB and hardware behavior, and reproduce embedded issues on your own.
+Firmware testing experience across diagnostics, validation, and regression.
+A hands-on, self-sufficient approach: you build your own test kits, jigs, and test environments.
+Experience with system-level integration testing for a hardware and firmware product.
+A pragmatic, risk-weighted mindset: you test in proportion to the risk, not for coverage's sake.
+Comfort in a lean, fast-moving team where you own your area, and the habit of using AI tools every day.
+Why Aquablu?
+You'll build the foundation that lets quality scale at Aquablu, with real ownership from day one and a direct line to our firmware and digital engineering teams.
+💰 A yearly base salary between €70k and €98k (incl. 8% holiday allowance)
+🌴 26 paid holiday days
+📈 Equity through our Aquablu for All plan: everyone shares in what we're building
+🌱 Healthy (heavily discounted) lunches
+💪 Urban Sports Club membership
+🚀 Access to the Corporate Benefits platform for endless savings
+🚆 Travel compensation >10km
+👴 A pension plan by Zwitserleven
+💧 Endless amounts of our very own flavored water
+Volledige vacaturetekst bekijken
+Aquablu
+Connecten
+Hey there! At Aquablu - we’re transforming how you hydrate with our smart water dispensers. And the best part? We're doing it all without drowning the planet in plastic. 🌊🌎
+Our culture? Imagine a dynamic, vibrant, and bold team that’s always ready to dive into new challenges. We live by our values: we’re fearless in our pursuit of innovation, fresh in our approach to ideas, ambitious in our goals, honest in our actions, and curious about everything. ⭐
+Voedsel
+Amsterdam
+Actief in 16 landen
+35 medewerkers
+50% mannen - 50% vrouwen
+Gemiddeld 27 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Embedded Firmware Engineer
+Praxa Sense
+Rotterdam, NL
+Embedded Engineer
+Vitestro
+Utrecht, NL
+QA Engineer
+Virtual Vaults
+Rotterdam, NL
+QA Engineer
+Sterksen
+Hilversum, NL
+QA Engineer
+Clay Solutions
+Amsterdam, NL
+Embedded Vision Engineer
+Marel
+Boxmeer, NL
+QA Engineer / Tester
+Netvlies
+Driebergen-Rijsenburg, NL
+Senior Engineer, QA
+ASM
+Almere, NL
+QA/RA engineer
+Demcon
+Enschede, NL
+Embedded Systems Engineer
+Planetpod
+De Bilt, NL
+Embedded Software Engineer Utrecht
+True Legends IT Professionals
+Utrecht, NL
+Firmware Designer (FPGA)
+Neways Electronics International
+Enschede, NL

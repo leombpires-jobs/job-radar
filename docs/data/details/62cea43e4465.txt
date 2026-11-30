@@ -1,0 +1,98 @@
+Alle foto’s bekijken
+TicketSwap
+Entertainment
+180 werknemers
+Senior iOS Developer
+Baan
+•
+Amsterdam, NL
+Geplaatst 23 sep. 2026
+Vacature delen
+Werkervaring
+2 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 53.000 - € 97.500 per jaar
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+At TicketSwap, we’re on a mission to be the experience marketplace every fan loves. By bringing fans and experiences together on our marketplace, we enable fans to go to more events they love and support organisers in building lasting success. With over 20 million fans across 42 countries, we bring fans and experiences together making live events safer, fairer, and more accessible.
+As an iOS Developer, you’ll play a key role in shaping how millions of fans interact with our platform every day. From building new features to improving performance and usability, your work will directly impact the live event experience worldwide.
+Ready to help us build the best possible mobile experience for fans everywhere?
+Role: Senior iOS Developer
+Hybrid — Amsterdam, Netherlands
+€53,000 - €97,500 per year
+Product Engineering
+32 - 40 hours per week
+Full-time, Fixed-term
+What You’ll Do
+You’ll join a cross-functional product team where engineers, product managers, and designers work closely together to solve real problems for fans. You’ll have the freedom to take ownership, contribute ideas, and see your work go live quickly.
+Your impact:
+Build and improve features across our iOS app used by millions of fans
+Collaborate closely with backend, web, and mobile engineers in a cross-functional squad
+Take ownership of the full development lifecycle - from idea to release and iteration
+Write clean, maintainable, and well-tested code
+Contribute to architectural decisions and continuously improve the codebase
+Balance speed and quality to deliver value without over-engineering
+Work with data and experimentation (A/B testing) to improve user experience
+Partner with product and design to shape intuitive and high-quality user journeys
+Share knowledge with fellow iOS and Android developers during guild/circle sessions
+Stay up to date with new technologies and bring ideas that improve how we work
+Contribute to a culture of ownership, curiosity, and continuous improvement
+Tech Stack
+Our tech stack is Swift and SwiftUI on a modular Swift Package architecture, using MVVM with @Observable and protocol witnesses for dependency injection. We're actively moving towards Swift 6 and strict concurrency, with async/await replacing our remaining reactive code. We use GraphQL with Apollo, Swift Testing, and ship through GitHub and Xcode Cloud, with Sentry, Rudderstack and Amplitude for monitoring, analytics and experimentation. AI-assisted development is part of how we work day to day, and we continuously evolve our stack to stay up to date and effective.
+About you
+We’re looking for someone who enjoys building great products and takes pride in their craft.
+You have solid experience building iOS applications with Swift (or SwiftUI)
+You’ve shipped apps to the App Store and can talk us through your work
+You know when to move fast and when to focus on quality and detail
+You enjoy solving real user problems through simple, thoughtful solutions
+You’re comfortable working in cross-functional teams (Agile/Scrum)
+You communicate clearly and collaborate easily with non-engineers
+You’re curious and open to learning - both technically and on the product side
+You take ownership and like seeing your work make a real impact
+Experience with A/B testing, UIKit, or analytics tools (e.g. Mixpanel, Amplitude) is a plus
+Interest in growth, product metrics, or business impact is a bonus
+Why You’ll Love It Here
+You’ll be part of a team that cares deeply about the product, each other, and the fans we serve. We move fast, give ownership, and trust people to do their best work.
+You’ll have the freedom to shape the product, learn continuously, and see your work used by millions of people around the world.
+Practical Details
+Location: Amsterdam (hybrid setup)
+Full-time role
+No relocation support provided
+This role sits within Function Group 7 or 8, depending on experience and seniority level.
+We’re open to considering both mid-level and senior Android Developers.
+Volledige vacaturetekst bekijken
+TicketSwap
+Connecten
+Join the TicketSwap team!
+Diversity and inclusion of all types of people is what makes a company super-productive and amazing. At TicketSwap we really value individuality and authenticity. Always be yourself!
+We are committed to creating and sustaining and open and supportive work environment. This includes equal opportunity in hiring, promotions and personal development within the company, regardless of one’s sexual orientation, gender identity or expression.
+Entertainment
+Amsterdam
+Actief in 7 landen
+180 medewerkers
+50% mannen - 50% vrouwen
+Gemiddeld 31 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+iOS Developer
+bunq
+Amsterdam, NL
+A(N)IOS Verzekeringsgeneeskunde
+NN Group
+Nieuwegein, NL
+Application Developer (iOS)
+Skopei - We simplify sharing
+Rijswijk, NL
+Engineering Manager - Android / iOS
+Adyen
+Amsterdam, NL

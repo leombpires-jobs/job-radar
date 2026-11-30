@@ -505,6 +505,41 @@
     "status": "empty",
     "count": 0
    }
+  ],
+  "magnet-it-traineeships": [
+   {
+    "at": "2026-11-30T02:10:32+00:00",
+    "status": "ok",
+    "count": 76
+   }
+  ],
+  "rijksoverheid-ict": [
+   {
+    "at": "2026-11-30T02:10:32+00:00",
+    "status": "ok",
+    "count": 267
+   }
+  ],
+  "dutch-games": [
+   {
+    "at": "2026-11-30T02:10:32+00:00",
+    "status": "ok",
+    "count": 111
+   }
+  ],
+  "academictransfer-bioinf": [
+   {
+    "at": "2026-11-30T02:10:32+00:00",
+    "status": "ok",
+    "count": 6
+   }
+  ],
+  "magnet-ict": [
+   {
+    "at": "2026-11-30T02:10:32+00:00",
+    "status": "ok",
+    "count": 3712
+   }
   ]
  },
  "sources": {
@@ -760,9 +795,64 @@
    "duration_s": 0,
    "message": "from your computer 2026-11-30 00:08: no job links found - page layout may have changed",
    "usual": null
+  },
+  "magnet-it-traineeships": {
+   "name": "Magnet.me IT traineeships (NL-wide)",
+   "kind": "board",
+   "url": "https://magnet.me/nl-NL/traineeships/nederland/it",
+   "status": "ok",
+   "count": 76,
+   "pages": 5,
+   "message": "",
+   "duration_s": 28.9,
+   "usual": null
+  },
+  "rijksoverheid-ict": {
+   "name": "Rijksoverheid ICT jobs and traineeships (werkenvoornederland.nl)",
+   "kind": "board",
+   "url": "https://www.werkenvoornederland.nl/vacatures?vakgebied=CVG.08",
+   "status": "ok",
+   "count": 267,
+   "pages": 16,
+   "message": "",
+   "duration_s": 70.0,
+   "usual": null
+  },
+  "dutch-games": {
+   "name": "Dutch Games Industry job board",
+   "kind": "board",
+   "url": "https://www.dutchgamesindustry.nl/jobs",
+   "status": "ok",
+   "count": 111,
+   "pages": 1,
+   "message": "",
+   "duration_s": 4.5,
+   "usual": null
+  },
+  "academictransfer-bioinf": {
+   "name": "AcademicTransfer: bioinformatics",
+   "kind": "board",
+   "url": "https://www.academictransfer.com/en/jobs/?q=bioinformatics",
+   "status": "ok",
+   "count": 6,
+   "pages": 1,
+   "message": "",
+   "duration_s": 5.6,
+   "usual": null
+  },
+  "magnet-ict": {
+   "name": "Magnet.me ICT jobs (NL-wide, every level)",
+   "kind": "board",
+   "url": "https://magnet.me/nl-NL/banen/nederland/it",
+   "status": "ok",
+   "count": 3712,
+   "pages": 187,
+   "message": "",
+   "duration_s": 863.0,
+   "usual": null
   }
  },
- "run_at": "2026-11-30T00:09:13+00:00",
+ "run_at": "2026-11-30T02:10:32+00:00",
  "problems": [
   "Tempo-Team (50 km): drop - only 15 jobs, usually ~309 - not marking anything gone"
  ]

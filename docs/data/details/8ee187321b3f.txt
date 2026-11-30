@@ -1,0 +1,118 @@
+Alle foto’s bekijken
+Insify
+Verzekeringen
+62 werknemers
+Senior Software Engineer, Insurance Platform
+Baan
+•
+Amsterdam, NL
+Geplaatst 10 sep. 2026
+Vacature delen
+Werkervaring
+5 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 85.000 - € 110.000 per jaar
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Senior Software Engineer, Insurance Platform
+AmsterdamTech / Full-time / Hybrid
+ABOUT INSIFY
+We sell a mix of insurance products to small businesses (SME's) in the Netherlands, Germany and France, and we are in the process of scaling into more markets.
+Insurance infrastructure is brutal to get right. Every carrier has its own spec, every product its own underwriting rules, every country its own regulatory requirements. Most insurers throw people and process at that complexity - one-off integrations, workarounds on workarounds. We're building it differently: our insurance platform is where we consolidate that complexity, so that launching a new product or market becomes a configuration exercise rather than a rebuild.
+Our mission: become the European leader in AI-powered SME insurance.
+About the role
+You would join the Insurance Platform team, responsible for everything that happens after a small business buys a policy from us. You would take technical leadership in that team, and shape how the platform handles the next product and the next country, on a system already carrying live policies and real customers.
+The team owns end-to-end policy lifecycle management (mid-term adjustments, automated renewals, cancellations, and payment flows) alongside the backoffice tooling that gives our operations and support teams full visibility and control. We work closely with the Claims Team, and with the Activation Teams that turn a lead into a paying customer. Product and engineering together are 30+ people.
+Every country has its own regulatory quirks, and every insurance product has unique data structures, lifecycle rules, and money flows.
+As we expand across Europe, our goal isn't to write custom glue code for every new launch. It's to design elegant, reusable platform abstractions. We're building a system where introducing a new country or product feels like snapping modular building blocks together.
+You're joining at an exciting inflection point: we have real traction, proven scale, and you get to directly build the foundational platform that powers our next wave of European growth.
+What you'll be doing
+Taking technical leadership within a team, owning the wider picture: what you ship as a team end to end, and the operational health of what we run
+Continuously and relentlessly seeking opportunities to turn new product demands into platform capabilities and features that scale across countries and insurance product lines
+Challenging our ideas and bringing your own. We encourage each other to act this way, so you can expect the same from others
+What you'll need
+5+ years building complex web applications and services, including time spent maintaining and evolving systems you designed yourself
+Ownership & impact instinct - when needed you go beyond your direct stack to get to results, be that data / backend / frontend
+You get real leverage out of AI in your daily work, and you can say where it helped, and where it hurt
+Strong fundamentals in domain-driven design & service oriented architecture
+Not all of the above are hard requirements. If you're strong on most of these and eager to grow into the rest, we'd still love to hear from you.
+Nice to have
+Experience building B2B products, especially in insurance & fintech
+Experience working on a product distributed across different country markets
+Strong observability instincts. You know where things will break, and can help others learn that too
+Our stack
+TypeScript across the board, running on AWS (IaaC), in a single monorepo. If you have not worked with all of it, that is fine. We care more about how you reason about systems than about which tools you have used before.
+We offer
+Competitive compensation that reflects responsibility and impact. For this role the range is €85,000 to €110,000.
+Trust and autonomy. You'll have real ownership, room to make decisions, and space to shape your role as Insify evolves.
+Hybrid working. 3 days in the office, 2 from home, up to 4 weeks a year working from abroad, and 25 holiday days.
+Pension. We contribute 6% for you.
+Alleo budget. €50 net a month to spend on whatever you want, from the gym to takeaway. It rolls over if you don't use it.
+Learning and coaching. Internal leadership programs, and coaching to go with them.
+A central Amsterdam office. Shared lunches, dogs, whiteboards, and Friday drinks.
+Hardware & setup. A high-spec MacBook Pro, high-res monitors at the office, and comfortable ergonomic seating.
+Volledige vacaturetekst bekijken
+Insify
+Connecten
+For entrepreneurs, by entrepreneurs, 100% online. Insify transforms business insurance to make it fast, simple and fair for entrepreneurs.
+Our company values:
+💪 GRIT - We work passionately towards a common goal, never giving up!
+💥 IMPACT - We are innovative and fast, making impact every day.
+⛏ ENTREPRENEURSHIP - We are optimists, see opportunities and think big.
+💙 CARE - We care deeply about each-other, and the entrepreneurs we support.
+Live vacancies:
+https://careers.insify.nl/
+Verzekeringen
+Amsterdam
+Actief in 3 landen
+62 medewerkers
+70% mannen - 30% vrouwen
+Gemiddeld 31 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Software Engineer, Insurance Platform
+Insify
+Amsterdam, NL
+Senior Software Engineer
+CBYTE Digital
+'s-Hertogenbosch, NL
+Senior Software Engineer (C++)
+Nebius
+Amsterdam, NL
+Senior Software Engineer
+ML6
+Eindhoven, NL
+Senior Software Engineer
+Takeaway.com
+Amsterdam, NL
+Senior Software Engineer RiskShield
+de Volksbank
+Utrecht, NL
+Senior Software Engineer
+Allseas
+Delft, NL
+Senior Software Engineer
+Atlassian
+Amsterdam, NL
+Senior software engineer
+Demcon
+Groningen, NL
+Senior Software Engineer: Platform
+Flexport
+Amsterdam, NL
+Senior Software Engineer- Governance
+Mendix
+Rotterdam, NL
+Senior Software Engineer (Apps)
+Pathé
+Amsterdam, NL

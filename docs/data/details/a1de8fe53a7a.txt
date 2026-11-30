@@ -1,0 +1,125 @@
+Naar overzicht
+DevOps Engineer voor Event Streaming
+Ministerie van Defensie
+Utrecht
+- route
+Hbo bachelor
+38 uur
+Schaal 11 / €5.184 - €7.114 (bruto)
+ICT
+Solliciteren
+Bewaar vacature: DevOps Engineer voor Event Streaming
+Print
+Kenmerk: 79898, Plaatsingsdatum: 18 november 2026
+Solliciteer voor 9 december 2026
+Nog 9 dagen
+DevOps Engineer voor Event Streaming
+Ministerie van Defensie
+Bewaar vacature: DevOps Engineer voor Event Streaming
+Solliciteren
+voor 9 december 2026
+Op deze pagina:
+Dit ga je doen
+Dit krijg je
+Dit bieden we nog meer
+Dit vragen wij
+Hier kom je te werken
+Bijzonderheden
+Stel gerust je vraag
+Dit ga je doen
+Als DevOps Engineer Event-streaming zorg jij ervoor dat data gaat stromen. Data die cruciaal is om de juiste beslissingen te nemen op elke niveau van de organisatie.
+Werken bij het ministerie Defensie, maar niet als militair?
+Als je kiest voor een baan bij Defensie, dan kies je voor maatschappelijk relevant werk. Je draagt echt iets bij aan een veilig Nederland. Naast 44.500 beroepsmilitairen en 8.500 reservisten werken er ook nog zo’n 26.500 burgers bij Defensie. Je gaat werken bij het Commando Materieel en IT (COMMIT). COMMIT zet zich in om collega’s in binnen- en buitenland zo goed mogelijk te ondersteunen: met het beste materieel, de beste voorraden en de beste ICT. Zo kunnen zij hun taken zo effectief en doelmatig mogelijk blijven uitvoeren.
+Als DevOps Engineer binnen het API Exchange & Enablement Services Team wordt jij de lead voor het opzetten van een generiek platform voor event-streaming (async API’s). Daarbij ben je verantwoordelijk voor het ontwikkelen, onderhouden en optimaliseren van de API en integratie-services die continue door de Defensieorganisatie worden gebruikt. Je werkt samen met andere ontwikkelaars en ontwerpers om robuuste en functionele applicaties te creëren die voldoen aan de behoeften van de organisatie.
+Om snel te kunnen schakelen op behoeften en inzichten, werk je Agile. Daarnaast werk je volgens het DRY principe; bij repeterend werk, kijk je hoe het efficiënter kan. Snelheid is belangrijk, zorgvuldigheid belangrijker. Fouten maken; daar is ruimte voor, zolang je er van leert. Blijven leren, nieuwe kansen zien, je visie delen en afkortingen als codetaal, daar lig jij niet wakker van en dat maakt dat wij kunnen blijven innoveren. Zo zorgen we samen met jou als DevOps engineer binnen een relatief klein team, dat we veel voor elkaar krijgen en ondersteunen we onze collega’s binnen Defensie bij het bouwen van slimme, veilige en duurzame data gedreven oplossingen.
+Je belangrijkste verantwoordelijkheden zijn onder andere:
+Infrastructure provisioning: Deployen en schalen van broker-clusters, configureren van topics, replicatie-factoren en retention-policies met IaC.
+CI/CD & release management: Bouwen,testen en uitrollen van broker-images etc. om te zorgen voor rolling upgrades zonder downtime.
+Automatiseren van handmatige handelingen om de onboarding/ontwikkel- en deploymentprocessen te versnellen.
+Verbetering van Technische Processen: Bijdragen aan de verbetering van technische processen, workflows en best practices binnen het team.
+Samenwerking: Actief samenwerken met andere ontwikkelaars, ontwerpers en servicemanagers om applicaties effectief te bouwen en te verbeteren.
+Ontwikkeling van Functionaliteiten en beschikbaar maken via API/Events: Het ontwikkelen van nieuwe functionaliteiten en verbeteren van werkprocessen.
+Monitoring en Onderhoud: Dagelijks monitoren en onderhouden van de dienstverlening voor gebruikers binnen Defensie.
+Testen en Debuggen: Testen en debuggen van applicaties om de kwaliteit en betrouwbaarheid te waarborgen.
+Documentatie: Het bijhouden van documentatie voor de ontwikkelde oplossingen en technische processen.
+Je werkt in een dynamisch en enthousiast team en krijgt de kans om te werken met de nieuwste technologieën, terwijl je bijdraagt aan de veiligheid en dienstverlening binnen Defensie.
+Dit krijg je
+Schaal 11
+€5.184 - €7.114 (bruto)
+Tijdelijke aanstelling met uitzicht op vaste aanstelling
+Tijdelijke aanstelling met zicht op vast dienstverband.
+38 uur
+Het genoemde salaris is gebaseerd op een volledige werkweek van 38 uur. Je inschaling wordt gebaseerd op je werkervaring en opleidingsachtergrond.
+Dit bieden we nog meer
+Defensie hecht sterk aan persoonlijke groei en kent goede studiefaciliteiten, hierdoor sta je nooit stil. Je krijgt alle ruimte om jezelf te ontwikkelen en door te groeien.
+Buiten het salaris hebben we het individueel keuzebudget (IKB) dat bestaat uit 16,33% van het bruto jaarsalaris. Je kunt het IKB laten uitbetalen wanneer jij wenst, het gebruiken om extra verlofuren te kopen of het inzetten voor fiscale doeleinden.
+Naast een pensioenregeling bij het ABP ontvang je maandelijks een tegemoetkoming voor woon-werkverkeer of kun je onder gunstige voorwaarden kiezen voor een OV-abonnement met onbeperkt reizen door heel Nederland.
+Dit vragen wij
+Opleidingseisen: HBO Diploma of MBO4 diploma en HBO werk- en denkniveau aantoonbaar via assessment.
+Ervaringseisen:
+HBO- of WO-werk- en denkniveau;
+Minimaal 5 jaar werkervaring als Software Engineer en/of DevOps Engineer;
+Minimaal 5 jaar met Java en Python of vergelijkbare programmeer- en scriptingtalen;
+Ervaring met Event-brokers zoals Kafka en/of Pulsar;
+Ervaring met CI/CD pipelines (Gitlab-CI), Ansible, Terraform;
+Ervaring met Cloud technologie zoals Kubernetes, containerisatie en orchestratie;
+Bij voorkeur ervaring met Workflow (bijv. Kestra, N8N);
+Bij voorkeur ervaring met Data pipelines;
+Bij voorkeur ervaring met Agile/SAFE
+Ervaringswensen:
+Probleemoplossend vermogen en vermogen om snel te leren en zich aan te passen aan nieuwe technologieën;
+Sterke communicatieve vaardigheden voor samenwerking met ontwikkelteams en andere stakeholders;
+Analytisch denkvermogen en aandacht voor detail bij het ontwerpen en implementeren van oplossingen;
+Bekwaamheid in het documenteren van processen en systemen;
+Passie voor automatisering en verbetering van operationele efficiëntie.
+Overige competenties:
+Conceptueel denken;
+Flexibel;
+Samenwerken;
+Plannen en Organiseren;
+Initiatief.
+Hier kom je te werken
+Meer over Commando Materieel en IT
+Je komt terecht in het API Exchange & Enablement Services (AXES) Team, onderdeel van de afdeling Bestuur & Overige Ondersteuning IT (BOO-IT) binnen het JIVC van COMMIT. Hier werk je samen met onder andere product owners, engineers en integratie architecten aan toekomstgerichte integratie oplossingen voor Defensie.
+Jouw standaard werklocatie is op de Kromhoutkazerne in Utrecht. Hier komen wij als team minimaal twee dagen in de week bij elkaar tussen de andere teams van Defensie. De overige dagen heb je de mogelijkheid om remote te werken. Soms kan het zijn dat je op een andere locatie in Nederland mag werken, om zo nog nauwer samen te werken met de teams daar.
+Kortom, je werkt in een fysieke, digitale en dynamische omgeving waar technologie, innovatie en maatschappelijke relevantie samenkomen — en waarin jouw expertise het verschil maakt voor de veiligheid van Nederland.
+Commando Materieel en IT
+Bijzonderheden
+Acquisitie wordt niet op prijs gesteld. Wij verzoeken vriendelijk om geen ongevraagde aanbiedingen, telefoontjes of e-mails te sturen. Dank u voor uw begrip.
+#LI-Hybrid
+Stel gerust je vraag
+Meer informatie over deze vacature
+Marcel Hiel, IT Manager
+M.Hiel@mindef.nl
+Meer informatie over de sollicitatieprocedure
+Ivo Saft (Recruitment Adviseur HR)
+I.Saft@mindef.nl
+Solliciteren
+Ministerie van Defensie nodigt je uit op hun site te solliciteren. Via onderstaande knop verlaat je deze site en ga je direct naar het sollicitatieformulier. Het Rijk hecht waarde aan een diverse en inclusieve organisatie. Werken in divers samengestelde teams maakt ons effectiever, innovatiever en het werk leuker. Eenieder wordt daarom uitgenodigd te solliciteren.
+Solliciteren op externe site
+Relevante vacatures
+DevOps Automation Engineer - API Management
+Ministerie van Defensie
+Utrecht
+Hbo
+38 uur
+Schaal 11
+€5.184 - €7.114 (bruto)
+Bekijk de vacature
+Business Analyst voor API Management
+Ministerie van Defensie
+Utrecht
+Hbo
+38 uur
+Schaal 10
+€3.913 - €6.244 (bruto)
+Bekijk de vacature
+Medior DevOps Engineer - Diplomadiensten
+Dienst Uitvoering Onderwijs (DUO)
+Groningen
+Hbo
+32 - 36 uur
+Schaal 10
+€3.496 - €5.535 (bruto)
+Bekijk de vacature
+Scroll naar de top van de pagina
