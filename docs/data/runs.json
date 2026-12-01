@@ -146,5 +146,18 @@
   "gone": 53,
   "back": 10,
   "baseline": 0
+ },
+ {
+  "run_at": "2026-12-01T22:21:36+00:00",
+  "duration_s": 0,
+  "problems": [
+   "Manpower (50 km): drop - only 110 jobs, usually ~295 - not marking anything gone",
+   "Magnet.me ICT jobs (NL-wide, every level): partial - from your computer 2026-12-01 22:18: fail net::ERR_CONNECTION_RESET on https://magnet.me/nl-NL/banen/nederland/it?page=118"
+  ],
+  "active": 6825,
+  "new": 87,
+  "gone": 34,
+  "back": 11,
+  "baseline": 0
  }
 ]

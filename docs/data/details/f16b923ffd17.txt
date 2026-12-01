@@ -1,0 +1,180 @@
+Alle foto’s bekijken
+NS
+Transport & Logistiek
+21.000 werknemers
+Solution Architect Omnichannel Content Platform
+Baan
+•
+Utrecht, NL
+Geplaatst 1 dec. 2026
+Vacature delen
+Werkervaring
+5 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO
+Taalvereiste
+Nederlands (Vloeiend)
+Deadline
+14 december 2026
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Als Solution Architect Omnichannel Content Platform geef je richting aan de architectuur en verdere ontwikkeling van het Omnichannel Content Platform. Je werkt vanuit ons hoofdkantoor nabij Utrecht Centraal en gedeeltelijk vanuit huis. De functie omvat 32 - 36 uur.
+Utrecht
+32 - 36 uur
+Daarom wil je als Solution Architect bij NS werken
+Je geeft richting aan het centrale contentplatform waarmee NS consistente en actuele informatie beschikbaar maakt voor miljoenen reizigers én NS-medewerkers.
+Je werkt aan een strategisch platform dat content ontsluit naar verschillende digitale kanalen, zoals websites, de NS-app en medewerkersapplicaties.
+Je beweegt je op het snijvlak van technologie, strategie en stakeholdermanagement en hebt directe invloed op belangrijke architectuurkeuzes.
+Je werkt in een multidisciplinair DevOps-team en verbindt het team, andere ontwikkelteams, architecten en stakeholders binnen NS.
+Je krijgt de ruimte om een heldere architectuurvisie neer te zetten en het Omnichannel Content Platform toekomstbestendig, schaalbaar en breed inzetbaar te maken.
+Dit ga je doen als Solution Architect bij NS
+Als Solution Architect binnen het Omnichannel Platformteam (OCP) geef je richting aan de architectuur en verdere ontwikkeling van het Omnichannel Content Platform, gebaseerd op CoreMedia. Dit platform zorgt ervoor dat broncontent centraal en consistent wordt opgeslagen en beschikbaar kan worden gesteld aan belangrijke applicaties van NS, waaronder websites, de NS-app en medewerkersapplicaties.
+Je vertaalt strategische en functionele vraagstukken naar samenhangende, toekomstbestendige architectuuroplossingen. Daarbij bewaak je de samenhang tussen het contentplatform, digitale kanalen en andere systemen binnen het IT-landschap van NS. Je werkt nauw samen met developers, de product owner, businessanalist, andere architecten en stakeholders uit verschillende onderdelen van de organisatie.
+Je houdt je onder andere bezig met:
+Ontwikkelen en bewaken van de architectuurvisie en architectuurprincipes voor het Omnichannel Content Platform.
+Vertalen van businessdoelstellingen en functionele behoeften naar solution designs en architectuurkeuzes.
+Richting geven aan de doorontwikkeling van CoreMedia en de ontsluiting van content via onder andere GraphQL.
+Ontwerpen van schaalbare, veilige en onderhoudbare integraties met andere systemen en platformen binnen NS.
+Bewaken van de samenhang tussen contentmodellering, taxonomie, API’s, integraties en digitale kanalen.
+Opstellen en onderhouden van architectuurdocumentatie, solution designs en architectuurbesluiten.
+Toetsen van technische oplossingen aan de architectuurkaders, security-eisen en strategische doelstellingen van NS.
+Ondersteunen van het DevOps-team bij complexe technische en architecturale vraagstukken.
+Adviseren van andere ontwikkelteams over het aansluiten op het contentplatform en het gebruik van de beschikbare contentdiensten.
+Creëren van draagvlak voor architectuurkeuzes bij technische en niet-technische stakeholders.
+Verbinden van verschillende belangen en perspectieven en richting geven wanneer technische, organisatorische en bestuurlijke belangen samenkomen.
+Signaleren van relevante technologische ontwikkelingen en vertalen daarvan naar kansen voor het platform en NS.
+Je bent niet alleen verantwoordelijk voor een goed ontwerp op papier. Je blijft betrokken bij de realisatie, toetst of oplossingen aansluiten op de gekozen architectuur en helpt het team om de juiste balans te vinden tussen kortcyclisch waarde leveren en bouwen aan een toekomstbestendig platform.
+Hieraan draag je bij
+Met OCP lever je een bijdrage aan strategische initiatieven en doelstellingen van NS, zoals Consistente Communicatie, Samen voor Service, Responsiviteit bij Verstoringen en de KPI IT Health. Daarmee help je ervoor te zorgen dat reizigers en medewerkers via verschillende kanalen toegang krijgen tot consistente, betrouwbare en herkenbare informatie.
+Als Solution Architect zorg je ervoor dat de oplossingen binnen OCP niet alleen afzonderlijk werken, maar ook passen binnen het bredere IT-landschap en de architectuurkoers van NS. Je helpt het platform uit te groeien tot een herbruikbare en toekomstbestendige voorziening waarop meerdere digitale kanalen en ontwikkelteams kunnen aansluiten.
+Binnen het team geef je onder meer architecturale richting aan:
+De doorontwikkeling en upgrade van CoreMedia.
+De ontsluiting van content via GraphQL en andere API’s.
+De contenttaxonomie voor de verschillende digitale kanalen van NS.
+Integraties met commerce-, personalisatie-, klantcontact- en beeldplatformen.
+De ontwikkeling van herbruikbare contentdiensten en platformfunctionaliteit.
+Solution designs voor nieuwe integraties en toepassingen.
+Het veilig, schaalbaar en betrouwbaar beschikbaar stellen van content.
+Het eenvoudiger aansluiten van andere ontwikkelteams op het Omnichannel Content Platform.
+Onze technische omgeving
+Binnen OCP werk je aan een platform waarin Java, CMS-technologie, integraties en API’s een belangrijke rol spelen. Voor het centraal beheren en ontsluiten van content maakt NS gebruik van CoreMedia. Via onder andere GraphQL wordt deze content beschikbaar gesteld aan verschillende digitale kanalen en andere ontwikkelteams.
+Je hoeft niet alle technologie zelf te ontwikkelen, maar je beschikt wel over voldoende technische diepgang om richting te geven, oplossingsrichtingen te beoordelen en hierover met developers en andere architecten inhoudelijk het gesprek te voeren.
+Binnen de technische omgeving kom je onder andere in aanraking met:
+CoreMedia Content Cloud.
+Java en het Spring-ecosysteem.
+GraphQL en REST-API’s.
+Contentmodellering, taxonomie en metadata.
+Integratie- en API-patronen.
+Kubernetes, Docker en Helm.
+CI/CD en Infrastructure as Code.
+Monitoring, logging en observability.
+Cloud- en platformtechnologie.
+Security, performance en schaalbaarheid.
+Ervaring met CoreMedia is geen vereiste, maar wel een duidelijke pré. Belangrijker is dat je ervaring hebt met architectuur binnen complexe platform-, CMS- of integratielandschappen en dat je nieuwe technologie snel doorgrondt.
+Hier ga je werken
+Je wordt onderdeel van OCP, een multidisciplinair DevOps-team dat verantwoordelijk is voor de implementatie, doorontwikkeling en het beheer van het Omnichannel Content Platform.
+Het team vormt een belangrijke schakel tussen content en de verschillende digitale kanalen van NS. Daardoor werk je intensief samen met andere DevOps-teams, architecten en stakeholders uit verschillende onderdelen van de organisatie.
+Binnen het team is ruimte om mee te denken, verbeteringen aan te jagen en kennis te delen. Als Solution Architect kijk je verder dan het platform zelf. Je bewaakt de samenhang met de bredere architectuur van NS en helpt andere teams om het platform en de beschikbare contentdiensten effectief te gebruiken.
+Dit zijn de functie-eisen
+Je combineert technische diepgang met organisatiesensitiviteit en verbindend vermogen. Je kunt complexe architectuurvraagstukken analyseren, terugbrengen tot heldere keuzes en deze begrijpelijk uitleggen aan verschillende doelgroepen.
+Je beschikt over een duidelijke architectuurvisie, maar begrijpt ook dat succesvolle architectuur niet alleen draait om de technisch beste oplossing. Je creëert draagvlak, verbindt belangen en weet mensen mee te nemen in de gekozen richting. Daarbij durf je besluiten te nemen en richting te geven, ook wanneer nog niet alle informatie beschikbaar is of belangen uiteenlopen.
+Je leert snel, ziet mogelijkheden voor verbetering en voelt je verantwoordelijk voor de samenhang en toekomstbestendigheid van het platform. Samenwerken, kortcyclisch waarde leveren en tegelijkertijd de langetermijnkoers bewaken passen bij jouw manier van werken.
+Hbo- of wo-werk- en denkniveau, bij voorkeur in Informatica, Computer Science of een vergelijkbare technische richting.
+Ruime ervaring als Solution Architect, Software Architect of in een vergelijkbare architectuurrol.
+Ervaring met het zelfstandig richting geven aan complexe architectuur- en integratievraagstukken.
+Ervaring met platformarchitectuur, CMS- of contentplatformen en digitale ecosystemen.
+Brede kennis van moderne IT-landschappen, waaronder cloud-, platform-, integratie- en API-oplossingen.
+Ervaring met het ontwerpen van schaalbare, veilige, onderhoudbare en herbruikbare oplossingen.
+Kennis van integratiepatronen, API-architectuur en bij voorkeur event-driven architectuur.
+Ervaring met architectuurmethodieken, modellen en het vastleggen van architectuurbesluiten, bijvoorbeeld met TOGAF, ArchiMate of vergelijkbare werkwijzen.
+Voldoende technische diepgang om inhoudelijk met developers mee te denken en technische oplossingsrichtingen te beoordelen.
+Ervaring met stakeholdermanagement en het creëren van draagvlak voor architectuurkeuzes.
+Het vermogen om complexe technische onderwerpen te vertalen naar begrijpelijke adviezen voor technische en niet-technische stakeholders.
+Ervaring met werken binnen een multidisciplinair agile- of DevOps-team.
+Goede communicatieve vaardigheden in het Nederlands en Engels.
+Daarnaast is het een pré als je ervaring hebt met
+CoreMedia, bij voorkeur CoreMedia Content Cloud, of een vergelijkbaar enterprise CMS.
+GraphQL en headless content delivery.
+Contentmodellering, taxonomie, metadata en content lifecycle-management.
+Java, Spring of vergelijkbare backendtechnologie.
+Integraties met commerce-, personalisatie-, klantcontact-, DAM- of PIM-platformen.
+Cloud-native architectuur, Kubernetes en containerplatformen.
+CI/CD, Infrastructure as Code en geautomatiseerde kwaliteitsborging.
+Observability, performance-optimalisatie en security.
+Domain-driven design en het ontwerpen van herbruikbare platformdiensten.
+Het begeleiden van andere ontwikkelteams bij het aansluiten op centrale platformvoorzieningen.
+Architectuur binnen een grote organisatie met meerdere teams, domeinen en stakeholders.
+Bij NS werken we met de drie gedragskenmerken aan- en uitspreken, durf en veranderbereidheid. Voor deze functie ligt de nadruk op durf. Je durft richting te geven in complexe situaties, staat stevig voor je architectuurvisie en blijft tegelijkertijd open voor andere perspectieven. Je begrijpt dat duurzame architectuur ontstaat door technische kwaliteit te combineren met draagvlak, samenwerking en het verbinden van belangen.
+Dit zijn de arbeidsvoorwaarden
+Een salaris tot €7.515,- bruto per maand (schaal 61) (o.b.v. 36 uur - inschaling is o.b.v. werkervaring).
+Een 36-urige werkweek.
+144 uur wettelijk verlof (o.b.v. een fulltime dienstverband) + extra verlof afhankelijk van leeftijd (minimaal een week).
+De mogelijkheid om 3 christelijke feestdagen om te ruilen voor 3 niet-christelijke feestdagen.
+3% eindejaarsuitkering, 8% vakantietoeslag en een uitstekende pensioenregeling.
+Je treinreizen in de 2e klas zijn gratis; in de 1e klas reizen kan tegen een kleine eigen bijdrage.
+Je gezin reist gratis in de daluren.
+Korting op Europese treinreizen zodra je 1 jaar bij NS werkt.
+Professionele ontwikkelingsmogelijkheden.
+Een keuzeplan met o.a. fietsenplan, extra pensioenopbouw of extra vakantiedagen.
+Goed om te weten:
+Een achtergrondonderzoek, waaronder een VOG (Verklaring omtrent Gedrag), maakt onderdeel uit van de sollicitatieprocedure. Dit omvat ook het tekenen van een integriteitsverklaring en geheimhoudingsverklaring.
+De functie kan niet op interim basis worden vervuld.
+Op NS kun je rekenen
+Werken bij NS betekent dat jij hét verschil kunt maken in de wereld van duurzame mobiliteit. Jij helpt mee om Nederland bereikbaar te houden, voor iedereen. Bij NS krijg je veel vrijheid. De kernwaarden van NS zijn open en betrouwbaar. Wij gaan voor resultaat en willen vooruit.
+Volledige vacaturetekst bekijken
+Accepteer alle cookies om deze video af te spelen
+Open je cookievoorkeuren en kies ‘Alle cookies’.
+Cookievoorkeuren openen
+NS
+Connecten
+Bij NS zetten we vol in op duurzaamheid, innovatie én jong talent. Want een treinreis lijkt misschien simpel. Maar achter die reis zit een organisatie vol techniek, IT, data, commercie, operatie en nog veel meer. Frisse blikken zijn nodig om in te spelen op de vraagstukken van morgen. Daarom investeren we vanaf dag één in jouw ontwikkeling.
+Transport & Logistiek
+Utrecht
+Actief in 1 land
+21.000 medewerkers
+50% mannen - 50% vrouwen
+Gemiddeld 41 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Solution Architect
+Eneco
+Rotterdam, NL
+Solution Architect
+LINKIT
+Utrecht, NL
+Solution Architect
+CGI
+Rotterdam, NL
+Solution Architect
+UbiOps
+Den Haag, NL
+Solution Architect
+Royal FloraHolland
+Aalsmeer, NL
+Solution Architect
+ilionx
+Utrecht, NL
+Solution Architect
+True Legends IT Professionals
+Apeldoorn, NL
+Solution Architect
+NEXXT
+Wognum, NL
+Solution Architect F&O
+Cegeka
+'s-Hertogenbosch, NL
+Solution Architect
+Dura Vermeer
+Rotterdam, NL
+Solution Architect
+Happy Horizon
+Den Haag, NL
+Solution Architect
+Cimsolutions BV
+Vianen, NL

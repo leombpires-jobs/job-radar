@@ -1,0 +1,182 @@
+Alle foto’s bekijken
+NS
+Transport & Logistiek
+21.000 werknemers
+Senior Backend developer Omnichannel Content Platform
+Baan
+•
+Utrecht, NL
+Geplaatst 1 dec. 2026
+Vacature delen
+Werkervaring
+3 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO
+Taalvereisten
+Engels (Vloeiend)
+Nederlands (Vloeiend)
+Deadline
+14 december 2026
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Als Senior Backend Developer bouw je met Java, CoreMedia en GraphQL aan het centrale contentplatform van NS. Je lost complexe integratievraagstukken op, maakt technische keuzes en helpt het platform én je collega’s verder. Zo bereiken miljoenen reizigers actuele en betrouwbare informatie.
+Daarom wil je als Senior Backend Developer bij NS werken
+Je werkt aan een centraal contentplatform dat actuele en consistente informatie ontsluit naar de NS-app, websites en applicaties voor NS collega’s.
+Je krijgt verantwoordelijkheid voor complexe Java en CoreMedia vraagstukken en hebt invloed op technische oplossingen, integraties en de verdere ontwikkeling van het platform.
+Je deelt je kennis, helpt andere developers verder en werkt over teamgrenzen heen aan een schaalbaar, betrouwbaar en toekomstbestendig platform.
+“Bij OCP bouw je niet alleen aan functionaliteit. Je denkt mee over de beste technische oplossing en helpt die samen met het team verder te brengen. Wat we maken, draagt direct bij aan betrouwbare informatie voor reizigers en collega’s.”
+Dit ga je doen als Senior Backend Developer
+Als Senior Backend Developer werk je binnen het Omnichannel Content Platform team, OCP. Dit team ontwikkelt en beheert het centrale contentplatform van NS. Hiervoor gebruiken we het Content Management Systeem CoreMedia.
+In dit platform slaan we broncontent centraal en consistent op. Vanuit het platform stellen we die content beschikbaar aan verschillende NS kanalen en applicaties. Denk aan websites, de NS-app en applicaties voor NS collega's.
+Jouw focus ligt op de backend en op de meer complexe technische vraagstukken binnen het platform. Je ontwikkelt in Java en werkt aan API’s en integraties waarmee content betrouwbaar, veilig en schaalbaar beschikbaar komt.
+Je kijkt daarbij verder dan één applicatie of één oplossing. Je overziet afhankelijkheden in de keten, onderzoekt verschillende oplossingsrichtingen en maakt samen met architecten en andere developers technische keuzes. Je kunt deze keuzes helder uitleggen en weet wat ze betekenen voor beheer, schaalbaarheid en toekomstig gebruik.
+Je houdt je onder andere bezig met:
+ontwikkelen, onderhouden en verder verbeteren van het Omnichannel Content Platform;
+ontwikkelen van complexe backendfunctionaliteit en services in Java;
+ontwerpen en ontwikkelen van API’s en GraphQL oplossingen;
+ontwikkelen en onderhouden van de technische inrichting van CoreMedia;
+ontwerpen en implementeren van contentmodellen, componenten en workflows;
+realiseren van complexe integraties tussen CoreMedia en andere systemen binnen NS;
+uitwerken en onderbouwen van technische oplossingsrichtingen en solution designs;
+bijdragen aan architectuurkeuzes en technische standaarden binnen het platform;
+zorgen voor robuuste, herbruikbare en onderhoudbare oplossingen;
+verbeteren van de structuur, vindbaarheid en herbruikbaarheid van content;
+bewaken en verbeteren van codekwaliteit, testbaarheid en security;
+verbeteren van monitoring, logging, CI/CD en deployment;
+analyseren van complexe incidenten en helpen om structurele verbeteringen door te voeren;
+ondersteunen van andere DevOps teams bij de aansluiting op het platform;
+uitvoeren van code reviews en actief delen van technische kennis;
+begeleiden van developers bij complexere technische vraagstukken.
+Je werkt volgens het principe You build it, you run it, you love it. Dat betekent dat je niet alleen kijkt naar wat technisch mogelijk is. Je houdt ook rekening met onderhoudbaarheid, betrouwbaarheid, performance, security en de impact in productie.
+Je helpt het team om technische keuzes goed te onderbouwen. Daarbij werk je nauw samen met developers, de product owner, businessanalist en architecten.
+Concreet werk je bijvoorbeeld aan content en datamodellen in CoreMedia en commerce integraties voor proposities en abonnementen. Daaronder valt ook de commerce integratie voor proposities binnen Dagje Uit.
+Daarnaast werk je aan de integratie van content met Kennistrein, onze kennisbank voor klantenservice, en de integratie met Merkplaats voor afbeeldingen voor Dagje Uit en internationale content.
+We verbeteren de contenttaxonomie voor alle NS kanalen en stellen andere ontwikkelteams in staat om via GraphQL content op te halen.
+Ook werk je aan solution designs en technische oplossingen voor integraties met Cognigy en BlueConic en voor A/B testen. Je draagt bij aan beheer en onderhoud van CoreMedia, waaronder upgrades, systeemverbeteringen en security.
+Met OCP draag je bij aan strategische initiatieven en doelstellingen van NS, zoals Consistente Communicatie, Samen voor Service, Responsiviteit bij Verstoringen en IT Health. Daarmee help je reizigers en collega's om via verschillende kanalen toegang te krijgen tot consistente, betrouwbare en herkenbare informatie.
+Hier ga je werken
+Je werkt binnen het Omnichannel Content Platform team, OCP. Dit multidisciplinaire DevOps team is verantwoordelijk voor de implementatie, doorontwikkeling en het beheer van het Omnichannel Content Platform.
+Het team vormt een belangrijke schakel tussen content en de digitale kanalen van NS. Je werkt nauw samen met developers, de product owner, businessanalist, architecten, andere DevOps teams en stakeholders uit verschillende delen van NS.
+Je standplaats is ons hoofdkantoor vlak bij Utrecht Centraal. We werken hybride, dus een deel van je werk kun je vanuit huis doen.
+Binnen het team krijg je ruimte én verantwoordelijkheid. Je brengt je eigen expertise in, stelt kritische vragen en helpt technische oplossingen verder te brengen. Je bent een inhoudelijk aanspreekpunt bij complexe ontwikkel en integratievraagstukken.
+Je deelt actief je kennis. Bijvoorbeeld tijdens code reviews, pair programming en technische overleggen. Ook help je andere developers om keuzes te begrijpen en zelfstandig verder te komen.
+Je kijkt daarbij over de grenzen van OCP heen. Andere DevOps teams gebruiken de diensten en content van het platform. Je helpt hen bij complexe aansluitingen en zoekt samen naar oplossingen die niet alleen voor één toepassing werken, maar waar mogelijk breder bruikbaar zijn.
+Dit zijn de functie-eisen
+Je bent een ervaren Backend Developer die energie krijgt van complexe technische vraagstukken. Je kunt zelfstandig van een vraagstuk naar een goed onderbouwde technische oplossing komen en overziet daarbij de gevolgen voor andere onderdelen van het platform.
+Je neemt verantwoordelijkheid en durft technische keuzes te maken. Tegelijk zoek je actief de samenwerking. Je kunt jouw keuzes helder uitleggen en staat open voor andere inzichten.
+Je hebt:
+ruime ervaring met het ontwikkelen en in productie beheren van backendapplicaties;
+gedegen kennis van Java en bijbehorende ontwikkelprincipes;
+ervaring met complexe API’s en systeemintegraties;
+ervaring met CMS systemen, contentplatformen of vergelijkbare platformomgevingen;
+ervaring met het ontwerpen van robuuste en herbruikbare technische oplossingen;
+ervaring met het schrijven van gestructureerde, onderhoudbare en goed geteste code;
+ervaring met craftsmanship, waaronder test driven development, refactoring, code reviews en pair programming;
+ervaring met geautomatiseerd testen en CI/CD;
+een goed begrip van softwarearchitectuur en ontwerpprincipes;
+ervaring met monitoring, observability en het oplossen van complexe productieproblemen;
+ervaring met het afwegen en onderbouwen van technische oplossingsrichtingen;
+het vermogen om technische vraagstukken te vertalen naar oplossingen die passen binnen een groter platform;
+ervaring met het delen van kennis en het inhoudelijk helpen van andere developers;
+ervaring met samenwerken met developers, product owners, businessanalisten en architecten;
+hbo of wo denkniveau;
+een goede beheersing van het Nederlands of Engels.
+Je maakt je nieuwe technologie en complexe materie snel eigen, legt verbanden tussen nieuwe en bestaande kennis en gebruikt die inzichten om jezelf, je collega’s en onze technische oplossingen verder te brengen.
+Voor deze senior rol hoef je CoreMedia niet per se al te kennen. We vinden aantoonbare ervaring met Java, backendontwikkeling en complexe platform- en integratievraagstukken belangrijker.
+Het is een pré als je ervaring hebt met:
+CoreMedia, bij voorkeur CoreMedia Content Cloud;
+een ander enterprise CMS of grootschalig contentplatform;
+CoreMedia Studio en CoreMedia Blueprint;
+GraphQL;
+Spring en Spring Boot;
+Hibernate;
+Maven;
+JUnit en Mockito;
+REST API’s;
+TypeScript;
+Groovy en Shell;
+contentmodellering en taxonomie;
+headless content delivery;
+commerce integraties;
+personalisatie en klantcontactplatformen;
+integraties met PIM, DAM en zoekplatformen;
+Docker, Kubernetes en Helm;
+cloudtechnologie;
+Infrastructure as Code;
+CI/CD;
+observability en performance optimalisatie;
+security;
+event driven architectuur.
+Binnen CoreMedia werken we onder andere met contenttypes en contentmodellen, content repositories, taxonomieën, metadata, sitestructuren en navigatie. Ook publicatie en workflowprocessen, templates, componenten, content delivery en integraties met andere platformen maken deel uit van onze omgeving.
+Dit zijn de arbeidsvoorwaarden
+Werken bij NS betekent dat jij hét verschil kunt maken in de dynamische wereld van duurzame mobiliteit. Jij helpt mee om Nederland bereikbaar te houden, voor iedereen. Bij NS krijg je veel vrijheid. De mogelijkheden om je te ontwikkelen zijn groot. We beloven je dat geen dag hetzelfde is. En als één van de mooiste werkgevers van Nederland hebben we nog meer te bieden. Voor deze functie onder meer:
+Een salaris tot €7.515,- bruto per maand (schaal 61) (o.b.v. 36 uur - inschaling is o.b.v. werkervaring).
+Een 36-urige werkweek.
+144 uur wettelijk verlof (o.b.v. een fulltime dienstverband) + extra verlof afhankelijk van leeftijd (minimaal een week).
+De mogelijkheid om 3 christelijke feestdagen om te ruilen voor 3 niet-christelijke feestdagen.
+3% eindejaarsuitkering, 8% vakantietoeslag en een uitstekende pensioenregeling.
+Je treinreizen in de 2e klas zijn gratis; in de 1e klas reizen kan tegen een kleine eigen bijdrage.
+Je gezin reist gratis in de daluren.
+Korting op Europese treinreizen zodra je 1 jaar bij NS werkt.
+Professionele ontwikkelingsmogelijkheden
+Een keuzeplan met o.a. fietsenplan, extra pensioenopbouw of extra vakantiedagen.
+Een achtergrondonderzoek, waaronder een VOG (Verklaring omtrent Gedrag), maakt onderdeel uit van de sollicitatieprocedure. Dit omvat ook het tekenen van een integriteitsverklaring en geheimhoudingsverklaring.
+De functie kan niet op interim basis worden vervuld.
+De functie is gevestigd in Utrecht. De werktijd bedraagt 32 - 36 uur.
+Volledige vacaturetekst bekijken
+Accepteer alle cookies om deze video af te spelen
+Open je cookievoorkeuren en kies ‘Alle cookies’.
+Cookievoorkeuren openen
+NS
+Connecten
+Bij NS zetten we vol in op duurzaamheid, innovatie én jong talent. Want een treinreis lijkt misschien simpel. Maar achter die reis zit een organisatie vol techniek, IT, data, commercie, operatie en nog veel meer. Frisse blikken zijn nodig om in te spelen op de vraagstukken van morgen. Daarom investeren we vanaf dag één in jouw ontwikkeling.
+Transport & Logistiek
+Utrecht
+Actief in 1 land
+21.000 medewerkers
+50% mannen - 50% vrouwen
+Gemiddeld 41 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Backend developer Omnichannel Content Platform
+NS
+Utrecht, NL
+Senior Backend developer
+Sanitairwinkel
+Rosmalen, NL
+Senior Backend Developer
+ON THAT ASS
+Rosmalen, NL
+Senior Backend Developer
+VWE Automotive
+Heerhugowaard, NL
+Backend Developer (Django)
+DeWarmte
+Den Haag, NL
+Backend Developer
+Creative Clicks
+Amsterdam, NL
+Backend Developer
+Planetpod
+De Bilt, NL
+Backend Developer
+Skopei - We simplify sharing
+Rijswijk, NL
+Backend Developer
+Voys
+Groningen, NL
+Backend developer MetadataHub (m/v/x)
+NPO
+Hilversum, NL
+Senior Backend Developer - Edge.os Hay 17
+Albert Heijn
+Zaandam, NL
+Senior Backend Engineer
+Nebius
+Amsterdam, NL
