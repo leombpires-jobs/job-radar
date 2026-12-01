@@ -1,0 +1,113 @@
+Naar overzicht
+Medior DevOps Engineer Linux en Java - Facet (digitale examens)
+Dienst Uitvoering Onderwijs (DUO)
+Groningen
+- route
+Hbo bachelor
+32 - 36 uur
+Schaal 10 / €3.496 - €5.535 (bruto)
+ICT
+Solliciteren
+Bewaar vacature: Medior DevOps Engineer Linux en Java - Facet (digitale examens)
+Print
+Kenmerk: 83268, Plaatsingsdatum: 13 november 2026
+Solliciteer voor 5 december 2026
+Nog 4 dagen
+Medior DevOps Engineer Linux en Java - Facet (digitale examens)
+Dienst Uitvoering Onderwijs (DUO)
+Bewaar vacature: Medior DevOps Engineer Linux en Java - Facet (digitale examens)
+Solliciteren
+voor 5 december 2026
+Op deze pagina:
+Dit ga je doen
+Dit krijg je
+Dit bieden we nog meer
+Dit vragen wij
+Hier kom je te werken
+Bijzonderheden
+Over de functiegroep
+Stel gerust je vraag
+Dit ga je doen
+Ruim 2,5 miljoen toetsen en examens per jaar, en voor elke leerling telt dat ene moment. Facet is het platform waarop scholieren, mbo-studenten en nieuwe Nederlanders hun digitale examens maken, met beeld, geluid, video en interactieve opdrachten. Bij Dienst Uitvoering Onderwijs (DUO) draait Facet op eigen infrastructuur bij ODC-Noord, waardoor het team zelf beslist over inrichting, monitoring en tooling. Als DevOps Engineer zorg jij dat die omgeving stabiel blijft op de momenten dat het er echt op aankomt, en bouw je mee aan hoe het platform er over een paar jaar uitziet.
+Facet werkt met vier DevOps-teams die projectmatig samenwerken. Als vaste DevOps Engineer van een van die teams installeer, monitor en beheer je Java-applicaties en de bijbehorende componenten op AlmaLinux, in de cloudomgevingen van Facet. Denk aan Spring Boot-microservices met Spring Cloud, PostgreSQL, Cassandra en Kafka, en de Operaton BPMN-engine waarin de bedrijfsprocessen draaien. Gaat er iets mis, dan pak je het incident op, zoek je de oorzaak uit en zorg je via change- en problemmanagement dat het niet opnieuw gebeurt.
+Omdat Facet niet is aangesloten op de centrale CI/CD-pipeline van DUO, kan het team geen gebruikmaken van de DUO-serviceteams voor bijvoorbeeld monitoring en tuning, Linux-beheer of portalen. De GitLab CI/CD-pipelines, de ELK-stack en de monitoringtooling zijn daarom van het team zelf. Jij ontwikkelt ze door en onderhoudt ze, en je ondersteunt de developers met deploy scripts en tooling voor continuous delivery.
+Een belangrijk deel van je werk gebeurt vóór de livegang. De Product Owner bepaalt wat er gebouwd wordt, en jij lost de technische puzzel die hierachter schuilgaat op, zonder de beheerbaarheid en onderhoudbaarheid hierbij uit het oog te verliezen. Je beoordeelt of applicaties en infrastructuur klaar zijn voor productie en adviseert de Product Owner en functioneel beheer wanneer iets live gaat. Rond examenperiodes is dat geen formaliteit, want een release die op het verkeerde moment misgaat, raakt leerlingen die al gespannen achter hun scherm zitten.
+Voor DevOps-collega’s, functioneel beheerders en de business ben je de sparringpartner, bij verstoringen en bij nieuwe ontwikkelingen. Zie je een risico voor de continuïteit van het platform, dan signaleer je dat en kom je in actie.
+Ondertussen staat er iets groots op de planning. In 2027 en 2028 migreert Facet de volledige applicatiestack van het huidige PaaS-platform bij ODC-Noord naar een nieuw Kubernetes-containerplatform, zoals OpenShift op bare metal. Zo’n migratie maak je niet vaak mee, en als DevOps Engineer zit je er middenin.
+Dit krijg je
+Schaal 10
+€3.496 - €5.535 (bruto)
+Arbeidsovereenkomst voor onbepaalde tijd
+32 - 36 uur
+Het salaris is gebaseerd op een werkweek van 36 uur.
+Dit bieden we nog meer
+Wij vinden het belangrijk dat je jouw werk goed met jouw privéleven kunt combineren. Diverse verlofregelingen, zoals ouderschapsverlof, en flexibele werktijden dragen bij aan een goede balans. Daarnaast bieden we je ook andere aantrekkelijke arbeidsvoorwaarden, zoals:
+een Individueel Keuzebudget (IKB) van 16,5% van je bruto jaarsalaris, voor bijvoorbeeld de aflossing van je studieschuld, een (elektrische) fiets inclusief accessoires, verduurzaming van je woning, extra verlof of andere fiscaalvriendelijke doelen
+omruilen van belangrijke feestdagen zonder dat je daar een vrije dag voor hoeft op te nemen
+volledige vergoeding van je ov-reiskosten. Reis je met de auto? Dan geldt een kilometervergoeding
+een pensioenregeling bij ABP
+studiemogelijkheden voor je ontwikkeling
+de mogelijkheid om te sporten via bedrijfsfitness
+Dit vragen wij
+Als DevOps Engineer ben je een ervaren, technisch onderlegde engineer die snel doorziet waar het misgaat in een complexe omgeving met veel componenten. Je werkt goed samen en zoekt zelf contact met andere teams binnen DUO. Je neemt initiatief en zorgt dat wat je oppakt ook afkomt. Je hebt:
+• ervaring met de installatie, monitoring en het beheer van Java-applicaties op Linux;
+• vaardigheid op de Linux command line;
+• ervaring met het doorontwikkelen en onderhouden van CI/CD-pipelines, zoals in GitLab;
+• ervaring met monitoring en logging, zoals de ELK-stack;
+• ervaring met incident-, change- en problemmanagement.
+Hier kom je te werken
+Meer over Facet
+Facet ondersteunt het volledige proces van digitale toetsing en examinering in Nederland. Dat loopt van het aanleveren van examens door toetsleveranciers tot het afnemen, beoordelen en analyseren van resultaten. Het systeem wordt gebruikt door vo-, mbo- en NT2-instellingen en speelt een centrale rol in de digitale examenketen. Kwaliteitscontrole en accordering liggen bij het College voor Toetsen en Examens (CvTE), waarna DUO zorgt voor vrijgave en planning. De DevOps-teams binnen Facet werken nauw samen in een agile omgeving en ontwikkelen het platform continu door, waarbij stabiliteit en vernieuwing hand in hand gaan.
+Over Dienst Uitvoering Onderwijs (DUO)
+Bij de Dienst Uitvoering Onderwijs (DUO) werk jij aan momenten die ertoe doen. Denk aan het starten met een studie, slagen voor een examen of het behalen van een diploma dat telt. Grote kans dat je ons al kent van één van die stappen.
+Samen met duizenden collega’s zorgen we ervoor dat studenten, onderwijsinstellingen en inburgeraars op ons kunnen rekenen. We regelen studiefinanciering, organiseren examens en erkennen diploma’s. Ook helpen we onderwijsinstellingen bij het uitwisselen van gegevens, het werken met onze systemen en het regelen van de financiering van onderwijs.
+In ons werk denken we steeds vanuit de mensen die onze diensten gebruiken. We zorgen voor duidelijke informatie en betrouwbare dienstverlening, zodat mensen verder kunnen met hun studie, werk of toekomst.
+We werken voor mensen in heel Nederland. Daarom vinden we het belangrijk dat verschillende achtergronden en perspectieven samenkomen in onze organisatie. Zo begrijpen we beter wat mensen nodig hebben en kunnen we onze dienstverlening blijven verbeteren. Daarom staan alle vacatures ook open voor mensen uit het doelgroepregister van de Banenafspraak. Meer weten? Kijk hier voor meer informatie.
+Bijzonderheden
+We vinden gelijke kansen belangrijk. Daarom vragen we geen motivatiebrief. Alle kandidaten beantwoorden dezelfde vragen in het sollicitatieformulier. Zo beoordelen we iedereen op een eerlijke en vergelijkbare manier, op basis van CV en antwoorden.
+In het geval er bij een KWIV profiel wordt afgeweken van de functietitel: Bij de Rijksoverheid beschrijft het Kwaliteitsraamwerk Informatievoorziening (KWIV) eenduidige kwaliteitsprofielen voor alle IV-professionals. KWIV bestaat uit een aantal kwaliteiten (KWIV)-profielen, waarbij per KWIV-profiel specifieke competenties, kennis en trainingen zijn geformuleerd. Elke IV-functie is te koppelen aan één (best passend) KWIV-profiel, dat beschrijft wat de IV-professional zou moeten kunnen en kennen. Het KWIV profiel van deze functie is Applicatiebeheer. De inhoud van de functie wijkt niet af van wat er in de vacaturetekst is opgenomen.
+We ontvangen graag je reactie uiterlijk op t/m 4 december 2026.
+Na de sluitingsdatum zijn de vacaturetekst en de gegevens van de contactpersonen online niet meer zichtbaar. Om te voorkomen dat je deze moet opvragen, vragen wij je de vacaturetekst te downloaden en te bewaren.
+Controleer regelmatig je ongewenste/spam e-mailmap. Het kan voorkomen dat mailwisseling vanuit DUO in deze map(pen) terechtkomt.
+Ben je een intermediair? Wij werven zelf of met onze vaste partners via het Rijksinkoopstelsel. Acquisitie is niet gewenst.
+Over de functiegroep Senior Medewerker Iv
+Door het Functiegebouw Rijk worden medewerkers en leidinggevenden geholpen bij het maken van resultaat- en ontwikkelafspraken in functioneringsgesprekken en krijgt men inzicht in de loopbaanmogelijkheden binnen de Rijksoverheid.
+Meer informatie op Functiegebouw Rijksoverheid
+Stel gerust je vraag
+Meer informatie over deze vacature
+Wieger van der Zee (manager)
+wieger.vanderzee@duo.nl
+06-29579780
+Meer informatie over de sollicitatieprocedure
+Quynh Nguyen (recruiter)
+quynh.nguyen@duo.nl
+06 43095877
+Solliciteren
+Dienst Uitvoering Onderwijs (DUO) nodigt je uit op hun site te solliciteren. Via onderstaande knop verlaat je deze site en ga je direct naar het sollicitatieformulier. Het Rijk hecht waarde aan een diverse en inclusieve organisatie. Werken in divers samengestelde teams maakt ons effectiever, innovatiever en het werk leuker. Eenieder wordt daarom uitgenodigd te solliciteren.
+Solliciteren op externe site
+Relevante vacatures
+Medior Java Developer - Facet
+Dienst Uitvoering Onderwijs (DUO)
+Groningen
+Hbo
+36 uur
+Schaal 10
+€3.496 - €5.535 (bruto)
+Bekijk de vacature
+Medior DevOps Engineer - Diplomadiensten
+Dienst Uitvoering Onderwijs (DUO)
+Groningen
+Hbo
+32 - 36 uur
+Schaal 10
+€3.496 - €5.535 (bruto)
+Bekijk de vacature
+Test Automation Engineer
+Dienst Uitvoering Onderwijs (DUO)
+Groningen
+Hbo
+32 - 36 uur
+Schaal 10
+€3.496 - €5.535 (bruto)
+Bekijk de vacature
+Scroll naar de top van de pagina

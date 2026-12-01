@@ -1,0 +1,117 @@
+Alle foto’s bekijken
+Vitestro
+Engineering
+48 werknemers
+Medior C++ Software Engineer
+Baan
+•
+Utrecht, NL
+Geplaatst 22 okt. 2026
+Vacature delen
+Werkervaring
+4 tot 7 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 72.000 - € 76.000 per jaar
+Opleidingsniveau
+HBO of WO master
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Job description
+About Vitestro
+Founded in 2017 in Utrecht, Vitestro is pioneering the future of blood collection with the Aletta® Autonomous Robotic Phlebotomy Device™ (ARPD™). This groundbreaking medical device combines advanced multi-modal imaging (near-infrared, ultrasound, and Doppler ultrasound) with robotics and AI to perform the entire diagnostic blood draw procedure autonomously.
+By addressing critical healthcare staffing shortages and improving patient experience, Vitestro is transforming one of the most common and essential medical procedures. With more than 130 team members and growing rapidly, we are scaling our impact. As we placed our first devices with customers, we are now expanding our team to ensure successful implementation and long-term reliability.
+At Vitestro, we are committed to continuous innovation and improvement.
+As a Medior C++ Software Engineer, you will take ownership of software components within our hardware-integrated systems. You will design, implement, and improve robust C++ software that interacts with multiple subsystems, and real-time environments. You will collaborate closely with hardware engineers, systems engineers, and other software developers to ensure system reliability, maintainability, and performance.
+Utrecht, Netherlands
+€72,000 - €76,000
+First months at Vitestro
+In your first months, you get to know Vitestro's software architecture, hardware-integrated systems, and development processes. You build an understanding of how our software interacts with different subsystems and start contributing to the design, implementation, and improvement of software components in modern C++ (C++17/20).
+Working closely with hardware engineers, systems engineers, and other software developers, you become familiar with our state-machine-based logic, DDS communication protocols, and Linux and real-time environments. You contribute to debugging, automated testing, and code reviews while building the knowledge needed to take ownership of software components.
+After your first month you will be able to contribute to the velocity of the team by working on new features in the scope of the motion team. You will be able to solve complex integration issues coming from production and the field.
+This is what success looks like
+After 12 months, you have taken ownership of software components within our hardware-integrated systems. You confidently design, implement, and maintain robust C++ software that interacts with multiple subsystems and real-time environments.
+You actively contribute to improving the existing software architecture, ensuring maintainability, scalability, and performance. You design and maintain structured state-machine-based logic, integrate evolving hardware components into the software stack, and contribute to system-level design discussions and technical decisions.
+You work effectively with hardware engineers, systems engineers, and other software developers to debug complex issues across software and hardware boundaries. You have contributed to improving testability and automated verification strategies, actively participate in code reviews, and help raise software quality standards.
+After your first year, you will own significant nontrivial features and parts of the code-base of the team. You will be a key knowledge holder of the implementation of the motion software unit as well as accuracy calibrations and verifications. You actively engage in building the roadmap for the coming years together with other engineers.
+Job requirements
+What You'll Bring:
+Master's degree in Computer Science, Electrical Engineering, or a related technical field.
+4–7 years of experience developing C++ software in a professional environment.
+Proven experience designing and maintaining production-level software systems.
+Strong proficiency in modern C++ (C++17/20).
+Experience structuring code for maintainability and scalability.
+Experience with automated testing.
+Experience working in Linux environments.
+Strong debugging skills in complex systems.
+Proficiency with Git and collaborative workflows.
+Nice to Have:
+Experience designing and implementing state machines.
+Experience with hardware–software integration.
+Familiarity with DDS or similar pub/sub communication frameworks.
+Experience working in real-time or near real-time systems.
+Python scripting experience.
+Exposure to robotics or industrial communication protocols (EtherCAT, CANopen).
+What we offer:
+Competitive salary including pension plan
+25 days of annual leave based on a full-time position
+Hybrid work model
+Working together in a high-skilled team with our home base in Utrecht
+Frequent out-of-work activities with our team, and annual company weekend away
+Annual training budget of €2000,-
+Opportunity to be key shaper of a new global industry niche: autonomous medical robotics
+We offer an environment where you can make a lot of impact, as you are joining a growing scale-up in MedTech. Our team of driven and talented colleagues enjoys solving the challenges in developing, manufacturing, and completing our breakthrough medical device. While working in an open culture, we strive for excellence in all domains. We believe in taking courage and like to challenge each other. We learn and teach, regardless of age, nationality or gender.
+Volledige vacaturetekst bekijken
+Vitestro
+Connecten
+Vitestro ontwikkelt een medisch roboticasysteem. Door 3D echografie te combineren met AI precissie robotica wordt autonome bloed afname verwezenlijkt. Dit systeem heeft de potentie een miljard patiënten te bereiken.
+Engineering
+Utrecht
+Actief in 1 land
+48 medewerkers
+80% mannen - 20% vrouwen
+Gemiddeld 35 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Medior Software Engineer
+CBYTE Digital
+'s-Hertogenbosch, NL
+Software Engineer
+Croonwolter&dros
+Dordrecht, NL
+Software engineer
+jem-id
+Software engineer
+Enexis Groep B.V.
+'s-Hertogenbosch, NL
+Software Engineer
+Batenburg Techniek N.V.
+Schiedam, NL
+Software Engineer
+VDL Groep
+Almelo, NL
+software engineer
+Demcon
+Enschede, NL
+Software Engineer
+Atlassian
+Amsterdam, NL
+software engineer
+TCPM Ingenieurs & Adviseurs
+Hengelo, NL
+Software Engineer
+Allseas
+Eindhoven, NL
+Software Engineer
+CGI
+Rotterdam, NL
+Software Engineer
+Itility
+Eindhoven, NL

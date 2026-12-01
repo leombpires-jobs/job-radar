@@ -1,0 +1,118 @@
+Alle foto’s bekijken
+ANWB
+Vrije tijd, Reizen & Toerisme
+4.000 werknemers
+Data Engineer
+Baan
+•
+Den Haag, NL
+Geplaatst 25 nov. 2026
+Vacature delen
+Werkervaring
+3 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 3.644 - € 5.849 per maand
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Nederlands (Vloeiend)
+Deadline
+19 mei 2027
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Bouw jij graag aan de hele dataketen, van bronontsluiting tot een betrouwbaar dataproduct? Bij ANWB maken we met data betere keuzes en helpen we onze leden nóg beter. Het Data Enablement Platform (DEP) zorgt voor het dataplatform en de dataproducten die teams binnen ledenervaring, digitale kanalen, CRM, merk en marketing nodig hebben.
+Data Engineer
+Den Haag
+€ 3.644 - € 5.849 per maand
+40 uur
+Tijdelijk dienstverband met uitzicht op vast
+Jouw rol
+Je creëert waardevolle dataproducten die meerdere collega’s en teams gebruiken. Daarbij zit de uitdaging zowel in de techniek als in het begrijpen van de data: wat betekenen gegevens?
+Hoe bewaak je de kwaliteit van een dataproduct? En hoe bouw je een oplossing die meerdere teams kunnen gebruiken? Je werkt met een moderne stack en bouwt voort op een platform waarop de eerste usecases al draaien. In ons kleine team heb je invloed op technische keuzes en krijg je ruimte om je verder te ontwikkelen. Zie je een terugkerend probleem of een herbruikbare oplossing? Dan bespreek je met je collega’s hoe we die opnemen in onze tooling of standaarden. Je vertaalt databehoeften naar technische oplossingen: van bronontsluiting tot een getest en gedocumenteerd dataproduct. Concreet:
+Je bespreekt met datateams en business stakeholders waarvoor zij data nodig hebben. Je vraagt door op de betekenis van de gegevens, de benodigde kwaliteit en het beoogde gebruik.
+Je ontwikkelt en onderhoudt Python-code voor het ophalen van brondata via Datahub, onze interne voorziening voor data-ingestion.
+Je verwerkt en modelleert data met SQL en dbt in Snowflake tot begrijpelijke, herbruikbare dataproducten.
+Je stemt definities af met betrokken collega’s, documenteert je dataproducten en automatiseert datakwaliteitstesten. Veiligheid, privacy en performance neem je mee in je oplossing.
+Je bewaakt de dataprocessen die DEP beheert en verhelpt fouten en datakwaliteitsissues. Je kijkt ook hoe we problemen kunnen voorkomen.
+Je helpt teams die zelf dataproducten op ons platform bouwen. Je werkt actief aan kennisdeling en helpt teams aan de hand van best practices.
+Je beheert en verbetert ons dataplatform, met onder meer Snowflake, dbt en Terraform.
+Ons aanbod
+Bij ANWB krijg je de kans om directe impact te maken op één van de grootste transformaties binnen de financiële functie. Je werkt aan bedrijfskritische processen, moderne technologie en innovatieve oplossingen die onze leden en collega's ondersteunen. Daar staat tegenover:
+Bruto maandsalaris tussen € 3.644 en € 5.849 (o.b.v. 38 uur);
+Een eindejaarsuitkering (5,58%) en vakantiegeld (8%);
+Volop trainings-, opleidings- en ontwikkelingsmogelijkheden bij de ANWB Academie;
+Fit-budget van €700 per jaar voor persoonlijke ontwikkeling, vitaliteit en duurzame inzetbaarheid;
+Goede pensioenopbouw waarin ook je nabestaanden en arbeidsongeschiktheid volledig zijn meeverzekerd;
+Hybride werken én thuiswerkvergoeding van €2,45,- per dag;
+38 vrije dagen (25 vakantiedagen + 13 ADV) bij een 40-urige werkweek;
+Internetvergoeding van €35 per maand;
+Reiskostenvergoeding (Fiets of wandelend €0,23 per km, auto €0,20 per km tot 40 km woon-werk, OV 100%);
+Extra voordelen zoals ANWB-lidmaatschap, aanvullende (zorg)verzekeringen én korting op ANWB producten.
+Goed om te weten
+In 2027 verhuist ons hoofdkantoor in Den Haag naar de Juliana van Stolberglaan
+Midden in het Central Innovation District: tussen Den Haag Centraal en Laan van NOI. Deze verhuizing geldt alleen voor het hoofdkantoor in Den Haag; onze andere vestigingen, waaronder Harderwijk, Assen en Hoogeveen, blijven op hun huidige locatie.
+Ons team
+Binnen het Data Enablement Platform (DEP) werk je in een klein maar groeiend team. We werken binnen het ANWB-onderdeel dat zich richt op ledenervaring, digitale kanalen, CRM, merk en marketing. DEP zorgt voor het dataplatform en de dataproducten die teams binnen dit werkgebied nodig hebben of willen aanbieden aan de rest van de organisatie. De eerste usecases draaien op ons nieuwe dataplatform en teams kunnen met onze standaarden zelf dataproducten bouwen. Samen met twee data engineers en de Product Owner bepaal je welke usecases en platformverbeteringen jullie oppakken. We bespreken technische keuzes, reviewen elkaars werk en delen kennis. Je krijgt ruimte om zelfstandig oplossingen uit te werken en kunt met je collega’s sparren over de aanpak.
+Als achtergrond neem jij mee
+Je werkt zelfstandig en zoekt actief de samenwerking op, binnen en buiten je team. Je stelt vragen, doet voorstellen en communiceert proactief. Complexe onderwerpen kun je begrijpelijk uitleggen aan stakeholders uit verschillende disciplines. Verder heb je:
+Minimaal drie jaar ervaring als data engineer.
+Een stevige basis in SQL en datamodellering, en ervaring met Python en Git.
+Ervaring met Snowflake of een vergelijkbaar dataplatform.
+Ervaring met het opleveren van onderhoudbare oplossingen, met datakwaliteitstesten en documentatie.
+Kennis van data governance: definities, eigenaarschap en verantwoord datagebruik.
+Een goede beheersing van het Nederlands.
+Ervaring met dbt en Terraform is een pré.
+Volledige vacaturetekst bekijken
+ANWB
+Connecten
+Nederland zorgeloos en met plezier op weg helpen in een duurzame samenleving, daar staan we voor! Als trainee, starter of in je bijbaan maak je met jouw frisse blik blijvende impact op onze organisatie. Onze ambitie is groot: we willen het startpunt zijn voor alle Nederlanders om van huis en onderweg te gaan en de wereld te ontdekken! Maar dat kunnen we alleen bereiken door samen te groeien. Help je mee?
+Vrije tijd, Reizen & Toerisme
+Den Haag
+Actief in 1 land
+4.000 medewerkers
+50% mannen - 50% vrouwen
+Gemiddeld 42 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Data Engineer
+HANOS Internationale Horecagroothandel
+Apeldoorn, NL
+Data Engineer
+Croonwolter&dros
+Rotterdam, NL
+Data Engineer
+STACH-food
+IJsselstein, NL
+Data Engineer
+ANWB
+Den Haag, NL
+Data Engineer
+CGI
+Rotterdam, NL
+Data Engineer
+BEEQUIP
+Rotterdam, NL
+Data Engineer
+Vermaat Groep
+IJsselstein, NL
+Data Engineer
+Omgevingsdienst Brabant Noord
+'s-Hertogenbosch, NL
+Data Engineer
+ON THAT ASS
+Rosmalen, NL
+Data Engineer
+Beter Bed
+Uden, NL
+Data Engineer
+Axians
+Zaltbommel, NL
+Data Engineer
+Vattenfall
+Amsterdam, NL

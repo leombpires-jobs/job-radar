@@ -1,0 +1,88 @@
+Alle foto’s bekijken
+Aquablu
+Voedsel
+35 werknemers
+QA Automation & Pipeline Engineer (CI/CD Engineering)
+Baan
+•
+Amsterdam, NL
+Geplaatst 17 nov. 2026
+Vacature delen
+Werkervaring
+5 tot 8 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 65.000 - € 80.000 per jaar
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+QA Automation & Pipeline Engineer (CI/CD Engineering)
+Amsterdam, Netherlands
+🌊 Who are we?
+We're a smart hydration company rebuilding an industry that still runs on sugar water and single-use packaging.
+Filtered water, functional flavors, zero bottles. Still, sparkling, cold, and hot. All poured from one tap. We create hydration people want to reach for, starting with the workplace where we help teams thrive.
+As an AI-native company, we build at speed.
+Growing that fast and thriving comes down to our people. Our team is our biggest asset and one that we're proud of. We're committed to maintaining our vibrant culture as we continue to grow.
+The Role
+You'll build and own the test automation infrastructure behind Aquablu's quality team. This is an engineering role, not a test-execution role: you build the pipeline, the test rigs, and the automation framework that our embedded QA engineer and software QA engineer use to test at scale.
+Our engineering output is growing on two fronts at once. On the embedded side, firmware is in development across several product lines in parallel. On the digital side, AURA ships every week, and every change touches the wider platform. Manual testing can't keep pace with that. Automation can, and you're the one who makes it happen.
+You'll work as a multiplier for the quality team. Instead of adding a tester for every new workstream, we automate, so a small team can cover all of them. You turn test knowledge into automated, repeatable coverage that runs every time code changes, on both firmware and software.
+What You'll Do
+Pipeline & Infrastructure
+Take our early pipeline foundation and build it into a scalable, robust CI/CD system.
+Build and maintain the CI/CD runner, pre-merge tests, and triggered and nightly runs with trustworthy, captured results.
+Specify, set up, and maintain hardware-in-the-loop test rigs for automated embedded testing.
+Handle supporting infrastructure: log capture, result storage, pipeline triggers, and test-management tool integration.
+Automated Test Library
+Build the automation framework and test library together with the embedded and software QA engineers.
+Turn their manual test cases into automated, repeatable, maintainable tests.
+Decide with them what to automate first: stable, repetitive, high-value tests, not everything.
+Extend automated coverage across our firmware and our digital platform.
+You'll start with the pipeline architecture, then build out the automated test library.
+What You Bring
+You build frameworks the whole team can rely on and maintain, not ones only you understand. Having built a test-automation framework from a low baseline before, or having automated both embedded and software testing, sets you apart.
+You bring roughly 5 to 8 years in test automation or CI/CD engineering
+Test automation and CI/CD engineering experience: building and scaling pipelines, automated regression, and result capture.
+Experience turning an early-stage pipeline into scalable infrastructure.
+Hardware-in-the-loop or test-rig experience, or the hardware literacy to build and maintain rigs for embedded testing.
+Experience working with QA engineers to turn manual test cases into automated coverage.
+A pragmatic, risk-weighted approach: you automate what earns its place and stays maintainable.
+Comfort in a lean, fast-moving team where you own your area, and the habit of using AI tools every day.
+Why Aquablu?
+You'll build the foundation that lets quality scale at Aquablu, with real ownership from day one and a direct line to our firmware and digital engineering teams.
+💰 A yearly base salary between €65k and €80k (incl. 8% holiday allowance)
+🌴 26 paid holiday days
+📈 Equity through our Aquablu for All plan: everyone shares in what we're building
+🌱 Healthy (heavily discounted) lunches
+💪 Urban Sports Club membership
+🚀 Access to the Corporate Benefits platform for endless savings
+🚆 Travel compensation >10km
+👴 A pension plan by Zwitserleven
+💧 Endless amounts of our very own flavored water
+Volledige vacaturetekst bekijken
+Aquablu
+Connecten
+Hey there! At Aquablu - we’re transforming how you hydrate with our smart water dispensers. And the best part? We're doing it all without drowning the planet in plastic. 🌊🌎
+Our culture? Imagine a dynamic, vibrant, and bold team that’s always ready to dive into new challenges. We live by our values: we’re fearless in our pursuit of innovation, fresh in our approach to ideas, ambitious in our goals, honest in our actions, and curious about everything. ⭐
+Voedsel
+Amsterdam
+Actief in 16 landen
+35 medewerkers
+50% mannen - 50% vrouwen
+Gemiddeld 27 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+CI/CD Engineer
+Conclusion
+Nieuwegein, NL
+CI/CD Specialist - EMS Platform Team
+Capgemini
+Arnhem, NL

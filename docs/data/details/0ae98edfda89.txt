@@ -1,0 +1,100 @@
+Sterksen
+Staffing
+200 werknemers
+Java Backend Engineer
+Baan
+•
+Utrecht, NL
+Geplaatst 9 sep. 2026
+Vacature delen
+Werkervaring
+3 tot 7 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 4.500 - € 6.000 per maand
+Opleidingsniveau
+HBO
+Taalvereiste
+Nederlands (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Voor het Nationaal Dataportaal Wegverkeer (NDW) zoeken we een Medior Java Backend Engineer. NDW werkt aan een veiliger, bereikbaarder en duurzamer Nederland. Elke minuut verwerkt NDW grote hoeveelheden real-time verkeersdata, die worden ingezet voor verkeersmanagement, beleidsinformatie en datadiensten aan zowel publieke als private partijen. De datastromen waar je aan werkt zijn bedrijfskritisch voor NDW en zijn partners, waardoor jouw werk een directe maatschappelijke waarde heeft.
+Je komt terecht in een multidisciplinair DevOps-team met veel technische vrijheid. Het team werkt nauw samen met architecten, ontwikkelaars en data-afnemers om dataproducten van hoge kwaliteit te leveren. De cultuur kenmerkt zich door vrijheid en verantwoordelijkheid die samengaan, ruimte om te experimenteren met nieuwe tools en frameworks, en een gezonde dosis humor.
+Functie
+Als Medior Java Backend Engineer werk je mee aan de kern van het dataplatform: robuuste en schaalbare backend-services die miljoenen verkeersberichten per dag verwerken. Je ontwikkelt event-driven microservices met technologieën als Java, Spring Boot en Apache Kafka, en levert daarmee een directe bijdrage aan betrouwbare dataproducten op nationale schaal.
+Jouw focus ligt op de Dev in DevOps. Je ontwerpt, bouwt en onderhoudt microservices die verkeersdata transformeren, verrijken en beschikbaar maken. Daarnaast denk je mee over datamodellering, schema-evolutie en architectuur, en draag je actief bij aan de continue professionalisering en technische richting van het platform.
+Je werkzaamheden op een rij:
+Ontwikkelen en onderhouden van Java/Spring Boot microservices.
+Bouwen van Kafka Streams topologieën voor eventverwerking, deduplicatie en aggregaties.
+Modelleren van datacontracten in Avro, met beheer via de Schema Registry.
+Werken met PostgreSQL en Azure Blob Storage voor opslag en snapshots.
+Ontwerpen van schaalbare, testbare en onderhoudbare oplossingen in een Kubernetes-omgeving (AKS).
+Samenwerken met ops-engineers om CI/CD pipelines, monitoring en observability te verbeteren.
+Je werkt met een moderne event-driven stack waarin Apache Kafka, Avro, Spring Boot, Kubernetes en PostgreSQL een centrale rol spelen. Daarmee combineer je software engineering vakmanschap met de uitdaging van real-time streaming data op nationale schaal.
+Functie-eisen
+Wat je meebrengt:
+Een afgeronde HBO-opleiding in een relevante richting, bijvoorbeeld Informatica of Software Engineering.
+Ruime ervaring met Java en Spring Boot in productie-omgevingen.
+Ervaring met event-driven architecturen, bij voorkeur met Apache Kafka en Kafka Streams.
+Ervaring met werken in Kubernetes-omgevingen, bij voorkeur AKS.
+Een sterke focus op clean code, testbaarheid en schaalbaarheid.
+Affiniteit met of ervaring in Agile werken, bij voorkeur in een SAFe omgeving.
+Het vermogen om complexiteit te overzien en als sparringpartner in het team op te treden.
+Mooi meegenomen zijn ervaring of kennis op het gebied van PostgreSQL in data-intensieve applicaties, datamodellering en schema-evolutie, caching-oplossingen zoals Apache Ignite, CI/CD pipelines in Azure DevOps, observability tooling zoals Grafana, Prometheus en OpenTelemetry, authenticatie en security met OAuth2, JWT en TLS, cloud-native patterns en distributed systems, en het werken met GIS-data.
+Aanbod
+Een salaris tussen de €4500-€6000 euro bruto op basis van 36 uur
+25 vakantiedagen
+Mogelijkheid om hybride te werken
+Laptop van de zaak
+Reiskostenvergoeding
+Pensioenregeling
+Volledige vacaturetekst bekijken
+Sterksen
+Connecten
+Sterksen is een recruitmentbureau. Wij zoeken en selecteren de meest talentvolle kandidaten in de arbeidsmarkt. Deze kandidaten koppelen wij aan mooie organisaties uit ons klantportfolio. Dit doen we zowel voor vaste als voor tijdelijke posities, ongeacht de contractvorm. We zijn gespecialiseerd in de IT en Technology branches, maar inmiddels ook goed in de branches daarbuiten.
+Staffing
+Breda
+200 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior Java Backend Engineer
+Jumbo Supermarkten
+Veghel, NL
+Backend Engineer
+Tiqets.com
+Amsterdam, NL
+Backend Engineer
+Catawiki
+Amsterdam, NL
+Full Stack -, Frontend - en/of Java Backend developer
+CGI
+Rotterdam, NL
+Senior Backend Engineer
+SendCloud
+Eindhoven, NL
+Senior Backend Engineer
+Nebius
+Amsterdam, NL
+Senior Backend Engineer
+ANWB
+Den Haag, NL
+Senior Backend Engineer - Subscription Management
+Swapfiets
+Amsterdam, NL
+Senior Backend Engineer (PHP)
+Dyflexis
+Den Haag, NL
+Freelance Backend Engineer Java/Kotlin
+True Legends IT Professionals
+Rotterdam, NL
+Senior Backend Engineer - Operator Team
+Fastned
+Amsterdam, NL
+Senior Backend Engineer, AI Platform (Toqan)
+Prosus
+Amsterdam, NL

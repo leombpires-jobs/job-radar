@@ -1,0 +1,119 @@
+Naar overzicht
+Medior Java Developer - Facet
+Dienst Uitvoering Onderwijs (DUO)
+Groningen
+- route
+Hbo bachelor
+36 uur
+Schaal 10 / €3.496 - €5.535 (bruto)
+ICT
+Solliciteren
+Bewaar vacature: Medior Java Developer - Facet
+Print
+Kenmerk: 84039, Plaatsingsdatum: 27 november 2026
+Solliciteer voor 4 januari 2027
+Medior Java Developer - Facet
+Dienst Uitvoering Onderwijs (DUO)
+Bewaar vacature: Medior Java Developer - Facet
+Solliciteren
+voor 4 januari 2027
+Op deze pagina:
+Dit ga je doen
+Dit krijg je
+Dit bieden we nog meer
+Dit vragen wij
+Hier kom je te werken
+Bijzonderheden
+Over de functiegroep
+Stel gerust je vraag
+Dit ga je doen
+Ruim 1,4 miljoen keer per jaar maakt iemand in het vo, het mbo of het NT2-onderwijs een toets of examen via Facet. Voor leerlingen, studenten en nieuwe Nederlanders is dat een spannend moment, en juist dan moet de applicatie stabiel draaien, veilig zijn en elke uitkomst correct verwerken. Als Medior Java Developer bij Dienst Uitvoering Onderwijs (DUO) bouw je mee aan dat platform, met Java en Spring Boot als basis. Er zijn twee plekken, elk in een ander DevOps-team, en in allebei denk je mee over hoe het platform er over een paar jaar uitziet.
+Jouw rol
+Kandidaten maken hun digitale toetsen in Facet met beeld, geluid, video en interactieve opdrachten. Als Medior Java Developer ontwerp, bouw en test je de Java-applicaties en componenten die dat mogelijk maken, in de cloudomgevingen van Facet. Je werkt met Spring Boot-microservices en Spring Cloud, met PostgreSQL, Cassandra en Kafka, en met de Operaton BPMN-engine waarin de bedrijfsprocessen draaien. Aan de voorkant staat een webapplicatie in Angular en TypeScript. Via REST-services wisselt Facet geautomatiseerd gegevens uit met onderwijsinstellingen, zodat toetsmomenten ingepland worden en resultaten beschikbaar komen.
+Een groot deel van je werk gebeurt vóór de livegang. De Product Owner bepaalt wat er gebouwd wordt, en jij lost de technische puzzel op die daarachter zit. Daarbij houd je de beheerbaarheid en onderhoudbaarheid van de software steeds in het oog. Je bouwt binnen de afgesproken kaders en architectuur, en je stemt je keuzes af met je teamleden en het domein. Zie je dat de architectuur ergens moet veranderen, dan signaleer je dat en denk je mee over het wijzigingsvoorstel.
+Gaat er iets mis, dan pak je het incident op. Je zoekt de oorzaak uit en zorgt via change- en problemmanagement dat het niet opnieuw gebeurt. Op de momenten dat het er echt op aankomt, moet de software stabiel blijven, en daar bouw je vanaf het begin op.
+In je DevOps-team schakel je steeds met je collega's, en de vijf teams van Facet werken projectmatig met elkaar samen. Je werkt mee aan lopende en aankomende projecten en aan nieuwe oplossingen in een omgeving die voortdurend in beweging is. Nieuwe technologie vind je interessant, en je denkt graag mee over de toekomst van het platform.
+Dit krijg je
+Schaal 10
+€3.496 - €5.535 (bruto)
+Arbeidsovereenkomst voor onbepaalde tijd
+36 uur
+Het salaris is gebaseerd op een werkweek van 36 uur.
+Dit bieden we nog meer
+Wij vinden het belangrijk dat je jouw werk goed met jouw privéleven kunt combineren. Diverse verlofregelingen, zoals ouderschapsverlof, en flexibele werktijden dragen bij aan een goede balans. Daarnaast bieden we je ook andere aantrekkelijke arbeidsvoorwaarden, zoals:
+een Individueel Keuzebudget (IKB) van 16,5% van je bruto jaarsalaris, voor bijvoorbeeld de aflossing van je studieschuld, een (elektrische) fiets inclusief accessoires, verduurzaming van je woning, extra verlof of andere fiscaalvriendelijke doelen
+omruilen van belangrijke feestdagen zonder dat je daar een vrije dag voor hoeft op te nemen
+volledige vergoeding van je ov-reiskosten. Reis je met de auto? Dan geldt een kilometervergoeding
+een pensioenregeling bij ABP
+studiemogelijkheden voor je ontwikkeling
+de mogelijkheid om te sporten via bedrijfsfitness
+Dit vragen wij
+Je hebt een stevige basis als Java-ontwikkelaar en voelt je thuis in een agile team. Voor deze rol als Medior Java Developer neem je in elk geval mee:
+• Minimaal 3 jaar werkervaring met Java en Spring Boot
+• Ervaring met werken in een agile/Scrum-team
+• Ervaring met REST-services en JSON:API of OpenAPI
+• Ervaring met Hibernate/JPA
+• Kennis van Maven, GitLab CI/CD en Nexus of Artifactory
+• Je communiceert makkelijk en helder in het Nederlands, in woord en geschrift
+Daarnaast is het mooi meegenomen als je ervaring of kennis hebt van:
+• Angular en TypeScript
+• Operaton of Camunda (BPMN)
+• Autorisatie met OAuth, public key cryptografie en mTLS
+• Docker, Elasticsearch en Kibana
+• Geautomatiseerde E2E-tests op basis van functionele testscenario's, met Cucumber en/of Playwright
+Hier kom je te werken
+Meer over DUO/DFS-ICT
+Facet is het platform voor digitale toetsing en examinering dat DUO ontwikkelt in opdracht van het College voor Toetsen en Examens (CvTE). Het ondersteunt het hele proces. Toetsleveranciers leveren examens aan, het CvTE controleert en accordeert ze en DUO zorgt voor vrijgave en planning. Daarna worden ze via Facet afgenomen, beoordeeld en geanalyseerd. Instellingen in het vo, het mbo en het NT2-onderwijs werken ermee.
+Facet draait op eigen infrastructuur bij ODC-Noord. Daardoor beslist het domein zelf over inrichting, monitoring en tooling. Het domein valt onder de businesseenheid Examens en bestaat uit vijf DevOps-teams die agile werken en projectmatig samenwerken. De twee plekken zijn in verschillende teams.
+Over Dienst Uitvoering Onderwijs (DUO)
+Bij de Dienst Uitvoering Onderwijs (DUO) werk jij aan momenten die ertoe doen. Denk aan het starten met een studie, slagen voor een examen of het behalen van een diploma dat telt. Grote kans dat je ons al kent van één van die stappen.
+Samen met duizenden collega’s zorgen we ervoor dat studenten, onderwijsinstellingen en inburgeraars op ons kunnen rekenen. We regelen studiefinanciering, organiseren examens en erkennen diploma’s. Ook helpen we onderwijsinstellingen bij het uitwisselen van gegevens, het werken met onze systemen en het regelen van de financiering van onderwijs.
+In ons werk denken we steeds vanuit de mensen die onze diensten gebruiken. We zorgen voor duidelijke informatie en betrouwbare dienstverlening, zodat mensen verder kunnen met hun studie, werk of toekomst.
+We werken voor mensen in heel Nederland. Daarom vinden we het belangrijk dat verschillende achtergronden en perspectieven samenkomen in onze organisatie. Zo begrijpen we beter wat mensen nodig hebben en kunnen we onze dienstverlening blijven verbeteren. Daarom staan alle vacatures ook open voor mensen uit het doelgroepregister van de Banenafspraak. Meer weten? Kijk hier voor meer informatie.
+Bijzonderheden
+• We vinden gelijke kansen belangrijk. Daarom vragen we geen motivatiebrief. Alle kandidaten beantwoorden dezelfde vragen in het sollicitatieformulier. Zo beoordelen we iedereen op een eerlijke en vergelijkbare manier, op basis van CV en antwoorden.
+• Bij de Rijksoverheid beschrijft het Kwaliteitsraamwerk Informatievoorziening (KWIV) eenduidige kwaliteitsprofielen voor alle IV-professionals. KWIV bestaat uit een aantal kwaliteiten (KWIV)-profielen, waarbij per KWIV-profiel specifieke competenties, kennis en trainingen zijn geformuleerd. Elke IV-functie is te koppelen aan één (best passend) KWIV-profiel, dat beschrijft wat de IV-professional zou moeten kunnen en kennen. Het KWIV profiel van deze functie is Applicatie ontwikkeling. De inhoud van de functie wijkt niet af van wat er in de vacaturetekst is opgenomen.
+• We ontvangen graag je reactie uiterlijk op 3 januari 2027.
+• Controleer regelmatig je ongewenste/spam e-mailmap. Het kan voorkomen dat mailwisseling vanuit DUO in deze map(pen) terechtkomt.
+• Ben je een intermediair? Wij werven zelf of met onze vaste partners via het Rijksinkoopstelsel. Acquisitie is niet gewenst.
+Over de functiegroep Senior Medewerker Iv
+Door het Functiegebouw Rijk worden medewerkers en leidinggevenden geholpen bij het maken van resultaat- en ontwikkelafspraken in functioneringsgesprekken en krijgt men inzicht in de loopbaanmogelijkheden binnen de Rijksoverheid.
+Meer informatie op Functiegebouw Rijksoverheid
+Stel gerust je vraag
+Meer informatie over deze vacature
+Wieger van der Zee (manager)
+wieger.vanderzee@duo.nl
+06-29579780
+Meer informatie over de sollicitatieprocedure
+Ruth Collé (recruiter)
+ruth.colle@duo.nl
+06-25769464
+Solliciteren
+Dienst Uitvoering Onderwijs (DUO) nodigt je uit op hun site te solliciteren. Via onderstaande knop verlaat je deze site en ga je direct naar het sollicitatieformulier. Het Rijk hecht waarde aan een diverse en inclusieve organisatie. Werken in divers samengestelde teams maakt ons effectiever, innovatiever en het werk leuker. Eenieder wordt daarom uitgenodigd te solliciteren.
+Solliciteren op externe site
+Relevante vacatures
+Medior DevOps Engineer Linux en Java - Facet (digitale examens)
+Dienst Uitvoering Onderwijs (DUO)
+Groningen
+Hbo
+32 - 36 uur
+Schaal 10
+€3.496 - €5.535 (bruto)
+Bekijk de vacature
+Frontend Developer Angular
+Dienst Uitvoering Onderwijs (DUO)
+Groningen
+Hbo
+32 - 36 uur
+Schaal 10, Schaal 11
+€3.496 - €6.275 (bruto)
+Bekijk de vacature
+Senior Tester (Data en DWH)
+Dienst Uitvoering Onderwijs (DUO)
+Groningen
+Hbo
+32 - 36 uur
+Schaal 11
+€4.132 - €6.275 (bruto)
+Bekijk de vacature
+Scroll naar de top van de pagina
