@@ -132,5 +132,19 @@
   "gone": 79,
   "back": 12,
   "baseline": 0
+ },
+ {
+  "run_at": "2026-12-01T10:26:24+00:00",
+  "duration_s": 1,
+  "problems": [
+   "Manpower (50 km): empty - from your computer 2026-12-01 10:22: no job links found - page layout may have changed",
+   "Scania via Randstad: fail - from your computer 2026-12-01 10:22: net::ERR_CONNECTION_RESET on https://www.randstad.nl/werken-bij/scania",
+   "GKN Fokker via Randstad (search 'fokker'): fail - from your computer 2026-12-01 10:22: net::ERR_CONNECTION_RESET on https://www.randstad.nl/vacatures?zoekterm=fokker"
+  ],
+  "active": 6761,
+  "new": 40,
+  "gone": 53,
+  "back": 10,
+  "baseline": 0
  }
 ]

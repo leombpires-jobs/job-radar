@@ -1,0 +1,139 @@
+Naar overzicht
+Azure Architect
+Ministerie van Volksgezondheid, Welzijn en Sport
+'s-Gravenhage
+- route
+Hbo, Wo
+32 - 36 uur
+Schaal 13 / €5.353 - €7.956 (bruto)
+Documentatie en Informatievoorziening, ICT
+Solliciteren
+Bewaar vacature: Azure Architect
+Print
+Kenmerk: 5ead90b9, Plaatsingsdatum: 1 december 2026
+Solliciteer voor 16 december 2026
+Azure Architect
+Ministerie van Volksgezondheid, Welzijn en Sport
+Bewaar vacature: Azure Architect
+Solliciteren
+voor 16 december 2026
+Op deze pagina:
+Dit ga je doen
+Dit krijg je
+Dit vragen wij
+Hier kom je te werken
+Over de functiegroep
+Stel gerust je vraag
+Dit ga je doen
+Functiebeschrijving
+Ben jij een ervaren architect die energie haalt uit het vormgeven van een toekomstbestendige data-omgeving? Heb je affiniteit met Azure, Databricks en het verbinden van technische oplossingen met organisatiebehoeften? Wil je de spil zijn tussen innovatieve data-initiatieven en een robuuste, veilige architectuur binnen het VWS Datalab?
+Dan is de functie van Azure architect bij het Ministerie van Volksgezondheid, Welzijn en Sport (VWS) iets voor jou!
+Wat ga je doen als Architect?
+VWS heeft het Datalab opgezet met als doel een technische oplossing te bieden waar verschillende data-initiatieven vanuit het hele kerndepartement een plek hebben. Deze omgeving is ingericht als een veilige en kostenefficiënte oplossing voor verschillende data-initiatieven. Doordat meerdere directies gebruik maken van het Datalab, ontstaat ook de mogelijkheid tot gewenste samenwerking van verschillende data-experts. Als architect werk je nauw samen met de directies, collega data-experts en het externe beheer- en ontwikkelteam.
+Je werkt aan de verdere ontwikkeling van de Azure-omgeving van het VWS Datalab, waarbij je zorgt voor een robuuste en schaalbare architectuur volgens het hub en spoke principe. Je stelt kaders op om de de kwaliteit en consistentie van dataproducten te borgen en faciliteert de implementatie van nieuwe data-initiatieven. Daarnaast fungeer je als sparringpartner voor collega’s: je deelt kennis over Databricks, helpt bij het ontwerpen van pipelines en biedt praktische ondersteuning bij vraagstukken rondom API’s, SQL en Python. Je zorgt ervoor dat de technische oplossingen aansluiten bij de behoeften van gebruikers en bestuurders en draagt bij aan een cultuur waarin data veilig, efficiënt en toegankelijk is. Ons doel is om data betrouwbaar, veilig (AVG-proof) en in lijn met overheidsstandaarden (zoals NORA en DGB) beschikbaar te stellen. Jij zorgt ervoor dat we voldoen aan BIO-compliance en andere specifieke eisen die gelden binnen de overheid.
+Jouw taken:
+Het verder vormgeven van een toekomstbestendige visie en roadmap voor de doorontwikkeling van de technische basis, met oog voor innovatie, beveiliging, schaalbaarheid en kostenefficiëntie;
+signaleren van verbeter- en innovatiekansen;
+afstemmen en bewaken van architectuurprincipes;
+aantoonbaar werken met Infrastructure as Code (IaC);
+zorgdragen voor complete en overzichtelijke documentatie;
+positioneren van het Datalab als centraal platform voor data-initiatieven binnen VWS;
+hergebruik van oplossingen stimuleren.
+Wie zoeken we?
+We zoeken een sociale collega met visie op het gezamenlijk werken in één omgeving. Mensen meenemen in de architectuurprincipes, het begeleiden van toekomst gerichte centrale ontwikkelingen en collega’s technisch ondersteunen is wel aan jou besteed. Je hebt een praktische instelling: je kunt niet alleen ontwerpen, maar ook de handen uit de mouwen steken als dat nodig is.
+Functie-eisen
+Aantoonbare ervaring als Azure systeemarchitect, bij voorkeur binnen de rijksoverheid;
+Aantoonbare ervaring met Azure en Databricks;
+Ervaring met het begeleiden van gebruikers en bestuurders, waarbij je complexiteit vertaalt naar heldere oplossingen;
+Ervaring binnen overheidscontext (en kaders) is een pré.
+Je beheerst de Nederlandse taal op minimaal B2-niveau, zowel mondeling als schriftelijk. Dit is noodzakelijk om effectief af te stemmen met interne stakeholders en technische vraagstukken helder toe te lichten aan gebruikers, collega's en bestuurders.
+Je bent een technisch sterke architect die graag kennis deelt en collega’s helpt groeien. Je hebt oog voor detail, maar ziet ook het grotere plaatje: hoe data-initiatieven bijdragen aan de missie van VWS: Samen gezond, fit en veerkrachtig. Je werkt graag in een dynamische omgeving waar innovatie en samenwerking centraal staan. En bovenal: je hebt plezier in het oplossen van complexe vraagstukken en het meedenken over de toekomst van datagedreven werken binnen de overheid.
+Dankzij je sterke communicatieve vaardigheden bouw je snel een netwerk op, zowel binnen als buiten de organisatie.
+Wil jij samen met ons werken aan een efficiënte en toekomstbestendige datavoorziening binnen VWS? Solliciteer dan vandaag nog!
+Bij VWS werken we aan een inclusieve organisatie waarin iedereen zich welkom voelt. Voldoe je niet aan alle functie-eisen, maar denk je wel een waardevolle bijdrage te kunnen leveren? Dan nodigen we je nadrukkelijk uit om te solliciteren.
+Over het VWS Datalab
+Het VWS Datalab is dé centrale Azure/Databricks-omgeving waar verschillende directies van het ministerie van Volksgezondheid, Welzijn en Sport (VWS) hun dataproducten ontwikkelen en beheren. Ons doel is een gestroomlijnde, veilige en betrouwbare data-omgeving waarin informatie eenvoudig gedeeld en benut kan worden. We streven naar uniformiteit in werkwijzen, zodat data-initiatieven naadloos aansluiten op de behoeften van de organisatie.
+De huidige dataproducten staan in ADF, sequal en databricks. Het afgelopen half jaar is een nieuwe databricks omgeving opgezet en is de keuze gemaakt om te werken via een hub-spoke oplossing. De komende tijd gaan we verder met het opzetten van verdere generieke oplossingen zoals pipelines, API's en een data-catalog.
+Daarnaast werken we aan de implementatie van het federatief datastelsel (FDS), om data-uitwisseling nog efficiënter en gestandaardiseerd te maken. Als Azure Architect speel jij een sleutelrol in deze ontwikkeling: jij zorgt ervoor dat de architectuur hierop voorbereid is en dat nieuwe initiatieven hierin passen.
+We zijn op zoek naar een Azure Architect die de referentiearchitectuur van het VWS Datalab door ontwikkelt en bewaakt, zodat diverse data-initiatieven soepel landen in de Azure-omgeving. Jij zorgt voor een robuuste opzet met aandacht voor datadeling, beheer, informatiebeveiliging en portabiliteit. Daarnaast begeleid je data-initiatieven van andere directies en fungeer je als vraagbaak voor collega’s op het gebied van Databricks, pipelines, API’s, SQL en Python, zodat de datagedreven ambities van VWS vorm krijgen.
+De komende periode liggen er concrete opgaven, zoals het afronden van de inrichtingskeuzes voor het hub-spoke-model, het verder uitwerken van herbruikbare oplossingen en het ontwikkelen van een oplossing voor generieke API-koppelingen. Daarnaast onderzoek je samen met collega’s welke rijksbrede mogelijkheden er zijn om de soevereiniteit van het Datalab verder te versterken.
+Je maakt onderdeel uit van het team Informatiemanagement (IM), onderdeel van de afdeling Informatievoorziening (IV) dat valt onder de directie Organisatie, Bedrijfsvoering en Personeel (OBP).
+Meer over jouw toekomstige directie
+De directie Organisatie, Bedrijfsvoering en Personeel (OBP) laat VWS beter presteren. Doordat OBP zich richt op de organisatie, bedrijfsvoering en personeel kunnen onze collega’s zich richten op hun taak. Zo maken wij het verschil.
+De directie OBP bestaat uit de volgende afdelingen:
+Personeel en Organisatie: richt en ondersteunt de ontwikkeling van de medewerkers, managers en organisatie van VWS door onder andere HR beleidsontwikkeling, advisering bij personele, arbeidsjuridische en integriteits-gerelateerde vraagstukken als ook recruitment, organisatie-advies en de afhandeling van administratieve p-processen.
+VWS Flex: koppelt concernbreed de vraag naar tijdelijk werk op prioritaire dossiers aan de beschikbare tijdelijke capaciteit. Daarmee levert VWS Flex een bijdrage aan het resultaatgericht en flexibel werken binnen VWS en het beperken van externe inhuur.
+Werkomgeving, Inkoop, Strategie en proces (WISP): is verantwoordelijk voor de implementatie van rijksbrede kaders bij VWS en voor specifieke kaderstelling en specialistische advisering ten behoeve van het VWS-bestuur en de VWS-onderdelen op het gebied van facilitair, huisvesting en inkoop. Ook geeft WISP gevraagd en ongevraagd advies op het gebied van rijksbrede bedrijfsvoering (Strategisch Advies). In opdracht van de directie Financieel Economische Zaken (FEZ) voert het tweedelijns activiteiten uit op het gebied van kwaliteit en procesbeheersing (Kwaliteit Proces & Advies).
+Informatievoorziening: ondersteunt het kerndepartement en dienstonderdelen in de informatiebehoefte, inclusief kaderstelling en toetsing in samenwerking met de directie Informatiebeleid. Het beheert applicaties en verzorgt toegang tot- en beheer van informatie. Informatievoorziening bestaat uit de teams CIO-Kern/Informatiemanagement, Kennisplein, I-team (functioneel beheer) en het programma Open Overheid.
+Bedrijfsbureau: ondersteunt de primaire processen van de directie, zoals bedrijfsvoering en ondersteuning, evenementenbureau, communicatie, inkoop, financiën & control en chauffeursdiensten.
+Overige arbeidsvoorwaarden
+Naast je salaris ontvang je nog veel meer. Bijvoorbeeld:
+Een individueel keuzebudget (IKB) waarmee je een deel van je arbeidsvoorwaarden zelf kunt samenstellen. Zo kun je bijvoorbeeld een deel van je salaris eerder laten uitbetalen of extra verlofuren kopen.
+Voor een deel vanuit huis werken als je functie dat toelaat.
+Veel mogelijkheden om jezelf te ontwikkelen. Zowel binnen je baan als op persoonlijk gebied.
+Je krijgt een OV-chipkaart waarmee je reist voor je woon-werkverkeer. Met deze kaart reis je ook door heel Nederland als je voor het werk op pad gaat.
+Bijzonderheden
+Meer weten over de functie of eerst eens kennismaken met een directe collega? Bel gerust met Rinske Moesman, op 06-15941337 of mail via rg.moesman@minvws.nl.
+Omdat je in deze functie met vertrouwelijke informatie werkt, kunnen we tijdens de sollicitatieprocedure om referenties vragen en heb je om in dienst te treden een Verklaring Omtrent het Gedrag nodig;
+Ben je een verplichte van werk naar werk-kandidaat? Dan vragen wij je om een kopie van je aanwijzingsbrief mee te sturen bij je sollicitatie;
+VWS zet zich in om medewerkers in dienst te nemen die onder de doelgroep van de Wet Banenafspraak vallen. Sta jij geregistreerd in het doelgroepregister, dan nodigen we ook jou uit om te reageren. Lees meer informatie op werkenbijvws.nl. Heb je vragen over de Banenafspraak? Neem dan contact op met de adviseur Banenafspraak, de heer Gil Levy-de Graaf (06-21485312 of g.levy@minvws.nl).
+Je kunt jouw sollicitatie richten aan Wim Westland, Afdelingshoofd Informatievoorziening;
+Een functiegericht assessment kan deel uitmaken van de selectieprocedure;
+Ben je al in vaste dienst van het Rijk en heb je een vaste aanstelling, dan kun je op basis van je vaste aanstelling ook bij ons in dienst treden;
+De daadwerkelijke inschaling van het salaris is afhankelijk van de relevante werkervaring die je meebrengt;
+Om een nog beter (of aanvullend) beeld van jouw ervaring, kennis en competenties te verkrijgen, kan het zijn dat we je openbare informatie op LinkedIn raadplegen.
+Dit krijg je
+Schaal 13
+€5.353 - €7.956 (bruto)
+Arbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd
+12 maanden
+32 - 36 uur
+Het salaris is gebaseerd op een werkweek van 36 uur.
+Dit vragen wij
+Zie vacaturetekst
+Hier kom je te werken
+Over Ministerie van Volksgezondheid, Welzijn en Sport
+VWS werkt aan een gezond, fit en veerkrachtig Nederland. Ruim 6.700 mensen zetten zich in voor goede en betaalbare zorg en ondersteuning, een gezonde levensstijl, voldoende beweging, (top)sportvoorzieningen en goede voeding. Ons werk is betekenisvol, wat maakt dat onze mensen hun baan écht leuk vinden. Dat zorgt voor een goede sfeer, waarbij je vrijheid hebt in je werk. We willen dat iedereen wordt gezien, gehoord en gewaardeerd in een veilige werkomgeving.
+Het werk is nooit saai, want we moeten voortdurend vernieuwen en met oplossingen komen. Hierbij denken we niet alleen vanuit onszelf. We luisteren ook goed naar de mening van anderen. We vinden het daarom belangrijk dat jij jezelf kunt zijn en je mening durft te geven. Zo leren we van elkaar. Want we kunnen het niet alleen. We werken daarom samen met partners, andere ministeries, professionals uit de zorg en natuurlijk inwoners van Nederland.
+Bij het beleidsdepartement van VWS werken ruim 2.000 mensen. Daarnaast werken nog eens 4.700 mensen bij de concernpartners van VWS. Zoals het Rijksinstituut voor Volksgezondheid en Milieu (RIVM), de Nederlandse Sportraad en de Inspectie Gezondheidszorg en Jeugd (IGJ). Ook zijn we verantwoordelijk voor een aantal zelfstandige bestuursorganen. Zoals het Zorginstituut, de Dopingautoriteit en het College Beoordeling Geneesmiddelen.
+Samen beter. Doe je mee?
+Over de functiegroep Expert Iv
+Door het Functiegebouw Rijk worden medewerkers en leidinggevenden geholpen bij het maken van resultaat- en ontwikkelafspraken in functioneringsgesprekken en krijgt men inzicht in de loopbaanmogelijkheden binnen de Rijksoverheid.
+Meer informatie op Functiegebouw Rijksoverheid
+Stel gerust je vraag
+Meer informatie over deze vacature
+Rinske Moesman
+rg.moesman@minvws.nl
++31 6 15941337
+Meer informatie over de sollicitatieprocedure
+Werken bij VWS
+werkenbijvws@minvws.nl
+Solliciteren
+Ministerie van Volksgezondheid, Welzijn en Sport nodigt je uit op hun site te solliciteren. Via onderstaande knop verlaat je deze site en ga je direct naar het sollicitatieformulier. Het Rijk hecht waarde aan een diverse en inclusieve organisatie. Werken in divers samengestelde teams maakt ons effectiever, innovatiever en het werk leuker. Eenieder wordt daarom uitgenodigd te solliciteren.
+Solliciteren op externe site
+Relevante vacatures
+Data-analist (doelgroep Banenafspraak)
+Ministerie van Volksgezondheid, Welzijn en Sport
+'s-Gravenhage
+Hbo
+24 - 36 uur
+Schaal 10
+€3.496 - €5.535 (bruto)
+Bekijk de vacature
+Senior beleidsmedewerker Secundair datagebruik
+Ministerie van Volksgezondheid, Welzijn en Sport
+'s-Gravenhage
+Wo
+32 - 36 uur
+Schaal 13
+€5.353 - €7.956 (bruto)
+Bekijk de vacature
+Information Security Officer (ISO)
+Ministerie van Volksgezondheid, Welzijn en Sport
+'s-Gravenhage
+Wo
+32 - 36 uur
+Schaal 12
+€4.818 - €7.094 (bruto)
+Bekijk de vacature
+Scroll naar de top van de pagina
