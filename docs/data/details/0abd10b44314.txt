@@ -1,0 +1,119 @@
+Alle foto’s bekijken
+NPO
+Media
+550 werknemers
+Cloud Engineer (m/v/x)
+Baan
+•
+Hilversum, NL
+Geplaatst 29 nov. 2026
+Vacature delen
+Werkervaring
+2 tot 5 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 3.449 - € 5.056 per maand
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Nederlands (Vloeiend)
+Deadline
+4 januari 2027
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Werken bij de NPO betekent samen bouwen aan een sterke publieke omroep in Nederland. Een publieke omroep die voortdurend in ontwikkeling is en meebeweegt met de behoeften van ons publiek.
+Als Cloud Engineer (m/v/x) kom je terecht bij NPO Hosting & Streaming. Dit team werkt gedreven aan een robuuste webhosting- en streaminginfrastructuur waarmee de NPO en omroepen het complete media-aanbod beschikbaar maken voor het Nederlandse publiek. Met jouw werk maak je maatschappelijke impact.
+Hilversum
+Directie Technologie & Operations
+Dit ga je bij ons doen
+Je komt te werken in een betrokken Hosting & Streaming team met veel kennis en ruime ervaring op het gebied van hosting. Het team telt momenteel zes collega’s die de continuïteit en hoge beschikbaarheid van de dienstverlening waarborgen.
+Je bent medeverantwoordelijk voor de opzet, het beheer en de verdere ontwikkeling van onze cloud- en hostinginfrastructuur, waaronder AWS, Europese cloudoplossingen, Red Hat OpenShift (Kubernetes) en de maatwerkproducten die we binnen het team ontwikkelen en onderhouden.
+Je ondersteunt je collega’s van NPO Start, NPO Luister, vele andere teams, en alle publieke omroepen met hun cloud-vraagstukken, klein en groot. Je deelt je kennis over onder andere het verhogen van schaalbaarheid, het verminderen van kosten en het in gebruik nemen van nieuwe services.
+Je volgt nieuwe ontwikkelingen op het gebied van cloudhosting op de voet en gebruikt de opgedane kennis om de hostingdienstverlening binnen de NPO continu naar een hoger plan te tillen. Je vertaalt deze nieuwe ontwikkelingen en wensen van stakeholders naar verbeteringen en implementeert nieuwe features zo geautomatiseerd mogelijk.
+Je werkt nauw samen met het team aan het onderhouden en verbeteren van onze infrastructuur. Je ontwikkelt volgens de Infrastructure-as-Code- en GitOps-principes. Je documenteert werkprocessen zodat je collega’s deze ook kunnen volgen. Zij doen uiteraard hetzelfde voor jou.
+Samen met je collega’s ga je op termijn mee rouleren in een 7x24 uur bereikbaarheids­systeem, en lever je 1e en 2e lijns support op de producten van Hosting & Streaming.
+Hier herken je jezelf in
+Je hebt uitgebreide ervaring met de AWS public cloudomgeving als solutions architect en kan dit idealiter aantonen met certificering.
+Je hebt ervaring met het beheer van een AWS Organization en IAM/Identity Center.
+Je hebt een aantal jaar ervaring met infrastructure as code in AWS (liefst Terraform, maar dit kan eventueel ook CDK zijn). Het is fijn als jij niet alleen beheer en deployment van deze IaC hebt gedaan, maar ook nieuwe modules en nieuwe stukken infrastructuurcode kan aanmaken.
+Je hebt kennis van, of interesse in, private cloudomgevingen en virtualisatieplatformen.
+Je hebt kennis van Kubernetes en idealiter heb je een certificering hiervan.
+Je hebt ervaring met het beveiligen van cloudomgevingen.
+Je bent graag met je collega’s in gesprek om hun wensen op te halen, vertaalt ze samen met je team in robuuste technische oplossingen en helpt deze bouwstenen te implementeren in het huidige platform.
+Je hebt ervaring met automatiserings- en versioningtools als Terraform, Ansible en Git.
+Je bent gericht op operations, thuis in monitoring- en loggingtools zoals Grafana, Prometheus en Loki.
+Je bent bereid om buiten kantoortijden samen met het team bereikbaarheidsdiensten te draaien en noodzakelijke werkzaamheden uit te voeren.
+Je beheerst de Nederlandse taal in woord en geschrift op B1/B2-niveau.
+Als Cloud Engineer heb je een proactieve houding, ben je leergierig, assertief en werk je graag zowel zelfstandig als in teamverband.
+Mocht je (nog) niet voldoen aan alle bovenstaande punten, maar ben je bereid jezelf daarin te willen ontwikkelen, horen wij graag je motivatie!
+Onze Tech Stack en Tools
+Hosting & Streaming blijft innoveren en werkt met een uiteenlopende tech stack en tooling, waaronder:
+AWS, waaronder CloudFront, S3, Aurora en Lambda;
+Europese Cloud: Scaleway;
+containerhosting: OpenShift/Kubernetes en Ceph storage;
+virtualisatietechnologie: Proxmox;
+automatiserings- en versioningtools: Terraform, Ansible en Git;
+monitoring- en loggingtools: Grafana, Prometheus, Alertmanager en Loki;
+Linux-distributies: CoreOS, CentOS en Debian.
+We hechten er waarde aan om de door ons gebruikte technologie tot op detail te (leren) begrijpen. Zo kunnen we optimaal gebruik maken van in de markt verkrijgbare en open source-oplossingen en daar zelfstandig uitstekende support op leveren. Waar nodig, schakelen we de hulp van leveranciers in.
+Arbeidsvoorwaarden
+Bij de NPO werken we hybride en kennen we flexibele werktijden;
+je ontvangt een vaste eindejaarsuitkering van 6% over het jaarsalaris;
+je krijgt 200 vakantie-uren (op basis van 36 uur);
+wij hebben een NPO Academy zodat je jezelf verder kunt ontwikkelen.
+De functie van Cloud Engineer wordt voor 36 uur per week ingevuld. De functie kent een salaris tussen € 3.449 en € 5.056 bruto per maand op basis van 36 uur. We schalen in op basis van opleiding, ervaring en hanteren het principe van gelijke beloning voor gelijk werk (m/v/x). Het gaat om een vaste baan waarbij je start met een jaarcontract.
+asiya
+We werken samen aan een robuuste webhosting- en streaminginfrastructuur waarmee de NPO en omroepen het complete media-aanbod beschikbaar maken voor het Nederlandse publiek.
+Volledige vacaturetekst bekijken
+NPO
+Connecten
+NPO is open voor iedereen. Open, omdat wij geloven dat dit de basis is voor meer begrip. Begrip van zaken en begrip voor elkaar. Met content die nieuwsgierig maakt en prikkelt. Onafhankelijk van politiek en commercie. Omroepen en programmamakers zijn daarvan de bron, NPO verzorgt de programmering en distributie. Samen werken we continu aan vernieuwing en zoeken we de interactie met ons publiek. Op tv, radio, online en met events. Open, om 17 miljoen Nederlanders dichter tot elkaar te brengen.
+Media
+Hilversum
+Actief in 1 land
+550 medewerkers
+50% mannen - 50% vrouwen
+Gemiddeld 40 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Cloud Engineer
+Coolblue
+Rotterdam, NL
+Cloud engineer
+Heijmans
+Rosmalen, NL
+Cloud Engineer
+Capgemini
+Groningen, NL
+Cloud Engineer
+Sogeti
+Groningen, NL
+Cloud Engineer
+Info Support Nederland
+Veenendaal, NL
+Cloud engineer
+Enexis Groep B.V.
+'s-Hertogenbosch, NL
+Cloud Engineer
+VMI Group BV
+Epe, NL
+Cloud Engineer
+Cegeka
+Zoetermeer, NL
+Cloud Engineer
+Itility
+Eindhoven, NL
+Cloud Engineer
+Fellowmind
+Amersfoort, NL
+Senior Cloud Engineer
+Schuberg Philis
+Schiphol, NL
+Senior Cloud Engineer
+Futureproof Group
+Eemnes, NL

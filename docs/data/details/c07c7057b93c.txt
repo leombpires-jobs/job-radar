@@ -1,0 +1,116 @@
+Alle foto’s bekijken
+Roxit
+ICT
+240 werknemers
+Ai First Software Engineer
+Baan
+•
+Arnhem, NL
+Geplaatst 18 nov. 2026
+Vacature delen
+Werkervaring
+2 tot 5 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 3.000 - € 5.500 per maand
+Opleidingsniveau
+HBO
+Taalvereisten
+Engels (Vloeiend)
+Nederlands (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Wanneer is die brug aan groot onderhoud toe? Welk stuk riolering moet worden vervangen voordat het bezwijkt bij de volgende hoosbui? En waar zit het grootste risico als het budget niet voor alles toereikend is? Dit zijn de vragen waar gemeenten, provincies, waterschappen en aannemers elke dag voor staan. Ons innovatieve SaaS oplossing biedt hen de mogelijkheid om die vragen beantwoorden.
+Wij zoeken een software engineer die software bouwt zoals dat vandaag kan: met AI als de drijvende kracht van elke stap, van analyse en ontwerp tot code, test en beheer. Geen experiment aan de zijlijn, maar de manier waarop we werken.
+Ai First Software Engineer (productlijn Registratie)
+Wat ga je doen?
+Je stapt in op een moment dat er echt iets te bouwen valt.
+Een greep uit wat er op tafel ligt:
+Betrouwbare beheerdata
+Beslissingen over onderhoud en vervanging zijn zo goed als de data waarop ze rusten. Je bouwt aan validatie bij invoer en import, consistentieregels tussen objecten, een sluitende mutatiehistorie en herleidbaarheid van elke wijziging. Zo weet een beheerder niet alleen wat er in het systeem staat, maar ook dat het klopt, hoe actueel het is en waar het vandaan komt.
+De volgende generatie
+Een moderne frontend en architectuur op een platform waar klanten al jaren op draaien. Vernieuwen zonder het fundament te breken, en bestaande data zo migreren dat er onderweg niets verloren gaat of verandert.
+Geodata en standaarden
+Ruimtelijke data is de kern van ons product: geometrievalidatie, ruimtelijke afleiding op basis van gebiedslagen en koppelingen met landelijke standaarden en voorzieningen als BGT, CROW, GWSW, RIBX en KLIC/WIBON. Data die uit verschillende bronnen komt, moet op elkaar aansluiten en in sync blijven.
+Open en veilig koppelen
+Werken volgens Common Ground en de NL API Strategie, moderne authenticatie en autorisatie en een security-niveau dat past bij de publieke sector.
+AI in het product
+Hoe signaleren we automatisch onvolledige, verouderde of tegenstrijdige beheerdata? Hoe helpen we gebruikers om direct bij invoer de juiste gegevens vast te leggen? Hoe vertalen we duizenden datapunten naar een onderbouwd onderhoudsadvies? Jij onderzoekt, bouwt en bewaakt de kwaliteit.
+Legacy moderniseren
+Een deel van het platform is ruim tien jaar oud en wordt door vrijwel al onze klanten gebruikt. Met AI analyseer, documenteer, test en herstructureer je die code sneller en veiliger dan ooit kon.
+Wat breng je mee
+Je bent een toegewijde, proactieve developer met een analytische blik die energie krijgt van het bouwen van hoogwaardige softwareoplossingen. Je bent een doortastende gesprekspartner die samen met interne en externe stakeholders zoekt naar de juiste oplossing, waarbij je technische keuzes helder kunt uitleggen aan collega's en klanten. Je ontwerpt, ontwikkelt en test altijd security-bewust, waarbij je direct inzicht hebt in het effect van jouw werk op zaken als performance, onderhoudbaarheid en schaalbaarheid. Daarnaast kun je je goed inleven in de gebruiker; kennis van beheer openbare ruimte is hierbij mooi meegenomen, maar doe je anders vanzelf wel op.
+Daarnaast herken jij je in het volgende:
+Niveau: een afgeronde hbo-opleiding en/of aantoonbaar hbo werk- en denkniveau.
+Taalvaardigheid: Je bent communicatief vaardig in het Nederlands en Engels, en bent uitstekend in staat om vakkennis helder over te dragen.
+Adaptiviteit: je werkt al structureel met AI coding agents en kunt laten zien hoe. Hoe je werkt, vinden we daarin interessanter dan welke specifieke tools je kent.
+Ervaring: aantoonbare ervaring met .NET, PHP, full stack development, doordachte design patterns en sterke SQL-kennis. Daarnaast heb je een gedegen fundament in DevSecOps, CI/CD, OWASP en hosting binnen een SaaS-omgeving. Ervaring met geodata (bijvoorbeeld PostGIS of spatial SQL) is een duidelijke plus.
+Good to know: Je bent 32-40 uur per week beschikbaar. Hybride/remote werken is gebruikelijk binnen Roxit. Samen met je team stem je zelf jouw werkweek af voor een goede werk/privé balans. Je bent 1 a 2 keer per week aanwezig op onze locatie in Amersfoort en/of Zwolle. We vinden verbinding met het team en organisatie belangrijk.
+Wat je ervoor terug krijgt
+Bij Roxit werken we met 160+ collega's aan een betere maatschappij. Onze teams werken samen aan een premium gebruikerservaring, en Best-in-Class SaaS oplossingen voor burgers, bedrijven en de overheid! Maatschappelijke meerwaarde, innovatie, service & design staan centraal. Dit bereiken we als Agile organisatie met veel collegialiteit, enthousiasme, passie en eigenaarschap!
+Roxit Member pakket:
+We snappen dat je niet alleen kiest voor een rol, maar voor een plek waar je kunt groeien, impact maakt en jezelf kunt zijn. Daarom zijn we transparant over wat je van ons mag verwachten. Zo geloven we dat je het beste tot je recht komt als je de ruimte krijgt om je werk op jouw manier goed te doen. Daarom hebben we ons Roxit Member pakket zo ingericht dat het past bij verschillende levensfases, voorkeuren en ambities.
+Een salaris tussen de € 3.000,- en € 5.500,- bruto per maand (o.b.v. 40 uur), afhankelijk van je ervaring en wat je meebrengt. We zoeken voor dit team momenteel een specifiek kennis- en ervaringsniveau, maar de functie biedt een doorgroeiperspectief tot maximaal € 7.700.
+Een goede pensioenregeling via BeFrank.
+Flexibele werktijden en werkplek: jij organiseert je werk op een manier die werkt en je gaat aan de slag waar het voor jou het beste werkt: thuis of op één van onze locaties.
+27 vakantiedagen en 8% vakantiegeld. Daarnaast heb je de mogelijkheid om tot 12 dagen per jaar bij te kopen.
+NS Business Card voor woon-werk en zakelijke reizen.
+Fietsregeling (koop of lease met belastingvoordeel).
+Thuiswerkvergoeding per dag.
+Kies zelf een mobiele telefoon (budget €450 excl. btw) en een laptop zodat je alles hebt om goed te kunnen werken. Zoals een bijkomende maandelijkse bijdrage voor een e.v.t. thuiswerkplek.
+Bij Roxit neem jij eigenaarschap over je ontwikkeling en wij faciliteren dat. Met behulp van een heldere opleidingsregeling, zonder kleine lettertjes en jou de ruimte te geven om op jouw manier te groeien: vakinhoudelijk én persoonlijk.
+Je komt terecht in een informeel, professioneel en betrokken team.
+Registratie · Arnhem, Zwolle
+Locatie/diverse locaties
+32-40 uur
+Fulltime
+Volledige vacaturetekst bekijken
+Roxit
+Connecten
+Wij werken aan software oplossingen om de inrichting van de fysieke leefomgeving in Nederland mogelijk te maken. Onze klanten bestaan uit gemeenten, provincies, waterschappen, netwerkbeheerders en zelfstandige bestuursorganen.
+Deze bedrijfspagina is automatisch gegenereerd en bevat daarom nog weinig informatie. Je vindt meer informatie over ‘bedrijfsnaam’ op hun website: ‘’Carrierewebsite’’
+ICT
+Haaksbergen
+240 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Ai First Software Engineer
+Roxit
+Zwolle, NL
+AI-First Fullstack Developer Eduarte
+Five Degrees
+Deventer, NL
+Software Engineer
+Croonwolter&dros
+Eindhoven, NL
+Software Engineer
+VDL Groep
+Almelo, NL
+software engineer
+TCPM Ingenieurs & Adviseurs
+Apeldoorn, NL
+Software Engineer
+Itility
+Eindhoven, NL
+Software Engineer
+Batenburg Techniek N.V.
+Schiedam, NL
+Software Engineer
+Info Support Nederland
+Veenendaal, NL
+software engineer
+Demcon
+Enschede, NL
+Software Engineer
+Allseas
+Eindhoven, NL
+Software Engineer
+Atlassian
+Amsterdam, NL
+Software engineer
+jem-id

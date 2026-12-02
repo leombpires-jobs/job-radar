@@ -1,0 +1,116 @@
+Alle foto’s bekijken
+Jumbo Supermarkten
+Retail
+90.000 werknemers
+Senior Integration Platform Engineer
+Baan
+•
+Veghel, NL
+Geplaatst 1 dec. 2026
+Vacature delen
+Werkervaring
+5 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 6.100 - € 7.800 per maand
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Nederlands (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Als Senior Integration Platform Engineer, ook beschreven als Senior Cloud Platform Engineer, bouw je zelf integratieadapters, gateways en herbruikbare infrastructuur. Je neemt technische besluiten, helpt collega's en blijft betrokken bij beheer. Zo kunnen andere teams betrouwbare verbindingen leggen tussen systemen achter Jumbo's winkels, distributiecentra en online diensten.
+Jumbo kantoor Veghel en Veghel
+Tech & Data
+Baan
+32 – 40 uur
+Je kunt ook deels vanuit huis werken.
+Aan de slag! Dit ga je doen
+Een engineeringteam wil een AWS-service verbinden met een applicatie in ons datacenter. Jij bouwt niet aan een eenmalige workaround, maar aan een platformproduct dat ook andere teams kunnen gebruiken.
+Binnen Integration Platform werk je aan een generieke integratieadapter en multi-cloud gateway. Je schrijft een herbruikbare Terraform-module, richt met collega's GitHub Actions in met tests, approvals en functiescheiding, of onderbouwt een architectuurkeuze in een Architectural Decision Record (ADR). Zo maak je veilig integreren eenvoudiger.
+Je ontwikkelt cloud-native backendservices en werkt aan API's, messaging en hybride netwerkverbindingen. Vanaf het ontwerp denk je aan toegangsbeheer, secrets, certificaten en observability. Platformproducten moeten goed te testen, beheren en zelfstandig te gebruiken zijn.
+Tijdens de stand-up bespreek je ontwerpkeuzes en operationele vragen met je team. Je zoekt applicatie- en cloudteams, architecten en securityspecialisten op wanneer een integratie vastloopt. Je coacht engineers, gebruikt AI-assisted development kritisch en blijft zelf bouwen én verbeteren. De verbindingen achter Jumbo's dagelijkse operatie worden er betrouwbaarder van.
+Je belangrijkste verantwoordelijkheden:
+Bouw en beheer de generieke integratieadapter en multi-cloud gateway voor AWS, Azure en on-premises omgevingen.
+Ontwikkel Terraform-modules, referentiearchitecturen en geautomatiseerde infrastructuurtests.
+Schrijf backendservices en realiseer veilige API-, netwerk- en messaging-integraties.
+Automatiseer delivery met GitHub Actions, inclusief tests, approvals en functiescheiding.
+Ontwerp met IAM, OAuth/OIDC, secrets, certificaten en veilige netwerktoegang als uitgangspunt.
+Maak platformproducten observeerbaar, gedocumenteerd en geschikt voor selfservice.
+Leg ontwerpafwegingen vast in ADR's, coach collega's en blijf hands-on bij ontwikkeling en beheer.
+Samen zijn we Jumbo: Hier kom je te werken
+In het Integration Platform-team in Veghel los je technische puzzels samen op. Tijdens de stand-up bespreek je ontwerpen en verstoringen; daarna duik je met een collega de details in. Je schakelt met applicatieteams, architecten en securityspecialisten. Wat jullie bouwen, helpt andere Jumbo-teams zelfstandig verder.
+Wie ben jij?
+Je hebt senior hands-on ervaring met cloud- of integratieplatformen; AWS beheers je goed, met praktische Azure-kennis en ervaring met hybride cloudomgevingen.
+Je ontwikkelt modulaire Terraform/IaC-oplossingen met automatische tests en lifecyclebeheer en werkt met GitHub, GitHub Actions en CI/CD.
+je begrijpt cloud networking: TCP/IP, DNS, routing, load balancing, private connectivity, firewalls en veilige ingress/egress.
+Je schrijft backendcode in TypeScript/Node.js of Python en werkt met REST API's, API gateways en messagingtechnologie zoals Kafka, SNS/SQS of RabbitMQ.
+Je past security-by-design toe, met kennis van OAuth 2.0, OpenID Connect, IAM, secrets, certificaten, WAF en secure coding.
+Je bouwt voor hergebruik, niet voor eenmalige oplossingen. Je legt complexe keuzes uit, coacht collega's en gebruikt AI-assisted development kritisch.
+Ervaring met GraphQL-federatie, managed file transfer, service meshes, Kubernetes, Docker, Helm of bijdragen aan open-source communities is mooi meegenomen.
+Wat krijg je van ons?
+Een brutosalaris tussen €6.100 - €7.800 per maand (op basis van 40 uur).
+Een jaarlijkse bonus van max 7,5% van je jaarsalaris op basis van organisatiedoelstellingen.
+30 vakantiedagen (met de mogelijkheid tot aan- of verkoop van vakantiedagen) en 8% vakantiegeld. Je bouwt pensioen op door deelname aan het Bedrijfstakpensioenfonds voor het Levensmiddelenbedrijf.
+Een tegemoetkoming in jouw reiskosten (€ 0,21 cent per kilometer met een max. van 35 kilometer enkele reis).
+Ruimte voor ondernemerschap, groei en ontwikkeling. Niet alleen in je baan maar ook via onze Jumbo Academy, online trainingen via GoodHabitz en met een opleidingsbudget.
+Een (di)verse lunch in ons Foodcafé, goede koffie en vers fruit. Tegen een kleine vergoeding sport je in onze Jumbo Gym.
+Diverse collega kortingen, zoals 10% korting op je boodschappen (max. € 325 per jaar), deelname aan onze collectieve zorgverzekering en mooie kortingen via Benefits at Work.
+Een integriteitscontrole via Stichting FAD is onderdeel van de sollicitatieprocedure.
+Volledige vacaturetekst bekijken
+Accepteer alle cookies om deze video af te spelen
+Open je cookievoorkeuren en kies ‘Alle cookies’.
+Cookievoorkeuren openen
+Jumbo Supermarkten
+Connecten
+Bij Jumbo helpen we elke dag miljoenen boodschappen op hun plek te krijgen. Van de winkelvloer en bezorging tot onze distributiecentra en kantoren: ruim 100.000 collega's zorgen er samen voor dat boodschappen doen makkelijk, betaalbaar en leuk blijft.
+Wat Jumbo bijzonder maakt? De aandacht voor mensen. Voor klanten én voor elkaar. Je krijgt de ruimte om jezelf te zijn, initiatief te nemen en bij te dragen op jouw manier. Want goed zorgen voor klanten begint bij goed zorgen voor collega's.
+Retail
+Veghel
+Actief in 2 landen
+90.000 medewerkers
+50% mannen - 50% vrouwen
+Gemiddeld 35 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior Integration Developer
+Axians
+Zaltbommel, NL
+Backend Engineer - Integration Platform
+ANWB
+Den Haag, NL
+Senior Integration Engineer – AppDev
+Mendix
+Rotterdam, NL
+Platform Engineer Hyperscalers
+Capgemini
+Utrecht, NL
+Platform Engineer
+i-linked
+Rotterdam, NL
+AWX Platform Engineer
+Liberty Global
+Amsterdam, NL
+Platform Engineer
+The Sharing Group
+Amsterdam, NL
+Platform Engineer
+Catawiki
+Amsterdam, NL
+Platform Engineer
+ilionx
+Amersfoort, NL
+Platform Engineer
+LINKIT
+Utrecht, NL
+EDA Platform Engineer
+Itility
+Eindhoven, NL
+Platform Engineer
+Enexis Groep B.V.
+'s-Hertogenbosch, NL

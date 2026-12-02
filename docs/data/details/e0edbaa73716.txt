@@ -1,0 +1,140 @@
+Alle foto’s bekijken
+Albert Heijn
+Retail
+375.000 werknemers
+Solution Architect - Identity E2E Engineering
+Baan
+•
+Zaandam, NL
+Geplaatst 2 dec. 2026
+Vacature delen
+Werkervaring
+5 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 56.000 - € 68.000 per jaar
+Opleidingsniveau
+HBO of WO master
+Taalvereiste
+Engels (Vloeiend)
+Deadline
+15 december 2026
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Turn security architecture into engineering reality. As our Solution Architect - Identity E2E Engineering, you will shape secure, resilient and scalable identity platforms across Microsoft Active Directory, Microsoft Entra ID and the wider IAM landscape.
+This is an opportunity to work at the intersection of architecture, engineering, cyber security, automation and AI. You will influence strategic direction while remaining close enough to engineering to bring ideas from design and proof of concept through to production adoption.
+Zaandam
+The Netherlands
+Hybrid working
+We encourage you to spend at least three days a week here
+Master
+IT
+Global Support Office
+Based on a forty-hour work week
+About Ahold Delhaize
+We’re Ahold Delhaize, one of the world’s largest food retail groups. Together with our seventeen strong local retail brands in Europe, the United States, and Indonesia, we share a passion for delivering great food, value and innovations. By bringing ideas to the table and acting on them, you help create a healthier tomorrow. Together, we make better choices accessible for millions of people every day.
+Your new team
+As Solution Architect – Identity E2E Engineering, you will join our Identity & Access Management Platform Engineering & Experience team within Technology.
+Technology is vital to Ahold Delhaize and its entire family of brands. As a global team, we support and accelerate the tech transformation and IT optimization of our company and brands. By providing the best possible IT strategy, infrastructure and technology, we enable the company to strengthen its position as a leading omnichannel retailer.
+We are an energetic, international team with an innovative mindset and a truly global perspective. We collaborate across countries and brands and continuously explore new technologies and processes within a fast-changing environment.
+You will operate across IAM Engineering, Cyber Security, Enterprise Architecture, Operations, Product Ownership and application teams. This broad remit requires someone who can move comfortably between strategy, technical architecture and hands-on engineering conversations.
+Key focus areas of your role
+Turn security architecture into engineering reality
+You will provide engineering-led security architecture across our identity platform. Rather than stopping at principles, diagrams or governance, you will translate security requirements and threats into practical technical designs, engineering patterns, guardrails and reusable solutions.
+Working directly with engineering teams, you will stay involved from architecture and design through proof of concept, implementation and production adoption. You will lead technical reviews, constructively challenge proposed designs and vendor recommendations, and help teams balance security, resilience, usability, operability and delivery speed.
+You will establish reference architectures, engineering standards and architecture decision records. Your technical depth will also allow you to support complex engineering decisions, troubleshooting and major incident response.
+Shape our modern identity and access architecture
+You will design and evolve identity capabilities across Microsoft Entra ID, Active Directory and hybrid identity environments. Your scope will include Identity Governance and Administration, Access Management, Privileged Access Management, authentication, authorization and identity lifecycle management.
+You will define secure patterns for Single Sign-On, federation, Multi-Factor Authentication, Conditional Access, Role-Based Access Control and privileged access. You will also guide the secure management of workload and non-human identities, including service principals and managed identities.
+Using standards and technologies such as OAuth 2.0, OpenID Connect, SAML and Kerberos, you will help modernize our authentication and federation capabilities while simplifying legacy identity technologies.
+Strengthen Active Directory and hybrid identity resilience
+You will provide architectural leadership for Microsoft Active Directory and hybrid AD/Entra environments. This includes AD security hardening, privileged administration, Tier-0 security and the reduction of technical debt.
+A key part of your work will be designing resilient identity capabilities covering backup, restoration, disaster recovery and cyber recovery. You will help ensure that dependencies and potential failure paths are properly understood and that critical identity services can be securely restored following a major platform failure or cyber incident.
+You will also define secure integration patterns between Active Directory, Microsoft Entra ID, IAM platforms and critical enterprise services.
+Advance identity security and cyber recovery
+You will shape our approach to Identity Threat Detection and Response and apply Zero Trust, least privilege and Zero Standing Privilege principles across the identity landscape.
+By identifying identity attack paths, you will translate threats into preventative, detective and responsive engineering controls. You will help integrate identity telemetry and risk signals with SIEM and SOC capabilities such as Microsoft Sentinel and support the design of automated threat detection and response mechanisms.
+You will also provide architecture for break-glass access, disaster recovery and cyber-recovery capabilities. This includes helping define and validate Recovery Time Objectives, Recovery Point Objectives, recovery patterns and technical runbooks.
+Explore AI, automation and new engineering capabilities
+You will help shape AI initiatives across IAM and Identity Platform Engineering. You will identify practical use cases for AI agents, Microsoft Copilot and intelligent automation across security, engineering, operations and user experience.
+You will explore how AI can improve identity operations, security-event analysis, engineering productivity, knowledge management and IAM user journeys. At the same time, you will define appropriate identity, security and governance controls for AI solutions and agents.
+You will assess opportunities involving Microsoft Copilot, Azure AI, Microsoft Graph APIs and automation or orchestration technologies. You will also promote API-first engineering, Infrastructure as Code and policy-as-code, taking promising ideas from concept and proof of concept through architecture, engineering and secure production adoption.
+Build alignment across teams and stakeholders
+You will work with teams that have different priorities, risk positions and ownership boundaries. Your role will be to bring these perspectives together and guide discussions toward clear technical decisions and outcomes.
+You will explain complex identity, Active Directory, AI and security topics in clear business language. Whether you are reviewing design with engineers, challenging a security decision, assessing a vendor proposal or presenting a recommendation to senior leadership, you will communicate with clarity and credibility.
+Your influence will come from technical expertise, sound judgement and your ability to build alignment, not solely from organizational authority.
+What’s in it for you?
+At Ahold Delhaize, we create a caring culture where you feel safe and supported. Being part of our family of brands comes with cross-cultural teamwork, international experience, and room to explore across brands and functions. Your curiosity drives what’s next!
+We value your well-being, both at work and beyond. That’s why we offer benefits like flexible work options, well-being initiatives, sabbatical leave, and family care.
+Plus:
+A gross annual salary in the range of 56.000 - 68.000 EUR
+Attractive bonus
+A first-rate pension plan
+25 vacation days plus 19.5 ADV days
+Travel expenses or an NS travel card
+A laptop and smartphone
+“This role is for an architect who wants to see security architecture become engineered reality. You will have the opportunity to influence our identity strategy while working directly with engineering teams to build secure, resilient and future-ready capabilities.”
+Vikash Singh, Director IAM Platform Engineering & Experience
+The ingredients you bring
+Everyone brings their unique flavor. We believe this role comes to life when you bring the following experience:
+Significant experience as an IAM Solution Architect, Identity Architect, Security Architect or senior Identity Engineer, with evidence of turning security architecture into production engineering outcomes
+Deep knowledge of Microsoft Active Directory, Microsoft Entra ID and hybrid identity architecture
+Broad experience across Identity Governance and Administration, Privileged Access Management, Access Management, authentication, federation and workload identities
+Strong knowledge of modern identity-security concepts and technologies, including Zero Trust, ITDR, Conditional Access, MFA, RBAC, OAuth 2.0, OpenID Connect, SAML and Kerberos
+Experience designing secure and resilient identity infrastructure, ideally supported by practical exposure to Microsoft Sentinel, SIEM/SOC integration, APIs, automation, Infrastructure as Code, policy-as-code or enterprise AI initiatives
+Aside from this, an engineering mindset, strong communication skills and the confidence to constructively challenge decisions will take you far. You are curious, collaborative and pragmatic, with the ability to move between strategic direction, detailed technical design and production delivery.
+Volledige vacaturetekst bekijken
+Albert Heijn
+Connecten
+Bij Albert Heijn hebben we één grote missie: onze klanten iedere dag weer inspireren. Ook stellen we onszelf als doel om iedere dag te verbeteren.
+Albert Heijn valt samen met Etos en Gall & Gall onder de lokale merken van Ahold Delhaize, een van de grootste foodretailgroepen ter wereld.
+Op ons hoofdkantoor in Zaandam, bieden wij veel mogelijkheden op het gebied van leerzame stages, Internationale traineeships en startersfuncties binnen verschillende afdelingen.
+Retail
+Zaandam
+Actief in 3 landen
+375.000 medewerkers
+50% mannen - 50% vrouwen
+Gemiddeld 30 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Solution Architect
+Rabobank
+Utrecht, NL
+Solution Architect
+Royal FloraHolland
+Aalsmeer, NL
+Solution Architect F&O
+Cegeka
+'s-Hertogenbosch, NL
+Solution Architect
+ilionx
+Utrecht, NL
+solution architect Endpoints
+Politie Nederland
+Odijk, NL
+Solution Architect
+Dura Vermeer
+Rotterdam, NL
+Solutions Architect
+Sterksen
+Den Haag, NL
+Solution Architect
+Happy Horizon
+Den Haag, NL
+Solution Architect
+Cimsolutions BV
+Vianen, NL
+Solution Architect
+NEXXT
+Wognum, NL
+Solution Architect
+CGI
+Rotterdam, NL
+Solution Architect
+Clockworks
+Rotterdam, NL
