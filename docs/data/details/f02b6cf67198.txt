@@ -1,0 +1,117 @@
+Naar overzicht
+Full Stack Developer API's en Gegevensintegratie
+Dienst Uitvoering Onderwijs (DUO)
+Groningen
+- route
+Hbo bachelor
+32 - 36 uur
+Schaal 10, Schaal 11 / €3.496 - €6.275 (bruto)
+ICT
+Solliciteren
+Bewaar vacature: Full Stack Developer API's en Gegevensintegratie
+Print
+Kenmerk: 84190, Plaatsingsdatum: 2 december 2026
+Solliciteer voor 17 december 2026
+Full Stack Developer API's en Gegevensintegratie
+Dienst Uitvoering Onderwijs (DUO)
+Bewaar vacature: Full Stack Developer API's en Gegevensintegratie
+Solliciteren
+voor 17 december 2026
+Op deze pagina:
+Dit ga je doen
+Dit krijg je
+Dit bieden we nog meer
+Dit vragen wij
+Hier kom je te werken
+Bijzonderheden
+Over de functiegroep
+Stel gerust je vraag
+Dit ga je doen
+Hoe zorg je ervoor dat onderwijsgegevens veilig, betrouwbaar en toegankelijk zijn voor organisaties als de Inspectie van het Onderwijs, Kennisnet en gemeenten? Als full stack developer bij de Dienst Uitvoering Onderwijs (DUO) werk je aan API’s waarmee we gegevens beschikbaar stellen aan externe afnemers. Je werkt onder andere aan de aansluiting van een bestaande API op PostgreSQL, het uitbreiden van een gesloten API en het automatiseren van gegevensleveringen. Naast backendontwikkeling houd je je ook bezig met frontendontwikkeling. Daarbij krijg je ruimte om zelf technische keuzes te maken, verbeteringen door te voeren en je kennis met collega’s te delen.
+Binnen het DevOps-team Gegevensintegratie Extern ontwikkel, onderhoud en verbeter je verschillende toepassingen waarmee DUO onderwijsgegevens beschikbaar stelt aan externe organisaties.
+Je werkt als full stack developer onder andere aan:
+Open onderwijsdata: Je ontwikkelt en onderhoudt de REST-API waarmee we gegevens uit de Registratie Instellingen en Opleidingen (RIO) beschikbaar stellen. Deze API is gebaseerd op OpenAPI en HATEOAS. Ook onderhouden we een bijbehorende documentatiewebsite in Angular. Een actueel technisch vraagstuk is de aansluiting van deze API op PostgreSQL.
+Gesloten gegevensuitwisseling: Je werkt aan een gesloten API waarmee specifieke gegevens uit RIO beschikbaar worden gesteld via Edukoppeling. Op dit moment werken we onder andere aan het aansluiten van een nieuwe afnemer via Digikoppeling.
+Dataleveringen aan externe partijen: Je ontwikkelt toepassingen waarmee externe partijen datasets kunnen downloaden via een webinterface of API. Inmiddels gebruiken we ook de message queue van DUO om gegevensleveringen te automatiseren. Je werkt aan verdere technische verbeteringen en de vernieuwing van de gebruikersinterface.
+Naast het onderhouden en doorontwikkelen van deze producten denk je mee over technische oplossingen, neem je initiatief bij complexe vraagstukken en ondersteun je collega’s uit andere disciplines.
+Als senior developer neem je het voortouw bij architectuurkeuzes en onderbouw je deze zowel binnen als buiten het team. Je deelt actief je kennis en neemt collega’s mee in technische vraagstukken en de gekozen oplossingen.
+Je komt terecht in een betrokken en sociaal DevOps-team waarin collega’s elkaar graag helpen, kennis delen en samen verantwoordelijkheid nemen voor de producten die zij ontwikkelen en beheren. Op woensdag werken we als team samen op kantoor.
+Dit krijg je
+Schaal 10, Schaal 11
+€3.496 - €6.275 (bruto)
+Arbeidsovereenkomst voor onbepaalde tijd
+32 - 36 uur
+Het salaris is gebaseerd op een werkweek van 36 uur.
+Dit bieden we nog meer
+Wij vinden het belangrijk dat je jouw werk goed met jouw privéleven kunt combineren. Diverse verlofregelingen, zoals ouderschapsverlof, en flexibele werktijden dragen bij aan een goede balans. Daarnaast bieden we je ook andere aantrekkelijke arbeidsvoorwaarden, zoals:
+een Individueel Keuzebudget (IKB) van 16,5% van je bruto jaarsalaris, voor bijvoorbeeld de aflossing van je studieschuld, een (elektrische) fiets inclusief accessoires, verduurzaming van je woning, extra verlof of andere fiscaalvriendelijke doelen
+omruilen van belangrijke feestdagen zonder dat je daar een vrije dag voor hoeft op te nemen
+volledige vergoeding van je ov-reiskosten. Reis je met de auto? Dan geldt een kilometervergoeding
+een pensioenregeling bij ABP
+studiemogelijkheden voor je ontwikkeling
+de mogelijkheid om te sporten via bedrijfsfitness
+Dit vragen wij
+Je vindt het interessant om je te verdiepen in technische vraagstukken rondom API’s en gegevensuitwisseling. Je werkt graag samen, denkt kritisch mee over technische keuzes en neemt verantwoordelijkheid voor de kwaliteit van je werk. Zie je iets wat slimmer of beter kan? Dan bespreek je dit met je collega’s en denk je mee over een oplossing.
+Daarnaast heb je:
+• Hbo-werk- en denkniveau.
+• Ervaring met softwareontwikkeling in Java en Spring.
+• Ervaring met het ontwikkelen en onderhouden van REST-API’s.
+• Ervaring met containertechnologie en deployment, zoals Docker, OpenShift en Helm charts.
+• Ervaring met Kubernetes.
+• Ervaring met agile werken volgens Scrum.
+Misschien werk je nu als full stack developer, Java developer, backend developer, software engineer of integratieontwikkelaar. Je huidige functietitel is voor ons minder belangrijk dan je ervaring met softwareontwikkeling, API’s en digitale gegevensuitwisseling. Heb je daarnaast ervaring met Python of CKAN of basiskennis van Angular? Dan is dat mooi meegenomen.
+Afhankelijk van je kennis, ervaring en de zwaarte van de werkzaamheden word je ingeschaald in schaal 10 of schaal 11.
+Hier kom je te werken
+Over Dienst Uitvoering Onderwijs (DUO)
+Bij de Dienst Uitvoering Onderwijs (DUO) werk jij aan momenten die ertoe doen. Denk aan het starten met een studie, slagen voor een examen of het behalen van een diploma dat telt. Grote kans dat je ons al kent van één van die stappen.
+Samen met duizenden collega’s zorgen we ervoor dat studenten, onderwijsinstellingen en inburgeraars op ons kunnen rekenen. We regelen studiefinanciering, organiseren examens en erkennen diploma’s. Ook helpen we onderwijsinstellingen bij het uitwisselen van gegevens, het werken met onze systemen en het regelen van de financiering van onderwijs.
+In ons werk denken we steeds vanuit de mensen die onze diensten gebruiken. We zorgen voor duidelijke informatie en betrouwbare dienstverlening, zodat mensen verder kunnen met hun studie, werk of toekomst.
+We werken voor mensen in heel Nederland. Daarom vinden we het belangrijk dat verschillende achtergronden en perspectieven samenkomen in onze organisatie. Zo begrijpen we beter wat mensen nodig hebben en kunnen we onze dienstverlening blijven verbeteren. Daarom staan alle vacatures ook open voor mensen uit het doelgroepregister van de Banenafspraak. Meer weten? Kijk hier voor meer informatie.
+Bijzonderheden
+We vinden gelijke kansen belangrijk. Daarom vragen we geen motivatiebrief. Alle kandidaten beantwoorden dezelfde vragen in het sollicitatieformulier. Zo beoordelen we iedereen op een eerlijke en vergelijkbare manier, op basis van CV en antwoorden.
+Bij de Rijksoverheid beschrijft het Kwaliteitsraamwerk Informatievoorziening (KWIV) eenduidige kwaliteitsprofielen voor alle IV-professionals. KWIV bestaat uit een aantal kwaliteiten (KWIV)-profielen, waarbij per KWIV-profiel specifieke competenties, kennis en trainingen zijn geformuleerd. Elke IV-functie is te koppelen aan één (best passend) KWIV-profiel, dat beschrijft wat de IV-professional zou moeten kunnen en kennen. Het KWIV profiel van deze functie is Functioneel Ontwerp/Startarchitectuur. De inhoud van de functie wijkt niet af van wat er in de vacaturetekst is opgenomen.
+We ontvangen graag je reactie uiterlijk op 16 december 2026. De gesprekken plannen we na de sluitingsdatum in.
+Na de sluitingsdatum zijn de vacaturetekst en de gegevens van de contactpersonen online niet meer zichtbaar. Om te voorkomen dat je deze moet opvragen, vragen wij je de vacaturetekst te downloaden en te bewaren.
+Controleer regelmatig je ongewenste/spam e-mailmap. Het kan voorkomen dat mailwisseling vanuit DUO in deze map(pen) terechtkomt.
+Ben je een intermediair? Wij werven zelf of met onze vaste partners via het Rijksinkoopstelsel. Acquisitie is niet gewenst.
+Over de functiegroep Senior Medewerker Iv
+Door het Functiegebouw Rijk worden medewerkers en leidinggevenden geholpen bij het maken van resultaat- en ontwikkelafspraken in functioneringsgesprekken en krijgt men inzicht in de loopbaanmogelijkheden binnen de Rijksoverheid.
+Meer informatie op Functiegebouw Rijksoverheid
+Stel gerust je vraag
+Meer informatie over deze vacature
+Rosalie Zolf, manager
+rosalie.zolf@duo.nl
+06-12779297
+Meer informatie over de sollicitatieprocedure
+Ruth Collé, recruiter
+ruth.colle@duo.nl
+06-21461559
+Solliciteren
+Dienst Uitvoering Onderwijs (DUO) nodigt je uit op hun site te solliciteren. Via onderstaande knop verlaat je deze site en ga je direct naar het sollicitatieformulier. Het Rijk hecht waarde aan een diverse en inclusieve organisatie. Werken in divers samengestelde teams maakt ons effectiever, innovatiever en het werk leuker. Eenieder wordt daarom uitgenodigd te solliciteren.
+Solliciteren op externe site
+Relevante vacatures
+Functioneel Ontwerper API's en Gegevensintegratie
+Dienst Uitvoering Onderwijs (DUO)
+Groningen
+Hbo
+32 - 36 uur
+Schaal 10, Schaal 11
+€3.496 - €6.275 (bruto)
+Bekijk de vacature
+Medior Java Developer - Facet
+Dienst Uitvoering Onderwijs (DUO)
+Groningen
+Hbo
+36 uur
+Schaal 10
+€3.496 - €5.535 (bruto)
+Bekijk de vacature
+Frontend Developer Angular
+Dienst Uitvoering Onderwijs (DUO)
+Groningen
+Hbo
+32 - 36 uur
+Schaal 10, Schaal 11
+€3.496 - €6.275 (bruto)
+Bekijk de vacature
+Scroll naar de top van de pagina

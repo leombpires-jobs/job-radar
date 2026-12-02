@@ -169,5 +169,17 @@
   "gone": 66,
   "back": 16,
   "baseline": 0
+ },
+ {
+  "run_at": "2026-12-02T10:26:29+00:00",
+  "duration_s": 0,
+  "problems": [
+   "Manpower (50 km): partial - from your computer 2026-12-02 10:23: fail HTTP 500 on https://www.manpower.nl/nl/zoek-vacatures?page=4&latitude=52.5167747&longitude=6.083021899999999&place=Zwolle%2C+Netherlands&selectedDistance=50&ids=%7BselectedDistance%3A%5B0-50+km%5D%7D&sf=radius"
+  ],
+  "active": 6786,
+  "new": 36,
+  "gone": 62,
+  "back": 14,
+  "baseline": 0
  }
 ]

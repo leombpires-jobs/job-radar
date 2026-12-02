@@ -1,0 +1,113 @@
+Alle foto’s bekijken
+Rabobank
+Financieel & Banken
+43.000 werknemers
+Software Engineer
+Baan
+•
+Utrecht, NL
+Geplaatst 2 dec. 2026
+Vacature delen
+Werkervaring
+8 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 5.994 - € 8.563 per maand
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Help develop a Transaction Monitoring solution that analyses over 11 million transactions every day, using Python, PySpark and Databricks, as a senior Software Engineer.
+Hybride
+Utrecht (NL)
+Fulltime
+Gross monthly salary between EUR 5,994 and EUR 8,563 (scale 10) for a 36-hour work week.
+This is what we offer you
+Salary: Gross monthly salary between EUR 5,994 and EUR 8,563 (scale 10) for a 36-hour work week.
+Extras: a thirteenth month, 8% holiday allowance, and a 10% Employee Benefit Budget.
+Development budget: EUR 1,400 development budget per year for your growth and development.
+Hybrid working: a balance between home and office work (possible for most roles).
+Pension: decide for yourself the amount of your personal contribution.
+You and your job
+Improve the engineering foundations and development lifecycle of our in-house Transaction Monitoring solution as a senior software engineer. You develop Python-based model engines and help engineers build, test, deploy and operate them reliably and efficiently. You take a leading role in establishing pragmatic engineering standards, automation and ways of working across the squad. Preventing Money Laundering & Terrorist Financing is one of the fundamental aspects of our society and our organisation. Within Rabobank, we have built a data-driven Transaction Monitoring solution that analyses over 11 million transactions every day. As criminal behaviour evolves, our models and the software around them need to evolve with it.
+As a senior software engineer, you work across both the software engineering lifecycle and the model execution layer. On the engineering side, you improve the developer experience and production readiness of our Python-based model engines. You establish and evolve standards for software architecture, code quality, automated testing, CI/CD, dependency management, packaging, versioning, observability and release practices. Your goal is to create a development environment in which engineers can move from code to production safely, consistently and with minimal friction.
+You do not only create the engineering framework around the engines. You also build the engines themselves. You develop and maintain Python and PySpark software running on Databricks, contribute to technical design and implementation, review and refactor code, and troubleshoot complex development and production issues. Because these engines operate on large volumes of data, data engineering is an integral part of the role. You work on reliable and efficient data processing, understand data flows and interfaces between systems, and apply sound principles for data quality, data transfer and data governance.
+Facts & Figures
+Over 11 million transactions analysed every day.
+At least 8 years of relevant engineering experience.
+Your responsibilities
+Improve the end-to-end software development lifecycle for the model engines, from local development and automated testing to packaging, deployment, monitoring and production support.
+Develop and maintain Python-based model engines running on Databricks.
+Implement and standardise automated unit, integration and end-to-end testing.
+Build and improve CI pipelines in Azure DevOps, enabling reliable and repeatable build, test and deployment processes.
+Establish practical engineering standards for code structure, dependency management, packaging, artifact versioning, Git workflows, pull requests and code reviews.
+Ensure appropriate handling of data transfer, data quality and data governance throughout the software and data lifecycle.
+Contribute to software architecture and technical design, ensuring solutions remain maintainable and fit for production.
+Diagnose and resolve complex engineering and production issues across application, data and platform boundaries.
+Guide engineers in adopting engineering standards and new ways of working, and help embed these practices in the squad.
+Continuously identify opportunities to simplify development, increase automation and improve software quality and reliability.
+Together we achieve more than alone
+You take a leading role in establishing pragmatic engineering standards, automation and ways of working across the squad. You help turn good engineering practices into the squad’s everyday way of working, guiding other engineers in adopting them and continuously improving how we develop software.
+You and your talent
+You are a senior software engineer with a strong engineering mindset and solid experience in Python, Databricks and data engineering. You combine hands-on software development with improving the engineering foundations and development lifecycle that enable engineers to build, test, deploy and operate model engines reliably and efficiently.
+In addition, you have:
+At least 8 years of relevant experience in software engineering, DevOps engineering, data engineering or a comparable engineering role.
+Proven experience with Azure DevOps, Databricks and Airflow or similar tooling.
+Strong programming experience in Python, combined with PySpark for large-scale data processing.
+Proven experience with CI/CD, Git workflows, automated testing, dependency management and software artifact versioning.
+A proactive and coaching mindset, and you act as an ambassador for adopting best practices in software engineering.
+A reliability screening is part of the application process. An assessment may be part of the application process.
+Volledige vacaturetekst bekijken
+Rabobank
+Connecten
+Rabobank is a cooperative bank with a mission. Our goal is to help our customers achieve their goals. As an international financial institution, we contribute to the well-being and welfare of millions of people. In the Netherlands we serve retail and corporate clients. Internationally we focus on the food and agri sector. We have been facing societal challenges head on for more than 125 years and are dedicated to creating a future-proof society.
+Financieel & Banken
+Utrecht
+Actief in 35 landen
+43.000 medewerkers
+50% mannen - 50% vrouwen
+Gemiddeld 31 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Software engineer
+Demcon
+Groningen, NL
+software engineer
+TCPM Ingenieurs & Adviseurs
+Hengelo, NL
+Software Engineer
+Atlassian
+Amsterdam, NL
+Software Engineer
+Allseas
+Eindhoven, NL
+Software Engineer
+Info Support Nederland
+Veenendaal, NL
+Software Engineer
+Batenburg Techniek N.V.
+Schiedam, NL
+Software Engineer
+Croonwolter&dros
+Dordrecht, NL
+Software engineer
+jem-id
+Software Engineer
+VDL Groep
+Almelo, NL
+Software Engineer
+Itility
+Eindhoven, NL
+Software engineer
+Enexis Groep B.V.
+'s-Hertogenbosch, NL
+Software Engineer
+CGI
+Rotterdam, NL
