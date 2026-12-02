@@ -1,0 +1,120 @@
+Naar overzicht
+Senior Data Engineer
+Ministerie van Buitenlandse Zaken
+Schedeldoekshaven 101 te Den Haag
+- route
+Gepromoveerd, Universitair Master, Universitair oude stijl, Wo
+36 uur
+Schaal 12 / €4.818 - €7.094 (bruto)
+Documentatie en Informatievoorziening, (Data)analyse, ICT
+Solliciteren
+Bewaar vacature: Senior Data Engineer
+Print
+Kenmerk: 2700, Plaatsingsdatum: 2 december 2026
+Solliciteer voor 16 december 2026
+Nog 14 dagen
+Senior Data Engineer
+Ministerie van Buitenlandse Zaken
+Bewaar vacature: Senior Data Engineer
+Solliciteren
+voor 16 december 2026
+Op deze pagina:
+Dit ga je doen
+Dit krijg je
+Dit bieden we nog meer
+Dit vragen wij
+Hier kom je te werken
+Bijzonderheden
+Over de functiegroep
+Stel gerust je vraag
+Dit ga je doen
+Kom jij als senior data engineer ons ministerie versterken? Als Data Engineer weet je als geen ander dat de opkomst van informatie gestuurd werken onvermijdelijk is. Data is overal om ons heen. Het toepassen van data kan BZ efficiënter en slimmer maken. Het doel van het Data Competence Centre is om (big)data (intern/extern, gestructureerd/ongestructureerd) te verzamelen en deze zodanig te rangschikken dat de data kan worden toegepast om tot inzichten te komen ter ondersteuning van de processen van BZ. Voor de ontwikkeling hiervan is een business intelligence & analytics en data science team ingericht. Je komt te werken in een multidisciplinair scrumteam voor de business intelligence producten o.a. bestaande uit data analisten, ontwikkelaars en business vertegenwoordigers. In samenwerking met vertegenwoordigers van diverse directies wordt gewerkt aan het gestructureerd ontsluiten van de belangrijkste systemen van BZ en het onderbrengen van deze gegevens in een enterprise data warehouse en bijbehorende analytische omgevingen. Voor de facilitering van dit team is BZ op zoek naar een bevlogen Senior Data engineer met relevante ervaring op het Microsoft Azure platform.
+De data-engineer speelt een centrale rol bij het strategisch positioneren en toepasbaar (beschikbaar maken, automatiseren, inladen en prepareren) maken van de data- en analyse-initiatieven voor (beleids)directies en posten. Het grootste deel van het werk besteedt de dataengineer aan het bouwen, beheren en optimaliseren van datapipelines en het effectief verplaatsen van deze datapipelines naar productie. Dit betreft primair de financiële en personeelsdata. Ervaring met die data(bronnen) is dan ook een pre.
+De Data Engineer werkt nauw samen met het functionele DevOps team van Infra Engineers, analisten en Tableau ontwikkelaars. Hiervoor is soms een flinke dosis flexibiliteit en creativiteit nodig richting de collega teamleden. De geschikte kandidaat weet van aanpakken, kan goed omgaan met een grote verscheidenheid werkzaamheden gedurende de werkdagen en is een echte teamspeler. Bovendien is de Data engineer de specialist op het gebied van ontsluiten van data uit bronnen, datatransformaties en datamodelleren.
+Je speelt een centrale rol binnen het Business Intelligence Team van BZ.
+Buitenlandse zaken heeft de ambitie door te groeien naar een informatie gestuurde, data-gedreven organisatie. Om dit te verwezenlijken loopt een diversiteit aan business intelligence & analytics (BIA) en data science projecten die grotendeels in elkaar verweven zijn. Ontwikkeling en beheer worden uitgevoerd door twee ontwikkel- en beheerteams onder aansturing van twee projectleiders.
+De verschillende agile-scrum teams werken nauw samen met producteigenaren en opdrachtgevers vanuit verschillende afdelingen. Verschillende stakeholders, verschillende belangen, allemaal met als doel steeds beter en meer informatiegestuurd te kunnen werken voor een steeds grotere gebruikersgroep.
+Je activiteiten gaan zich richten op het doorontwikkelen van het datawarehouse op basis van het Databricks platform. Uitgebreide kennis van python en sql is hiervoor van belang.
+De volgende taken en resultaatgebieden worden onderkend;
+• Ontwikkelt, onderhoudt en optimaliseert datapipelines voor specifieke informatieproducten. Hiervoor wordt het Databricks platform gebruikt.
+• Ondersteunt, adviseert en stemt af met data analisten, infra engineer, visualisten, datascientists en BI-consultant (en informatiemanagers) betreffende informatieplanning en informatiestrategie
+• Werkt nauw samen met BI-consultants, datagebruikers, datascientists e.a. op in de hiervoor genoemde technieken, zodat ze in staat zijn om de data die ze nodig hebben te integreren en te gebruiken
+• Draagt er zorg voor dat de workloads gemanaged (deployment via devops pipelines) naar ontwikkeling en productie worden gebracht. Dit proces wordt door de data-engineer continu doorontwikkeld
+• De Data-engineer is verantwoordelijk voor het monitoren en signaleren van de meest recente ontwikkelingen van innovatieve en moderne tools, technieken en architectuur voor data-ontwikkeling en beheer
+• De data-engineer draagt zorg voor het zoveel mogelijk geheel of gedeeltelijk automatiseren van de laad- en verwerkingsprocessen
+• Draagt er samen met o.a. de datasteward zorg voor dat compliance-eisen en datagovernance worden verwerkt in de technische oplossing, zodat gebruikers (BI-consultants, data-scientists, datagebruikers) de data op een verantwoorde manier gebruiken
+• Denkt onafhankelijk en zet technologische kennis in om verschillende concepten te integreren zodat unieke oplossingen ontstaan (Innoveren).
+Dit krijg je
+Schaal 12
+€4.818 - €7.094 (bruto)
+Arbeidsovereenkomst voor bepaalde tijd
+24 maanden
+36 uur
+Je salaris is afhankelijk van je kennis en ervaring.
+Dit bieden we nog meer
+Naast het salaris ontvang je een Individueel Keuzebudget (IKB). Het IKB bestaat uit geld (16,50% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorwaarden zelf samenstellen. Je kunt er bijvoorbeeld voor kiezen om een deel van je maandinkomen te laten uitbetalen wanneer jij dat wenst. Ook kun je dit budget omzetten in verlof en andersom of besteden aan fiscaal vriendelijke doelen. De Rijksoverheid hecht sterk aan persoonlijke groei en loopbaanontwikkeling en biedt daarvoor tal van mogelijkheden. Tot de secundaire arbeidsvoorwaarden behoren onder meer verschillende studiefaciliteiten, bedrijfsfitness, volledige vergoeding van je OV-reiskosten woon-werkverkeer en gedeeltelijk betaald ouderschapsverlof.
+Dit vragen wij
+Je beschikt over een WO diploma in een data richting.
+Je hebt programmeerervaring in Python en Databricks.
+Je hebt relevante en aantoonbare ervaring op het vlak van Data engineering.
+Je hebt relevante en aantoonbare ervaring met het analyseren en implementeren van strategische, tactische en technische vraagstukken rondom het integreren en ontsluiten van bronnen.
+Je hebt ervaring met agile werken en inzet in scrumteams en met het opstellen van data modellen (stermodel, 3nf model, datavault).
+Je bent innovatief; je komt met nieuwe ideeën en weet deze op een prettige en professionele manier te communiceren.
+Hier kom je te werken
+Meer over IDI/DC
+IDI
+De Directie Informatievoorziening en Digitale Innovatie (IDI) is verantwoordelijk voor de IT-voorziening van het Ministerie van Buitenlandse Zaken. Met ruim 100 medewerkers zorgen we ervoor dat onze BZ-collega’s waar ook ter wereld hun werk kunnen doen met de beste en veiligste ICT en informatievoorziening. Dat doen we door regie te voeren op externe leveranciers (zowel commercieel als overheidspartijen) die IT-diensten aan BZ leveren, zodat de 5000 collega’s in binnen- en buitenland optimaal digitaal kunnen (samen)werken. Maar ook door de strategisch partner te zijn van de departementsleiding op het gebied van digitalisering. En door het departement te ondersteunen in het digitaal professioneel functioneren.
+Onderdeel van de directie IDI is het cluster Data Competence Centre BZ (DCBZ). Dit cluster is verantwoordelijk voor de ondersteuning van het werken met data bij BZ. Dit wordt gedaan door de ontwikkeling van informatieproducten en rapportages, die alle processen van BZ raken. Of het nu gaat om een bijdrage leveren aan inzicht in en voorspellen van de veiligheidssituatie in een land of regio op basis van onder meer open datasets of het inzicht in de uitgaven van BZ voor ontwikkelingssamenwerking. Met data wordt dagelijks een belangrijke bijdrage geleverd aan het werk van BZ. Naast de ontwikkeling van producten staat het DCBZ ook aan de lat voor het ontwikkelen en implementeren van de kaders op het gebied van werken met data. Ook het adviseren over hoe te werken met data en het vergroten van het bewustzijn van de (on)mogelijkheden van werken met gegevens behoren tot de taken van het DCBZ.
+Over Ministerie van Buitenlandse Zaken
+De wereld verandert snel. In een tijd waarin geopolitieke spanningen groeien en de internationale omgeving turbulenter wordt, staat Buitenlandse Zaken (BZ) midden in de wereld van verandering.
+Het werk van Buitenlandse Zaken draait om meer dan beleid alleen: we zorgen dat de belangen van Nederlanders overal ter wereld worden behartigd, dat onze waarden overeind blijven en dat onze vrijheden beschermd worden. Daarbij zoeken we steeds opnieuw de juiste balans tussen waarden, welvaart en weerbaarheid. Dit zijn geen makkelijke afwegingen, maar juist dáár maakt Buitenlandse Zaken het verschil.
+Als één team werkt Buitenlandse Zaken samen met andere departementen, ieder vanuit de eigen rol en expertise, om richting te geven aan keuzes die ons allemaal raken. Vanuit Den Haag én in de rest van de wereld zijn we elke dag actief om Nederland sterker en veiliger te maken.
+Wij zijn de schakel tussen de Nederlandse regering, de regeringen van andere landen en tussen Nederland en internationale organisaties. Het ministerie coördineert het buitenlands beleid van de Nederlandse regering, inclusief de ontwikkelingshulp, en voert dit uit. We bouwen aan stabiliteit en veiligheid, maar ook aan kansen: voor Nederlanders die in het buitenland wonen, werken of reizen en openen deuren voor bedrijven die internationaal hun weg zoeken. Zo dragen we bij aan economische groei waar ook Nederland welvarender van wordt én dragen we bij aan een veilige, rechtvaardige en duurzame wereld.
+Met 157 ambassades, consulaten-generaal en permanente vertegenwoordigingen zijn we wereldwijd aanwezig. Samen met ruim 3.200 collega’s in Den Haag, 800 uitgezonden BZ-medewerkers, 360 attachés en liaisons en meer dan 2.200 lokale medewerkers vormen we een krachtig netwerk dat het Nederlandse buitenlandbeleid uitdraagt.
+Diversiteit en inclusie
+BZ voert een actief diversiteitsbeleid en zet in op een inclusieve organisatie waarin elk team is samengesteld uit collega’s met diverse visies, achtergronden en persoonlijke kenmerken zoals gender (identiteit) en seksuele oriëntatie, cultuur en leeftijd. We bevorderen ook dat BZ een afspiegeling is van de Nederlandse samenleving en dat lokale collega’s op onze posten de lokale samenleving weerspiegelen. We doen dit door de talenten van mensen optimaal in te zetten en te benutten en door bij de samenstelling van teams en bij de aanname van nieuw talent te streven naar diversiteit in onder meer sekse, sociale en culturele achtergrond, en leeftijd.
+Bijzonderheden
+We vragen je te solliciteren via de button ‘solliciteren op externe site’.
+De selectieprocedure bestaat uit een briefselectie en (een) selectiegesprek(ken). Na elke fase bepalen we welke kandidaten doorgaan naar de volgende fase van de selectieprocedure.
+Als je al een arbeidsovereenkomst bij de rijksoverheid hebt, zal bekeken worden welke contractsituatie voor jou van toepassing is.
+De selectiegesprekken vinden plaats in december 2026 en/of januari 2027.
+Over de functiegroep Medewerker ICT/Techniek/Informatiebeheer/DIV
+Door het Functiegebouw Rijk worden medewerkers en leidinggevenden geholpen bij het maken van resultaat- en ontwikkelafspraken in functioneringsgesprekken en krijgt men inzicht in de loopbaanmogelijkheden binnen de Rijksoverheid.
+Meer informatie op Functiegebouw Rijksoverheid
+Stel gerust je vraag
+Meer informatie over deze vacature
+Liesje Klomp
+liesje.klomp@minbuza.nl
+Meer informatie over de sollicitatieprocedure
+Liesje Klomp
+werkenbijbz@minbuza.nl
+070-3484000
+Solliciteren
+Ministerie van Buitenlandse Zaken nodigt je uit op hun site te solliciteren. Via onderstaande knop verlaat je deze site en ga je direct naar het sollicitatieformulier. Het Rijk hecht waarde aan een diverse en inclusieve organisatie. Werken in divers samengestelde teams maakt ons effectiever, innovatiever en het werk leuker. Eenieder wordt daarom uitgenodigd te solliciteren.
+Solliciteren op externe site
+Relevante vacatures
+Medewerker Verwerken en Behandel S7
+Ministerie van Buitenlandse Zaken
+Schedeldoekshaven 101 te Den Haag
+Mbo
+36 uur
+Schaal 7
+€3.097 - €3.984 (bruto)
+Bekijk de vacature
+Adviseur AVG en HR-processen
+Ministerie van Buitenlandse Zaken
+Rijnstraat 8 te Den Haag
+Hbo
+36 uur
+Schaal 10
+€3.496 - €5.535 (bruto)
+Bekijk de vacature
+Projectleider Installatietechniek
+Ministerie van Buitenlandse Zaken
+Rijnstraat 8 te Den Haag
+Hbo
+36 uur
+Schaal 11
+€4.132 - €6.275 (bruto)
+Bekijk de vacature
+Scroll naar de top van de pagina

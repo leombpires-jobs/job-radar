@@ -1,0 +1,122 @@
+Naar overzicht
+SOC Data- en Detection Engineer ODC-Noord
+SSO Noord
+Groningen
+- route
+Hbo bachelor
+32 - 36 uur
+Schaal 11, Schaal 12 / €4.132 - €7.094 (bruto)
+ICT
+Solliciteren
+Bewaar vacature: SOC Data- en Detection Engineer ODC-Noord
+Print
+Kenmerk: 84211, Plaatsingsdatum: 2 december 2026
+Solliciteer voor 16 december 2026
+Nog 14 dagen
+SOC Data- en Detection Engineer ODC-Noord
+SSO Noord
+Bewaar vacature: SOC Data- en Detection Engineer ODC-Noord
+Solliciteren
+voor 16 december 2026
+Op deze pagina:
+Dit ga je doen
+Dit krijg je
+Dit bieden we nog meer
+Dit vragen wij
+Hier kom je te werken
+Bijzonderheden
+Over de functiegroep
+Stel gerust je vraag
+Dit ga je doen
+Een goede securitydetectie begint bij betrouwbare data. Bij ODC-Noord werk je aan de logstromen en detecties waarmee het Security Operations Center (SOC) dreigingen binnen de IT-omgeving van de Rijksoverheid kan herkennen en onderzoeken. Je werkt in complexe cloud- en infrastructuuromgevingen en weet vanuit je kennis van cyberdreigingen welke signalen relevant zijn. Je zorgt ervoor dat deze signalen zichtbaar worden voor nader onderzoek. Als SOC Data- en Detection Engineer draag je zo bij aan de digitale beveiliging van systemen waarop de overheid dagelijks vertrouwt.
+Een detectieregel is pas waardevol als de juiste loggegevens beschikbaar zijn en de melding daadwerkelijk iets zegt over een mogelijke dreiging. Daarom werk je bij ODC-Noord aan beide kanten van het detectieproces: van het ontsluiten en verwerken van logdata tot het ontwikkelen en verbeteren van detecties in Splunk Enterprise Security (ES).
+Je onderzoekt welke gegevens nodig zijn om verdachte activiteiten zichtbaar te maken en hoe je die op een betrouwbare manier beschikbaar krijgt. Vervolgens vertaal je dreigingsscenario's naar concrete detectie-usecases, waarbij je onder andere MITRE ATT&CK en Sigma gebruikt.
+In de praktijk houd je je bezig met:
+• Logmanagement en data engineering. Je ondersteunt het volledige logmanagementproces, van de intake van nieuwe logbronnen tot het geschikt maken van gegevens voor detectieontwikkeling.
+• Detection engineering. Je ontwikkelt, test samen met de SOC analisten en verbetert detectie-usecases in Splunk ES en gebruikt MITRE ATT&CK om dreigingsgedrag te vertalen naar herkenbare signalen.
+• Automatisering en standaardisatie. Je helpt terugkerende werkzaamheden te automatiseren en draagt bij aan eenduidige werkwijzen en procedures binnen het SOC.
+• Technische ondersteuning bij securityincidenten. Wanneer dat nodig is, help je SOC-analisten bij het onderzoeken van verdachte signalen, het uitvoeren van triage en het ondersteunen van incident response.
+Je werkt in een SOC-team van tien collega’s binnen de afdeling Security Operations. Samen met specialisten op het gebied van Vulnerability Management en Security Testing wissel je kennis uit en help je elkaar verder. Die samenwerking helpt je om nieuwe kwetsbaarheden en dreigingen te vertalen naar verbeteringen in de detectie.
+Er is veel ruimte om technische kennis uit te wisselen, nieuwe werkwijzen te onderzoeken en het SOC verder te ontwikkelen. ODC-Noord biedt daarnaast mogelijkheden om je via opleidingen, certificeringen en vakinhoudelijke verdieping verder te ontwikkelen.
+Wat deze functie bijzonder maakt, is de combinatie van technische diepgang en maatschappelijke relevantie. Je werkt aan complexe IT infrastructuur omgevingen binnen een datacentrum van de Rijksoverheid, terwijl je onderdeel bent van een team waar samenwerking, een open werksfeer en een gezonde balans tussen werk en privé belangrijk zijn.
+Dit krijg je
+Schaal 11, Schaal 12
+€4.132 - €7.094 (bruto)
+Arbeidsovereenkomst voor onbepaalde tijd
+32 - 36 uur
+Het salaris is gebaseerd op een werkweek van 36 uur.
+Dit bieden we nog meer
+Wij vinden het belangrijk dat je jouw werk goed met jouw privéleven kunt combineren. Diverse verlofregelingen, zoals ouderschapsverlof, en flexibele werktijden dragen bij aan een goede balans. Daarnaast bieden we je ook andere aantrekkelijke arbeidsvoorwaarden, zoals:
+een Individueel Keuzebudget (IKB) van 16,5% van je bruto jaarsalaris, voor bijvoorbeeld de aflossing van je studieschuld, een (elektrische) fiets inclusief accessoires, verduurzaming van je woning, extra verlof of andere fiscaalvriendelijke doelen
+omruilen van belangrijke feestdagen zonder dat je daar een vrije dag voor hoeft op te nemen
+volledige vergoeding van je ov-reiskosten. Reis je met de auto? Dan geldt een kilometervergoeding
+een pensioenregeling bij ABP
+studiemogelijkheden voor je ontwikkeling
+de mogelijkheid om te sporten via bedrijfsfitness
+Dit vragen wij
+Je weet hoe belangrijk goede logdata is voor effectieve securitymonitoring en vindt het interessant om uit te zoeken hoe je dreigingsgedrag kunt omzetten naar bruikbare detecties. Je kijkt verder dan een individuele melding: je begrijpt welke gegevens nodig zijn, hoe je die kunt benutten en hoe je de detectie structureel kunt verbeteren.
+Daarbij breng je het volgende mee:
+• Je beschikt over hbo werk- en denkniveau
+• Je hebt ervaring binnen een Security Operations Center, bijvoorbeeld als SOC-analist, en bent bekend met het onderzoeken en beoordelen van securitymeldingen
+• Je hebt ervaring met SIEM-oplossingen en begrijpt hoe logdata wordt gebruikt voor securitymonitoring en detectie
+• Je hebt ervaring met logmanagement en het voorbereiden of verwerken van loggegevens voor het ontwikkelen van detecties
+• Je hebt kennis van MITRE ATT&CK en ervaring met het ontwikkelen of verbeteren van detectieregels en usecases
+Ervaring met Splunk ES is waardevol, omdat we daar dagelijks mee werken. Heb je daarnaast ervaring met incident response, threat hunting of digitaal forensisch onderzoek, dan kun je die kennis goed gebruiken.
+Je hoeft nog niet alles te beheersen. Wel is het belangrijk dat je een goede IT-basis hebt, inzicht hebt in de infrastructuur van een grote organisatie, graag samenwerkt en je verder wilt ontwikkelen in data- en detection engineering.
+Hier kom je te werken
+Meer over ODC-Noord
+ODC-Noord is de cloud service provider van en voor de Rijksoverheid en valt onder de Dienst Uitvoering Onderwijs. Vanuit Groningen leveren ruim 200 collega’s infrastructuur- en platformdiensten aan ministeries en overheidsorganisaties.
+De dienstverlening varieert van housing en hosting tot IaaS- en PaaS-oplossingen voor meer dan 50 afnemers binnen elf ministeries. De organisatie combineert technische diepgang met een sterke focus op samenwerking en continuïteit.
+Hoewel technologie de basis vormt, draait het in de praktijk om de kwaliteit van de mensen. Teams zijn betrokken, kennen elkaar goed en werken samen aan betrouwbare en veilige digitale dienstverlening.
+Over SSO Noord
+SSO-Noord bundelt rijksbrede dienstverlening op het gebied van inkoop, IT en datacenters. Onder SSO-Noord vallen ODC-Noord (Overheidsdatacenter Noord) en IUC-Noord (Inkoop Uitvoeringscentrum Noord). Vanuit deze onderdelen ondersteunen we ruim veertig rijksorganisaties bij hun bedrijfsvoering.
+SSO-Noord is onderdeel van DUO (Dienst Uitvoering Onderwijs). We zorgen ervoor dat systemen van de overheid blijven draaien, data veilig wordt opgeslagen en rijksorganisaties professioneel en verantwoord inkopen.
+Werken bij SSO-Noord betekent werken in een organisatie waar veel kennis samenkomt en waar vakmanschap centraal staat. Je werkt met collega’s die trots zijn op hun vak, je krijgt ruimte om je te ontwikkelen en draagt bij aan dienstverlening waar dagelijks veel rijksorganisaties op vertrouwen. Een plek waar je werk ertoe doet en waar je graag wilt werken.
+Bijzonderheden
+In deze functie draai je ook piketdiensten.
+Bij de Rijksoverheid beschrijft het Kwaliteitsraamwerk Informatievoorziening (KWIV) eenduidige kwaliteitsprofielen voor alle IV-professionals. KWIV bestaat uit een aantal kwaliteiten (KWIV)-profielen, waarbij per KWIV-profiel specifieke competenties, kennis en trainingen zijn geformuleerd. Elke IV-functie is te koppelen aan één (best passend) KWIV-profiel, dat beschrijft wat de IV-professional zou moeten kunnen en kennen. Het KWIV profiel van deze functie is Security Management. De inhoud van de functie wijkt niet af van wat er in de vacaturetekst is opgenomen.
+We ontvangen graag je reactie uiterlijk op 15 december 2026. De gesprekken plannen we na de sluitingsdatum graag in overleg met je in.
+Na de sluitingsdatum zijn de vacaturetekst en de gegevens van de contactpersonen online niet meer zichtbaar. Om te voorkomen dat je deze moet opvragen, vragen wij je de vacaturetekst te downloaden en te bewaren.
+Controleer regelmatig je ongewenste/spam e-mailmap. Het kan voorkomen dat mailwisseling vanuit DUO in deze map(pen) terechtkomt.
+Ben je een intermediair? Wij werven zelf of met onze vaste partners via het Rijksinkoopstelsel. Acquisitie is niet gewenst.
+Over de functiegroep Expert Iv
+Door het Functiegebouw Rijk worden medewerkers en leidinggevenden geholpen bij het maken van resultaat- en ontwikkelafspraken in functioneringsgesprekken en krijgt men inzicht in de loopbaanmogelijkheden binnen de Rijksoverheid.
+Meer informatie op Functiegebouw Rijksoverheid
+Stel gerust je vraag
+Meer informatie over deze vacature
+Marco Scherer (Manager)
+marco.scherer@odc-noord.nl
+06-25555988
+Meer informatie over de sollicitatieprocedure
+Ruth Collé (Recruiter)
+ruth.colle@duo.nl
+06-21461559
+Solliciteren
+SSO Noord nodigt je uit op hun site te solliciteren. Via onderstaande knop verlaat je deze site en ga je direct naar het sollicitatieformulier. Het Rijk hecht waarde aan een diverse en inclusieve organisatie. Werken in divers samengestelde teams maakt ons effectiever, innovatiever en het werk leuker. Eenieder wordt daarom uitgenodigd te solliciteren.
+Solliciteren op externe site
+Relevante vacatures
+Accountregisseur IT & Clouddienstverlening
+SSO-Noord
+Groningen
+Wo
+32 - 36 uur
+Schaal 13
+€5.353 - €7.956 (bruto)
+Bekijk de vacature
+Business Consultant ODC-Noord
+Shared Service Organisatie Noord (SSO-Noord)
+Groningen
+Wo
+32 - 36 uur
+Schaal 12
+€4.818 - €7.094 (bruto)
+Bekijk de vacature
+Security Specialist Security Testing & Vulnerability Management
+SSO Noord
+Groningen
+Hbo
+32 - 36 uur
+Schaal 10, Schaal 11
+€3.496 - €6.275 (bruto)
+Bekijk de vacature
+Scroll naar de top van de pagina

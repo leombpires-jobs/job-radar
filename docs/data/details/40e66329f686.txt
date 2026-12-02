@@ -1,0 +1,126 @@
+Alle foto’s bekijken
+UWV
+Overheid
+22.000 werknemers
+Data Engineer
+Baan
+•
+Amsterdam, NL
+Geplaatst 2 dec. 2026
+Vacature delen
+Werkervaring
+5 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 4.616 - € 6.909 per maand
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Nederlands (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Ken jij het belang van data binnen de maatschappij? Bij UWV werken we aan een samenleving waarin iedereen mee kan doen. Als je werkt bij UWV, weet je waar je het voor doet: mensen verder helpen met werk en inkomen. Als ETL Engineer binnen IV Gegevensdiensten DWH lever je daar een belangrijke bijdrage aan. Want bij UWV werk je niet alleen voor jezelf. Je werkt voor ons allemaal.
+Data Engineer
+Amsterdam, 32 - 38 uur
+Dutch language is required for this position.
+Wat ga je doen
+Als ETL Engineer werk je binnen een van de Agile teams in het domein DWH. Hier is een nieuw centraal datawarehouse gerealiseerd, genaamd het Data Integratie Magazijn (DIM). Ook worden de 2 bestaande datawarehouses uitgefaseerd.
+De migratie naar het DIM wordt gerealiseerd door het aansluiten van nieuwe en bestaande bronsystemen, nieuwe processen en het ontwikkelen van nieuwe en migreren van bestaande informatieproducten. De bouw van het DIM wordt gerealiseerd met behulp van ETL-tooling op basis van IBM InfoSphere DataStage. Je werkt vanuit canonieke gegevensmodellen en zal logische modelleren.
+Het verwerken van gegevens uit bronsystemen gebeurt door middel van generieke programmatuur welke aangestuurd wordt door metadata. Het correct opvoeren en configureren van deze metadata speelt dus een belangrijke rol bij het ontsluiten van bronsystemen.
+De ETL Engineer is verantwoordelijk voor het ontwerpen, bouwen en onderhouden van ETL-processen en ETL-metadata voor het beschikbaar maken van data voor eindgebruikers in de bronzone van het DIM of een van de huidige omgevingen. Hierbij hoort ook support en beheer.
+Wat doe je nog meer?
+Migratie van Data uit de bestaande DWH’s naar het DIM;
+Ontwerpen/ bouwen/ onderhouden van ETL-metadata voor het beschikbaar maken van data voor eindgebruikers;
+Het ontwerpen/ bouwen/ onderhouden van ETL-processen en het modelleren van de data in alle lagen van het datawarehouse (staging/ bronzone, integratie/ transformatie en presentatie/ publicatie laag);
+Maskeren data onder architectuur;
+Draaien van laad controle query’s, het beoordelen van de uitkomsten en het opstellen van bijbehorende testrapportage;
+Documenteren van de ETL-processen en het ontwerpen en onderhouden van datamodellen;
+Werkzaamheden die nodig zijn om de bestaande datawarehouses uit te faseren.
+Wat we van je verwachten
+Minimaal 5 jaar aantoonbare werkervaring hebt met het opzetten en beheer van ETL processen/ ELT-tooling zoals bijvoorbeeld Informatica PowerCenter, SSIS of Talend.
+Kennis van Oracle SQL en PL/SQL, Oracle-database 11g en Linux-scripting.
+Analytische vaardigheden, onderzoeks- en kritisch denkvermogen en aandacht voor detail;
+Ervaring met IBM DataStage is een pré;
+Inzicht in relationele databasesystemen en concepten is een pré;
+Bekend met het werken met grote gegevenssets is een pré;
+Ervaring met werken onder architectuur standaarden (NORA, Enterprise architect)
+Affiniteit met database modelleringstechnieken als Datavault;
+Affiniteit met metadata tooling (bij voorkeur IBM IGC, IBM IDA);
+Wat kun je van ons verwachten
+Werken bij UWV betekent aandacht voor je ontwikkeling als vak professional, een goede werk-privé balans en aantrekkelijke arbeidsvoorwaarden. Je komt in een dynamische en complexe werkomgeving, waar eigen initiatief nemen en samenwerken hoog in het vaandel staan.
+De functie is afwisselend en veelzijdig. Daarnaast krijg je de kans bij te dragen aan het perspectief van onze klanten.
+Aantrekkelijke arbeidsvoorwaarden
+Een salaris dat ligt tussen € 4.616,10 en € 6.909,30 bruto bij een 38-urige werkweek (schaal 9 en 10 afhankelijk van je ervaring);
+Je hebt recht op totaal 200 verlofuren op jaarbasis bij een fulltime dienstverband;
+De jaarlijkse vakantietoeslag bedraagt 8% en wordt in mei uitgekeerd;
+De eindejaarsuitkering bedraagt 8,33% en wordt in december uitgekeerd;
+Woon-werkverkeer reizen afgelegd met de auto worden vergoed nadat ze gedeclareerd zijn;
+Kilometervergoeding voor reizen met de auto € 0,19 netto per kilometer. De vergoeding voor fietsen/wandelen is €0,23 per kilometer
+Je kunt kosteloos gebruikmaken van het openbaar vervoer voor woon-werkverkeer met de Reisbalans-kaart;
+Als gevolg van het thuiswerken ontvang je een netto thuiswerkvergoeding van € 3,- per thuisgewerkte dag.
+Ook ontvang je netto € 30 per maand als vergoeding van je internetabonnement thuis ongeacht de omvang van je dienstverband;
+Je krijgt een laptop en mobiele telefoon in bruikleen.
+Standplaats is het Hoofdkantoor van UWV in Amsterdam, gelegen naast NS-station Amsterdam Sloterdijk. We bieden in eerste instantie een tijdelijk dienstverband van 12 maanden met 2 maanden proeftijd voor 32-38 uur per week.
+Iets meer over ons
+De divisie Gegevensdiensten is een belangrijke schakel in het gegevensverkeer tussen aanbieders en gebruikers van gegevens over loon-, uitkerings- en arbeidsverhoudingen en over gegevens in het Doelgroepregister.
+Gegevensdiensten heeft als functie het verzamelen en beheren van deze gegevens evenals het adviseren over het gebruik van deze gegevens. Gegevensdiensten streeft ernaar hergebruik van gegevens te bevorderen en meervoudige uitvraag van gegevens te reduceren. Gegevensdiensten heeft de ambitie om te groeien van een gegevensdienst naar een gegevensexpert.
+Onze missie is: ‘Wij helpen afnemers en burgers bij het realiseren van lastenverlichting en administratief gemak. Dit door hen op een betrouwbare en juiste manier gegevens en informatie uit het domein werk en inkomen te leveren.’
+De belangrijkste kernwaarden hierbij zijn eenvoud, toegankelijkheid en integriteit. Gegevensdiensten moet zich bewijzen als een vanzelfsprekende gegevensbank voor burgers, bedrijven en overheid. Een gegevensbank die de concurrentie niet schuwt, maar juist aan kan. Resultaatgerichtheid, snelheid en marktgerichtheid moeten het handelen van Gegevensdiensten beheersen.
+Er vindt een verdere verschuiving plaats van handarbeid naar technische intelligentie waarbij de kwaliteit van de data wordt verbeterd en er hogere eisen worden gesteld ten aanzien van continuïteit, actualiteit en beschikbaarheid van data.
+Iets voor jou?
+Als professionele en maatschappelijke organisatie hecht UWV grote waarde aan een zorgvuldige omgang met klanten, hun gegevens en aan een veilige werkomgeving.
+Een zorgvuldige screeningsprocedure bij werving en selectie draagt hieraan bij.
+Een assessment kan onderdeel uitmaken van de selectieprocedure. Ook het opvragen van referenties en het raadplegen van open digitale bronnen als sociale media en internet kunnen onderdeel uitmaken van de selectieprocedure. Bij aanstelling wordt gevraagd om een Verklaring Omtrent Gedrag (VOG) en het tonen van originele diploma’s. Als je in dienst bent, leg je de ambtseed af.
+Volledige vacaturetekst bekijken
+UWV
+Connecten
+Als je bij UWV werkt, weet je waar je het voor doet: mensen verder helpen met werk en inkomen. Werken bij UWV is tastbaar, je werkt aan echte vraagstukken van mensen, ieder met eigen uitdagingen, ambities en drijfveren. Je levert een bijdrage aan een samenleving waarin iedereen mee kan doen. Want bij UWV werk je niet alleen voor jezelf. Je werkt voor ons allemaal.
+Overheid
+Amsterdam
+Actief in 1 land
+22.000 medewerkers
+50% mannen - 50% vrouwen
+Gemiddeld 37 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Data Engineer
+ANWB
+Den Haag, NL
+Data Engineer
+OFI Services
+Amsterdam, NL
+Data Engineer
+STACH-food
+IJsselstein, NL
+Data Engineer
+Vattenfall
+Amsterdam, NL
+Data Engineer
+CSU Total Care
+Uden, NL
+Data Engineer
+Vermaat Groep
+IJsselstein, NL
+Data Engineer
+Omgevingsdienst Brabant Noord
+'s-Hertogenbosch, NL
+Data Engineer
+ON THAT ASS
+Rosmalen, NL
+Data Engineer
+Beter Bed
+Uden, NL
+Data Engineer
+EIFFEL
+'s-Hertogenbosch, NL
+Data Engineer
+HANOS Internationale Horecagroothandel
+Apeldoorn, NL
+Data Engineer
+Marktlink Fusies & Overnames B.V.
+Amsterdam, NL
