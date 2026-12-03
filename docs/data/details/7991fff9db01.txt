@@ -1,0 +1,96 @@
+Riverflex
+Management Consulting
+30 werknemers
+[Interim] Senior Analytics Engineer (PowerBI & Databricks)
+Baan
+•
+Leiden, NL
+Geplaatst 3 dec. 2026
+Vacature delen
+Werkervaring
+5 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Job description
+We're looking for a hands-on [Interim] Senior Analytics Engineer to join one of our client projects and help deliver practical data solutions on Databricks. You'll work at the intersection of data engineering and application development, building simple web applications that let business users view, enter and correct data. You'll also model the data behind them and support analytics in Power BI. This role suits a builder who is comfortable working with business users and turning their needs into working tools.
+Location: Leiden, Netherlands (Hybrid: 3 days on-site, 2 remote)
+Engagement: Full-time, 5 days a week
+Contract duration: 3 months + extension
+Start date: ASAP (mid-December preferred, early January at the latest)
+What you'll do
+Build data apps – develop simple web applications for data entry, validation and commenting that read from and write back to the lakehouse, replacing manual Excel/CSV uploads and Microsoft Lists.
+Model for insight – design dbt-based data models and lakehouse tables that keep data trusted, sustainable and easy to connect across use cases.
+Contribute to the ETL life-cycle – build and schedule simple transformation pipelines in Azure Databricks / Spark (dbt, SQL and Python), with support from the wider team.
+Apply DataOps/DevOps best practices – version control, CI/CD and promotion of applications and pipelines across development, test and production environments.
+Support analytics – create and maintain Power BI reports alongside the business-facing analytics lead.
+Engage with the business – validate requirements directly with users, and spot when a new request is really a separate use case that should be captured on its own.
+Collaborate on strategy – work together with the Data & Analytics team to align technical choices with the wider data-platform roadmap.
+Job requirements
+What you bring
+Bachelor's degree in Computer Science, Engineering, Information Systems, or equivalent practical experience.
+5+ years in data engineering, analytics engineering or data application development.
+Proven experience building simple web applications that let business users view, enter and correct data stored in a database (e.g. Streamlit, Dash, Flask, Power Apps or similar).
+Power BI experience.
+Hands-on experience with Databricks, dbt and SQL; experience with Databricks Apps or Lakebase is a plus.
+Solid data modelling skills (dimensional, lakehouse) with strong SQL and Python.
+Experience with Git and CI/CD pipelines across multiple environments (GitHub Actions a plus).
+Comfortable working directly with business stakeholders; able to bridge the gap between technical and non-technical audiences.
+If you're ready to make an impact through data and thrive in a fast-paced, collaborative setting — we'd love to hear from you.
+Volledige vacaturetekst bekijken
+Riverflex
+Connecten
+At Riverflex, we offer an integrated service through three service pillars: strategy & transformation consulting that Creates Change, talent services that Build Teams, and business-accelerating products that Augment Intelligence.
+Management Consulting
+Amsterdam
+Actief in 2 landen
+30 medewerkers
+60% mannen - 40% vrouwen
+Gemiddeld 30 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Analytics Engineer
+Mollie
+Amsterdam, NL
+Analytics Engineer
+Coolblue
+Rotterdam, NL
+D&A Analytics Engineer
+Sligro Food Group
+Veghel, NL
+Analytics Engineer
+ANWB
+Hoogeveen, NL
+Analytics Engineer
+Tiqets.com
+Amsterdam, NL
+PowerBI Specialist 1
+Sogeti
+Utrecht, NL
+Databricks Engineer
+ilionx
+Utrecht, NL
+Databricks Engineer
+Capgemini
+Utrecht, NL
+Data (Analytics) Engineer
+Steamz Recruitment
+'s-Hertogenbosch, NL
+Senior Analytics Data Engineer
+Essent
+'s-Hertogenbosch, NL
+Analytics Engineer – Client Reporting
+Studytube
+Amsterdam, NL
+Junior Analytics Engineer
+SendCloud
+Eindhoven, NL

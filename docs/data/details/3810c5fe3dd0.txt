@@ -1,0 +1,122 @@
+Alle foto’s bekijken
+Moxio
+ICT
+20 werknemers
+Junior Software Developer
+Baan
+•
+Delft, NL
+Geplaatst 22 sep. 2026
+Vacature delen
+Werkervaring
+0 tot 2 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 3.000 - € 3.500 per maand
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Nederlands (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Ook wij kunnen onze vacature beginnen met de vraag “zoek jij een nieuwe uitdaging in een complexe omgeving, in een enthousiast team?”. Want al is dat wat ons betreft niet alleen maar marketing en kan je dat ook gewoon écht bij ons vinden – misschien is dat ook niet het meest unieke aan ons. Want waar we ons nóg meer in onderscheiden, is de mate waarin je invloed hebt op wat je doet en hoe je dat doet.
+Ook als Junior Software Developer ben je gewoon volwaardig onderdeel van het team, en bepaal je met je teamleden wat erop de roadmap komt. En van die roadmap pak jij dingen op die zowel bijdragen als dat je er met je leergierigheid vol in kan duiken. Uitdagingen waar jij jouw hoge plafond in kan bereiken en kan leren van collega’s die kneitergoed zijn in hun werk.
+Waarvoor we werken
+Dat er treinen over ons spoor blijven rijden, licht in je woning blijft branden, je auto je van A naar B brengt en de scheepvaart goederen vervoert: er zijn enorme projecten om dat te realiseren en onderhouden! Jaarlijks worden miljarden euro’s geïnvesteerd in onze infra en werken daar duizenden mensen aan – wat leidt tot een even gigantische complexiteit en uitdaging bij het in goede banen leiden van de informatiestromen daarin. Als onze nieuwe Software Developer help je om dat voor elkaar te krijgen, door in een van onze teams onze eigen applicaties zoals het Objectenregister en de Object TypeLibrary continu te verbeteren.
+Je helpt mensen bij o.a. ProRail, Schiphol en Heijmans samen te werken aan dezelfde gegevens, informatie gebruiksvriendelijk en visueel uit te wisselen én inzichtelijk te krijgen. Het domein is complex – en daarbij kunnen wij willekeurige modellen aan in informatieoverdracht, voor verschillende klanten. In applicaties spreek je dan over abstracte modellen. Dat generiek ondersteunen is uitdagend.
+Technische trots
+We kunnen een lange lijst maken met ontwikkelingen van de afgelopen jaren waar we trots op zijn. Een paar highlights:
+Domain Driven Design, waardoor hergebruik en wijzigingen makkelijker zijn en we zeer complexe dingen in de kern van de applicatie beter door kunnen testen.
+De overgang van “alles op een eigen manier” naar meer standaard technieken, waarbij we bijvoorbeeld veel gebruikt hebben van Symfony.
+Overgang naar React, waarbij we veel eigen libraries en onderdelen van ons eigen framework naar open source hebben gebracht.
+De opzet van onze infrastructuur, waarbij we middels Puppet vrijwel het volledige beheer geautomatiseerd hebben en monitoren.
+Het is voor ons vanzelfsprekend om met continuous integration en geautomatiseerde tests te werken.
+De opzet van een losse frontend en backend discipline met eigen innovatie-roadmaps, waar we structureel tijd aan besteden.
+Jouw profiel
+Je hebt interesse in onze tech stack, o.a.: PHP, Symfony components, Git, Docker, PHPUnit, SQL
+Je wil graag werken aan complexe en solide applicaties, waarbij kwaliteit een belangrijke drijfveer is en onredelijke deadlines niet
+Je bent enthousiast om in een team te werken met meerdere developers en andere disciplines zoals design en business development
+Je bent niet alleen geweldig in development, maar ook in het samenwerken met anderen steek jij qua communicatieve vaardigheden boven je peers uit
+Je hebt succesvol een relevante HBO / WO studie afgerond en hebt een interesse in development die aantoonbaar verder ging dan je studie
+Hoe we werken
+Als developer ben je onderdeel van 2 teams. In een productteam werk je samen met 3 backend developers, 2 frontend developers, 2 product designers en een business developer. We vormen samen onze roadmap: een paar keer per jaar staan we stil bij waar we ons de komende maanden op gaan richten. Iedereen kan daarin epics bijdragen, die we als team prioriteren. We werken in sprints van 2 weken, waarin je ook weer samen met het team bepaalt wat jullie gaan oppakken.
+Er worden geen lijstjes met te maken functionaliteit en specs voor je geserveerd: dit pak jij samen met je team op. Zo word je zowel uitgedaagd mee te denken over de toegevoegde waarde voor de business, als dat je in staat moet zijn om het te vertalen naar abstracte modellen en solide techniek. Naar mate je meer senior bent wordt hierin van je verwacht dat je hierin een brug gaat zijn, zowel op inhoud als tussen collega’s en disciplines.
+Het andere team waar je onderdeel van bent is het Backend Development team, waarin je met alle Backenders nadenkt over innovatie in de discipline. Ook hier werken we vanuit een roadmap en sprints, gericht op de ontwikkeling van de backend techniek in onze platformen en algemene groei in kennis bij jezelf en binnen je team. Afhankelijk van je senioriteit verwachten we dat je inzicht hebt in wat we op technisch vlak moeten ontwikkelen vóór iets een vraag of issue wordt. De ontwikkelingen in de buitenwereld afzetten tegen wat er nodig is in de applicaties en een visie kunnen vormen op wat wij nodig hebben – zonder uit het oog te verliezen dat kwaliteit niet altijd hetzelfde is als perfectie.
+Scrum
+Wel, maar toch ook niet (continuous delivery, direct fixen, niet in release over een maand).
+Eigen producten
+Soms werken we aan een klantproject, maar met name aan onze eigen producten. Solide, future proof applicaties.
+Design System
+Integratie van design, front-end en back-end. Herbruikbare componenten en een consistente user interface.
+Blijven leren
+We vinden dat kennis gedeeld moet worden en werknemers de ruimte moeten krijgen om zichzelf te kunnen ontwikkelen.
+Wij focussen op ontwikkeling, samen leren, slimmer worden en delen.
+Niet binnen Moxio, maar ook met jou!
+Jouw nieuwe uitdaging?
+Klinkt goed? Mooi! Dan vertellen we je ook graag nog wat over onze arbeidsvoorwaarden:
+Natuurlijk krijg je een goed salaris (indicatie: 3000-3500 bruto per maand) met 8% vakantiegeld, uitbetaald in mei
+Je krijgt 25 vakantiedagen, maar als je graag meer opneemt kan je in overleg dagen bijkopen
+We werken hybride. We zien je graag op ons kantoor in Delft, maar dat gaat in balans met thuiswerken
+Onze werktijden zijn flexibel, natuurlijk wel in afstemming met je team
+Lunch op kantoor wordt door Moxio verzorgd
+Je krijgt apparatuur naar jouw voorkeur, waaronder een laptop met je favoriete besturingssysteem
+Ook voor de inrichting van je thuiswerkplek hebben we een regeling
+Voor reiskosten wordt een vergoedingsregeling gehanteerd
+Vanuit “Moxio Health” bieden we verschillende voordelen, zoals een deel vergoeding van je sportabonnement en een vrijwillig preventief medisch onderzoek
+En tot slot, als je ons helpt aan een nieuwe collega krijg je een recruitmentbonus!
+In order to qualify for this vacancy you must have current unrestricted working rights for The Netherlands.
+Niets is leuker dan werken met mensen die zo veel passie voor het ontwikkelen van goede software hebben als mijn collega's bij Moxio. Iedereen voelt zich verantwoordelijk voor het leveren van goede applicaties op basis van sterke code die testbaar en onderhoudbaar is. Daarnaast vind ik het motiverend dat we de vrijheid krijgen om tijd te besteden aan interne tooling, geautomatiseerde tests en code-analyse
+Dennis - Front-end developer
+Volledige vacaturetekst bekijken
+Moxio
+Connecten
+Wij zijn Moxio, een gedreven team dat eigen webbased applicaties maakt voor het inzichtelijk maken van grote bergen complexe data. We zijn begonnen met het faciliteren van de dataoverdracht bij grote infrabouwprojecten en zijn afgelopen tijd uitgebreid naar een nieuwe branche: digitale wetgeving. In beide branches houden we ons bezig met het visualiseren van de data en structuur, vloeiende interactie en contact met de gebruikers.
+ICT
+Delft
+Actief in 1 land
+20 medewerkers
+70% mannen - 30% vrouwen
+Gemiddeld 32 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Junior Software Developer
+Mendix
+Rotterdam, NL
+Software Developer
+CGI
+Rotterdam, NL
+Software Developer
+Sogeti
+Utrecht, NL
+Software Developer
+Boskalis
+Papendrecht, NL
+Software Developer
+Coulisse
+Enter, NL
+Junior Software Engineer
+Cleopatra Enterprise
+Zwijndrecht, NL
+Junior Software Engineer
+Canon Production Printing
+Venlo, NL
+Software Developer (Python)
+Sterksen
+Rotterdam, NL
+Software Developer CE
+Fellowmind
+Zwolle, NL
+.NET Software Developer
+ilionx
+Groningen, NL
+Java Software Developer
+Capgemini
+Groningen, NL
+Junior Software Engineer (Cloud)
+Deloitte
+Amsterdam, NL

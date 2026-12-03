@@ -1,0 +1,126 @@
+Alle foto’s bekijken
+TAUW
+Engineering
+856 werknemers
+Azure Platform Engineer en Automation
+Baan
+•
+Deventer, NL
+Geplaatst 2 dec. 2026
+Vacature delen
+Werkervaring
+4 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 4.000 - € 5.600 per maand
+Opleidingsniveau
+HBO
+Taalvereisten
+Engels (Vloeiend)
+Nederlands (Vloeiend)
+Deadline
+5 februari 2027
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Wil jij bouwen aan een modern Azure-platform en krijg je energie van automatisering, pipelines en procesoptimalisatie? Vind je het daarnaast leuk om collega-beheerders mee te nemen in nieuwe technische ontwikkelingen en af en toe de lead te nemen? Dan is deze rol bij TAUW voor een Azure Platform Engineer en Automation op medior/senior-niveau je op het lijf geschreven.
+Standplaats: Deventer
+Hybride werken is mogelijk
+36–40 uur per week
+HBO werk- en denkniveau
+Minimaal vier jaar relevante ervaring in een cloud- of platformomgeving
+Het salaris ligt, afhankelijk van ervaring, tussen EUR 4.000,00,- en EUR 5.600,00,- bruto per maand op basis van een fulltime dienstverband
+Over TAUW
+TAUW werkt volledig in de Azure-cloud. Onze DevOps-teams zijn eigenaar van hun applicaties van idee tot deployment. Om dit schaalbaar, veilig en beheersbaar te houden, ontwikkelen we ons verder richting een platformgedreven manier van werken. Binnen IT Operations zoeken we daarom een Platform Engineer met een duidelijke focus op Azure, automatisering en continue verbetering. Je hebt daarnaast kennis van een hybride Microsoft omgeving.
+Naast het ontwikkelen en optimaliseren van het platform voer je beheerwerkzaamheden uit om de stabiliteit en continuïteit te waarborgen. Techniek en samenwerking gaan in deze rol hand in hand: je maakt deployment en beheer voorspelbaarder door beheerprocessen te automatiseren en herbruikbare standaarden te ontwikkelen met pipelines en Infrastructure as Code. Je deelt je kennis actief, zodat het team met deze nieuwe werkwijzen en technische ontwikkelingen kan werken.
+Binnen het beheerteam werk je samen met vijf beheerders. Je helpt hen groeien met kennissessies en praktische begeleiding en neemt waar nodig de technische lead. Samen met collega’s op het gebied van architectuur, security en applicatiebeheer ondersteun je circa 1600 collega’s wereldwijd. De sfeer is open en informeel, met korte lijnen en weinig hiërarchie. Je werkt ook nauw samen met andere IT-teams en vaste externe partners.
+Hier word jij enthousiast van
+De doorontwikkeling van het Azure-platform staat voorop; operationeel beheer, zoals incidenten, changes, monitoring en onderhoud, hoort er ook bij. Je maakt dat beheer slimmer, veiliger en minder handmatig door terugkerende werkzaamheden te automatiseren, deploymentprocessen te verbeteren en gestandaardiseerde oplossingen met pipelines en Infrastructure as Code te bouwen.
+Je bent niet alleen technisch sterk, maar vindt het ook leuk om kennis over te dragen. Je maakt technische ontwikkelingen begrijpelijk en toepasbaar voor het team, stimuleert samenwerking en zorgt dat verbeteringen breed worden gedragen.
+Als Platform Engineer houd jij je bezig met:
+Ontwikkelen, beheren en optimaliseren van het Azure-platform;
+Automatiseren van beheer-, deployment- en configuratieprocessen met Azure DevOps-pipelines en scripts;
+Ontwikkelen en verbeteren van Infrastructure as Code, bijvoorbeeld met Bicep of Terraform;
+Opzetten van herbruikbare standaarden, templates en platformcomponenten voor DevOps-teams;
+Analyseren en optimaliseren van bestaande processen, met als doel minder handmatig werk en een hogere kwaliteit;
+Beheer, onderhoud en doorontwikkeling van Azure-componenten zoals Virtual Machines, App Services, Virtual Networks, Application Gateway en Azure Firewall/NSG;
+Inrichten en verbeteren van authenticatie en autorisatie met Microsoft Entra ID en Conditional Access;
+Uitvoeren van operationele beheerwerkzaamheden, zoals monitoring, patchmanagement, incidentafhandeling, changes, migraties en upgrades;
+Borgen van security-, compliance- en governance-eisen binnen het platform en de geautomatiseerde processen;
+Organiseren van kennissessies en begeleiden van vijf beheerders bij nieuwe technieken, automatisering en werkwijzen;
+Af en toe nemen van de technische lead bij verbetertrajecten en het team meenemen van ontwerp tot implementatie;
+Samenwerken met DevOps-teams, architecten, securityspecialisten en externe partners bij complexe platformvraagstukken.
+Operationeel beheer maakt onderdeel uit van de rol, maar de nadruk ligt op Azure, automatisering, standaardisatie en het structureel verbeteren van het platform en de beheerprocessen.
+Wat je van ons mag verwachten
+Een omgeving waarin beheer en innovatie hand in hand gaan, ruimte om te leren, te experimenteren en te certificeren, inspiratiesessies met bijv. Microsoft over de nieuwste Azure ontwikkelingen en hybride werken vanuit Deventer. Het salaris ligt, afhankelijk van ervaring, tussen EUR 4.000,00,- en EUR 5.600,00,- bruto per maand op basis van een fulltime dienstverband, met daarbij uitstekende secundaire arbeidsvoorwaarden.
+Wat jou de ideale aanwinst maakt
+Om deze functie goed uit te voeren vragen we HBO werk- en denkniveau en minimaal vier jaar relevante ervaring in een cloud- of platformomgeving. Verder herken je jezelf in onderstaande punten:
+Ruime ervaring met Microsoft Azure en het beheren en doorontwikkelen van cloudplatformen;
+Ervaring met Azure DevOps, CI/CD-pipelines en het automatiseren van deployment- en beheerprocessen;
+Ervaring met Infrastructure as Code, bij voorkeur Bicep of Terraform;
+Ervaring met scripting, bijvoorbeeld PowerShell, Azure CLI of vergelijkbare tooling;
+Kennis van Azure-componenten zoals Entra ID, Virtual Machines, App Services, Application Gateway, Azure Firewall/Network Security Groups en Virtual Networks;
+Kennis van Windows Server, Active Directory, Intune en cloud identity;
+Je vindt het leuk om kennis te delen, kennissessies te verzorgen en collega’s praktisch mee te nemen in technische ontwikkelingen;
+Je kunt overzicht creëren, richting geven en waar nodig de technische lead nemen zonder de samenwerking uit het oog te verliezen;
+Je denkt in standaardisatie, schaalbaarheid, security en structurele procesverbetering;
+Bekendheid met ITIL en Agile/Scrum-werkwijzen;
+Goede beheersing van Nederlands en Engels;
+Certificeringen zoals AZ-104, AZ-400 of vergelijkbare Azure-certificeringen zijn een pré, maar praktijkervaring, leervermogen en mindset vinden we minstens zo belangrijk.
+Voldoe je niet helemaal aan alle functie-eisen, maar is deze rol je wel op het lijf geschreven? Ook dan nodigen we je uit te solliciteren. We zijn benieuwd naar je motivatie en argumentatie!
+Waarom TAUW
+Bij TAUW maak je echte impact. Je werkt aan projecten die bijdragen aan een vitale en duurzame leefomgeving. Dat doe je bij een internationaal advies- en ingenieursbureau waar mensen centraal staan. Samen werk je elke dag aan oplossingen die ertoe doen, voor vandaag en voor de toekomst.
+Je krijgt veel vrijheid en vertrouwen. Je bepaalt zelf waar en wanneer je werkt. Je hebt minimaal 30 vakantiedagen, met de mogelijkheid om extra verlof te kopen, en een goede pensioenregeling. Werk je thuis, dan ontvang je een thuiswerkvergoeding en richt TAUW je thuiswerkplek goed voor je in.
+TAUW is van en voor de mensen. Alle vaste medewerkers kunnen mede-eigenaar worden en delen gelijkwaardig in het resultaat. Bij een vaste aanstelling krijg je direct vijf aandeelcertificaten. Er is volop aandacht voor plezier, vitaliteit en ontwikkeling, met activiteiten, gezondheidsprogramma’s en opleidingen via TAUW University. Zo blijf je groeien, professioneel en persoonlijk.
+Volledige vacaturetekst bekijken
+TAUW
+Connecten
+TAUW is een advies- en ingenieursbureau met een focus op milieu-advies en duurzaamheid. In Nederland zijn er zo'n 850 medewerkers aan het werk voor een mooie, schone, veilige en duurzame leefomgeving. We zijn een kennisorganisatie, dus ontwikkeling staat bij ons hoog in het vaandel. De werksfeer is te omschrijven als informeel en open. We houden ons bezig met thema's als data , energietransitie, klimaatadaptatie, bodem, ecologie en biodiversiteit, duurzame stedelijke ontwikkeling en veiligheid.
+Engineering
+Deventer
+Actief in 6 landen
+856 medewerkers
+70% mannen - 30% vrouwen
+Gemiddeld 32 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Azure platform engineer
+Moore DRV
+Bergen op Zoom, NL
+Azure Platform Engineer | Integratie
+Conclusion
+Nieuwegein, NL
+Azure Platform Architect
+ilionx
+Utrecht, NL
+Platform Engineer
+i-linked
+Rotterdam, NL
+Platform Engineer
+Catawiki
+Amsterdam, NL
+Platform Engineer
+The Sharing Group
+Amsterdam, NL
+Platform Engineer
+Five Degrees
+Deventer, NL
+AWX Platform Engineer
+Liberty Global
+Amsterdam, NL
+Platform Engineer
+Nedap
+Groenlo, NL
+Platform Engineer
+DLA Piper
+Amsterdam, NL
+Platform Engineer
+Enexis Groep B.V.
+'s-Hertogenbosch, NL
+Platform engineer
+De Rechtspraak
+Utrecht, NL

@@ -1,0 +1,128 @@
+Alle foto’s bekijken
+Delft University of Technology
+Engineering
+5.000 werknemers
+Senior Software Engineer - Device-Aware Memory Test (POPCORN)
+Baan
+•
+Delft, NL
+Geplaatst 2 dec. 2026
+Vacature delen
+Werkervaring
+5 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 4.728 - € 6.433 per maand
+Opleidingsniveau
+HBO of WO master
+Taalvereiste
+Engels (Vloeiend)
+Deadline
+3 januari 2027
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Build core software engines in C++ and Python for POPCORN, an EIC-funded project taking STT-MRAM and RRAM memory testing from lab proof-of-concept to a market-ready toolchain. Senior Software Engineer - Device-Aware Memory Test (POPCORN)
+Job description
+PROJECT CONTEXT
+The POPCORN project aims to revolutionize semiconductor testing by developing a cutting-edge Device-Aware Testing (DAT) platform for emerging memories such as STT-MRAMs and RRAMs. By integrating physical defect modeling directly into the test flow, POPCORN enhances outgoing chip quality and reliability while optimizing overall test costs. The platform enables faster and more accurate diagnosis and yield learning, reduces in-field failures in various critical applications, and strengthens Europe’s position in the global semiconductor industry through scalable, industry-ready solutions.
+Funded by the European Innovation Council (EIC) Transition program, POPCORN is designed to bridge the “valley of death” between laboratory-validated research and a market-ready industrial solution. Over the course of the project, we will advance from a TRL 4 proof-of-concept to a fully functional Minimum Viable Product (MVP): a high-performance, automated Computer-Aided Test (CAT) suite which can be seamlessly integrated into standard EDA flows. Beyond software development, a key project outcome is the establishment of the startup’s core team: a high-caliber, entrepreneurial group where domain experts collaborate with business-oriented professionals to create an investment-ready commercial venture.
+THE POSITION
+We are looking for a senior Software Engineer (5+ years of professional experience) to join the POPCORN team and build the software at the core of the DAT platform. You will work closely with hardware engineers, so you need a strong understanding of computer hardware. You will be the main developer of one of the three software engines below and will contribute to integrating all three into the DAT toolchain. The engine you own is assigned based on your background and the needs of the project.
+ROLE AND RESPONSIBILITIES
+Engine A: Physical-to-Electrical Abstraction and Modeling.
+Develop compact, parameterized models of manufacturing defects in STT-MRAM and RRAM that capture their impact on device behavior.
+Implement the software engine that consolidates these models into a library of parameterized compact models for defective devices.
+Engine B: Circuit-Level Abstraction and Defect Injection.
+Derive fault models from physical defect behavior that remain valid across circuit and system abstraction levels.
+Implement the software engine that automates fault model generation, evaluation, and management.
+Engine C: Test Solutions and System Integration.
+Design test generation methods (test algorithms, Design-for-Test (DfT), Memory Built-In Self-Test (MBIST)) that target these fault models, to maximize defect coverage and test efficiency.
+Implement the software engine that automates test generation workflows.
+For all engines
+Write the engines and build the surrounding automation and tooling in Python.
+Integrate the three engines into one DAT toolchain that complies with industrial Electronic Design Automation (EDA) standards.
+Deliver tested, documented, maintainable code, using code review and CI/CD.
+Work daily with hardware, device, and test experts in the team.
+Job requirements
+PROFILE
+MSc in Electrical Engineering, Computer Engineering, or a closely related field relevant to the role (PhD is a plus.
+Minimum 5 years of experience developing production-quality software in modern C++ (C++11/14/17) or Python (mandatory).
+Strong understanding of computer hardware fundamentals (mandatory), and experience working with hardware engineers.
+Experience developing and/or using EDA tools is a strong advantage.
+Proficiency in scripting and automation, and familiarity with version control, CI/CD, and software testing best practices.
+Knowledge in one or more of the following areas is highly desirable:
+Defect and fault modeling.
+Memory testing and Design-for-Test (DFT) methodologies.
+SPICE-level or Gate-level modeling.
+Semiconductor device physics and manufacturing processes.
+TU Delft (Delft University of Technology)
+Working at TU Delft means contributing to solutions that really make a difference.
+At TU Delft, our people make the difference. With their knowledge and curiosity, our staff provide a high-quality education and conduct pioneering research that extends beyond the campus. You will have the opportunity to take the initiative, work with others, and grow as a professional. Working at TU Delft means join an international community of professionals and students. Together, we create knowledge, innovations, and solutions that help move the world forward.
+Faculty of Electrical Engineering, Mathematics and Computer Science
+The Faculty of Electrical Engineering, Mathematics and Computer Science (EEMCS) brings together three scientific disciplines. Combined, they reinforce each other and are the driving force behind the technology we all use in our daily lives. Technology such as the electricity grid, which our faculty is helping to make completely sustainable and future-proof. At the same time, we are developing the chips and sensors of the future, whilst also setting the foundations for the software technologies to run on this new generation of equipment – which of course includes AI. Meanwhile we are pushing the limits of applied mathematics, for example mapping out disease processes using single cell data, and using mathematics to simulate gigantic ash plumes after a volcanic eruption. In other words: there is plenty of room at the faculty for ground-breaking research. We educate innovative engineers and have excellent labs and facilities that underline our strong international position. In total, more than 1000 employees and 4,000 students work and study in this innovative environment.
+Conditions of employment
+Duration of contract is 2 years Temporary
+A job of 38-40 hours per week.
+A salary based on Scale 11 of the CAO for Dutch Universities with a salary between €4728 - €6433 gross per month based on a fulltime contract (38 hours), plus 8% holiday allowance and an end-of-year bonus of 8.3%.
+FTE: 1,0
+An excellent pension scheme via the ABP.
+The possibility to compile an individual employment package every year.
+Discount with health insurers on supplemental packages.
+Flexible working week.
+Every year, 232 leave hours (at 38 hours). You can also sell or buy additional leave hours via the individual choice budget.
+Plenty of opportunities for education, training and courses.
+Partially paid parental leave
+Attention for working healthy and energetically with the vitality program.
+Please note:
+As part of knowledge security, TU Delft conducts a risk assessment during the recruitment of personnel. We do this, among other things, to prevent the unwanted transfer of sensitive knowledge and technology. The assessment is based on information provided by the candidates themselves, such as their motivation letter and CV, and takes place at the final stages of the selection process. When the outcome of the assessment is negative, the candidate will be informed.
+Volledige vacaturetekst bekijken
+Delft University of Technology
+Connecten
+De fascinatie voor science, design en engineering is wat ruim 13000 bachelor & masterstudenten en 5000 medewerkers van de TU Delft drijft. De Technische Universiteit Delft is niet alleen de oudste, maar ook de grootste technische universiteit van Nederland: een universiteit die continu op zoek is naar jou als (inter)nationaal talent om het onderzoek en onderwijs van deze unieke instelling…
+Meer lezen
+Engineering
+Delft
+5.000 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior Software Engineer
+ML6
+Eindhoven, NL
+Senior Software Engineer
+Atlassian
+Amsterdam, NL
+Senior Software Engineer
+Takeaway.com
+Amsterdam, NL
+Senior Software Engineer
+CBYTE Digital
+'s-Hertogenbosch, NL
+Senior Software Engineer
+Allseas
+Delft, NL
+Senior software engineer
+Demcon
+Groningen, NL
+Senior Software Engineer (C++)
+Nebius
+Amsterdam, NL
+Senior Software Engineer RiskShield
+de Volksbank
+Utrecht, NL
+Senior Software Engineer- Governance
+Mendix
+Rotterdam, NL
+Senior Software Engineer, Customs
+Flexport
+Amsterdam, NL
+Senior Software Engineer, Insurance Platform
+Insify
+Amsterdam, NL
+Senior Software Engineer (Apps)
+Pathé
+Amsterdam, NL

@@ -1,0 +1,99 @@
+Politie Nederland
+Overheid
+10.000 werknemers
+security & Kubernetes engineer
+Baan
+•
+Nieuwegein, NL
+Geplaatst 2 dec. 2026
+Vacature delen
+Werkervaring
+3 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 3.809 - € 6.000 per maand
+Opleidingsniveau
+HBO
+Taalvereiste
+Nederlands (Vloeiend)
+Deadline
+15 december 2026
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Bouw mee aan de cloudplatformen van de toekomst! Als Kubernetes en security Engineer bij de politie werk je met Kubernetes, OpenShift en open source-technologie. Combineer innovatie, automation en cybersecurity en maak impact op veilige, betrouwbare IT-platformen.
+Organisatieonderdeel: Politiedienstencentrum
+Vakgebied(en): ICT
+Wat ga je doen?
+Je stapt in op een interessant moment. Binnen het cluster Cloud en Big Data wordt gewerkt aan nieuwe containerplatformen op basis van Kubernetes en OpenShift. Deze platformen draaien in een private cloudomgeving op eigen hardware (bare metal). Samen met je multidisciplinaire team werk je aan de opbouw, ontwikkeling en het beheer van dit platform.
+Infrastructure-as-code, automation, selfservice en security vormen de basis van je werkzaamheden. Je kijkt daarbij verder dan alleen de technische werking van het platform. Je denkt actief mee over de beveiliging, herkent kwetsbaarheden en weet hoe je de weerbaarheid van Kubernetes-omgevingen kunt verbeteren. Je krijgt volop ruimte om te experimenteren met open source-technologie en jouw kennis en ideeën in te brengen.
+Jouw werkzaamheden op een rij:
+Ontwikkelen, beheren en optimaliseren van Kubernetes- en OpenShift-platformen op bare metal en binnen de private cloud;
+Configureren netwerk-, OS-, storage-, GPU- en securitycomponenten;
+Inrichten en onderhouden van CI/CD-pipelines en automatiseren van infrastructuur en platformbeheer;
+Toepassen en verbeteren van securityprincipes, waaronder Kubernetes-security, hardening en kwetsbaarhedenbeheer;
+Bouwen en onderhouden van de observability-stack, onder andere met Prometheus en Grafana;
+Adviseren en ondersteunen van andere teams bij container-oplossingen, platformontwikkeling en securityvraagstukken.
+Waar ga je werken?
+Je gaat aan de slag voor een van de zeven DevOps teams binnen het cluster Cloud en Big Data in Nieuwegein. Deze teams bestaan uit gedreven netwerk- en cloud platform engineers, DevOps engineers en software engineers. We werken hybride waarbij we 1-2 dagen per week op kantoor aanwezig zijn. We werken zeer zelfstandig volgens de agile methodiek, en weten onze diverse expertises goed te verenigen in de multidisciplinaire teams. Er heerst een dynamische sfeer op de afdeling waarbij er veelvuldig over de teams heen wordt samengewerkt. We werken met open source-technologieën en we staan voor een hoge mate van innovatie. Hoewel we gedeeltelijk thuiswerken blijven we betrokken en weten we elkaar te vinden om kennis te delen en voor advies. Als cloud platform engineer zoek je regelmatig de samenwerking op met andere IT-teams binnen de politie.
+Wie ben jij?
+Je bent een ervaren en nieuwsgierige engineer met een passie voor open source en cloud-native technologie. Je vindt het interessant om complexe technische vraagstukken te doorgronden en zoekt graag naar innovatieve oplossingen. Je hebt een sterke affiniteit met cybersecurity en begrijpt dat security vanaf het ontwerp onderdeel moet zijn van een goed functionerend platform. Je kunt zowel vanuit een defensief als offensief perspectief naar de beveiliging van systemen kijken.
+Je werkt graag samen, neemt initiatief en kunt zelfstandig verantwoordelijkheid nemen. Je vindt het leuk om kennis te delen en collega’s te adviseren. Een dynamische omgeving waarin technologie voortdurend in ontwikkeling is, past goed bij jou.
+Verder heb je:
+hbo (bachelor) werk- en denkniveau*, bij voorkeur op basis van een afgeronde opleiding in de richting van ICT;
+minimaal 3 jaar ervaring als Platform Engineer of in een vergelijkbare DevOps-rol;
+ervaring met het bouwen en beheren van multicluster Kubernetes- en/of OpenShift-platformen;
+ervaring met CI/CD, scripting (Bash, Python), Git en Infrastructure-as-code;
+kennis van Kubernetes-security en security tooling, bijvoorbeeld Falco, Kyverno en Trivy;
+ervaring met automatisering, observability en het verbeteren van de betrouwbaarheid en veiligheid van platformen.
+Kennis van Terraform, Docker, Helm, Prometheus en Grafana is een pré. Ook certificeringen zoals Certified Kubernetes Administrator (CKA), Certified Kubernetes Security Specialist (CKS) of vergelijkbare certificeringen zijn een mooie aanvulling.
+Heb je kennis van nog veel meer relevante technologieën en kun je met meer tools overweg? Laat dit dan vooral naar voren komen in je motivatiebrief of cv!
+Wat wij bieden
+De standplaats is Nieuwegein. Er is ruimte voor 1 fte. Het betreft een functie voor 36 uur per week.
+Omdat goede mensen belangrijk zijn binnen de politie investeren we in jouw toekomst. We bieden uitgebreide ontwikkelingsmogelijkheden en een aanstelling in tijdelijke dienst voor een proeftijd van een jaar. Bij voldoende functioneren zetten we na een jaar de aanstelling om in een vaste aanstelling. Verder kun je van ons verwachten:
+een bruto maandsalaris van minimaal € 3.809,- en maximaal € 6.000,- (schaal 10 Bbp) op basis van een 36-urige werkweek;
+een Individueel Keuzebudget (IKB) dat uit twee delen bestaat:
+Een bruto deel van 17,86% van je salaris. Met dit budget kun je een deel van je arbeidsvoorwaarden zelf samenstellen. Denk bijvoorbeeld aan het uitbetalen van je budget, het kopen van vakantie-uren of ontwikkelactiviteiten zoals een opleiding.
+Een netto deel van € 515,91 per jaar. Dit budget kun je bijvoorbeeld gebruiken voor duurzaamheidsdoelen, vakbondscontributie, vitaliteit of het aflossen van je studieschuld bij DUO.
+een uitstekende pensioenopbouw bij ABP en betaald ouderschapsverlof.
+De formele functie binnen het functiegebouw van de politie is bedrijfsvoeringspecialist B, werkterrein informatie- communicatietechnologie.
+Wat verder belangrijk is
+Een betrouwbaarheids- en omgevingsonderzoek maakt deel uit van de selectieprocedure;
+* Je hebt een diploma op hbo (bachelor)-niveau of je bent daaraan gelijkgesteld via EVC. Of je hebt minimaal twee jaar werkervaring op het gevraagde niveau. Dit toon je aan met een erkende functieomschrijving of een formeel vastgestelde vacaturetekst of een ander formeel bewijsstuk. Het bewijsstuk heeft aantoonbaar betrekking op een functie die je daadwerkelijk hebt uitgevoerd en moet herleidbaar zijn tot jouw persoon. Denk aan een werkgeversverklaring waarin het werk- en denkniveau staat opgenomen of een uittreksel uit het HR-systeem waarop je functie en het dienstverband zichtbaar zijn.
+Volledige vacaturetekst bekijken
+Politie Nederland
+Connecten
+Binnen de politieorganisatie kun je op verschillende manieren bijdragen aan een veilige samenleving. Op straat of achter de schermen; elke collega draagt bij aan het politiewerk. Agenten mogen ingrijpen en verdachten hun vrijheid ontnemen als dat nodig is. Je houdt toezicht op straat en bent daar waar jouw hulp nodig is. Je kunt ook kiezen voor een functie in de bedrijfsvoering, bijvoorbeeld in de administratie, ICT of beleid. Of voor een functie bij de financiële of digitale recherche.
+Overheid
+Rotterdam
+10.000 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Kubernetes Engineer
+123inkt.nl
+Nederhorst Den Berg, NL
+Senior Kubernetes Engineer
+Schuberg Philis
+Schiphol-Rijk, NL
+Kubernetes Engineer
+ACC ICT
+Eindhoven, NL
+Kubernetes Engineer (Go / Operators)
+Alliander
+Haarlem, NL
+Senior Cloud Kubernetes Engineer
+Capgemini
+Utrecht, NL
+Senior Cloud Platform (Kubernetes) Engineer
+Kamer van Koophandel
+Utrecht, NL
+Senior Kubernetes Platform Engineer
+Jumbo Supermarkten
+Veghel, NL
+Security Engineer, Corporate Security
+Flexport
+San Francisco, US
