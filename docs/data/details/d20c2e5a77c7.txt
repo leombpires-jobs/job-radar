@@ -1,0 +1,131 @@
+Naar overzicht
+Backend Developer Java
+Logius (Ministerie van BZK)
+Den Haag
+- route
+Wo
+36 uur
+Schaal 10, Schaal 11 / €3.496 - €6.275 (bruto)
+Development en testing, Beheer
+Solliciteren
+Bewaar vacature: Backend Developer Java
+Print
+Kenmerk: 6152, Plaatsingsdatum: 3 december 2026
+Solliciteer voor 14 december 2026
+Nog 11 dagen
+Backend Developer Java
+Logius (Ministerie van BZK)
+Bewaar vacature: Backend Developer Java
+Solliciteren
+voor 14 december 2026
+Op deze pagina:
+Dit ga je doen
+Dit krijg je
+Dit bieden we nog meer
+Dit vragen wij
+Hier kom je te werken
+Bijzonderheden
+Over de functiegroep
+Stel gerust je vraag
+Dit ga je doen
+Je bouwt aan de techniek achter het zoeken naar overheidsinformatie.
+Als iemand wil weten welke vergunningen er in de buurt zijn aangevraagd of welke nieuwe regels de overheid publiceert, moet die informatie goed vindbaar zijn. Daar zit een flinke technische uitdaging achter. En daar kun jij aan meewerken.
+Bij Team Search ontwikkel je Java-applicaties die ervoor zorgen dat overheidsinformatie op de juiste plek terechtkomt en goed doorzoekbaar is. Je bouwt aan API’s, verwerkt gegevens uit verschillende bronnen en zorgt dat andere applicaties op de juiste manier met die informatie kunnen werken. Ook werk je mee aan diensten waarmee burgers meldingen ontvangen over nieuwe publicaties in hun buurt.
+Je werk blijft niet op de plank liggen: het zoekplatform wordt door veel overheidspublicatiewebsites gebruikt. Wat jij bouwt en verbetert, komt dus daadwerkelijk in gebruik.
+Wat ga je doen?
+Je werkt vooral aan de backend van het zoekplatform. Dat betekent dat je bezig bent met de logica en techniek achter applicaties: hoe gegevens binnenkomen, worden verwerkt en beschikbaar worden gemaakt voor andere systemen.
+Je houdt je onder andere bezig met:
+Java-applicaties ontwikkelen. Je bouwt nieuwe functionaliteit en verbetert bestaande applicaties. Je denkt mee over hoe de code goed, veilig en onderhoudbaar blijft.
+API’s bouwen en verbeteren. Je zorgt dat andere applicaties informatie uit het platform kunnen ophalen of aanleveren. Daarbij kom je verschillende koppelingen en overheidsstandaarden tegen.
+Technische problemen oplossen. Je onderzoekt waar iets misgaat, zoekt naar de oorzaak en werkt aan een oplossing. Ook kijk je hoe we problemen in de toekomst kunnen voorkomen.
+Samenwerken aan betrouwbare software. Je werkt samen met andere developers, functioneel beheerders en DevOps-engineers. Je helpt bij het testen en zorgt er samen met hen voor dat de dienstverlening goed blijft werken.
+Je werkt in een Scrum/SAFe-team. Je bespreekt je werk met collega’s, denkt mee over oplossingen en krijgt steeds meer inzicht in de werking van het hele platform.
+Een platform dat volop in ontwikkeling is
+Het zoekplatform is een belangrijke schakel achter veel overheidspublicatiesites. Dat brengt verantwoordelijkheid met zich mee. De applicaties moeten betrouwbaar blijven werken, ook als veel andere diensten ervan afhankelijk zijn.
+Tegelijkertijd kijkt Team Search vooruit. We bouwen aan een nieuw zoekplatform dat dezelfde belangrijke rol moet vervullen en ruimte biedt voor nieuwe technieken en ontwikkelingen. Je werkt dus aan bestaande software én krijgt de kans om mee te bouwen aan wat erna komt.
+Je hoeft niet vanaf dag één alle technologie te kennen. Je leert het platform en de keuzes die daarin zijn gemaakt kennen door samen te werken met collega’s. Daarnaast organiseert het team elk kwartaal innovatiesprints. Daarin kun je met anderen nieuwe oplossingen en technieken uitproberen. Ook kun je deelnemen aan hackathons.
+Hier werk je mee
+Java is de belangrijkste programmeertaal in deze functie. Daarnaast kom je onder andere in aanraking met:
+Kotlin
+Maven en Git
+REST- en SOAP-API’s
+GitLab CI en CI/CD-pipelines
+Containerplatformen
+Kennis van Kubernetes, Helm, Solr, MarkLogic, XML, XSLT of XQuery is mooi meegenomen. Heb je daar nog geen ervaring mee? Geen probleem. Je krijgt de ruimte om deze technologieën in de praktijk te leren kennen.
+Samen bouwen aan betrouwbare dienstverlening
+Je komt terecht in een behulpzaam team waarin collega’s hun kennis graag delen. Je krijgt de ruimte om vragen te stellen, nieuwe technieken te leren en steeds meer verantwoordelijkheid te nemen. Je werkt aan software die dagelijks een rol speelt in de digitale dienstverlening van de overheid. Dat maakt het werk concreet: je ziet terug hoe jouw code bijdraagt aan informatie die burgers en professionals nodig hebben
+Dit krijg je
+Schaal 10, Schaal 11
+€3.496 - €6.275 (bruto)
+Arbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd
+1 jaar
+36 uur
+Het salaris is gebaseerd op een werkweek van 36 uur.
+Dit bieden we nog meer
+Naast het salaris ontvang je een Individueel Keuzebudget (IKB). Het IKB bestaat uit geld (16,50% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorwaarden zelf samenstellen. Je kunt er bijvoorbeeld voor kiezen om een deel van je maandinkomen te laten uitbetalen wanneer jij dat wenst. Ook kun je dit budget omzetten in verlof en andersom of besteden aan fiscaal vriendelijke doelen. De Rijksoverheid hecht sterk aan persoonlijke groei en loopbaanontwikkeling en biedt daarvoor tal van mogelijkheden. Tot de secundaire arbeidsvoorwaarden behoren onder meer verschillende studiefaciliteiten, bedrijfsfitness, volledige vergoeding van je OV-reiskosten woon-werkverkeer en gedeeltelijk betaald ouderschapsverlof.
+Dit vragen wij
+Je hebt al ervaring met Java en wilt je verder ontwikkelen als backend developer. Je vindt het leuk om te begrijpen hoe applicaties werken, kunt je verdiepen in bestaande code en denkt na over hoe je software beter en betrouwbaarder maakt.
+Verder:
+Heb je ervaring met Java en objectgeoriënteerd programmeren.
+Kun je werken met Git en Maven.
+Heb je enige ervaring met API’s of wil je daar meer over leren.
+Ben je nieuwsgierig naar de techniek achter applicaties en de manier waarop systemen met elkaar samenwerken.
+Vind je het leuk om samen met collega’s technische problemen op te lossen en kennis te delen.
+Heb je oog voor veilige, stabiele en onderhoudbare software.
+De Rijksoverheid streeft ernaar een werkgever te zijn waar iedere medewerker, ongeacht leeftijd, sekse, geaardheid, etnische afkomst en arbeidsbeperking voor wil werken. Werken aan maatschappelijke vraagstukken in divers samengestelde teams maakt ons effectiever en innovatiever. Bij Logius is daarom iedereen welkom!
+Hier kom je te werken
+Meer over KOOP
+Binnen Logius hebben we onze dienstverlening opgedeeld in 5 domeinen, Toegang, Interactie, Gegevensuitwisseling, Infrastructuur en Publicatie. Elk domein is verantwoordelijk voor een eigen deel van de digitale dienstverlening van de overheid.
+Domein Publicatie ondersteunt overheidsorganisaties bij het betrouwbaar publiceren en toegankelijk maken van overheidsinformatie. Dat betekent dat we met de diensten van domein Publicatie zorgen voor het rechtsgeldig bekendmaken en online beschikbaar stellen van wet- en regelgeving en andere officiële publicaties. Ook ondersteunen we overheidsorganisaties bij het opstellen, beheren en openbaar maken van informatie, waaronder actieve openbaarmaking in het kader van de Wet open overheid (Woo).
+Binnen domein Publicatie werk je samen met ruim tweehonderd collega’s aan diensten en voorzieningen zoals Overheid.nl, wetten.nl en Officiële Bekendmakingen. Dagelijks maken deze diensten het mogelijk dat burgers, bedrijven en overheidsorganisaties toegang hebben tot betrouwbare overheidsinformatie.
+Je komt terecht in een team van betrokken professionals met verschillende achtergronden en expertises. We werken samen aan een maatschappelijk relevante opgave en helpen elkaar om tot goede resultaten te komen. Daarbij krijg je de ruimte om je kennis en ideeën in te brengen, verantwoordelijkheid te nemen en jezelf verder te ontwikkelen. We vinden het belangrijk dat je kunt leren, je talenten kunt benutten en plezier hebt in wat je doet. Want uiteindelijk maken we samen het verschil voor een transparante en toegankelijke digitale overheid.
+Over Logius (Ministerie van BZK)
+Logius is misschien (nog) niet de naam die een belletje doet rinkelen, maar onze producten doen dat wel. DigiD en MijnOverheid zijn e-diensten die vrijwel iedereen in Nederland gebruikt. Ze worden door ons als dienst digitale overheid, onderdeel van het ministerie van Binnenlandse Zaken en Koninkrijksrelaties, ontwikkeld en beheerd. We ontwikkelen nog heel wat andere producten en diensten voor de digitale overheid en beheren complexe digitale overheidsstandaarden. We zijn actief betrokken bij belangrijke afsprakenstelsels, zoals eHerkenning. Meer weten over onze producten? Neem een kijkje op logius.nl!
+Logius werkt in het hart van de digitale overheid. En daar zijn we met zijn allen behoorlijk trots op. Iedere dag opnieuw zorgen we ervoor dat onze digitale dienstverlening partijen met elkaar in verbinding brengt; de overheid, burgers en bedrijven. We werken met ICT, maar alles draait uiteindelijk om mensen. We denken na over nieuwe kansen die het digitale tijdperk biedt. Dat doen we door in gesprek te blijven met opdrachtgevers, afnemers en ook met burgers en bedrijven. En vooral door als team Logius te leren van elkaar, kansen te zien en goede initiatieven een podium te geven. Waarom zijn we koploper in het ontwikkelen van digitale producten? Omdat Logius collega’s gedreven zijn en alle kans krijgen om te groeien. Omdat we samenwerken. Wij werken voor Nederland.
+Logius (Ministerie van BZK)
+Bijzonderheden
+Inschaling vindt plaats op basis van je opleiding, kennis en werkervaring.
+Een positief VOG is een vereiste voor deze vacature.
+Referenties kunnen worden opgevraagd als onderdeel van het sollicitatieproces, maar dit doen we altijd in overleg met jou.
+Logius is continu in ontwikkeling, ook nu. We verbeteren onze manier van samenwerken en richten onze organisatie toekomstbestendiger in. Voor de meeste functies heeft dit geen impact op het werk zelf, al kan de plek van teams in de organisatie veranderen. We vinden het belangrijk om hier eerlijk over te zijn. Je solliciteert bij een organisatie die continu professionaliseert én waar jouw expertise hard nodig blijft. Heb je vragen over de organisatieontwikkelingen binnen Logius? Wij beantwoorden deze graag tijdens het sollicitatiegesprek.
+Over de functiegroep Expert Iv
+Door het Functiegebouw Rijk worden medewerkers en leidinggevenden geholpen bij het maken van resultaat- en ontwikkelafspraken in functioneringsgesprekken en krijgt men inzicht in de loopbaanmogelijkheden binnen de Rijksoverheid.
+Meer informatie op Functiegebouw Rijksoverheid
+Stel gerust je vraag
+Meer informatie over deze vacature
+Theo Jong
+theo.jong@logius.nl
+Meer informatie over de sollicitatieprocedure
+Eefje Klaassen
+Eefje.Klaassen@logius.nl
++31 615042726
+Solliciteren
+Logius (Ministerie van BZK) nodigt je uit op hun site te solliciteren. Via onderstaande knop verlaat je deze site en ga je direct naar het sollicitatieformulier. Het Rijk hecht waarde aan een diverse en inclusieve organisatie. Werken in divers samengestelde teams maakt ons effectiever, innovatiever en het werk leuker. Eenieder wordt daarom uitgenodigd te solliciteren.
+Solliciteren op externe site
+Relevante vacatures
+DevOps Engineer - Team CPT
+Logius (Ministerie van BZK)
+Den Haag
+Hbo
+36 uur
+Schaal 11
+€4.132 - €6.275 (bruto)
+Bekijk de vacature
+Functioneel Beheerder IT Service management-tooling (ITSM)
+Logius (Ministerie van BZK)
+Den Haag
+Hbo
+36 uur
+Schaal 11
+€4.132 - €6.275 (bruto)
+Bekijk de vacature
+Platform engineer - HashiCorp Vault
+Logius (Ministerie van BZK)
+Den Haag
+Gepromoveerd
+Wo
+36 uur
+Schaal 12
+€4.818 - €7.094 (bruto)
+Bekijk de vacature
+Scroll naar de top van de pagina

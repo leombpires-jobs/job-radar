@@ -1,0 +1,115 @@
+Alle foto’s bekijken
+DMFCO Asset Management
+Financieel & Banken
+75 werknemers
+Data Engineer (dbt, Databricks)
+Baan
+•
+Den Haag, NL
+Geplaatst 3 dec. 2026
+Vacature delen
+Werkervaring
+2 tot 5 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Nederlands (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Hoe vaak krijg je de kans om als Data Engineer (dbt, Databricks) het datamodel te bouwen waar het hele bedrijf op rekent, en daarna zelf de orchestrator te kiezen waar elke pipeline op draait? Hier zijn dat je eerste twee projecten. Je doet ze met drie collega's en bepaalt mee welke technische koers we varen. We gaan van Azure SQL en Synapse naar dbt op Databricks, werken elke dag met Claude Code en kiezen onze eigen tooling. Waar iets beter kan, zeg jij het en bouw je het.
+Afdeling: Data Engineering
+Dienstverband: 32 tot 40 uur per week
+Locatie: Bezuidenhoutseweg 16b, Den Haag. Hybride werken: 4 dagen kantoor, 1 thuiswerkdag
+Rapporteert aan: Manager data engineering
+Wat ga je doen?
+Je start midden in de verbouwing. Loopt de as-is migratie nog, dan zet je mee logica over naar dbt; daarna begint het echte werk. Met het team bouw je het EDW, het ruwe datamodel onder alles wat Data Science & Analytics erop bouwt. Zo opgezet dat een nieuwe bron er zonder maatwerk in landt en een afwijking meteen opvalt.
+Staat dat, dan kies en bouw je met het team de orchestrator waar elke pipeline op gaat draaien. Jij onderbouwt de keuze mee en bouwt van de eerste schets tot de laatste pipeline.
+Daarnaast richt je met het team de tools in waarmee collega's hun dataproducten maken, zoals de BI-omgeving (nu Tableau). En je legt met je collega's vast hoe we werken: welke controles er op code zijn, wanneer een pull request een tweede reviewer krijgt en hoe we architectuurkeuzes maken. Bij een strategische keuze lever jij de technische onderbouwing.
+Zie je een probleem dat echt een probleem is, dan zoek je uit waar het zit en leg je het team een voorstel voor. Af en toe bouw je een kleine interne applicatie of leer je een ander team met nieuwe tooling werken.
+Eerlijk is eerlijk
+Je bent en blijft data engineer: je tijd gaat naar het platform, de datastromen en het EDW. Dashboards en datamarts bouwen de collega's van Data Science & Analytics, de cloudinfrastructuur beheert een IT-partner. Zo houd jij je handen vrij voor het werk waar je voor komt. Nieuwe resources zet een IT-partner veilig neer; jullie richten ze in en koppelen ze aan CI/CD. IT toetst op security, ISO 27001 en DORA. Je werkt aan één platform, voor één bedrijf, en je avonden en weekenden zijn van jou: er is geen bereikbaarheidsdienst. Faalt een nachtelijke run, dan pakt het team die de volgende werkdag op. Het hypotheekdomein hoef je niet te kennen; dat leer je hier.
+Over het team
+De functie komt vrij door vertrek. Het team telt vier data engineers, de manager data engineering meegerekend, en werkt agile in sprints van twee weken, met een scrum master. Claude Code gebruiken we elke dag en moedigen we aan. Het team heeft een eigen set skills gebouwd die ons helpt om betere code te schrijven en sneller te migreren; die breid jij mee uit. De controle blijft bij jou: elke regel die de deur uit gaat, begrijp je en kun je verdedigen, want de code blijft van het team. SQL blijft de basis.
+Buiten je eigen team werk je het meest met Data Science & Analytics. Dat team bouwt de datamarts op het EDW en doet de analyses; jullie beheren het EDW en leveren de tooling en de datastromen. Overleg en documentatie zijn in het Nederlands; daarvoor vragen we niveau C1.
+Jouw profiel
+Dit is een functie voor wie dit werk al heeft gedaan: de punten hieronder ken je uit een baan, als freelancer of uit een eigen project.
+Dit moet je kunnen
+SQL geschreven die een collega een jaar later nog kan onderhouden, en je kunt een uitvoeringsplan op hoofdlijnen lezen
+Python in productie gebracht, met tests, logging en foutafhandeling
+Een API-integratie gebouwd en in productie gehouden: authenticatie, paginering, rate limits, en time-outs en retries als de bron er even uit ligt
+Code uitgerold via een CI/CD-pipeline, met secrets buiten de code
+Een technische keuze onderbouwd en in het Nederlands voorgelegd aan collega's die geen engineer zijn
+Fijn als je dit ook meebrengt
+Gewerkt met Databricks of een andere lakehouse
+Een dbt-project mee ingericht of onderhouden, met tests en documentatie
+Een orchestrator als Airflow, Dagster of Prefect in productie gebruikt
+Een datamodel opgezet, bijvoorbeeld volgens Kimball of met SCD type 2
+De eerste lijst is het enige filter, en vier van de vijf is genoeg; de tweede lijst leer je hier. In het gesprek vragen we per punt uit de eerste lijst naar een voorbeeld.
+Wat bieden wij?
+De salaris indicatie bespreken we in het eerste gesprek, voordat je tijd in de casus steekt. Boven op je maandsalaris krijg je 8% vakantiegeld en 16% eindejaarsuitkering. Je krijgt een jaarcontract met proeftijd; bij goed functioneren zetten we het om in een vast contract
+40 uur is voltijd; vanaf 32 uur kan het ook. Je werkt op kantoor in Den Haag, met één thuiswerkdag per week; welke dag kies je in overleg
+We faciliteren een pensioenregeling waarvoor wij 9,5% van je pensioengrondslag inleggen, zonder verplichte eigen bijdrage. Je krijgt ook vrijblijvend adviesgesprek met onze pensioenspecialist, om samen jouw persoonlijke pensioenopbouw in kaart te brengen
+OV Business Card 1e klas en fietsplan; het kantoor is vijf minuten lopen van Den Haag Centraal
+Elke dag een volledig verzorgde lunch op kantoor, maandelijks een borrel en in december een diner. En één keer per jaar de Mystery Trip: een tot in de puntjes georganiseerde stedentrip van een paar dagen met het hele bedrijf, waarvan de bestemming tot het laatst geheim blijft
+Opleidingen en certificeringen regel je met je leidinggevende; daar is volop ruimte voor
+Wie zijn wij?
+DMFCO is de grootste onafhankelijke vermogensbeheerder voor institutionele beleggers in Nederlandse woninghypotheken. Sinds 2014 verstrekken we hypotheken onder het label MUNT Hypotheken, met geld van pensioenfondsen en verzekeraars; we beheren ruim € 35 miljard met 75 collega's. De uitvoering ligt bij gespecialiseerde partners; acceptatiebeleid, prijs en investeerdersrapportage beslissen we hier, op data uit ons eigen platform. Wie die beslissingen neemt, zit op dezelfde verdieping als jij en loopt bij je langs als een cijfer vragen oproept.
+Voldoe je niet aan alle eisen? Geen probleem! We nodigen je van harte uit om toch te reageren. We zijn benieuwd naar wat jij meebrengt.
+Klopt het van beide kanten, dan volgt er een aanbod (telefonisch) onder voorbehoud van de screening, onder meer een VOG en een online screening. Bij indiensttreding leg je de eed of belofte voor de financiële sector af.
+Volledige vacaturetekst bekijken
+Accepteer alle cookies om deze video af te spelen
+Open je cookievoorkeuren en kies ‘Alle cookies’.
+Cookievoorkeuren openen
+DMFCO Asset Management
+Connecten
+Sinds onze oprichting in 2014 zijn we uitgegroeid tot de grootste onafhankelijke vermogensbeheerder voor institutionele beleggers in Nederland, met meer dan €35 miljard aan beheerd vermogen. We zijn trots op ons toegewijde team van 75+ professionals die innovatie en duurzaamheid vooropstellen in de dynamische wereld van hypotheekbeleggingen. Bij DMFCO waarderen we creativiteit, initiatief, en de ontwikkeling van onze mensen in een informele en ondersteunende werkomgeving.
+Financieel & Banken
+Den Haag
+Actief in 1 land
+75 medewerkers
+60% mannen - 40% vrouwen
+Gemiddeld 35 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Databricks Engineer
+Sogeti
+Utrecht, NL
+Databricks Engineer
+ilionx
+Utrecht, NL
+Databricks Engineer
+Capgemini
+Utrecht, NL
+Databricks Data Engineer
+Deloitte
+Amsterdam, NL
+Data Engineer
+Vermaat Groep
+IJsselstein, NL
+Data Engineer
+EIFFEL
+Amsterdam, NL
+Data Engineer
+RET
+Rotterdam, NL
+Data Engineer
+LINKIT
+Utrecht, NL
+Data Engineer
+ON THAT ASS
+Rosmalen, NL
+Data Engineer
+Van der Valk Service Center
+Breukelen, NL
+Data Engineer
+Enexis Groep B.V.
+'s-Hertogenbosch, NL
+Data Engineer
+Happy Horizon
+Nijmegen, NL
