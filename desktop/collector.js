@@ -181,6 +181,31 @@ export function parseRobots(text) {
   return groups;
 }
 
+// seconds robots.txt asks between requests (Crawl-delay) for our agent, else for *; capped at 30 (same as radar.py)
+export function crawlDelay(text, agent = 'job-radar', cap = 30) {
+  let named = null, star = null, agents = [], last = null;
+  for (const raw of String(text || '').split(/\r?\n/)) {
+    const line = raw.split('#')[0].trim();
+    const i = line.indexOf(':');
+    if (i < 0) continue;
+    const k = line.slice(0, i).trim().toLowerCase(), v = line.slice(i + 1).trim();
+    if (k === 'user-agent') {
+      if (last !== 'agent') agents = [];
+      agents.push(v.toLowerCase()); last = 'agent';
+      continue;
+    }
+    last = 'rule';
+    if (k === 'crawl-delay') {
+      const d = parseFloat(v);
+      if (Number.isNaN(d)) continue;
+      if (agents.some((a) => a !== '*' && agent.includes(a))) named = d;
+      else if (agents.includes('*')) star = d;
+    }
+  }
+  const d = named !== null ? named : star;
+  return Math.min(Math.max(d || 0, 0), cap);
+}
+
 export function robotsAllows(groups, url, agent = 'job-radar') {
   const u = new URL(url);
   const path = (u.pathname || '/') + (u.search || '');
@@ -529,23 +554,36 @@ function firstUrl(src) {
 }
 
 class Robots {
-  constructor() { this.cache = new Map(); }
+  constructor() { this.cache = new Map(); this.last = new Map(); }
 
   async check(tab, url, timeoutMs) {
     const origin = new URL(url).origin;
     if (!this.cache.has(origin)) {
-      let groups = [], note = '';
+      let groups = [], note = '', delay = 0;
       try {
         const { status, mime } = await tab.goto(origin + '/robots.txt', timeoutMs);
-        if (status === 200 && !/html/i.test(mime)) groups = parseRobots(await tab.expr('document.body ? document.body.innerText : ""'));
-        else note = `robots.txt status ${status}`;
+        if (status === 200 && !/html/i.test(mime)) {
+          const text = await tab.expr('document.body ? document.body.innerText : ""');
+          groups = parseRobots(text);
+          delay = crawlDelay(text);
+        } else note = `robots.txt status ${status}`;
       } catch (e) {
         note = 'robots.txt unreachable';
       }
-      this.cache.set(origin, { groups, note });
+      this.cache.set(origin, { groups, note, delay });
     }
     const { groups, note } = this.cache.get(origin);
     return { allowed: robotsAllows(groups, url), note };
+  }
+
+  // the site's Crawl-delay in seconds (0 when it asks for none)
+  delay(url) { return (this.cache.get(new URL(url).origin) || { delay: 0 }).delay; }
+
+  // wait until the site's Crawl-delay has passed since our last page there
+  async waitTurn(url) {
+    const origin = new URL(url).origin, d = this.delay(url);
+    if (d && this.last.has(origin)) await sleep(Math.max(0, this.last.get(origin) + d * 1000 - Date.now()));
+    this.last.set(origin, Date.now());
   }
 }
 
@@ -769,6 +807,11 @@ async function runSource(browser, src, cfg, robots, extractJs, onProgress, signa
     const first = firstUrl(src);
     const { allowed, note } = await robots.check(tab, first, cfg.timeout_ms);
     if (note) res.message = note;
+    const delay = robots.delay(first);
+    if (delay) {   // robots.txt asks for pauses: never go faster than that between this site's pages
+      const [lo, hi] = cfg.polite_ms;
+      cfg = { ...cfg, polite_ms: [Math.max(lo, delay * 1000), Math.max(hi, delay * 1000 + 500)] };
+    }
     let source = src;
     let ok = allowed;
     if (src.mode === 'fetchhtml' && allowed) {
@@ -825,6 +868,7 @@ async function fetchDetails(browser, jobs, cfg, robots, onDetail, signal) {
       if (signal && signal.aborted) break;
       try {
         if (!(await robots.check(tab, job.url, cfg.timeout_ms)).allowed) continue;
+        await robots.waitTurn(job.url);
         await openPage(tab, job.url, cfg, signal);
         await sleep(1500);
         const text = cleanText(await tab.evaluate(DETAIL_JS), 15000);

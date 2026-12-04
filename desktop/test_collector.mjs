@@ -9,7 +9,7 @@ import { readFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { collect, launchBrowser, gzipBase64, normalizeUrl, robotsAllows, parseRobots, Tab, NO_OPENINGS } from './collector.js';
+import { collect, launchBrowser, gzipBase64, normalizeUrl, robotsAllows, parseRobots, crawlDelay, Tab, NO_OPENINGS } from './collector.js';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const root = join(here, '..');
@@ -138,6 +138,10 @@ assert.ok(robotsAllows(rules, 'https://x.nl/vacatures?page=2'));
 assert.ok(!robotsAllows(rules, 'https://x.nl/vacatures?page=2&sort=x'));
 assert.ok(!robotsAllows(rules, 'https://x.nl/vacatures?loc=a'));
 assert.ok(robotsAllows(rules, 'https://x.nl/zoeken?page=2'));
+// Crawl-delay: the * group's (not a search engine's), capped at 30 s, like radar.py
+assert.equal(crawlDelay('User-agent: *\nCrawl-delay: 5\n\nUser-agent: Bingbot\nCrawl-delay: 60\n'), 5);
+assert.equal(crawlDelay('User-agent: *\nDisallow: /x\n'), 0);
+assert.equal(crawlDelay('User-agent: *\nCrawl-delay: 120\n'), 30);
 // the upload is gzip+base64 of the json
 const b64 = await gzipBase64(JSON.stringify(payload));
 assert.ok(b64.length > 100 && b64.length < JSON.stringify(payload).length);
