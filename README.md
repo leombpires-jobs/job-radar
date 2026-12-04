@@ -10,7 +10,7 @@ still gets the big agencies.
 
 ```
 Desktop app at 11:00 / 23:00 or Search now (my PC, my own Chrome/Edge in the background)
-  └─ desktop/collector.js ── all 28 sources ──> docs/data/inbox/ ──┐
+  └─ desktop/collector.js ── every source ─────> docs/data/inbox/ ──┐
 05:17 backup run on GitHub (sites that don't block GitHub)          │
   └─ scraper/radar.py ──────────────────────────────────────────────┴─> docs/data/*.json ──> phone page
                                        └─> review by Claude at 13:45 ──> shortlist sheet + phone notification
@@ -83,7 +83,15 @@ GitHub → Settings → Developer settings → Fine-grained tokens → only this
 `include` = regex a job link must match. `optional: true` = may be empty or blocked
 without counting as a problem (it still shows in the Sources table). `empty_text` = a regex for the
 site's own "no vacancies" text (Nedfinity: "Niets gevonden"): no links + that text = **none**,
-no openings right now. `polite_ms` slows one site down. `note` = why a source is set up that way.
+no openings right now. `polite_ms` slows one site down (a `Crawl-delay` in its robots.txt does the same by
+itself). `note` = why a source is set up that way. `keep_text` / `drop_text` = regexes on a card's text for
+worldwide boards: keep "Anywhere", "Remote", "Europe" or "Netherlands", drop "United States" or "Remote US".
+
+How a card's title is picked (`extract.js`, then `fix_title` in `radar.py`): the card's heading or title box
+(`job-title`, `card-title`...) that the job's own link repeats, else any heading, else the first link to the job
+with real text, so a studio name above the title or a "View & apply" button isn't taken for it. A job shown twice
+on a page (a "new this week" teaser and its card in the list) keeps the card. Cards written as a sentence
+("Nacho Media Games / is hiring a / 2D Character Animator") take the role.
 
 Check one source without saving anything:
 
@@ -112,8 +120,8 @@ source works again.
 Every run writes `docs/data/overview.json`: one row per job (open, or gone in the last 60 days) with
 a **field** (software, test automation, testing & QA, data & BI, bioinformatics, lab & scientific
 software, IT support & application management, game development, game QA & localisation, other IT,
-IT traineeship, and the step-up fields), a **level** (internship, traineeship, junior, medior, senior,
-not stated), a **place** and **remote/hybrid**, plus how many jobs appeared and disappeared each day.
+IT traineeship, and the step-up fields), a **level** (internship, traineeship, junior, open to all levels,
+medior, senior, not stated), a **place** and **remote/hybrid**, plus how many jobs appeared and disappeared each day.
 `docs/overview.js` draws it: a map of the Netherlands with rings at 25/50/100 km around Zwolle,
 counts per field and level, pay ranges, the daily appear/disappear chart and the job list, with
 field and level checkboxes that apply live. The phone page shows it in its **Map & charts** tab,
@@ -124,6 +132,12 @@ the desktop app below its results (from its own copy, refreshed after every sear
 - `scope` in a source (`it`, `games`, `bio`) says what every job on that list is about, so an IT
   board's "Solution Architect" is IT, not building work.
 - A source's first read is a baseline: its jobs count as already there, not as appearing that day.
+- An experience range from beginner far up ("0 - 5 jaar", "0 - 25 jaar") is **open to all levels**, not junior:
+  on the radar's own ads "0 - 2" pays about €3,100 a month but "0 - 5" about €4,500, near the medior ads.
+- Pay ranges count each ad once: an ad listed in several cities (Magnet.me gives each city its own vacancy
+  number) is marked `repeat` after its first city, when the cards are the same apart from the town and the
+  card says enough to be sure (`labels.same_ad_key`). Those jobs stay in the list; only the pay figures skip them.
+- The checkboxes are saved as what he switched off, so a field or level added later shows up by itself.
 
 ## House rules
 
@@ -133,6 +147,11 @@ the desktop app below its results (from its own copy, refreshed after every sear
   emails cover them.
 - Pay / language / shift labels are guesses from the ad text and only sort and label
   jobs; nothing is filtered out because of them.
+- Pay is the card's salary badge, or else the ad's own salary field or first amount worded as salary.
+  Never the highest number on the page: pages also show bonuses, growth paths and, under the ad, other
+  jobs with their salaries (cut off at headings such as "Gerelateerde vacatures" / "Similar jobs").
+  What Claude read in the ad (the app) overrules it. Every run reads all jobs' hints again, so a better
+  reading reaches old jobs too.
 
 ## Files
 
