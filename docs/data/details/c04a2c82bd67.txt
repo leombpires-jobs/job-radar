@@ -1,0 +1,132 @@
+Alle foto’s bekijken
+ABN AMRO
+Financieel & Banken
+19.000 werknemers
+Data & AI Infrastructure Platform Engineer
+Baan
+•
+Amstelveen, NL
+Geplaatst 3 dec. 2026
+Vacature delen
+Werkervaring
+5 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 6.066 - € 8.666 per maand
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+At a glance
+Do you want to help build the technology foundation behind data and AI at scale?
+At ABN AMRO, data and AI play a key role in our ambition to become a digital, AI-powered personal bank. The Atlas Data & AI Platform provides the bank-wide foundation that enables hundreds of teams to build data, analytics, machine learning and AI solutions.
+We are looking for an experienced Data & AI Infrastructure Platform Engineer with strong expertise in Microsoft Azure, Azure Databricks and Kubernetes (AKS).
+In this role, you will work on a large-scale enterprise platform where reliability, security and scalability truly matter. You will have the opportunity to take ownership of critical infrastructure, solve complex engineering challenges and help shape how our Data & AI Platform evolves, including its support for advanced analytics and GenAI.
+Nederland Amstelveen
+IT
+36-40
+Schaal 11: € 6.066 - € 8.666 pm
+Your job
+As a Data & AI Infrastructure Platform Engineer, you design, build and operate the Azure infrastructure behind the Atlas Data & AI Platform.
+Your focus is not simply on keeping infrastructure running. You help make the platform more reliable, scalable, secure and easier to operate, while enabling teams across the bank to develop and deploy new data and AI solutions.
+You will:
+Design, build and improve Azure infrastructure, with a strong focus on Azure Databricks.
+Manage and evolve Azure Kubernetes Service (AKS) infrastructure supporting Airflow, Airmesh and shared AI workloads.
+Improve the reliability, availability and performance of critical platform services.
+Develop and maintain infrastructure through Terraform and Infrastructure as Code.
+Strengthen CI/CD, automation and DevOps engineering practices.
+Work on Azure networking, security and compliance.
+Automate and improve the onboarding of data, analytics and AI workloads.
+Contribute to platform architecture, engineering standards and technical decision-making.
+Identify and reduce technical debt and improve day-to-day platform operability.
+You will have the freedom and responsibility to look beyond individual components and contribute to the engineering quality and continuity of the platform as a whole.
+Working environment
+You will join the Data AI & Reliability Engineering (DARE) team within Data Governance & Management (DG&M).
+DARE designs, builds and operates the Atlas Data & AI Platform. The platform enables hundreds of teams across ABN AMRO to develop data-driven solutions and covers capabilities including data, analytics, AI, machine learning, streaming and integration.
+The scale brings interesting engineering challenges. Today, the team manages more than 90 Azure Kubernetes Service clusters supporting Airflow and Airmesh, alongside shared AKS infrastructure for AI workloads.
+We work according to a DevOps model with end-to-end ownership. You will collaborate with platform engineers, architects and stakeholders across different domains and cultures.
+Our current focus is on strengthening platform stability and continuity while continuing to evolve Atlas for new data and AI workloads, including advanced analytics and Generative AI.
+Your profile
+You are an experienced platform or cloud engineer who enjoys taking ownership of complex technology. You understand that operating a large enterprise platform requires more than technical expertise: you balance reliability, security, scalability and maintainability.
+You bring:
+Strong experience with Microsoft Azure infrastructure and cloud engineering.
+Hands-on expertise with Azure Databricks, including workspace setup, networking, governance and Unity Catalog.
+Strong knowledge of Azure Kubernetes Service (AKS) and Kubernetes, including administration, networking, security, upgrades, monitoring and troubleshooting.
+Experience with Terraform and Infrastructure as Code.
+Experience with CI/CD and DevOps practices.
+A solid understanding of cloud networking, security and compliance.
+Experience building or operating complex, large-scale platforms.
+You are someone who:
+Takes ownership and is comfortable making decisions in complex technical environments.
+Looks beyond incidents to find structural improvements.
+Communicates clearly with engineers, architects and other stakeholders.
+Enjoys collaborating across teams and domains.
+Can translate complex infrastructure challenges into practical solutions.
+Is proactive, pragmatic and focused on continuous improvement.
+You do not need to tick every box. If this role matches your experience, ambition and the direction in which you want to grow, we encourage you to apply.
+We are offering
+We believe it is important to be a good employer. Joining us means stepping into a role with impact, supported by excellent employment conditions that foster your job satisfaction, development, and wellbeing.
+In addition, we offer:
+An attractive gross monthly salary based on a 36-hour work week, including holiday allowanceand a flexible benefit budget.
+An excellent pension scheme, ensuring that you are well prepared for the future.
+Flexibility in working: working from home is possible in consultation with your team and depending on your role. We will provide an ergonomic home office setup for you.
+Plenty of room for relaxation with five weeks of vacation per year, supplemented by two mandatory days off. You can also purchase up to four additional weeks of vacation annually.
+Five “Banking for better days”: extra days off that you can use for personal development or volunteer work.
+Personal development is key: you receive a development budget of €1,000 per year, which can accumulate up to €3,000.
+An annual public transport pass with free public transportation throughout the Netherlands for both business and private use.
+You can find more information about our employment conditions and salary scales in our Collective Labour Agreement (CLA), which applies to this vacancy.
+Volledige vacaturetekst bekijken
+ABN AMRO
+Connecten
+De financiële wereld is nog nooit zo in beweging geweest als nu! Technologie evolueert razend snel en de kracht van innovatie heeft veel invloed op het financiële systeem. We hebben jouw talenten nodig om onze bank toekomstbestendig te maken. Wat je interesses of achtergrond ook zijn. We bieden een werkomgeving vol ondernemerschap en vrijheid om jezelf te ontwikkelen, zowel op professioneel als op persoonlijk vlak.
+Financieel & Banken
+Amsterdam
+Actief in 19 landen
+19.000 medewerkers
+60% mannen - 40% vrouwen
+Gemiddeld 38 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Platform Engineer
+LINKIT
+Utrecht, NL
+Platform engineer
+De Rechtspraak
+Utrecht, NL
+Platform Engineer
+Sogeti
+Utrecht, NL
+EDA Platform Engineer
+Itility
+Eindhoven, NL
+Platform Engineer Hyperscalers
+Capgemini
+Utrecht, NL
+Platform Engineer
+i-linked
+Rotterdam, NL
+Platform Engineer
+DLA Piper
+Amsterdam, NL
+Platform Engineer
+The Sharing Group
+Amsterdam, NL
+Platform Engineer
+ilionx
+Amersfoort, NL
+Platform Engineer
+Nedap
+Groenlo, NL
+Platform Engineer
+Five Degrees
+Deventer, NL
+Platform Engineer
+Catawiki
+Amsterdam, NL

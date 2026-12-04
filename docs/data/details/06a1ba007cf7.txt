@@ -1,0 +1,110 @@
+Alle foto’s bekijken
+ASML
+Engineering
+42.000 werknemers
+Senior/Principal DevSecOps Engineer
+Baan
+•
+Veldhoven, NL
+Geplaatst 3 dec. 2026
+Vacature delen
+Werkervaring
+10 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Introduction to the job
+The Customer Support AI Platform Integration team is establishing the foundation for the next generation of AI-enabled products within ASML. Our mission is to provide Development as a Service through secure, scalable, and enterprise-grade platform capabilities. The platform enables software engineers, data engineers, AI engineers, and data scientists to efficiently develop, deploy, and operate software, analytics, and AI solutions.
+The CS AI Platform combines enterprise services, managed cloud capabilities, commercial and open-source technologies, and purpose-built components. The team integrates these elements into a coherent, secure, reliable, and supportable developer experience. We are looking for a hands-on DevSecOps Engineer who will provide technical leadership for the platform. You will translate architectural direction into coherent technical designs, guide significant engineering decisions, and ensure that individual capabilities form an integrated and supportable end-to-end platform.
+Location: Veldhoven, Netherlands
+Team: Data and Analytics
+Work experience: 10-15 years
+Educational background: Computer Science
+Educational background: Data Science
+Educational background: Other technical backgrounds
+Travel: 10%
+Programming languages: Python
+Workplace type: Hybrid
+Fulltime/parttime: Full time
+Role and responsibilities
+As a Senior/Principal DevSecOps Engineer, you provide hands-on technical leadership for the engineering, integration, security, and operation of the CS AI Platform.
+You translate architectural direction and platform requirements into coherent technical designs and executable engineering work. You drive significant technical decisions and ensure that separately delivered capabilities work together as an effective end-to-end platform.
+You establish engineering standards, guide technical reviews, coach engineers, and align implementation across platform consumers and enterprise stakeholders. This is a technical leadership role and does not imply formal people-management responsibility.
+Participate in and drive the technical design, integration, and evolution of secure platform capabilities on Microsoft Azure. Define the engineering approach for governed, reproducible, and self-service developer workspaces using technologies such as Coder or comparable platforms.
+Govern the design, testing, versioning, and lifecycle management of reusable Terraform modules and platform templates. Define coherent CI/CD patterns for application code, infrastructure, configuration, policy, container images, and deployments. Influence significant build, buy, reuse, and integration decisions across enterprise, managed, commercial, and open-source capabilities.
+Evaluate technical options based on security, operability, scalability, maintainability, cost, vendor dependency, and developer experience.
+Ensure consistent platform patterns for networking, identity, workload identities, secrets, policy, and secure software supply chains.
+Define engineering standards, reference implementations, reusable services, templates, and golden paths.
+Ensure observability, reliability, supportability, security, and operational readiness are built into platform capabilities.
+Resolve cross-capability design conflicts, dependencies, and high-impact integration issues.
+Guide technical reviews and coach engineers to raise quality, consistency, and maintainability across the team.
+Align technical decisions with platform consumers, architects, security specialists, IT Platform Integration teams, and enterprise service owners. Contribute hands-on to critical components, technical spikes, complex integrations, and high-impact troubleshooting.
+Education and experience
+10+ years of hands-on experience in DevOps, DevSecOps, Platform Engineering, Site Reliability Engineering, Cloud Engineering, Infrastructure Engineering, or a comparable role, including demonstrated technical leadership in complex platform environments.
+Deep practical experience with Microsoft Azure, cloud networking, identity, secrets, and policy controls.
+Expert hands-on experience with Terraform, including reusable module design, testing, versioning, and lifecycle management. Strong experience with developer workspace technologies such as Coder, or comparable cloud or remote development workspace platforms.
+Strong experience with CI/CD, containers, Kubernetes, artifact management, and secure software-supply-chain practices. Strong software-engineering and automation skills using Python, PowerShell, Bash, or equivalent.
+Experience designing observable, reliable, secure, and supportable platform services.
+Ability to translate architecture and complex requirements into coherent designs, technical decisions, and executable engineering work.
+Ability to lead technical decisions, coach engineers, and align stakeholders across organizational and technology boundaries.
+Experience establishing and scaling Internal Developer Platforms (IDPs) or Dev-as-a-Service capabilities, including self-service platforms, developer portals, service catalogs, platform APIs, golden paths, GitOps, and policy is preferred
+Experience integrating enterprise services, managed cloud, commercial and open-source technologies, with knowledge of AI/ML platform requirements (MLOps, LLMOps, AI agents, governance, and traceability) in large, security- and governance-driven enterprise environments is preferred
+Skills
+You are a hands-on technical leader who takes accountability for the coherence, quality, security, reliability, and supportability of the platform.
+You combine end-to-end platform thinking with pragmatic decision-making and remain close to implementation.
+You create clear technical direction, coach engineers constructively, and raise engineering quality without relying on formal authority.
+You communicate complex decisions, risks, dependencies, and trade-offs clearly and align stakeholders across organizational boundaries.
+You are customer focused, curious, and willing to challenge established approaches while bringing others along.
+Other information
+What Success Looks Like
+Engineering teams can rapidly provision secure, consistent, and reproducible development environments.
+Platform capabilities are self-service, reusable, supportable, and easy to adopt.
+Security and operational requirements are built into the platform rather than added afterwards.
+Engineering teams spend less time arranging infrastructure and more time delivering business value.
+The CS AI Platform Integration team is establishing a central Dev-as-a-Service capability for software, data, and AI-enabled application delivery. The platform combines governed developer workspaces, Infrastructure as Code, CI/CD, cloud and container runtime capabilities, artifact management, security automation, observability, and operational controls.
+The team works closely with platform consumers, architects, cybersecurity and privacy specialists, IT Platform Integration teams, and enterprise service owners. The platform is operated as a product with clear ownership, lifecycle management, support, and continuous improvement.
+The Senior/Principal DevSecOps Engineer provides technical direction across the platform, ensures coherence between capabilities, and guides the engineering team in translating architecture into secure and supportable implementation.
+You will be based in Veldhoven, the Netherlands.
+Volledige vacaturetekst bekijken
+ASML
+Connecten
+We're moving technology forward
+In fact, we’re probably a part of the electronic device you’re using right now. Our lithography technology is fundamental to mass producing semiconductor chips. With it, the world’s top chipmakers are creating microchips that are more powerful, faster and energy efficient.
+Engineering
+Veldhoven
+Actief in 16 landen
+42.000 medewerkers
+70% mannen - 30% vrouwen
+Gemiddeld 38 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+(Senior) Principal Data Engineer
+Valcon
+Utrecht, NL
+DevSecOps
+Krauthammer International
+Amsterdam, NL
+DevSecOps
+Lepaya
+Amsterdam, NL
+Senior/Principal OT Security Consultant
+DNV GL
+Amsterdam, NL
+Senior / Principal Consultant
+CGI
+Amsterdam, NL
+Principal Data Engineer
+LINKIT
+Utrecht, NL
+Senior Principal IC Design Engineer
+Nexperia
+Nijmegen, NL

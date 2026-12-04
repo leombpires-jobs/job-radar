@@ -1,0 +1,135 @@
+Alle foto’s bekijken
+IBFD
+Overig
+230 werknemers
+Freelance Senior Software Engineer (GO - Backend)
+Baan
+•
+Amsterdam, NL
+Geplaatst 28 nov. 2026
+Vacature delen
+Werkervaring
+8 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Startdatum
+1 januari 2027
+Deadline
+17 december 2026
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Open freelance position at IBFD's Tech & Data department
+Freelance Senior Software Engineer (GO - Backend)
+Join IBFD, the global authority on cross-border taxation, and build the backend that powers our Tax Research Platform for tax professionals worldwide. If you love owning critical systems, designing great APIs, and incrementally improving the landscape for maintainability and growth, we are looking for you!
+About IBFD
+The International Bureau of Fiscal Documentation (IBFD) is the world's foremost authority on cross-border taxation and a respected home to collect information about international taxation. Tax practitioners from all over the world rely on high-quality and independent tax knowledge and research. As a non-profit foundation, IBFD brings tax knowledge to the whole wide world through publications, training, research, and data. IBFD is a hybrid organization with activities in the field of publishing, training, government services, and academia. Around 250 employees work in four offices on three continents, from 40 countries, with 700+ external authors and correspondents worldwide.
+About Tech & Data
+The Tech & Data department serves as the development hub for IBFD and is also responsible for managing infrastructure and service management. The department comprises approximately 30 full-time employees and external developers operating in near-shore and offshore arrangements.
+The development teams develop and maintain IBFD's content delivery methods. Amongst the biggest is the Tax Research Platform, a proprietary portal for cross-border taxation expertise, as well as several document processing systems and publication workflows. Other products and services focus on enterprise API integrations and search. The team is also maintaining and developing the website, web shop, and online learning modules. Current development work follows Agile methodologies and uses a service-oriented architecture. IBFD promotes a culture of DevOps and applications are being migrated to a Kubernetes cluster. The development team works in close collaboration with the Infrastructure & Service Management team, which is responsible for IBFD's infrastructure and cloud services.
+The Role
+We're looking for a Senior Software Engineer with a backend focus to join the team behind our Tax Research Platform (TRP). You'll work primarily in Go on the platform's core backend services: the services that power how tax professionals search, browse, and read our tax research.
+This is a role for someone who enjoys improving existing systems, not just building from scratch. You'll maintain and harden the services that run today while helping design and build what replaces them. You do this with a strong team in an international environment. Example projects we're currently working on:
+Deliver new API and data products
+Replacing a legacy search engine with a new Elasticsearch-based search experience
+Moving services to Kubernetes
+Leveraging AI in our services
+What You'll Do
+Build and maintain backend services in Go: develop and support the services behind content delivery and search on the Tax Research Platform
+Design great APIs: create clear, secure, and well-documented REST APIs and hold the bar on API best practices across the platform
+Evolve our search stack: help replace a legacy search engine with our new Elasticsearch-based search, and keep the content ingestion and index-build pipeline running reliably
+Scale and operate: identify bottlenecks, keep the platform fast and reliable, and run services well on Kubernetes
+Write quality code: deliver high-quality, scalable, testable, and high-performing code
+Review code: perform code reviews, provide constructive feedback, and ensure adherence to coding standards
+Test and document: participate in testing and validation, and deliver clear and concise documentation of features, decisions, and technical constraints
+Collaborate cross-functionally: work with product owners, frontend engineers, content teams, and infrastructure to deliver features
+Promote culture in line with IBFD values: foster a culture of respect, collaboration, and inclusiveness in every interaction, whether with colleagues, clients, or partners
+Outside-in view: stay current with modern backend development, APIs, search, and AI, and proactively suggest improvements to the processes, tools, and technology landscape
+Requirements
+8+ years of backend software engineering experience
+Strong, hands-on experience with Golang in production
+Strong API experience: designing, building, and evolving REST APIs, including versioning, security, and documentation best practices
+Solid understanding of backend architecture, microservices, distributed services, and engineering best practices
+Experience with event-driven architectures and messaging (message brokers, pub/sub, designing event contracts)
+Proven system design skills and ownership: take a problem from requirements through architecture, trade-offs, and delivery
+Experience designing for scale: performance tuning, databases and caching (relational stores, Redis), and observability
+Experience with Kubernetes and cloud platforms (we run on Azure/AKS; experience with other clouds is equally welcome)
+Experience modernizing or refactoring legacy systems
+Hands-on experience with unit and integration tests, CI/CD pipelines, and Docker
+Good communication skills, comfortable working with people across teams, including distributed teams
+Familiar with Agile methodology and scrum framework in a cross-functional team setting
+Excellent communication
+Fluent in English
+Nice-to-Have
+Experience with search infrastructure such as Elasticsearch (index design and ingestion pipelines)
+Experience with vector/semantic search, embeddings, or AI-powered search features
+Experience with domain-driven design (DDD) and applying it to service boundaries
+Experience with Claude Code or other AI-based programming tooling
+Why Join Us?
+Real technical challenges: own and modernize Go services at the core of a platform used by tax professionals worldwide, including a full search-platform migration
+Global impact: build a product relied on by tax professionals in 180+ countries
+Mission-driven: non-profit organization focused on tax knowledge and long-term impact
+International team: work with diverse colleagues from 40+ nationalities, hybrid in Amsterdam
+What we offer
+Hourly rate: maximum of €120
+Start date: 1 January 2027
+Hours per week: 32–40 hours
+Assignment duration: 9–12 months
+Volledige vacaturetekst bekijken
+Accepteer alle cookies om deze video af te spelen
+Open je cookievoorkeuren en kies ‘Alle cookies’.
+Cookievoorkeuren openen
+IBFD
+Connecten
+IBFD is the leading international provider of cross-border tax expertise. We are an independent, non-profit foundation and have a long history in supporting and contributing to tax research and academic activities. Our core business is research, publishing and education in international taxation. All of our products are accessible through the IBFD’s Tax Research Platform. We are headquartered in Amsterdam, but also have a local presence in markets such as North America, Asia and China.
+Overig
+Amsterdam
+Actief in 4 landen
+230 medewerkers
+40% mannen - 60% vrouwen
+Gemiddeld 40 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior Software Engineer (C++)
+Nebius
+Amsterdam, NL
+Senior Software Engineer
+ML6
+Eindhoven, NL
+Senior software engineer
+Demcon
+Groningen, NL
+Senior Software Engineer
+Allseas
+Delft, NL
+Senior Software Engineer
+CBYTE Digital
+'s-Hertogenbosch, NL
+Senior Software Engineer
+Atlassian
+Amsterdam, NL
+Senior Software Engineer
+Takeaway.com
+Amsterdam, NL
+Senior Software Engineer RiskShield
+de Volksbank
+Utrecht, NL
+Senior Software Engineer- Governance
+Mendix
+Rotterdam, NL
+Senior Software Engineer, Customs
+Flexport
+Amsterdam, NL
+Senior Software Engineer, Insurance Platform
+Insify
+Amsterdam, NL
+Senior Software Engineer (Apps)
+Pathé
+Amsterdam, NL
