@@ -130,6 +130,26 @@ class Handler(http.server.BaseHTTPRequestHandler):
             cards = "".join(f'<li><a href="/job/bd-{i}"><span>Technisch</span><h3>Monteur {i}</h3><p>Zwolle € 20,50 per uur</p></a></li>'
                             for i in range(3))
             return self.send(page("<ul>" + cards + "</ul>"))
+        if p == "/cardstyles":
+            # three card styles from the game boards (Games Jobs Index, Games Jobs Direct, Work With Indies):
+            # the studio line first and the title in a "...-title" box, plus a one-job "new this week" teaser
+            # above the list; a title link and a "View & apply" button; a card written as a sentence
+            body = """
+              <section class="about"><p>Browse 3 video game jobs in the Netherlands, updated daily from 12 studio pages.</p>
+                <div class="new"><h3>New this week</h3><p>1 new role posted here in the last 7 days.</p>
+                  <ul><li><a href="/job/cs-1">Junior Gameplay Programmer at Pixel Studio</a></li></ul></div></section>
+              <ul class="list">
+                <li><a class="card" href="/job/cs-1" aria-label="Junior Gameplay Programmer at Pixel Studio">
+                  <div class="studio-row"><span>Pixel Studio</span> <span>Hybrid</span></div>
+                  <div class="card-title">Junior Gameplay Programmer</div><div>Utrecht, Netherlands</div><div>3 days ago</div></a></li>
+                <li><div class="row"><p><a class="job-title" href="/job/cs-2" title="Scrum Master">Scrum Master</a></p>
+                  <p>ZOETERMEER, NETHERLANDS · MINICLIP · PRODUCTION</p>
+                  <p>Job Description: we are looking for a Scrum Master for our Agile Operations team, 2 days at the office.</p></div>
+                  <a class="btn" href="/job/cs-2">View &amp; apply</a></li>
+                <li><a class="job-card" href="/job/cs-3"><div>Nacho Media Games</div><div>is hiring a</div>
+                  <div>2D Character Animator</div><div>to work from</div><div>Anywhere</div><div>Learn More</div></a></li>
+              </ul>"""
+            return self.send(page(body))
         if p == "/flaky":
             # first visit fails like an overloaded server, the retry works
             STATE["flaky_hits"] = STATE.get("flaky_hits", 0) + 1
@@ -276,6 +296,27 @@ def test_title_from_heading_not_badge(site, browser):
     res, items = run(browser, {"id": "t", "mode": "single", "url": site + "/badges", "include": ["/job/"]})
     assert res["status"] == "ok" and len(items) == 3
     assert sorted(i["title"] for i in items) == ["Monteur 0", "Monteur 1", "Monteur 2"]
+
+
+def test_title_on_cards_without_headings(site, browser):
+    res, items = run(browser, {"id": "t", "mode": "single", "url": site + "/cardstyles", "include": ["/job/"]})
+    assert res["status"] == "ok" and len(items) == 3
+    by = {i["url"].rsplit("/", 1)[1]: i for i in items}
+    # the title box, not the studio line; and the list card, not the teaser that ran into the page intro
+    assert by["cs-1"]["title"] == "Junior Gameplay Programmer"
+    assert "Utrecht" in by["cs-1"]["text"] and "Browse" not in by["cs-1"]["text"]
+    assert by["cs-2"]["title"] == "Scrum Master"                 # not the "View & apply" button
+    assert by["cs-3"]["title"] == "2D Character Animator"        # "Nacho Media Games is hiring a ..."
+
+
+def test_fix_title_reads_cards_written_as_a_sentence():
+    card = "Nacho Media Games\nis hiring a\n2D Character Animator\nto work from\nAnywhere\nLearn More"
+    assert radar.fix_title("Nacho Media Games", card) == "2D Character Animator"
+    one_line = "Hooked is hiring a Pixel Artist to work from Anywhere"
+    assert radar.fix_title("Hooked", one_line + "\nLearn More") == "Pixel Artist"
+    # a real title stays, even when the card also says the company is hiring
+    assert radar.fix_title("Backend Developer", "Backend Developer\nAcme is hiring a\nteam lead") == "Backend Developer"
+    assert radar.fix_title("View & apply", "Scrum Master\nZoetermeer") == "Scrum Master"
 
 
 def test_retry_after_502(site, browser, monkeypatch):
@@ -580,6 +621,36 @@ Disallow: /
     assert ok("/vacature/123")
 
 
+ROBOTS_WITH_DELAYS = """User-agent: *
+Crawl-delay: 5
+Disallow: /away/
+
+User-agent: Bingbot
+Crawl-delay: 60
+Disallow: /away/
+"""
+
+
+def test_crawl_delay_is_read_for_our_agent():
+    assert radar.crawl_delay(ROBOTS_WITH_DELAYS) == 5               # the * group's, not Bingbot's 60
+    assert radar.crawl_delay("User-agent: *\nDisallow: /x\n") == 0
+    assert radar.crawl_delay("User-agent: job-radar\nCrawl-delay: 2\n\nUser-agent: *\nCrawl-delay: 9\n") == 2
+    assert radar.crawl_delay("User-agent: *\nCrawl-delay: 120\n") == 30    # capped
+
+
+def test_crawl_delay_spaces_detail_pages_on_one_site(monkeypatch):
+    rb = radar.Robots()
+    rb.cache["https://slow.example"] = ([], "", 5.0)
+    slept, now = [], [1000.0]
+    monkeypatch.setattr(radar.time, "time", lambda: now[0])
+    monkeypatch.setattr(radar.time, "sleep", lambda s: slept.append(round(s, 1)))
+    rb.wait_turn("https://slow.example/job/1")
+    now[0] += 1.0
+    rb.wait_turn("https://slow.example/job/2")
+    rb.wait_turn("https://fast.example/job/3")      # another site, no delay asked
+    assert slept == [0.0, 4.0] or slept == [4.0]
+
+
 @pytest.mark.parametrize("text,lo,hi,unit", [
     ("€ 3.100 - € 3.600 per maand", 3100, 3600, "month"),
     ("€ 15,05 per uur", 15.05, 15.05, "hour"),
@@ -612,3 +683,112 @@ def test_language_hints():
 def test_track_hint():
     assert hints.analyse("Junior .NET Developer")["track"] == "dev"
     assert hints.analyse("Procesoperator 5 ploegen")["track"] == "stepup"
+
+
+# --- pay: the job's own salary, not the highest amount on the page ------------------------------------
+
+CAREER_PAGE = """Vacature in Veenendaal: Junior+ Software Tester
+Wat bieden wij
+– Een goed salaris dat afhankelijk is van de ervaring die je meebrengt (€ 3.000 tot € 4.500);
+– Reiskostenvergoeding (€ 0,19 per kilometer);
+– 27 vakantiedagen
+Salaris:
+3000 – 4500 euro
+Uren per week:
+Fulltime (32-40 uur)
+Gerelateerde vacatures:
+Bodegraven: Test Engineer SaaS en Mobile (tot 6000 euro bpm!)
+Woerden: Test (Automation) Engineer (€6000,- per maand)
+Utrecht: Test Engineer (€75.000 per jaar obv 36 uur!)
+"""
+
+
+def test_pay_ignores_other_jobs_listed_under_the_ad():
+    h = hints.analyse("Junior+ Software Tester", "Veenendaal", CAREER_PAGE)
+    assert (h["pay_min"], h["pay_max"], h["pay_unit"]) == (3000, 4500, "month")
+
+
+def test_pay_reads_a_salary_field_without_euro_sign():
+    a, b, unit, _ = hints.pay_from("", "Over de baan\n" + "x " * 120 + "\nSalaris:\n2600 – 3400 euro\n")
+    assert (a, b, unit) == (2600, 3400, "month")
+
+
+@pytest.mark.parametrize("text,lo,hi", [
+    ("Tussen €3.000 en €3.400 Per maand", 3000, 3400),
+    ("Een salaris tussen de €3.800 en €4.500 bruto per maand", 3800, 4500),
+    ("Bruto uurloon tussen €15,52 en €19,31", 15.52, 19.31),
+])
+def test_pay_between_x_and_y_is_one_range(text, lo, hi):
+    a, b, _, _ = hints.find_pay(text)[0]
+    assert (a, b) == (lo, hi)
+
+
+def test_pay_first_salary_beats_growth_path_and_extras():
+    ad = ("Je start met een salaris van € 3.200 per maand.\nNa twee jaar kun je doorgroeien tot € 4.800 per maand.\n"
+          "Daarnaast: € 500 tekenbonus en € 0,23 per km reiskosten.")
+    a, b, unit, _ = hints.pay_from("", ad)
+    assert (a, b, unit) == (3200, 3200, "month")
+
+
+def test_pay_needs_a_unit_or_a_salary_word_in_the_ad():
+    assert hints.pay_from("", "Wij zijn opgericht in 2004 en hebben 3500 klanten. Budget € 4.000 voor je laptop") is None
+
+
+def test_hints_are_read_again_for_jobs_the_radar_already_had(tmp_path):
+    (tmp_path / "details").mkdir()
+    (tmp_path / "details" / "abc.txt").write_text(CAREER_PAGE)
+    jobs = {"abc": {"id": "abc", "title": "Junior+ Software Tester", "text": "Veenendaal", "detail": True,
+                    "hints": {"pay_min": 6000, "pay_max": 6000, "pay_unit": "month"}}}
+    radar.refresh_hints(jobs, tmp_path)
+    assert (jobs["abc"]["hints"]["pay_min"], jobs["abc"]["hints"]["pay_max"]) == (3000, 4500)
+
+
+def test_overview_counts_an_ad_listed_in_several_cities_once(tmp_path):
+    def magnet(jid, city, employer="Neomax Olgreen", pay="€ 3.000 - € 4.000 per maand", title="Junior Systeembeheerder"):
+        text = f"{employer}\nICT\n•\n100 medewerkers\n{title}\n{city}\n1 - 3 jaar ervaring\nHBO\n{pay}\nLiken\nSolliciteren"
+        return {"id": jid, "source": "magnet-ict", "title": title, "text": text, "url": f"https://magnet.me/v/{jid}",
+                "status": "active", "first_seen": "2026-12-01T05:00:00+00:00", "hints": hints.analyse(title, text)}
+    jobs = {j["id"]: j for j in [
+        magnet("a", "Woerden"), magnet("b", "Zwolle"), magnet("c", "Utrecht"),          # one ad, three cities
+        magnet("d", "Zwolle", employer="Another Company BV"),                           # a different employer
+        magnet("e", "Zwolle", pay="€ 3.200 - € 4.200 per maand"),                       # a different offer
+        {"id": "f", "source": "tempo-team", "title": "Operator", "text": "Operator\nZwolle\n€ 15,63 per uur",
+         "url": "https://x/f", "status": "active", "first_seen": "2026-12-01T05:00:00+00:00",
+         "hints": hints.analyse("Operator", "Operator\nZwolle\n€ 15,63 per uur")},
+        {"id": "g", "source": "tempo-team", "title": "Operator", "text": "Operator\nKampen\n€ 15,63 per uur",
+         "url": "https://x/g", "status": "active", "first_seen": "2026-12-01T05:00:00+00:00",
+         "hints": hints.analyse("Operator", "Operator\nKampen\n€ 15,63 per uur")},   # too little said to be sure: kept
+    ]}
+    radar.write_overview(tmp_path, jobs, {}, "2026-12-03T05:00:00+00:00")
+    ov = json.loads((tmp_path / "overview.json").read_text())
+    col = {c: i for i, c in enumerate(ov["columns"])}
+    rep = {r[col["id"]]: r[col["repeat"]] for r in ov["jobs"]}
+    assert sorted(k for k, v in rep.items() if v) in (["b", "c"], ["a", "c"], ["a", "b"])   # two of the three cities
+    assert rep["d"] == rep["e"] == rep["f"] == rep["g"] == 0
+
+
+def test_worldwide_board_keeps_only_jobs_open_to_him():
+    src = {"keep_text": r"\bfrom anywhere\b|\bremote\b|netherlands|europe", "drop_text": r"\b(USA|United States|Canada|North America)\b"}
+    items = [{"url": "a", "title": "2D Artist", "text": "Papercraft Games is hiring a 2D Artist to work from Anywhere"},
+             {"url": "b", "title": "Animator", "text": "Half Mermaid is hiring to join their team in Brooklyn, NY"},
+             {"url": "c", "title": "Gameplay Engineer", "text": "United States - Remote (EST - PST)"},
+             {"url": "d", "title": "QA Tester", "text": "Remote - Europe (CET)"},
+             {"url": "e", "title": "Producer", "text": "Amsterdam, Netherlands"}]
+    assert [it["url"] for it in radar.keep_his_fields(src, items)] == ["a", "d", "e"]
+    assert radar.keep_his_fields({}, items) == items
+
+
+def test_game_boards_filters_in_sources_json():
+    # the real settings: cards put "work from" and "Anywhere" on separate lines; "Remote US" is out, "join us" isn't
+    conf = json.loads(Path(radar.DEFAULT_SOURCES).read_text(encoding="utf-8"))
+    by = {s["id"]: s for s in conf["sources"]}
+    items = [{"url": "a", "title": "Pixel Artist", "text": "Hooked\nis hiring a\nPixel Artist\nto work from\nAnywhere"},
+             {"url": "b", "title": "UI Designer", "text": "Thatgamecompany\nRemote US\nDesign"},
+             {"url": "c", "title": "Marketing Lead", "text": "Come join us\nRemote\nSales & Marketing"},
+             {"url": "d", "title": "Producer", "text": "Jestr\nis hiring a\nProducer\nto join their team in\nNorth America"}]
+    for sid in ("workwithindies", "remotegamejobs"):
+        assert [it["url"] for it in radar.keep_his_fields(by[sid], items)] == ["a", "c"], sid
+    near = [{"url": "nl", "title": "Office Manager", "text": "CoolGames · Amsterdam, The Netherlands · 9 days ago"},
+            {"url": "be", "title": "Network Engineer", "text": "Larian Studios · Gent, Belgium · 1 day ago"},
+            {"url": "rm", "title": "Game Designer", "text": "Gameit · Remote · 2 days ago"}]
+    assert [it["url"] for it in radar.keep_his_fields(by["gamejobs-co-nl"], near)] == ["nl", "rm"]

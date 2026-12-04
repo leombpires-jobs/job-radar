@@ -80,6 +80,13 @@ def test_every_field_has_a_track_and_the_dev_ones_include_other_it():
     ("Developer", "1 - 3 jaar ervaring", "junior"),
     ("Developer", "3-5 years of experience", "medior"),
     ("Developer", "5 - 10 jaar ervaring", "senior"),
+    # ...but a range from beginner far up is an ad for any level, not a junior job
+    ("Test Automation Engineer", "Utrecht · 0 - 5 jaar ervaring · HBO · € 6.950 per maand", "open"),
+    ("Developer", "0 - 25 jaar ervaring", "open"),
+    ("Developer", "1 - 10 years of experience", "open"),
+    ("Developer", "0 - 3 jaar ervaring", "junior"),
+    # the title still wins
+    ("Junior Developer", "0 - 5 jaar ervaring", "junior"),
 ])
 def test_level(title, text, level):
     assert L.level_of(title, text) == level
@@ -90,3 +97,8 @@ def test_place_and_remote():
     assert lab["place"] == "Zwolle" and lab["lat"] and lab["remote"] == "hybrid"
     assert L.label("Developer", "Fully remote")["remote"] == "remote"
     assert L.label("Developer", "", scope="it")["field"] == "sw"
+
+
+def test_open_level_sits_between_junior_and_medior():
+    ids = [lv["id"] for lv in L.level_info()]
+    assert ids.index("junior") < ids.index("open") < ids.index("medior")
