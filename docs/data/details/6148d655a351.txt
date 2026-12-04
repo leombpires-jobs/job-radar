@@ -1,0 +1,113 @@
+We gebruiken essentiële cookies voor het functioneren van onze site. We kunnen met uw toestemming ook gebruikmaken van niet-essentiële cookies om de gebruikservaring te verbeteren en het websiteverkeer te analyseren. Door op ”Accepteren” te klikken, gaat u akkoord met het gebruik van cookies op onze website zoals beschreven in ons Cookiebeleid en Privacybeleid. U kunt uw cookie-instellingen op elk moment wijzigen door op “Cookievoorkeuren” te klikken.
+Voorkeuren
+Afwijzen
+Accepteren
+Find jobs
+Salaries
+Events
+Courses
+About career
+Survey 2026
+Post job Post CV
+Sign in
+Sign up
+InGame Job
+Game Design Consultant (Camera-Controlled Fitness Games)
+Game Design Consultant (Camera-Controlled Fitness Games)
+Dewais , Posted yesterday
+APPLY
+Senior
+Part time
+Negotiable
+Remote
+We are looking for a Game Design Consultant to bring the mini-games inside our live mobile fitness app up to the level of top casual mobile titles. You will shape a first session that players grasp right away, build a fair and motivating difficulty curve tied to real physical effort, design rewards that keep people coming back, and write clear specs for the team.
+About the project📱
+The product is a live social fitness mobile app on iOS and Android where the phone camera counts your reps. Push-ups and squats are verified on the device using Computer Vision so challenges and leaderboards cannot be cheated, powering a set of workout mini-games (boss fights, rhythm-based tempo challenges, runners, climbers, and multiplayer prototypes), 30-day challenges, clubs for gyms and coaches, programs, and streaks. Every game is controlled by real exercise: the phone is propped on the floor or a chair, on-device pose tracking counts the reps or reads body position, and the game reacts. Built in React Native with Skia rendering, the games are ready for their first dedicated game designer to structure progression, balance, and retention.
+What are you working on?
+The name of the project(s): Mobile Fitness App with CV Mini-Games
+At what stage of the project(s)? Live product on iOS & Android (post-launch / live-ops). Scaling the subscription app and expanding built-in mini-games.
+Genres: Casual, Arcade, Hyper-casual
+Platforms: Mobile, iOS, Android
+For which tasks (responsibilities)?
+What you will work on🎯
+— Play and audit the existing mini-games against casual mobile best practices and physical or camera-tracking constraints.
+— Put together a game design principles document covering core loops, audio and large visual cues for eyes-off play, difficulty and failure states, short sessions (30–120 seconds), reward timing, and an adult tone (ages 16–40).
+— Create a prioritized fix list for each game ranked by expected impact and effort.
+— Design a progression system tied to reps and fitness levels—so the same workout feels fair to a beginner and challenging to an athlete—covering world maps, XP, rewards, streaks, leaderboards, and Pro subscription gating.
+— Build and tune level configuration files (JSON / CSV) for two or three games, along with intuitive first-session and tutorial flows.
+— Write clear, developer-ready specs in collaboration with the Designer and engineering team.
+— Create a playtest protocol (internal and ~20 external users) and define the analytics event list and KPIs (level completion, retry rates, session length, reps per session, D1/D7 retention, and drop-off points).
+— Run A/B tests with the team on the highest-impact changes, review new game concepts (including multiplayer and family co-op modes), and shape a six-month games roadmap.
+What kind of professional are we looking for?
+What we are looking for:
+— 5+ years of mobile game design experience with shipped casual, hyper-casual, or arcade titles that feature level progression and live tuning.
+— Proven track record balancing difficulty curves from data, including per-level retention curves, churn points, and A/B test results.
+— Ability to write clear game design specs and configure level files in JSON or CSV formats.
+— Comfort with game and product analytics tools (Amplitude, GameAnalytics, or PostHog).
+— Proficiency in Ukrainian and English.
+Nice to have:
+— Experience designing for non-standard inputs such as motion tracking, gestures, AR, or fitness games.
+— Personal fitness training background or experience working on sports and fitness products.
+— UX design for short-session games and onboarding flows.
+— Experience with audio design for mobile games.
+The selection process
+— Workload: Part-time, 10–15 hours/week (3-month engagement, extendable)
+— Format: Remote, time zone compatible with Stockholm (CET ±3h)
+— Hiring stages:
+1. HR interview (30 min)
+2. Founder call (45 min)
+3. Paid test task
+4. Offer
+APPLY
+Dewais
+Company type: Services
+Employees: 11-50
+Platforms: Mobile
+Genres: Casual, Arcade, Hyper-casual
+https://www.dewais.com/
+View all vacancies from Dewais
+Join our Discord!
+Find out about new Game Designer jobs on Discord
+JOIN
+@ingamejob_gd
+keep up to date with new job offers Game Designer on Telegram
+SUBSCRIBE
+Similar job opportunities
+Game Designer
+Simtech Solutions
+Kyiv
+Posted 11 hours ago
+Middle
+Negotiable
+Full time
+Game Designer
+Hitapps
+Remote
+Posted 1 week ago
+Senior
+Negotiable
+Full time
+AI Prototype Game Designer
+Mind Studios Games
+Remote, Ukraine
+Posted 2 weeks ago
+Middle
+Negotiable
+Freelance
+All jobs Game Designer →
+Consent Preferences
+Cookie Policy
+Terms and conditions
+Privacy Policy
+Contact Us
+For professionals
+Post CV
+Sign up
+Find jobs
+Employers
+Post job
+Sign up
+Services and prices
+info@ingamejob.com
+Netherlands
+2026 © InGame Job

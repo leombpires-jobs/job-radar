@@ -2656,6 +2656,55 @@
     "status": "ok",
     "count": 7
    }
+  ],
+  "gamesjobsindex-nl": [
+   {
+    "at": "2026-12-04T00:59:09+00:00",
+    "status": "ok",
+    "count": 69
+   }
+  ],
+  "gamesjobsdirect-nl": [
+   {
+    "at": "2026-12-04T00:59:09+00:00",
+    "status": "ok",
+    "count": 19
+   }
+  ],
+  "gamejobs-co-nl": [
+   {
+    "at": "2026-12-04T00:59:09+00:00",
+    "status": "ok",
+    "count": 22
+   }
+  ],
+  "ingamejob-nl": [
+   {
+    "at": "2026-12-04T00:59:09+00:00",
+    "status": "ok",
+    "count": 74
+   }
+  ],
+  "gamedevjobs-nl": [
+   {
+    "at": "2026-12-04T00:59:09+00:00",
+    "status": "ok",
+    "count": 3
+   }
+  ],
+  "remotegamejobs": [
+   {
+    "at": "2026-12-04T00:59:09+00:00",
+    "status": "ok",
+    "count": 13
+   }
+  ],
+  "workwithindies": [
+   {
+    "at": "2026-12-04T00:59:09+00:00",
+    "status": "ok",
+    "count": 43
+   }
   ]
  },
  "sources": {
@@ -2945,6 +2994,83 @@
    "message": "from your computer 2026-12-03 22:23",
    "usual": 113
   },
+  "gamesjobsindex-nl": {
+   "name": "Games Jobs Index (Netherlands)",
+   "kind": "board",
+   "url": "https://gamesjobsindex.com/game-jobs/netherlands.html",
+   "status": "ok",
+   "count": 69,
+   "pages": 1,
+   "message": "",
+   "duration_s": 4.5,
+   "usual": null
+  },
+  "gamesjobsdirect-nl": {
+   "name": "Games Jobs Direct (Netherlands)",
+   "kind": "board",
+   "url": "https://www.gamesjobsdirect.com/jobs-in-netherlands?page=1",
+   "status": "ok",
+   "count": 19,
+   "pages": 4,
+   "message": "robots.txt status 403",
+   "duration_s": 23.5,
+   "usual": null
+  },
+  "gamejobs-co-nl": {
+   "name": "GameJobs.co (Netherlands)",
+   "kind": "board",
+   "url": "https://gamejobs.co/search?w=Netherlands",
+   "status": "ok",
+   "count": 22,
+   "pages": 1,
+   "message": "(8 left out: not his fields or not open to him)",
+   "duration_s": 4.2,
+   "usual": null
+  },
+  "ingamejob-nl": {
+   "name": "InGame Job (Netherlands, incl. remote)",
+   "kind": "board",
+   "url": "https://nl.ingamejob.com/en/jobs?country=NL&page=1",
+   "status": "ok",
+   "count": 74,
+   "pages": 4,
+   "message": "",
+   "duration_s": 36.1,
+   "usual": null
+  },
+  "gamedevjobs-nl": {
+   "name": "Game Dev Jobs (Netherlands)",
+   "kind": "board",
+   "url": "https://gamedevjobs.com/jobs?location_country=Netherlands",
+   "status": "ok",
+   "count": 3,
+   "pages": 1,
+   "message": "",
+   "duration_s": 4.8,
+   "usual": null
+  },
+  "remotegamejobs": {
+   "name": "Remote Game Jobs (open to Europe/anywhere)",
+   "kind": "board",
+   "url": "https://remotegamejobs.com/",
+   "status": "ok",
+   "count": 13,
+   "pages": 1,
+   "message": "(17 left out: not his fields or not open to him)",
+   "duration_s": 6.4,
+   "usual": null
+  },
+  "workwithindies": {
+   "name": "Work With Indies (open to Europe/anywhere)",
+   "kind": "board",
+   "url": "https://www.workwithindies.com/",
+   "status": "ok",
+   "count": 43,
+   "pages": 1,
+   "message": "(53 left out: not his fields or not open to him)",
+   "duration_s": 4.4,
+   "usual": null
+  },
   "academictransfer-bioinf": {
    "name": "AcademicTransfer: bioinformatics",
    "kind": "board",
@@ -3001,6 +3127,6 @@
    "usual": 7
   }
  },
- "run_at": "2026-12-03T22:28:15+00:00",
+ "run_at": "2026-12-04T00:59:09+00:00",
  "problems": []
 }

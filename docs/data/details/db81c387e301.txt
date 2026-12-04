@@ -1,0 +1,119 @@
+Don't forget to join us on
+for resume and portfolio reviews, community events, pet pics, and new friends!
+WORK WITH INDIES beta
+About Us
+Blog
+Newsletter
+Browse Jobs
+Post a Job
+Back to all jobs
+3D Character Artist
+Evo Interactive
+Apply for this Job
+POSTEDOCTOBER 16, 2026
+FreelanceAnywhereRemote$2,000 - $3,250 USD
+Create a modular, semi-realistic 3D soldier character based on the provided concept.
+‍
+‍
+Budget and scope
+$2,000 - $3,250 USD for the base character and one armor set, skinned to my supplied rig.
+This is a paid, standalone prototype exploring the project’s art style and workflow. Future work may be offered but is not guaranteed. The project may explore other artistic approaches afterward, even if all deliverables are successfully completed.
+‍
+Required assets
+Base body mesh. Repurposing a suitable CC0 base mesh is acceptable, but should aim to reach the proportions in the concept.
+Rigid helmet.
+Skinned chest armor, including arms.
+Skinned leg armor, including boots.
+No hair assets are needed.
+‍
+Modularity and rig compatibility
+Helmet, chest/arms, and legs/boots must function as independently interchangeable slots. Each piece must fit over the base mesh without requiring specific-matching-pieces in other armor slots. This is for a modular customization system where players can equip and swap armor pieces independently.
+Use my supplied rig and animations, preserving the skeleton. Fully skin and weight the deforming armor meshes; align the rigid helmet to the head. Check deformation, boundaries, and clipping using the supplied animations.
+No new animations or customization-system development are required.
+‍
+Visual direction
+Match the concept’s silhouette, proportions, major shapes, and colors. Aim for believable, semi-realistic forms—not the AI-generated concept’s hyper-realistic finish. Avoid exaggerated features, extensive surface microdetail, and an intentionally faceted low-poly appearance.
+Prioritize readability from a third-person camera behind the character, including closer views through an adjustable camera distance.
+AI mesh generation is not permitted; AI-assisted pipeline tools are acceptable.
+‍
+Process and delivery
+Start with a simple blockout for approval, followed by reviews at refined geometry and textured/skinned stages. Refine detail gradually, and raise questions about the concept as needed.
+Target 10,000–17,500 triangles, with a hard maximum of 17,500 for the complete equipped character, including the base body/outfit and all equipped armor. No LODs desired for this contract.
+Provide an early test export for in-game compatibility checks. Final delivery must include separate modular meshes (FBX’s), their textures, and editable source files. Blender is preferred but not required.
+Apply for this Job
+RECENT
+ART & ANIMATION
+JOBS
+Nacho Media Games
+is hiring a
+2D Character Animator
+to work from
+Anywhere
+Learn More
+Half Mermaid
+is hiring a
+Cinematic Animator
+to join their team in
+Brooklyn, NY
+Learn More
+Hooked
+is hiring a
+Pixel Artist
+to work from
+Anywhere
+Learn More
+Arc Forge
+is hiring a
+Animator
+to join their team in
+Canada
+Learn More
+Papercraft Games
+is hiring a
+2D Artist
+to work from
+Anywhere
+Learn More
+JOB HUNTING TIPS & TRICKS
+This Resume Landed an Interview at Amazon in <24 Hours
+How do you write a resume that stands out from the crowd and gets the attention of hiring managers? Here's an approach that has consistently worked for me.
+Nathan Bosia
+People Person
+Read more
+Cover Letters, Love ‘em or Leave ‘em?
+A job posting is an expression of pain. They have specific gaps they’re looking to fill. Your job is to communicate you understand their pain and can alleviate their suffering.
+Jean Leggett
+Career Strategist & Leadership Coach
+Read more
+Should you customize every one of your job applications?
+W‍ith more people applying for even fewer jobs, roles are being filled faster than ever. Which makes it that much more important to customize your resumes and cover letters.
+Nathan Bosia
+People Person
+Read more
+A Rejection Letter: Giving Feedback to Every Applicant
+What's it like reviewing and responding to 118 job applications? A little like this. Plus some tips and tricks to improve your next application from the POV of a hiring manager.
+Nathan Bosia
+People Person
+Read more
+Next
+Indie games are cool. So are the people that make them.
+Make cool games. Be cool people. Work With Indies.
+*Sign up to receive a weekly digest of new indie career opportunities.
+WORK WITH INDIES
+We’ve been lucky to have some incredible jobs working at and partnering with some of the biggest brands in video games.
+But we’ve never had more fun and been more fulfilled than when we were working with indie game developers.
+Everyone in games should have that much fun.
+Our hope is that Work With Indies will connect job seekers with the most rewarding, most inspirational, and most fun jobs they've ever had.
+NAVIGATION
+Post a Job
+About Us
+Blog
+🍉 Bandcamp
+Communities
+Terms
+Privacy
+Jobs RSS
+Nate's Cat
+CONTACT US
+Made by@katherineand@natefor people whoindie games.
+© 2026 A Lot of Happy LLC
