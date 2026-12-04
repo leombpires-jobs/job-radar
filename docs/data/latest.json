@@ -1,69 +1,327 @@
 {
- "run_at": "2026-12-04T05:22:02+00:00",
- "duration_s": 2983,
+ "run_at": "2026-12-04T10:28:34+00:00",
+ "duration_s": 0,
  "counts": {
-  "active": 6928,
-  "new": 23,
-  "gone": 15,
-  "back": 11,
+  "active": 6898,
+  "new": 33,
+  "gone": 73,
+  "back": 10,
   "baseline": 0
  },
- "problems": [],
+ "problems": [
+  "Picnic (NL jobs): drop - only 33 jobs, usually ~93 - not marking anything gone"
+ ],
  "new": [
   {
-   "id": "10a754318d55",
-   "source": "science-at-work",
-   "title": "QC Laborant Analytische Chemie",
-   "url": "https://www.scienceatwork.nl/job/f6774e46-839b-406c-82c7-dde573150ad3/qc-laborant-analytische-chemie",
-   "first_seen": "2026-12-04T05:22:02+00:00",
-   "card": "QC Laborant Analytische Chemie\nLife Sciences\nLab\nMBO, HBO BSc\nJunior (0+)\nVoor een laboratorium binnen de farmaceutische industrie in de regio Flevoland zoeken we een analist (laborant) die analyses uitvoert met de HPLC op grondstoffen en eindproducten.\nLelystad, Flevoland\nSolliciteer nu",
+   "id": "1049f1c1f94e",
+   "source": "academictransfer-bioinf",
+   "title": "Researcher Microbiome Bioinformatician",
+   "url": "https://www.academictransfer.com/en/jobs/366129/researcher-microbiome-bioinformatician/",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Researcher Microbiome Bioinformatician\nAre you an accomplished professional and passionate researcher who always aims for sustainable health solutions? Are you fascinated by the human microbiome in all its complexity? Join our team as Microbiome Bioinformatician, for a healthier future!\nDeadline 4 Jan ’27\nPublished today\nWageningen\nWageningen University & Research",
    "hints": {
-    "pay_min": 2600.0,
-    "pay_max": 3350.0,
-    "pay_unit": "month",
-    "pay_month_min": 2600,
-    "pay_month_max": 3350,
-    "hours": 40,
-    "posting_lang": "nl",
-    "track": "stepup",
-    "shifts": true,
-    "edu": [
-     "bsc",
-     "hbo",
-     "mbo",
-     "wo"
-    ]
-   },
-   "detail_excerpt": "Keer terug QC Laborant Analytische Chemie Life Sciences Lab\nDaarnaast houd je je bezig met het testen en optimaliseren van analysemethodes. Je stelt testprotocollen op en valideert nieuwe methodes wanneer deze succesvol zijn doorlopen. Ook zorg je voor het onderhoud, de kalibrati\nMinimaal een afgeronde MLO-, HLO-opleiding in een laboratorium- of chemische richting, of een andere relevante bèta-opleiding.\nRelevante werkervaring met het bedienen van HPLC-apparatuur.\nGoede beheersing van het Nederlands en Engels.\nJe komt te werken in een nuchter team met veel humor in een werkomgeving voorzien van nieuwe apparatuur.\nSalaris: €2.600 – €3.350 bruto per maand (o.b.v. fulltime), afhankelijk van ervaring\nUren: 40 uur/week (32 uur is bespreekbaar)\nContractvorm: bepaalde tijd met uitzicht op een vast contract\nBij Science@Work (SAWNL) komen mensen en wetenschap samen. Wij verbinden MLO-, HLO- en WO-professionals met werkgevers in heel Nederland, voor vaste en tijdelijke banen in het laboratorium en de science. Je vindt ons in \nStaat jouw ideale baan er niet tussen? Stuur een open sollicitatie en we kijken samen wat er mogelijk is."
-  },
-  {
-   "id": "d30ec8c6a609",
-   "source": "science-at-work",
-   "title": "Kalibratietechnicus Liquid Handling - buitendienst",
-   "url": "https://www.scienceatwork.nl/job/8419b7ad-eb3a-4cc0-8e84-d16566277e3a/kalibratietechnicus-liquid-handling-buitendienst",
-   "first_seen": "2026-12-04T05:22:02+00:00",
-   "card": "Kalibratietechnicus Liquid Handling - buitendienst\nLife Sciences\nValidation and Qualification\nMBO\nJunior (0+)\nVoor een internationale organisatie binnen de laboratoriumtechnologie zoeken wij een kandidaat die verantwoordelijk wordt voor de kalibratie van liquid handling instrumenten, zoals pipetten. In deze buitendienstfunctie reis je naar klanten in het Noorden van Nederland.\nZwolle, Overijssel\nHybrid\nSolliciteer nu",
-   "hints": {
-    "posting_lang": "nl",
-    "track": "?",
-    "edu": [
-     "mbo"
-    ]
+    "track": "?"
    }
   },
   {
-   "id": "16f81ccb1207",
-   "source": "demcon",
-   "title": "Corporate recruiter",
-   "url": "https://magnet.me/nl-NL/vacature/1121448/corporate-recruiter",
-   "first_seen": "2026-12-04T05:22:02+00:00",
-   "card": "Demcon\nEngineering\n•\n850 medewerkers\nCorporate recruiter\nEnschede\n0 - 2 jaar ervaring\nHBO of WO\n€ 37.320 - € 60.072 per jaar\nLiken\nSolliciteren",
+   "id": "8292dc5808b2",
+   "source": "youngcapital",
+   "title": "Word klantadviseur bij Essent in Zwolle",
+   "url": "https://www.youngcapital.nl/vacatures/9612180-word-klantadviseur-bij-essent-in-zwolle",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Word klantadviseur bij Essent in Zwolle\nZwolle\nTussen €17,38 en €18,25 per uur\n32 uur per week\nNieuw! Solliciteer als één van de eersten\nLees meer",
    "hints": {
-    "pay_min": 37320.0,
-    "pay_max": 60072.0,
-    "pay_unit": "year",
-    "pay_month_min": 2880,
-    "pay_month_max": 4635,
+    "pay_min": 17.38,
+    "pay_max": 18.25,
+    "pay_unit": "hour",
+    "pay_month_min": 2410,
+    "pay_month_max": 2531,
+    "hours": 32,
+    "posting_lang": "nl",
+    "track": "?",
+    "shifts": true,
+    "edu": [
+     "hbo",
+     "mbo"
+    ]
+   },
+   "agent": {
+    "diploma": "mbo",
+    "pay_per": "hour",
+    "hours_min": 32,
+    "hours_max": 32,
+    "pay_min": 17.38,
+    "pay_max": 18.25,
+    "schedule": [
+     "day",
+     "evening",
+     "weekend",
+     "flexible"
+    ],
+    "skills": [
+     "communication skills",
+     "customer orientation",
+     "service orientation"
+    ],
+    "place": "Zwolle",
+    "summary": "Part-time sales advisor at Essent in Zwolle, advising customers on energy products, with paid training.",
+    "at": "2026-12-04T10:24:37"
+   },
+   "detail_excerpt": "Nieuw! Solliciteer als één van de eersten Word klantadviseur bij Essent in Zwolle Klantadviseur bij Essent in Zwolle? Ga aan de slag! Boost je cv met trainingen, flexibele uren & bonussen. SOLLICITEER DIRECT\nBen jij sociaal, enthousiast en krijg jij energie van contact met klanten? Start dan als klantadviseur bij Essent in Zwolle en help klanten aan slimme, duurzame energieoplossingen die écht bij hen passen.\nElke dag is anders, maar één ding blijft hetzelfde: jij brengt energie letterlijk én figuurlijk. Je stapt actief op klanten af, luistert naar hun wensen en geeft helder advies over onze producten. Of het nu gaat om bespa\nVan het eerste gesprek tot het afsluiten van het energiecontract, jij begeleidt het hele traject met enthousiasme en persoonlijke aandacht. Samen met je collega’s van Essent en MediaMarkt vorm je een gezellig team dat el\nJe start met een betaalde training en krijgt volop mogelijkheden om jezelf te ontwikkelen. Laat je zien wat je kunt? Dan kun je doorgroeien tot senior verkoopspecialist.\nEen aantrekkelijk bruto-uurloon tussen € 17,38 en € 18,25, inclusief een eindejaarsuitkering van 4,5%;\nVolledige reiskostenvergoeding voor het openbaar vervoer en een gedeeltelijke kilometervergoeding;\nEen uitgebreide en betaalde training om je vaardigheden te ontwikkelen;\nJe bent voor 32 uur beschikbaar;\nOpleidingsniveaus\nMiddelbare school, MBO, HBO, Universiteit\nDienstverbanden"
+  },
+  {
+   "id": "e27486658122",
+   "source": "youngcapital",
+   "title": "Word verkoopmedewerker bij Essent in Zwolle",
+   "url": "https://www.youngcapital.nl/vacatures/9611972-word-verkoopmedewerker-bij-essent-in-zwolle",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Word verkoopmedewerker bij Essent in Zwolle\nZwolle\nTussen €17,38 en €18,25 per uur\n32 uur per week\nNieuw! Solliciteer als één van de eersten\nLees meer",
+   "hints": {
+    "pay_min": 17.38,
+    "pay_max": 18.25,
+    "pay_unit": "hour",
+    "pay_month_min": 2410,
+    "pay_month_max": 2531,
+    "hours": 32,
+    "posting_lang": "nl",
+    "track": "?",
+    "shifts": true,
+    "edu": [
+     "hbo",
+     "mbo"
+    ]
+   },
+   "agent": {
+    "diploma": "mbo",
+    "remote": "onsite",
+    "pay_per": "hour",
+    "hours_min": 32,
+    "hours_max": 32,
+    "pay_min": 17.38,
+    "pay_max": 18.25,
+    "schedule": [
+     "day",
+     "evening",
+     "weekend",
+     "flexible"
+    ],
+    "skills": [
+     "sales",
+     "persuasion",
+     "commercial mindset"
+    ],
+    "place": "Zwolle",
+    "summary": "Sales associate at an Essent energy-contract shop-in-shop inside MediaMarkt in Zwolle, 32 hours per week, paid training provided.",
+    "at": "2026-12-04T10:24:37"
+   },
+   "detail_excerpt": "Nieuw! Solliciteer als één van de eersten Word verkoopmedewerker bij Essent in Zwolle De ideale baan in Zwolle: Flexibel werken en leren bij Essent als verkoopmedewerker. SOLLICITEER DIRECT\nEen energiecontract klinkt misschien ingewikkeld, maar jij maakt het voor klanten juist makkelijk. Als verkoopmedewerker bij Essent in de MediaMarkt in Zwolle maak je op een laagdrempelige manier contact met bezoekers. J\nJe runt je eigen shop-in-shop in de Mediamarkt en krijgt naast een lekker salaris (tussen de €17,38 en €18,25 afhankelijk van je ervaring) de kans om hoge bonussen te pakken en mee te doen aan competitieve battles in de \nJe hoeft geen energie-expert te zijn voordat je begint. Je start met een uitgebreide, volledig betaalde training waarin je alles leert over Essent, energiecontracten en het voeren van goede klantgesprekken.\nJe bent beschikbaar voor 32 uur per week.\nEen goed salaris: Een aantrekkelijk bruto-uurloon tussen € 17,38 en € 18,25, inclusief een eindejaarsuitkering van 4,5%;\nVolledige reiskostenvergoeding: voor het openbaar vervoer en een gedeeltelijke kilometervergoeding;\nOpleidingsniveaus\nMiddelbare school, MBO, HBO\nDienstverbanden\nSalarisindicatie\nTussen €17,38 en €18,25 per uur"
+  },
+  {
+   "id": "cc0bd3c51aac",
+   "source": "magnet-ict",
+   "title": "Junior .NET Developer",
+   "url": "https://magnet.me/nl-NL/vacature/1121531/junior-.net-developer",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Nedap\nICT\n•\n1.000 medewerkers\nJunior .NET Developer\nGroenlo\n0 - 2 jaar ervaring\nHBO of WO bachelor\n€ 3.500 - € 4.000 per maand\nLiken\nSolliciteren",
+   "hints": {
+    "pay_min": 3500.0,
+    "pay_max": 4000.0,
+    "pay_unit": "month",
+    "pay_month_min": 3500,
+    "pay_month_max": 4000,
+    "hours": 38,
+    "posting_lang": "en",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "bachelor",
+     "hbo",
+     "wo"
+    ],
+    "exp_years": 2
+   },
+   "agent": {
+    "level": "junior",
+    "dutch": "preferred",
+    "english": "required",
+    "diploma": "hbo",
+    "remote": "hybrid",
+    "pay_per": "month",
+    "hours_min": 32,
+    "hours_max": 38,
+    "pay_min": 3500,
+    "pay_max": 4000,
+    "experience_years": 0,
+    "schedule": [
+     "flexible"
+    ],
+    "skills": [
+     ".NET",
+     "C#",
+     "object-oriented programming",
+     "automated testing"
+    ],
+    "place": "Groenlo",
+    "summary": "Entry-level .NET/C# backend developer role building cloud applications for dairy farm software at Nedap, hybrid from Groenlo.",
+    "at": "2026-12-04T10:24:37"
+   },
+   "detail_excerpt": "Alle foto’s bekijken Nedap ICT 1.000 werknemers\n€ 3.500 - € 4.000 per maand\nOpleidingsniveau\nHBO of WO bachelor\nEngels (Vloeiend)\nFor this role, the salary ranges from € 3.500 to € 4.500.\nBehind these applications is complex logic. When is an animal added to a worklist? And how does a change affect the other applications? You’ll explore these questions with experienced colleagues and translate the answers\nYou’ll help build the new Farm Operations team. You’ll start as part of the Farm Insights team, where you’ll get to know the applications, the domain, and how the team works. Once Farm Operations is ready, it will contin\nCollaboration between Farm Operations and Farm Insights will remain important. One team develops insights, and the other helps turn them into actions. You’ll also work with colleagues from other teams involved in the app\nWe value sharing knowledge and responsibility within the team. You’ll have experienced colleagues to share ideas with and the space to help shape how the new team collaborates, develops applications, and makes technical \nSalary. Your salary reflects your knowledge and experience. For this role, it ranges from €3.500 to €4.000 gross per month, based on a full-time, 38-hour workweek."
+  },
+  {
+   "id": "7b92790e5cb9",
+   "source": "magnet-ict",
+   "title": "Technical Adoption Engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1121530/technical-adoption-engineer",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Technical Adoption Engineer\nGroenlo\n3 - 25 jaar ervaring\nHBO of WO bachelor\n€ 3.800 - € 4.700 per maand\nLiken\nSolliciteren",
+   "hints": {
+    "pay_min": 3800.0,
+    "pay_max": 4700.0,
+    "pay_unit": "month",
+    "pay_month_min": 3800,
+    "pay_month_max": 4700,
+    "hours": 38,
+    "dutch_required": true,
+    "posting_lang": "en",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "bachelor",
+     "hbo",
+     "wo"
+    ]
+   },
+   "agent": {
+    "level": "medior",
+    "dutch": "required",
+    "english": "required",
+    "diploma": "hbo",
+    "remote": "hybrid",
+    "pay_per": "month",
+    "hours_min": 32,
+    "hours_max": 38,
+    "pay_min": 3800,
+    "pay_max": 4700,
+    "experience_years": 3,
+    "schedule": [
+     "flexible"
+    ],
+    "skills": [
+     "Slack",
+     "Microsoft Teams",
+     "Zoom"
+    ],
+    "place": "Groenlo",
+    "summary": "Hybrid engineer at Nedap who configures digital workplace tools and drives adoption of new technology across the organization.",
+    "at": "2026-12-04T10:24:37"
+   },
+   "detail_excerpt": "Alle foto’s bekijken Nedap ICT 1.000 werknemers\n€ 3.800 - € 4.700 per maand\nOpleidingsniveau\nHBO of WO bachelor\nTaalvereisten\nEngels (Vloeiend)\nNederlands (Vloeiend)\nHybrid work arrangement.\n32–38 hours per week.\nAt least three days a week at our Nedap Campus in Groenlo; you’ll coordinate your working hours and opportunities to work from home with your team.\nWithin Modern Workplace, you connect people, technology and ideas across Nedap. You proactively engage with our business units to understand how teams work, uncover challenges and spot opportunities they may not have rec\nBut your impact doesn't stop when the technology works. You challenge existing ways of working and help colleagues embrace change. Through pilots, hands-on demonstrations, training and ongoing guidance, you help Nedapper\nCompensation. Matching your knowledge and experience. The range for this role is € 3.800 - € 4.700 gross per month based on full-time employment (38 hours).\nSpace and trust. You coordinate your own working hours and vacation days in consultation with your colleagues to achieve a healthy work-life balance.\nTechnical experience: At least three years of relevant experience in a technical digital workplace, collaboration engineering or comparable IT role."
+  },
+  {
+   "id": "5db0c58f21d7",
+   "source": "magnet-ict",
+   "title": "Senior .NET Developer",
+   "url": "https://magnet.me/nl-NL/vacature/1121529/senior-.net-developer",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Nedap\nICT\n•\n1.000 medewerkers\nSenior .NET Developer\nGroenlo\n5 - 25 jaar ervaring\nHBO of WO bachelor\n€ 4.500 - € 6.000 per maand\nLiken\nSolliciteren",
+   "hints": {
+    "pay_min": 4500.0,
+    "pay_max": 6000.0,
+    "pay_unit": "month",
+    "pay_month_min": 4500,
+    "pay_month_max": 6000,
+    "hours": 38,
+    "posting_lang": "en",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "bachelor",
+     "hbo",
+     "wo"
+    ],
+    "senior": true
+   },
+   "agent": {
+    "level": "senior",
+    "dutch": "preferred",
+    "english": "required",
+    "diploma": "hbo",
+    "remote": "hybrid",
+    "pay_per": "month",
+    "hours_min": 32,
+    "hours_max": 38,
+    "pay_min": 4500,
+    "pay_max": 6000,
+    "experience_years": 5,
+    "schedule": [
+     "flexible"
+    ],
+    "skills": [
+     ".NET",
+     "C#",
+     "automated testing",
+     "deployments",
+     "monitoring",
+     "technical leadership"
+    ],
+    "place": "Groenlo",
+    "summary": "Senior .NET developer at Nedap building cloud backend applications for dairy farm operations, with technical leadership in a new team.",
+    "at": "2026-12-04T10:24:37"
+   },
+   "detail_excerpt": "Alle foto’s bekijken Nedap ICT 1.000 werknemers\n€ 4.500 - € 6.000 per maand\nOpleidingsniveau\nHBO of WO bachelor\nEngels (Vloeiend)\nAre you an experienced .NET developer who enjoys building scalable cloud applications and gets energized by complex technical challenges? As a Senior .NET Developer at Nedap, you’ll work on Nedap Now, the cloud platform \nYou’ll help build the new Farm Operations team. You’ll start as part of the Farm Insights team, where you’ll get to know the applications, the domain, and how the team works. Once Farm Operations is ready, it will contin\nCollaboration between Farm Operations and Farm Insights will remain important. One team develops insights, and the other helps turn them into actions. You’ll also work with colleagues from other teams involved in the app\nWe value sharing knowledge and responsibility within the team. You’ll have experienced colleagues to share ideas with and the space to help shape how the new team collaborates, develops applications, and makes technical \nSalary. Your salary reflects your knowledge and experience. For this role, it ranges from €4,500 to €6,000 gross per month, based on a full-time, 38-hour workweek."
+  },
+  {
+   "id": "7e41e52c7be0",
+   "source": "magnet-ict",
+   "title": "Informatiemanager",
+   "url": "https://magnet.me/nl-NL/vacature/1121524/informatiemanager",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Ministerie van Defensie\nOverheid\n•\n69.000 medewerkers\nInformatiemanager\nSoesterberg\n2 - 5 jaar ervaring\nHBO\n€ 3.913 - € 6.244 per maand\nLiken\nSolliciteren",
+   "hints": {
+    "pay_min": 3913.0,
+    "pay_max": 6244.0,
+    "pay_unit": "month",
+    "pay_month_min": 3913,
+    "pay_month_max": 6244,
+    "posting_lang": "nl",
+    "track": "dev",
+    "edu": [
+     "hbo"
+    ],
+    "exp_years": 5
+   },
+   "agent": {
+    "level": "medior",
+    "dutch": "required",
+    "diploma": "hbo",
+    "contract": "temporary",
+    "remote": "onsite",
+    "pay_per": "month",
+    "hours_min": 38,
+    "hours_max": 38,
+    "pay_min": 3913,
+    "pay_max": 6244,
+    "experience_years": 2,
+    "place": "Soesterberg",
+    "diploma_field": "Bedrijfskunde or Informatiemanagement (preferred)",
+    "summary": "Information manager linking day-to-day operations and Defence IT at the KPU clothing and equipment unit in Soesterberg.",
+    "at": "2026-12-04T10:24:37"
+   },
+   "detail_excerpt": "Alle foto’s bekijken Ministerie van Defensie Overheid 69.000 werknemers\n€ 3.913 - € 6.244 per maand\nOpleidingsniveau\nNederlands (Vloeiend)\nSchaal 10 / €3.913 - €6.244 (bruto)\nJe gaat aan de slag binnen het team Bedrijfsvoering. Het team ondersteunt en adviseert de operationele afdelingen op het gebied van facilitaire zaken, logistieke processen, IT en informatiemanagement, inhuur van personee\nJe zorgt dat behoeften vanuit de operatie worden vertaald naar duidelijke wijzigingsverzoeken voor de IT-organisatie van Defensie.\nJe vertaalt beleid en opdrachten vanuit de IT-organisatie en andere Defensieonderdelen naar de operationele implementatie binnen het KPU-bedrijf en bewaakt de voortgang.\n€3.913 - €6.244 (bruto)\nHet genoemde salaris is gebaseerd op een volledige werkweek van 38 uur. Je inschaling wordt gebaseerd op je werkervaring en opleidingsachtergrond.\nBuiten het salaris krijgen het individueel keuzebudget (IKB) dat bestaat uit 16,33% van het bruto jaarsalaris. Je kunt het IKB laten uitbetalen wanneer jij wenst, het gebruiken om extra verlofuren te kopen of het inzette"
+  },
+  {
+   "id": "8bcd362b6b63",
+   "source": "magnet-ict",
+   "title": "Enterprise Architect",
+   "url": "https://magnet.me/nl-NL/vacature/1121516/enterprise-architect",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Ministerie van Defensie\nOverheid\n•\n69.000 medewerkers\nEnterprise Architect\nUtrecht\n2 - 5 jaar ervaring\nHBO of WO\n€ 6.244 - € 8.067 per maand\nLiken\nSolliciteren",
+   "hints": {
+    "pay_min": 6244.0,
+    "pay_max": 8067.0,
+    "pay_unit": "month",
+    "pay_month_min": 6244,
+    "pay_month_max": 8067,
     "posting_lang": "nl",
     "track": "?",
     "shifts": true,
@@ -71,98 +329,791 @@
      "hbo",
      "wo"
     ],
-    "exp_years": 2
+    "senior": true,
+    "exp_years": 5
    },
-   "detail_excerpt": "Alle foto’s bekijken Demcon Engineering 850 werknemers\n€ 37.320 - € 60.072 per jaar\nOpleidingsniveau\nNederlands (Vloeiend)\nDemcon zoekt een corporate recruiter die talent en organisatie moeiteloos met elkaar verbindt, van de eerste klik tot het tekenen van het contract. In een dynamische, technische omgeving weet jij de juiste professionals \nStarter / junior\nJe begeleidt het volledige recruitmentproces: van vacature-intake, wervingsstrategie en actieve sourcing tot selectie, arbeidsvoorwaardengesprek en contract;\nJe bouwt duurzame relaties op met technische professionals en weet ook latent werkzoekenden enthousiast te maken voor een toekomst bij Demcon;\nJe zorgt voor een persoonlijke en professionele candidate experience, van het eerste contact tot en met het aanbod;\nJe maakt deel uit van een landelijk recruitmentteam van vier recruiters, verdeeld over Best, Delft en Enschede. Hoewel je veel zelfstandig oppakt, zoeken jullie elkaar actief op om kennis, kandidaten en ervaringen te del\nIn Enschede werk je nauw samen met een betrokken en toegankelijk HR-team, waarin verschillende HR-expertises samenkomen. Samen zorgen jullie voor een professionele recruitmentaanpak én bouwen jullie verder aan een sterke\nEen afgeronde hbo- of wo-opleiding;"
+   "agent": {
+    "level": "medior",
+    "dutch": "required",
+    "diploma": "hbo",
+    "contract": "temporary",
+    "remote": "hybrid",
+    "pay_per": "month",
+    "hours_min": 38,
+    "hours_max": 38,
+    "pay_min": 6244,
+    "pay_max": 8067,
+    "experience_years": 2,
+    "skills": [
+     "enterprise architecture",
+     "business architecture",
+     "information architecture",
+     "application architecture"
+    ],
+    "place": "Utrecht",
+    "summary": "Enterprise architect at the Dutch Ministry of Defence, designing the IT, data and process architecture for the armed forces.",
+    "at": "2026-12-04T10:24:37"
+   },
+   "detail_excerpt": "Alle foto’s bekijken Ministerie van Defensie Overheid 69.000 werknemers\n€ 6.244 - € 8.067 per maand\nOpleidingsniveau\nNederlands (Vloeiend)\nAls Enterprise Architect Defensie vertaal je strategische doelen van Defensie naar concrete en toekomst bestendige inrichting van Processen, Data en IT.\nJe gaat als Enterprise Architect meehelpen om voor Defensie de beste IT te realiseren. Zodat we als Defensie kunnen beschermen wat ons dierbaar is. De Enterprise Architectuur vormt de blauwdruk voor de toekomstige inrich\nJe ontwikkelt, beheert en coördineert als Enterprise Architect de algehele architectuur van de Defensie, van IT-systemen tot processen, data en structuren. Je zorgt voor het vertalen van de strategische doelstellingen in\nNaast het ontwikkelen van de architectuurproducten is het van belang dat de architectuur ook praktisch wordt toegepast. Daarvoor geef je adviezen en zoek je actief samenwerking met de verschillende stakeholders. Zo geef \n€6.244 - €8.067 (bruto)\nHet genoemde salaris is gebaseerd op een volledige werkweek van 38 uur. Je inschaling wordt gebaseerd op je werkervaring en opleidingsachtergrond."
   },
   {
-   "id": "4f3b8dc8e422",
-   "source": "demcon",
-   "title": "mechanical engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1121447/mechanical-engineer",
-   "first_seen": "2026-12-04T05:22:02+00:00",
-   "card": "Demcon\nEngineering\n•\n850 medewerkers\nmechanical engineer\nEindhoven\n5 - 10 jaar ervaring\nHBO of WO\n€ 58.152 - € 67.008 per jaar\nLiken\nSolliciteren",
+   "id": "fed062dfccff",
+   "source": "magnet-ict",
+   "title": "Capability Area Architect - Tech & Platforms (Software & Platform Engineering)",
+   "url": "https://magnet.me/nl-NL/vacature/1121501/capability-area-architect---tech---platforms--software---platform-engineering-",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Capability Area Architect - Tech & Platforms (Software & Platform Engineering)\nDeadline over 7 dagen\nDelft\n10 - 25 jaar ervaring\nHBO of WO",
    "hints": {
-    "pay_min": 58152.0,
-    "pay_max": 67008.0,
-    "pay_unit": "year",
-    "pay_month_min": 4487,
-    "pay_month_max": 5170,
+    "posting_lang": "en",
+    "track": "dev",
+    "edu": [
+     "hbo",
+     "wo"
+    ],
+    "senior": true
+   },
+   "agent": {
+    "level": "senior",
+    "dutch": "required",
+    "diploma": "hbo",
+    "remote": "hybrid",
+    "experience_years": 10,
+    "skills": [
+     "Enterprise architecture and governance",
+     "Platform engineering",
+     "CI/CD and release engineering",
+     "Container orchestration",
+     "API design and event-driven architecture",
+     "Stakeholder management"
+    ],
+    "place": "Delft",
+    "diploma_field": "computer science, IT, engineering, architecture",
+    "summary": "Senior architect at IKEA shaping and governing the architecture for software and platform engineering in its common technology foundation.",
+    "at": "2026-12-04T10:24:37"
+   },
+   "detail_excerpt": "Alle foto’s bekijken IKEA Retail 10.000 werknemers\nOpleidingsniveau\nNederlands (Vloeiend)\nPlatform Engineering & Internal Developer Platforms (IDP), designing self-service developer portals, golden paths/bricks, automated environment provisioning, and developer experience (DX) tooling across multiple clouds a\nThis is a senior position, so we believe that you have previous experience working with similar responsibilities in the past. It is not a must with an architectural background you could have been working in other technol\nHave a minimum of 10 years of relevant experience in architecture, engineering, digital transformation, or a closely related field.\nHave a university level education in computer science, information technology, engineering, architecture or another relevant discipline.\nHave some previous experience in developing or engineering in the area.\nCapability Area Architect - Tech & Platforms (Hybrid Cloud & Core Infrastructure)\nMendix Platform Experience Architect"
+  },
+  {
+   "id": "0bd2ef8c008d",
+   "source": "magnet-ict",
+   "title": "Capability Area Architect - Tech & Platforms (Hybrid Cloud & Core Infrastructure)",
+   "url": "https://magnet.me/nl-NL/vacature/1121495/capability-area-architect---tech---platforms--hybrid-cloud---core-infrastructure-",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Capability Area Architect - Tech & Platforms (Hybrid Cloud & Core Infrastructure)\nDeadline over 7 dagen\nDelft\n10 - 25 jaar ervaring\nHBO of WO",
+   "hints": {
+    "posting_lang": "en",
+    "track": "dev",
+    "edu": [
+     "hbo",
+     "wo"
+    ],
+    "senior": true
+   },
+   "agent": {
+    "level": "senior",
+    "dutch": "required",
+    "diploma": "hbo",
+    "remote": "hybrid",
+    "experience_years": 10,
+    "skills": [
+     "enterprise architecture experience",
+     "software or platform engineering experie",
+     "stakeholder management",
+     "agile ways of working"
+    ],
+    "place": "Delft",
+    "diploma_field": "computer science, IT, engineering, architecture",
+    "summary": "Senior architect at IKEA shaping and governing the hybrid cloud and core infrastructure capability area of its common tech platform, based in Delft.",
+    "at": "2026-12-04T10:24:37"
+   },
+   "detail_excerpt": "Alle foto’s bekijken IKEA Retail 10.000 werknemers\nCapability Area Architect - Tech & Platforms (Hybrid Cloud & Core Infrastructure)\nOpleidingsniveau\nNederlands (Vloeiend)\nCapability Area Architect - Tech & Platforms (Hybrid Cloud & Core Infrastructure)\nHej Capability Area Architect – Hybrid Cloud & Core Infrastructure.\nThe Hybrid Cloud & Core Infrastructure Area\nOverall hybrid cloud architecture, strategy development and evolution\nHybrid Cloud Delivery defines the roadmap for moving workloads seamlessly between private infrastructure and public multi cloud environments (Azure, AWS, OCI, GCP). Cloud migration of legacy applications and workloads.\nThis is a senior position, so we believe that you have previous experience working with similar responsibilities in the past. It is not a must with an architectural background you could have been working in other technol\nHave a minimum of 10 years of relevant experience in architecture, engineering, digital transformation, or a closely related field.\nHave a university level education in computer science, information technology, engineering, architecture or another relevant discipline.\nHave some previous experience in developing or engineering in the area."
+  },
+  {
+   "id": "de1a9bca0ae1",
+   "source": "startpeople",
+   "title": "Productiemedewerker 5-ploegen Abbott",
+   "url": "https://www.startpeople.nl/vacatures/productiemedewerker-5-ploegen-abbott-4041014",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Nieuw\nProductiemedewerker 5-ploegen Abbott\nZwolle\n€ 3.000 - € 3.600 p/m\nFulltime\nTijdelijk met uitzicht op vast\nMBO 3",
+   "hints": {
+    "pay_min": 3000.0,
+    "pay_max": 3600.0,
+    "pay_unit": "month",
+    "pay_month_min": 3000,
+    "pay_month_max": 3600,
+    "posting_lang": "nl",
+    "track": "stepup",
+    "shifts": true,
+    "edu": [
+     "hbo",
+     "mbo"
+    ]
+   },
+   "agent": {
+    "level": "junior",
+    "diploma": "mbo",
+    "contract": "temporary",
+    "remote": "onsite",
+    "pay_per": "month",
+    "pay_min": 3000,
+    "pay_max": 3600,
+    "schedule": [
+     "shifts"
+    ],
+    "skills": [
+     "reachtruck certificate",
+     "scanning and pallet management experienc",
+     "willingness to work 5-shift rotation",
+     "affinity with hygienic regulated product"
+    ],
+    "place": "Zwolle",
+    "summary": "Production operator on a 5-shift rotation at a pharmaceutical plant in Zwolle, temporary with prospect of permanent employment.",
+    "at": "2026-12-04T10:24:37"
+   },
+   "detail_excerpt": "Vacatures Vind jouw baan bij Start People Onze vacatures Op zoek naar een baan die bij je past? Bij Start People vind je vacatures in verschillende vakgebieden en regio’s. Of je nu zoekt naar flexibel werk of een vaste baan: er is altijd een vacature die aansluit bij jouw wensen en ervaring. Bekijk \nOpleidingsniveau\nMachineoperator Boterproductie FrieslandCampina 5 ploegen\n€ 19,19 - € 26,00 p/u\nOperator 5-ploegendienst fulltime\n€ 3.100 - € 3.600 p/m\n€ 5.500 - € 7.500 p/m\nStuur ons een open sollicitatie. Dan helpen wij je aan een baan die bij je past. We doen het samen. Dat is ons werk.\nProductie verpakker FrieslandCampina 5 ploegen\nOperator 3 ploegen Almelo\n€ 3.304 - € 3.898 p/m\nProductiemedewerker 5-ploegen Abbott\n€ 3.000 - € 3.600 p/m\n€ 3.392 - € 4.615 p/m\nProductiemedewerker 5-ploegen Abbott\nVerdien €3.000–€3.600 bruto per maand (incl. toeslagen) in een moderne farmaceutische omgeving. Profiteer van doorgroeimogelijkheden, een voorspelbare 5-ploegenstructuur en uitstekende secundaire voorwaarden, terwijl je \n€ 3.000 - € 3.600 p/m\nProductiemedewerker 5-ploegen Abbott\n€ 3.000 - € 3.600 p/m\nVerdien €3.000–€3.600 bruto per maand (incl. toeslagen) in een moderne farmaceutische omgeving. Profiteer van doorgroeimogelijkheden, een voorspelbare 5-ploegenstructuur en uitstekende secundaire voorwaarden, terwijl je "
+  },
+  {
+   "id": "8a1e7f389e21",
+   "source": "startpeople",
+   "title": "Meewerkend voorman timmerman",
+   "url": "https://www.startpeople.nl/vacatures/meewerkend-voorman-timmerman-4040689",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Nieuw\nMeewerkend voorman timmerman\nTerwolde\n€ 3.000 - € 3.500 p/m\nFulltime\nVast\nMBO 2",
+   "hints": {
+    "pay_min": 3000.0,
+    "pay_max": 3500.0,
+    "pay_unit": "month",
+    "pay_month_min": 3000,
+    "pay_month_max": 3500,
+    "hours": 40,
+    "dutch_required": true,
+    "posting_lang": "nl",
+    "track": "?",
+    "shifts": true,
+    "edu": [
+     "hbo",
+     "mbo"
+    ]
+   },
+   "agent": {
+    "level": "senior",
+    "dutch": "required",
+    "diploma": "mbo",
+    "contract": "permanent",
+    "remote": "onsite",
+    "pay_per": "month",
+    "hours_min": 32,
+    "hours_max": 40,
+    "pay_min": 3000,
+    "pay_max": 3500,
+    "skills": [
+     "timmerwerk",
+     "werkplaatsproductie",
+     "leidinggeven",
+     "planning",
+     "kwaliteitsbewaking"
+    ],
+    "place": "Terwolde",
+    "diploma_field": "techniek of bouwkunde",
+    "summary": "Lead carpenter who supervises and motivates a team in a joinery workshop while also building custom interior pieces.",
+    "at": "2026-12-04T10:24:37"
+   },
+   "detail_excerpt": "Vacatures Vind jouw baan bij Start People Onze vacatures Op zoek naar een baan die bij je past? Bij Start People vind je vacatures in verschillende vakgebieden en regio’s. Of je nu zoekt naar flexibel werk of een vaste baan: er is altijd een vacature die aansluit bij jouw wensen en ervaring. Bekijk \nOpleidingsniveau\n€ 3.000 - € 3.500 p/m\nMachineoperator Boterproductie FrieslandCampina 5 ploegen\n€ 19,19 - € 26,00 p/u\nOperator 5-ploegendienst fulltime\n€ 3.100 - € 3.600 p/m\nStuur ons een open sollicitatie. Dan helpen wij je aan een baan die bij je past. We doen het samen. Dat is ons werk.\n€ 5.500 - € 7.500 p/m\nProductie verpakker FrieslandCampina 5 ploegen\nOperator 3 ploegen Almelo\n€ 3.304 - € 3.898 p/m\nProductiemedewerker 5-ploegen Abbott\n€ 3.000 - € 3.600 p/m\n€ 3.392 - € 4.615 p/m\nOp zoek naar een plek waar je een leidinggevende rol kunt vervullen met een vast contract, een salaris tussen €3.000 en €3.500 en 40 vrije dagen? Solliciteer nu en werk in Terwolde aan unieke interieurprojecten!\n€ 3.000 - € 3.500 p/m\n€ 3.000 - € 3.500 p/m\nOp zoek naar een plek waar je een leidinggevende rol kunt vervullen met een vast contract, een salaris tussen €3.000 en €3.500 en 40 vrije dagen? Solliciteer nu en werk in Terwolde aan unieke interieurprojecten!\nMbo-niveau in techniek of bouwkunde.\nVloeiende beheersing van de Nederlandse taal.\nErvaring in timmerwerk en werkplaatsproductie.\nSalaris tussen € 3.000 en € 3.500 per maand, afhankelijk van je ervaring.\nDirect een vast contract bij indiensttreding."
+  },
+  {
+   "id": "98adbba3edfb",
+   "source": "startpeople",
+   "title": "Medewerker Operationele Inkoop",
+   "url": "https://www.startpeople.nl/vacatures/medewerker-operationele-inkoop-4039011",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Nieuw\nMedewerker Operationele Inkoop\nDeventer\n€ 3.053 - € 3.880 p/m\nFulltime\nTijdelijk\nMBO 4",
+   "hints": {
+    "pay_min": 3053.0,
+    "pay_max": 3880.0,
+    "pay_unit": "month",
+    "pay_month_min": 3053,
+    "pay_month_max": 3880,
+    "posting_lang": "nl",
+    "track": "?",
+    "shifts": true,
+    "edu": [
+     "hbo",
+     "mbo"
+    ]
+   },
+   "agent": {
+    "dutch": "required",
+    "english": "required",
+    "diploma": "mbo",
+    "contract": "temporary",
+    "remote": "onsite",
+    "pay_per": "month",
+    "hours_min": 37.5,
+    "hours_max": 37.5,
+    "pay_min": 3053.38,
+    "pay_max": 3880.5,
+    "skills": [
+     "operational purchasing experience",
+     "planning and administration"
+    ],
+    "place": "Deventer",
+    "summary": "Operational purchaser handling orders, suppliers and stock for a 6-month temporary full-time role at a Deventer printing company.",
+    "car": true,
+    "at": "2026-12-04T10:24:37"
+   },
+   "detail_excerpt": "Vacatures Vind jouw baan bij Start People Onze vacatures Op zoek naar een baan die bij je past? Bij Start People vind je vacatures in verschillende vakgebieden en regio’s. Of je nu zoekt naar flexibel werk of een vaste baan: er is altijd een vacature die aansluit bij jouw wensen en ervaring. Bekijk \nOpleidingsniveau\n€ 3.053 - € 3.880 p/m\nMachineoperator Boterproductie FrieslandCampina 5 ploegen\n€ 19,19 - € 26,00 p/u\nOperator 5-ploegendienst fulltime\n€ 3.100 - € 3.600 p/m\nStuur ons een open sollicitatie. Dan helpen wij je aan een baan die bij je past. We doen het samen. Dat is ons werk.\n€ 5.500 - € 7.500 p/m\nProductie verpakker FrieslandCampina 5 ploegen\nOperator 3 ploegen Almelo\n€ 3.304 - € 3.898 p/m\nProductiemedewerker 5-ploegen Abbott\n€ 3.000 - € 3.600 p/m\n€ 3.392 - € 4.615 p/m\n€ 3.053 - € 3.880 p/m\n€ 3.053 - € 3.880 p/m\nVoor deze functie zoeken we iemand die ervaring heeft met inkopen en weet hoe belangrijk een goede planning en administratie zijn.\nMBO 4 /HBO werk- en denkniveau of senior ervaring\nErvaring met operationele inkoop of een vergelijkbare functie.\nErvaring met SAP of andere ERP-systemen is een pré.\nKennis van NEVI MIL of een vergelijkbare opleiding is mooi meegenomen.\nJe spreekt en schrijft goed Nederlands en Engels.\nEen bruto maandsalaris tussen € 3.053,38 en € 3.880,50 op basis van 37,5 uur per week.\nEen fulltime werkweek van 37,5 uur.\nStart People Industrie & Logistiek\nOntdek leuke vacatures bij jou in de buurt"
+  },
+  {
+   "id": "f1ee08ce0d6d",
+   "source": "startpeople",
+   "title": "Medewerker Klantlijn",
+   "url": "https://www.startpeople.nl/vacatures/medewerker-klantlijn-4040659",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Nieuw\nMedewerker Klantlijn\nHarderwijk\n€ 2.914 - € 3.144 p/m\nFulltime\nTijdelijk\nMBO 4",
+   "hints": {
+    "pay_min": 2914.0,
+    "pay_max": 3144.0,
+    "pay_unit": "month",
+    "pay_month_min": 2914,
+    "pay_month_max": 3144,
+    "hours": 38,
+    "dutch_required": true,
+    "posting_lang": "nl",
+    "track": "?",
+    "shifts": true,
+    "edu": [
+     "hbo",
+     "mbo"
+    ]
+   },
+   "agent": {
+    "dutch": "required",
+    "diploma": "mbo",
+    "contract": "temporary",
+    "pay_per": "month",
+    "hours_min": 32,
+    "hours_max": 40,
+    "pay_min": 2914,
+    "pay_max": 3144,
+    "schedule": [
+     "day"
+    ],
+    "skills": [
+     "Office 365",
+     "administrative processes",
+     "customer data processing"
+    ],
+    "place": "Harderwijk",
+    "summary": "Customer service role handling business customers' questions and fiber-optic appointment scheduling by phone and email, with data entry and coordination with colleagues.",
+    "at": "2026-12-04T10:24:37"
+   },
+   "detail_excerpt": "Vacatures Vind jouw baan bij Start People Onze vacatures Op zoek naar een baan die bij je past? Bij Start People vind je vacatures in verschillende vakgebieden en regio’s. Of je nu zoekt naar flexibel werk of een vaste baan: er is altijd een vacature die aansluit bij jouw wensen en ervaring. Bekijk \nOpleidingsniveau\n€ 2.914 - € 3.144 p/m\nMachineoperator Boterproductie FrieslandCampina 5 ploegen\n€ 19,19 - € 26,00 p/u\nOperator 5-ploegendienst fulltime\n€ 3.100 - € 3.600 p/m\nStuur ons een open sollicitatie. Dan helpen wij je aan een baan die bij je past. We doen het samen. Dat is ons werk.\n€ 5.500 - € 7.500 p/m\nProductie verpakker FrieslandCampina 5 ploegen\nOperator 3 ploegen Almelo\n€ 3.304 - € 3.898 p/m\nProductiemedewerker 5-ploegen Abbott\n€ 3.000 - € 3.600 p/m\n€ 3.392 - € 4.615 p/m\nWerk met vaste werktijden, verdien € 2.914–€ 3.144 per maand en geniet van 38 vrije dagen per jaar. Ontwikkel je in klantcontact binnen een informele werkomgeving met doorgroeikansen en aandacht voor jouw vitaliteit en w\n€ 2.914 - € 3.144 p/m\n€ 2.914 - € 3.144 p/m\nWerk met vaste werktijden, verdien € 2.914–€ 3.144 per maand en geniet van 38 vrije dagen per jaar. Ontwikkel je in klantcontact binnen een informele werkomgeving met doorgroeikansen en aandacht voor jouw vitaliteit en w\nMinimaal mbo 4 werk- en denkniveau.\nErvaring met verwerken en controleren van klantgegevens.\nUitstekende beheersing van de Nederlandse taal, woord en schrift.\nSalaris tussen € 2.914 en € 3.144 bruto per maand op basis van 38 uur per week."
+  },
+  {
+   "id": "162e5254bba3",
+   "source": "startpeople",
+   "title": "Planner",
+   "url": "https://www.startpeople.nl/vacatures/planner-4040697",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Nieuw\nPlanner\nHarderwijk\n€ 3.391 - € 3.889 p/m\nFulltime\nVast\nMBO 4",
+   "hints": {
+    "pay_min": 3391.0,
+    "pay_max": 3889.0,
+    "pay_unit": "month",
+    "pay_month_min": 3391,
+    "pay_month_max": 3889,
+    "hours": 40,
+    "posting_lang": "nl",
+    "track": "stepup",
+    "shifts": true,
+    "edu": [
+     "hbo",
+     "mbo"
+    ]
+   },
+   "agent": {
+    "diploma": "mbo",
+    "contract": "permanent",
+    "remote": "hybrid",
+    "pay_per": "month",
+    "hours_min": 40,
+    "hours_max": 40,
+    "pay_min": 3391,
+    "pay_max": 3889,
+    "schedule": [
+     "day"
+    ],
+    "skills": [
+     "Planning and coordination experience in ",
+     "Knowledge of underground infrastructure ",
+     "Structured working method",
+     "Strong organisational skills",
+     "Good communication skills",
+     "Proactive attitude"
+    ],
+    "place": "Harderwijk",
+    "summary": "Planner coordinating telecom connection and infrastructure projects, hybrid work, in Harderwijk.",
+    "at": "2026-12-04T10:24:37"
+   },
+   "detail_excerpt": "Vacatures Vind jouw baan bij Start People Onze vacatures Op zoek naar een baan die bij je past? Bij Start People vind je vacatures in verschillende vakgebieden en regio’s. Of je nu zoekt naar flexibel werk of een vaste baan: er is altijd een vacature die aansluit bij jouw wensen en ervaring. Bekijk \nOpleidingsniveau\n€ 3.391 - € 3.889 p/m\nMachineoperator Boterproductie FrieslandCampina 5 ploegen\n€ 19,19 - € 26,00 p/u\nOperator 5-ploegendienst fulltime\n€ 3.100 - € 3.600 p/m\nStuur ons een open sollicitatie. Dan helpen wij je aan een baan die bij je past. We doen het samen. Dat is ons werk.\n€ 5.500 - € 7.500 p/m\nProductie verpakker FrieslandCampina 5 ploegen\nOperator 3 ploegen Almelo\n€ 3.304 - € 3.898 p/m\nProductiemedewerker 5-ploegen Abbott\n€ 3.000 - € 3.600 p/m\n€ 3.392 - € 4.615 p/m\nOp zoek naar een plek waar je jouw plannings- en administratieve talenten kunt inzetten? Bij ons in Harderwijk krijg je een vast contract, hybride werkmogelijkheden en een salaris van € 3.391 – € 3.889. Lees snel verder!\n€ 3.391 - € 3.889 p/m\n€ 3.391 - € 3.889 p/m\nOp zoek naar een plek waar je jouw plannings- en administratieve talenten kunt inzetten? Bij ons in Harderwijk krijg je een vast contract, hybride werkmogelijkheden en een salaris van € 3.391 – € 3.889. Lees snel verder!\nAls planner draag je bij aan het soepel laten verlopen van zakelijke telecomaansluitingen en projecten. Je vertaalt opdrachten naar een haalbare planning, waarbij je rekening houdt met capaciteit, afhankelijkheden en uit"
+  },
+  {
+   "id": "5a8f166c0f40",
+   "source": "startpeople",
+   "title": "Operator 3 ploegen Almelo",
+   "url": "https://www.startpeople.nl/vacatures/operator-3-ploegen-almelo-4040954",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Nieuw\nOperator 3 ploegen Almelo\nAlmelo\n€ 3.304 - € 3.898 p/m\nFulltime\nVast\nMBO 1",
+   "hints": {
+    "pay_min": 3304.0,
+    "pay_max": 3898.0,
+    "pay_unit": "month",
+    "pay_month_min": 3304,
+    "pay_month_max": 3898,
+    "dutch_required": true,
+    "posting_lang": "nl",
+    "track": "stepup",
+    "shifts": true,
+    "edu": [
+     "hbo",
+     "mbo"
+    ]
+   },
+   "agent": {
+    "dutch": "required",
+    "diploma": "mbo",
+    "contract": "permanent",
+    "remote": "onsite",
+    "pay_per": "month",
+    "pay_min": 3304,
+    "pay_max": 3898,
+    "schedule": [
+     "shifts"
+    ],
+    "skills": [
+     "operating and setting up production mach",
+     "quality control",
+     "monitoring production processes",
+     "fixing minor machine faults",
+     "working in a 3-shift system",
+     "accurate and independent work"
+    ],
+    "place": "Almelo",
+    "diploma_field": "technical",
+    "summary": "Production operator on a 3-shift rotation at a medical technology manufacturer in Almelo, operating machines and checking quality.",
+    "at": "2026-12-04T10:24:37"
+   },
+   "detail_excerpt": "Vacatures Vind jouw baan bij Start People Onze vacatures Op zoek naar een baan die bij je past? Bij Start People vind je vacatures in verschillende vakgebieden en regio’s. Of je nu zoekt naar flexibel werk of een vaste baan: er is altijd een vacature die aansluit bij jouw wensen en ervaring. Bekijk \nOpleidingsniveau\nMachineoperator Boterproductie FrieslandCampina 5 ploegen\n€ 19,19 - € 26,00 p/u\nOperator 5-ploegendienst fulltime\n€ 3.100 - € 3.600 p/m\n€ 5.500 - € 7.500 p/m\nStuur ons een open sollicitatie. Dan helpen wij je aan een baan die bij je past. We doen het samen. Dat is ons werk.\nProductie verpakker FrieslandCampina 5 ploegen\nOperator 3 ploegen Almelo\n€ 3.304 - € 3.898 p/m\nProductiemedewerker 5-ploegen Abbott\n€ 3.000 - € 3.600 p/m\n€ 3.392 - € 4.615 p/m\nOperator 3 ploegen Almelo\n€ 3.304 - € 3.898 p/m\nOperator 3 ploegen Almelo\n€ 3.304 - € 3.898 p/m\nVoor een internationaal bedrijf binnen de medische technologiesector in Almelo zoeken we een operator. Je salaris ligt tussen de 3.304 en 3.898 inclusief 20% ploegentoeslag en je komt te werken in een 3 ploegensysteem. D\nHet verhelpen van kleine storingen en inschakelen van de technische dienst bij grotere storingen;\nJe werkt in een 3-ploegendienst en maakt onderdeel uit van een team waarin samenwerking, kwaliteit en verantwoordelijkheidsgevoel belangrijk zijn.\nJe bent bereid om in een 3-ploegendienst te werken;\nJe beheerst de Nederlandse taal voldoende;\nErvaring als operator of productiemedewerker is een pré;"
+  },
+  {
+   "id": "888da5585c7f",
+   "source": "startpeople",
+   "title": "Technisch Assemblagemedewerker",
+   "url": "https://www.startpeople.nl/vacatures/technisch-assemblagemedewerker-4039025",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Nieuw\nTechnisch Assemblagemedewerker\nLochem\n€ 2.954 - € 3.500 p/m\nFulltime\nVast\nMBO 4",
+   "hints": {
+    "pay_min": 2954.0,
+    "pay_max": 3500.0,
+    "pay_unit": "month",
+    "pay_month_min": 2954,
+    "pay_month_max": 3500,
+    "hours": 38,
+    "posting_lang": "nl",
+    "track": "?",
+    "shifts": true,
+    "edu": [
+     "hbo",
+     "mbo"
+    ]
+   },
+   "agent": {
+    "dutch": "required",
+    "diploma": "mbo",
+    "contract": "temporary",
+    "remote": "onsite",
+    "pay_per": "month",
+    "hours_min": 38,
+    "hours_max": 38,
+    "pay_min": 2954,
+    "pay_max": 3500,
+    "schedule": [
+     "day",
+     "flexible"
+    ],
+    "skills": [
+     "Reading technical drawings",
+     "Reading work instructions",
+     "Assembly and montage",
+     "Quality control",
+     "Attention to detail",
+     "Dutch for work and safety instructions"
+    ],
+    "place": "Lochem",
+    "summary": "Assemble, check and package technical products from drawings and work instructions at a manufacturer in Lochem.",
+    "at": "2026-12-04T10:24:37"
+   },
+   "detail_excerpt": "Vacatures Vind jouw baan bij Start People Onze vacatures Op zoek naar een baan die bij je past? Bij Start People vind je vacatures in verschillende vakgebieden en regio’s. Of je nu zoekt naar flexibel werk of een vaste baan: er is altijd een vacature die aansluit bij jouw wensen en ervaring. Bekijk \nOpleidingsniveau\n€ 2.954 - € 3.500 p/m\nMachineoperator Boterproductie FrieslandCampina 5 ploegen\n€ 19,19 - € 26,00 p/u\nOperator 5-ploegendienst fulltime\n€ 3.100 - € 3.600 p/m\nStuur ons een open sollicitatie. Dan helpen wij je aan een baan die bij je past. We doen het samen. Dat is ons werk.\n€ 5.500 - € 7.500 p/m\nProductie verpakker FrieslandCampina 5 ploegen\nOperator 3 ploegen Almelo\n€ 3.304 - € 3.898 p/m\nProductiemedewerker 5-ploegen Abbott\n€ 3.000 - € 3.600 p/m\n€ 3.392 - € 4.615 p/m\nWerk jij graag met techniek en bouw je het liefst zelf een compleet product op? Als technisch assemblagemedewerker in Lochem werk je zelfstandig aan technische producten, verdien je €2.954 tot €3.500 bruto per maand en b\n€ 2.954 - € 3.500 p/m\n€ 2.954 - € 3.500 p/m\nWerk jij graag met techniek en bouw je het liefst zelf een compleet product op? Als technisch assemblagemedewerker in Lochem werk je zelfstandig aan technische producten, verdien je €2.954 tot €3.500 bruto per maand en b\nJe werkt samen met ervaren collega's die je graag helpen wanneer je vragen hebt. Je werkt 38 uur per week in dagdienst en kunt beginnen tussen 07.00 en 08.30 uur. Op vrijdag werk je tot de middag, waardoor je weekend vro"
+  },
+  {
+   "id": "482549c6db8b",
+   "source": "gamesjobsdirect-nl",
+   "title": "Executive Coach - EMEA",
+   "url": "https://www.gamesjobsdirect.com/job/netflix-game-studio/executive-coach-emea/367249",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Executive Coach - EMEA\nAMSTERDAM, NETHERLANDSNETFLIX GAME STUDIOOPERATIONS\nNetflix is one of the world's leading entertainment services offering TV series, films, games and live programming across a wide variety of genres and languages. Members can play, pause and resume watching as much as they want, anytime, any...\nPosted - 18 Nov 2026\nVIEW & APPLY\nSHORTLIST",
+   "hints": {
+    "track": "?"
+   }
+  },
+  {
+   "id": "4cb50f7cb5d8",
+   "source": "adecco",
+   "title": "Heftruck chauffeur",
+   "url": "https://www.adecco.com/nl-nl/vacature/heftruck-chauffeur-regio-lelystad/jn-0035098",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Heftruck chauffeur\n€ 15 - € 18 per uur\ncityName: Regio Lelystad\nworkMinHours: 32\nworkMaxHours: 40\ncontractTypeTitle: Tijdelijk\neducationLevelTitle: VMBO\npostedDate: 2026-12-04T08:34:10.526Z",
+   "hints": {
+    "pay_min": 15.0,
+    "pay_max": 18.0,
+    "pay_unit": "hour",
+    "pay_month_min": 2600,
+    "pay_month_max": 3120,
+    "hours": 40,
+    "posting_lang": "nl",
+    "track": "stepup",
+    "shifts": true,
+    "edu": [
+     "vmbo"
+    ]
+   },
+   "agent": {
+    "dutch": "required",
+    "contract": "temporary",
+    "remote": "onsite",
+    "pay_per": "hour",
+    "hours_min": 32,
+    "hours_max": 40,
+    "pay_min": 15,
+    "pay_max": 18,
+    "schedule": [
+     "day"
+    ],
+    "skills": [
+     "forklift licence",
+     "forklift driving experience",
+     "logistics experience"
+    ],
+    "place": "Lelystad",
+    "summary": "Forklift driver at McCain's Lelystad potato-processing plant on day shifts, temporary contract via Adecco.",
+    "at": "2026-12-04T10:24:37"
+   },
+   "detail_excerpt": "Functie Locatie location_on ZOEK VACATURES\n€ 15 - € 18 / Uur\nWord heftruckchauffeur bij McCain in Lelystad! Werk in dagdienst bij een stabiele en bekende werkgever, verdien tussen € 15,00 en € 18,00 per uur en zorg ervoor dat het logistieke proces soepel blijft verlopen. Daarnaast\nJe werkt van maandag tot en met vrijdag in dagdienst. De werktijden zijn 07:00 tot 15:30 uur of 06:30 tot 15:00 uur.\nEen bruto uurloon van € 15,00 tot € 18,00, afhankelijk van je ervaring.\n€ 0,23 reiskostenvergoeding per kilometer, tot maximaal 100 kilometer per dag.\nWerken in dagdienst: 07:00–15:30 uur of 06:30–15:00 uur.\nVia Adecco heb je een aanspreekpunt voor vragen over je werk en je contract.\nJe hebt een geldig heftruckcertificaat en ervaring als heftruckchauffeur.\nJe spreekt en begrijpt de Nederlandse taal goed.\nJe hebt logistieke ervaring of begrijpt hoe een logistiek proces werkt.\nWil jij in dagdienst aan de slag als heftruckchauffeur bij McCain in Lelystad? Solliciteer vóór 2 november via de sollicitatiebutton. Heb je een vraag? Mail Martine via kampen@adecco.nl of bel/whattsapp op nummer 06-4115"
+  },
+  {
+   "id": "9fc514a2a693",
+   "source": "olympia",
+   "title": "Supply Chain Coördinator",
+   "url": "https://www.olympia.nl/vacature/supply-chain-coordinator_179124001",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Nieuw\nSupply Chain Coördinator\nHou jij ervan om de spil te zijn tussen chauffeurs, klanten en het warehouse? Dan is deze functie als Supply Chain Coördinator in Meppel iets voor jou. Wat ga je doen? Als Supply Chain Coördinator ben je een belangrijke\n€ 3.000 - € 3.500\nMeppel\n40 uur",
+   "hints": {
+    "pay_min": 3000.0,
+    "pay_max": 3500.0,
+    "pay_unit": "month",
+    "pay_month_min": 3000,
+    "pay_month_max": 3500,
+    "track": "stepup"
+   }
+  },
+  {
+   "id": "cf49281c70c2",
+   "source": "olympia",
+   "title": "Hoofd Technische Dienst",
+   "url": "https://www.olympia.nl/vacature/hoofd-technische-dienst_178841002",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Nieuw\nHoofd Technische Dienst\nVoor onze opdrachtgever in Sint Nicolaasga zijn wij op zoek naar een Hoofd Technische Dienst voor 32 tot 38 uur per week in dagdienst. Onze opdrachtgever is gespecialiseerd in de inname en recycling van levensmiddelen me",
+   "hints": {
+    "hours": 38,
+    "posting_lang": "nl",
+    "track": "?"
+   }
+  },
+  {
+   "id": "f67238517514",
+   "source": "rijksoverheid-ict",
+   "title": "Stage: onderzoek naar digitale CO₂-footprint & advies data-analyse (CO₂-prestati",
+   "url": "https://www.werkenvoornederland.nl/vacatures/stage-onderzoek-naar-digitale-co2-footprint-advies-data-analyse-co2-prestati-BZK-2026-9594",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Stage: onderzoek naar digitale CO₂-footprint & advies data-analyse (CO₂-prestati\nMinisterie van Binnenlandse Zaken en Koninkrijksrelaties\nDen Haag\n32 - 40 uur\n€800\nHbo\nSolliciteer voor 7 januari 2027\nAfstudeerstage / scriptie\n2 feb 2027 - 2 jul 2027\nStage\nPlaatsingsdatum: 2 december 2026\nAfstudeerstage onderzoek naar digitale CO₂-footprint en advies voor data-analyse (CO₂-prestatieladder) Wil jij bijdragen aan oplossingen voor complexe duurzaamheidsvraagstukken met betrekking tot IT? En bijdragen aan de duurzaamheidsdoelen van de Rijksoverheid? Het ministerie van Binnenlandse Zaken (BZK) heeft",
+   "hints": {
+    "hours": 40,
     "posting_lang": "nl",
     "track": "dev",
+    "edu": [
+     "hbo",
+     "wo"
+    ]
+   },
+   "agent": {
+    "level": "intern",
+    "diploma": "hbo",
+    "contract": "internship",
+    "remote": "hybrid",
+    "pay_per": "month",
+    "hours_min": 32,
+    "hours_max": 40,
+    "pay_min": 800,
+    "pay_max": 800,
+    "place": "Den Haag",
+    "diploma_field": "Bedrijfskunde, Informatiekunde, Accountancy, Duurzame Energi",
+    "summary": "Graduation internship researching the digital CO₂ footprint of IT at the Dutch Ministry of Interior Affairs (BZK) and advising on data analysis for the CO₂ performance ladder.",
+    "at": "2026-12-04T10:24:37"
+   },
+   "detail_excerpt": "Naar overzicht Stage: onderzoek naar digitale CO₂-footprint & advies data-analyse (CO₂-prestati Ministerie van Binnenlandse Zaken en Koninkrijksrelaties Den Haag\n(Data)analyse, Auditing / accountancy, Development en testing, Informatiebeleid en strategie, ICT, Architectuur en infrastructuur\nWil jij bijdragen aan oplossingen voor complexe duurzaamheidsvraagstukken met betrekking tot IT? En bijdragen aan de duurzaamheidsdoelen van de Rijksoverheid? Het ministerie van Binnenlandse Zaken (BZK) heeft plaats voor\nJe onderzoekt welke elementen bijdragen aan de CO2 voetprint van het door jou gekozen onderwerp. In je onderzoek analyseer je welke gegevens BZK en leveranciers daarvoor al beschikbaar hebben. Dit doe je door het opstell\nStudent (Technische) Bedrijfskunde, Informatiekunde, Accountancy, Duurzame Energie, Green IT, Milieukunde, of gerelateerd,\nAnalytisch, zelfstandig, en geïnteresseerd in duurzaamheid en IT.\nHet team Bedrijfsvoering valt onder de afdeling Concernadministratie & Bedrijfsvoering (CA&B) (30 fte), waar taken op het gebied van bedrijfsvoering zijn ondergebracht, samen met een aantal op zichzelf staande administra\nBZK werkt aan verduurzaming van de bedrijfsvoering, met doelen uit het klimaatakkoord en de CO₂-prestatieladder (ingevoerd in 2022). Jij draagt bij aan het vergroten van inzicht in de digitale footprint, zodat BZK gerich"
+  },
+  {
+   "id": "1c6a75763301",
+   "source": "rabobank-starters",
+   "title": "Meewerkstage Mediavormgeving | Video en content",
+   "url": "https://rabobank.jobs/nl/vacature/meewerkstage-mediavormgeving-of-video-en-content/JR_00147692/",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Nieuw sinds vandaag\nStudenten & Starters\nMeewerkstage Mediavormgeving | Video en content\nHybride\nUtrecht (NL)\n€ 600\n36 uur\nStage",
+   "hints": {
+    "hours": 40,
+    "posting_lang": "nl",
+    "track": "?",
     "shifts": true,
+    "edu": [
+     "hbo",
+     "mbo"
+    ]
+   },
+   "agent": {
+    "level": "intern",
+    "diploma": "mbo",
+    "contract": "internship",
+    "remote": "hybrid",
+    "pay_per": "month",
+    "hours_min": 32,
+    "hours_max": 40,
+    "pay_min": 600,
+    "pay_max": 600,
+    "experience_years": 0,
+    "skills": [
+     "camerawerk",
+     "video-editing en montage",
+     "visuele storytelling",
+     "contentcreatie voor sociale media",
+     "concept- en formatontwikkeling",
+     "communicatie rond evenementen"
+    ],
+    "place": "Utrecht",
+    "diploma_field": "mediavormgeving, multimediadesign of vergelijkbare richting",
+    "summary": "Media design internship at Rabobank in Utrecht, making video and social media content for internal and external communication.",
+    "at": "2026-12-04T10:24:37"
+   },
+   "detail_excerpt": "Meewerkstage Mediavormgeving | Video en content Studenten & Starters Hybride Utrecht (NL)\nEen stagevergoeding van € 600 bruto per maand op basis van 36 uur.\nJe werkt binnen het zakelijke domein van Rabobank in Utrecht. De meewerkstage start naar verwachting in februari 2027, duurt minimaal 5 maanden en omvat 32 tot 40 uur per week. De precieze startdatum is in overleg.\nJe werkt samen met ervaren collega’s aan communicatie en evenementen voor zakelijke klanten. Deze klanten variëren van start-ups tot grote ondernemingen. Je ideeën tellen mee en je krijgt ruimte om samen een zichtbaar re\nTijdens je stage bij Rabobank staat jouw ontwikkeling voorop en doe je praktijkervaring op in een professionele omgeving.\nBij Rabobank werken we aan een cultuur waarin iedereen zich welkom voelt. We waarderen onze verschillen en gebruiken deze om beter samen te werken en betere besluiten te nemen. Door open te staan voor verschillende persp\nJe volgt een mbo- of hbo-opleiding in mediavormgeving, multimediadesign of een vergelijkbare richting.\nJe bent beschikbaar voor 32 tot 40 uur per week.\nJe hebt ervaring met camerawerk, video-editing en montage.\nJe bent nieuwsgierig naar zakelijke klanten, van start-ups tot grote ondernemingen.\nIs deze stage geschikt als ik weinig werkervaring heb?"
+  },
+  {
+   "id": "757693a3f94c",
+   "source": "topicus",
+   "title": "Product Specialist Keyhub",
+   "url": "https://www.werkenbijtopicus.nl/vacature/378/product-specialist-keyhub",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "/Product Specialist Keyhub\n1ste & 2de lijns support\nOnderwijs\nDeventer\n32 - 40\nBekijk vacature",
+   "hints": {
+    "posting_lang": "nl",
+    "track": "?",
+    "shifts": true
+   },
+   "agent": {
+    "hours_min": 32,
+    "hours_max": 40,
+    "skills": [
+     "Active Directory",
+     "Jira",
+     "HR system integrations"
+    ],
+    "place": "Deventer",
+    "summary": "Product specialist providing 1st and 2nd line technical support and client service for the KeyHub software.",
+    "at": "2026-12-04T10:24:37"
+   },
+   "detail_excerpt": "Komt de beheerafdeling van een klant er zelf niet uit? Dan pak jij de technische vraag op. Je vraagt door, gaat zelf op onderzoek uit en betrekt waar nodig een collega. Je houdt de klant op de hoogte van je bevindingen en vertelt wat de volgende stap is. Je analyseert problemen met bestaande Active \nNa de livegang draagt onze technisch consultant de klant aan je over. Samen nemen jullie de inrichting, koppelingen en bijzonderheden door. Bij vragen over installatie, infrastructuur of een nieuwe integratie betrek je d"
+  },
+  {
+   "id": "866f0d689292",
+   "source": "careervalue",
+   "title": "Vacature in Maarssen: Junior Sales Support | Cybersecurity & Pentesting",
+   "url": "https://www.careervalue.nl/vacatures/it-security/vacature-in-maarssen-junior-sales-support-cybersecurity-pentesting/",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Vacature in Maarssen: Junior Sales Support | Cybersecurity & Pentesting\nSta jij aan het begin van jouw commerciële carrière, heb je enige kennis van cybersecurity of pentesting en wil je jezelf verder ontwikkelen binnen sales? Lijkt het je daarnaast interessant om op termijn door te groeien richting accountmana...\nMaarssen\nVaste baan",
+   "hints": {
+    "pay_min": 3000.0,
+    "pay_max": 4500.0,
+    "pay_unit": "month",
+    "pay_month_min": 3000,
+    "pay_month_max": 4500,
+    "hours": 40,
+    "posting_lang": "nl",
+    "track": "?",
+    "shifts": true,
+    "edu": [
+     "hbo",
+     "mbo"
+    ]
+   },
+   "agent": {
+    "level": "junior",
+    "diploma": "mbo",
+    "contract": "permanent",
+    "remote": "hybrid",
+    "pay_per": "month",
+    "hours_min": 32,
+    "hours_max": 40,
+    "pay_min": 3000,
+    "pay_max": 4500,
+    "experience_years": 0,
+    "schedule": [
+     "flexible"
+    ],
+    "skills": [
+     "basic cybersecurity, pentesting or ethic",
+     "CRM systems",
+     "preparing quotations (offertes)"
+    ],
+    "place": "Utrecht",
+    "summary": "Junior sales support role for a cybersecurity pentesting firm, handling client requests, quotes, appointments and CRM, with a path toward account management.",
+    "at": "2026-12-04T10:24:37"
+   },
+   "detail_excerpt": "Vacature in Maarssen: Junior Sales Support | Cybersecurity & Pentesting Vaste baan Maarssen ID:19261-91885\nBij deze organisatie staat offensive security centraal: een technische dienstverlening waarin zij al ruim tien jaar gespecialiseerd zijn. Een team van meer dan 25 ethical hackers werkt jaarlijks aan honderden pentests en\nDe cultuur is informeel, met korte lijnen, veel kennisdeling en ruimte voor eigen initiatief en persoonlijke ontwikkeling. De kantoorlocatie is Utrecht, nabij Maarssen.\nJe hoeft geen cybersecurityexpert te zijn, maar basiskennis van cybersecurity, pentesting of ethical hacking is wel belangrijk. Deze kennis kan bijvoorbeeld voortkomen uit een opleiding, stage, werkervaring of zelfstudie\nMbo+/hbo-werk- en -denkniveau;\nJe staat aan het begin van jouw commerciële carrière of hebt al enige relevante werkervaring;\nErvaring met sales support, inside sales of klantcontact is een pré, maar geen vereiste;\nErvaring met offertes en CRM-systemen is mooi meegenomen;\nEen salaris tussen €3.000,- en €4.500,- bruto per maand, afhankelijk van kennis en ervaring;\nEen werkweek van 32, 36 of 40 uur;\nHybride werken, met doorgaans twee dagen per week op kantoor in Utrecht;\nLaptop, telefoon en thuiswerkfaciliteiten;\nOpleidingsmogelijkheden, certificeringen en kennisdeling;"
+  },
+  {
+   "id": "3ea9791a9535",
+   "source": "randstad",
+   "title": "Tactisch inkoper",
+   "url": "https://www.randstad.nl/vacatures/761796/tactisch-inkoper",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Tactisch inkoper\nApeldoorn\n€ 4.200 - 6.000 per maand\nvast dienstverband\n40 uur, 5 dagen p.w.\nHBO\nbekijk vacature",
+   "hints": {
+    "pay_min": 4200.0,
+    "pay_max": 6000.0,
+    "pay_unit": "month",
+    "pay_month_min": 4200,
+    "pay_month_max": 6000,
+    "hours": 40,
+    "posting_lang": "nl",
+    "track": "?",
+    "edu": [
+     "hbo"
+    ],
+    "exp_years": 8
+   },
+   "agent": {
+    "level": "senior",
+    "dutch": "required",
+    "english": "required",
+    "diploma": "hbo",
+    "contract": "permanent",
+    "pay_per": "month",
+    "hours_min": 40,
+    "hours_max": 40,
+    "pay_min": 4200,
+    "pay_max": 6000,
+    "experience_years": 5,
+    "schedule": [
+     "day"
+    ],
+    "skills": [
+     "supplier management",
+     "contract negotiation",
+     "ISO 9001/14001/27001",
+     "Exact Globe+",
+     "SharePoint",
+     "Excel"
+    ],
+    "place": "Apeldoorn",
+    "diploma_field": "Bedrijfskunde, Technische Bedrijfskunde, Commerciële Economi",
+    "summary": "Tactical purchaser handling sourcing, contracting and supplier management for maritime projects and operations in Apeldoorn.",
+    "at": "2026-12-04T10:24:37"
+   },
+   "detail_excerpt": "04 december 2026 vacaturenummer: 761796 vacature introductie Draag bij aan veiligere vaarwegen, bescherming van mariene natuur en efficiëntere wereldhavens. Als Tactisch Inkoper verzorg je sourcing, contractering en leveranciersmanagement voor projecten en bedrijfsvoering in het maritieme domein—met\n€4200 tot €6000\ndirect op contract bij de werkgever\njaarlijkse netto vitaliteitsbijdrage van €272,50\n40 uur per week\nJe hebt hbo werk- en denkniveau, bijvoorbeeld in Bedrijfskunde, Technische Bedrijfskunde, Commerciële Economie, Supply Chain Management of Inkoop.\nJe brengt 5 tot 8 jaar ervaring mee in tactische inkoop of leveranciersmanagement, bij voorkeur in een technische of projectmatige B2B-omgeving; een inkoopopleiding zoals NEVI is een pré.\nJe hebt ervaring met leveranciersbeoordelingen en het onderhandelen over contracten, tarieven en voorwaarden met internationale partijen\nJe hebt kennis van leveranciers risico’s en informatiebeveiliging (inclusief CIA-classificatie en keteninformatie) en ervaring met ISO 9001, ISO 14001 en ISO 27001 inclusief interne audits.\nJe zoekt proactief aansluiting bij interne stakeholders, durft kritisch door te vragen, schakelt soepel met leveranciers en spreekt en schrijft vloeiend Nederlands én Engels.\nJe beoordeelt, evalueert en auditeert leveranciers, houdt kwartaalgesprekken met key-leveranciers en onderhoudt duurzame relaties."
+  },
+  {
+   "id": "f3cfd6f9d2b7",
+   "source": "demcon",
+   "title": "manager purchasing",
+   "url": "https://magnet.me/nl-NL/vacature/1045192/manager-purchasing",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Demcon\nEngineering\n•\n850 medewerkers\nmanager purchasing\nEnschede\n5 - 10 jaar ervaring\nHBO of WO\nLiken\nSolliciteren",
+   "hints": {
+    "posting_lang": "en",
+    "track": "?",
     "edu": [
      "hbo",
      "wo"
     ],
     "exp_years": 10
    },
-   "detail_excerpt": "Alle foto’s bekijken Demcon Engineering 850 werknemers\n€ 58.152 - € 67.008 per jaar\nOpleidingsniveau\nNederlands (Vloeiend)\nAls Senior Mechanical Engineer help je onze producten vanaf de basis op te bouwen. Omdat we onze eigen machine ontwikkelen, reikt je verantwoordelijkheid verder dan het ontwerpen van afzonderlijke mechanische onderdelen.\nGedeeltelijke thuiswerkregeling: maximaal 2 dagen per week bij een fulltime dienstverband en altijd in overleg met je leidinggevende;\nDemcon heeft meer dan 30 jaar ervaring in het ontwikkelen van hightechsystemen. Demcon Photonics bouwt als jong productbedrijf voort op die basis en combineert expertise op het gebied van fotonica, precisietechniek, metr\nAls Senior Mechanical Engineer help je onze producten vanaf de basis op te bouwen. Omdat we onze eigen machine ontwikkelen, reikt je verantwoordelijkheid verder dan het ontwerpen van afzonderlijke mechanische onderdelen.\nWe ontwikkelen in een klein multidisciplinair team onze eigen fotonica-productieapparatuur. Hierdoor heb je aanzienlijke invloed op zowel het product als de technische koers ervan. Tegelijkertijd kun je putten uit de uit\nHBO- en/of WO diploma richting mechanical engineering of vergelijkbaar;"
-  },
-  {
-   "id": "68a031589e46",
-   "source": "demcon",
-   "title": "software system engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1121446/software-system-engineer",
-   "first_seen": "2026-12-04T05:22:02+00:00",
-   "card": "software system engineer\nEindhoven\n2 - 5 jaar ervaring\nHBO of WO bachelor\n€ 49.200 - € 74.400 per jaar\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 49200.0,
-    "pay_max": 74400.0,
-    "pay_unit": "year",
-    "pay_month_min": 3796,
-    "pay_month_max": 5741,
-    "posting_lang": "nl",
-    "track": "dev",
-    "shifts": true,
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 5
+   "agent": {
+    "level": "senior",
+    "english": "required",
+    "diploma": "hbo",
+    "experience_years": 5,
+    "place": "Enschede",
+    "summary": "Lead a team of project and category buyers to run procurement and the supply chain for mechatronic systems production at Demcon in Enschede.",
+    "at": "2026-12-04T10:24:37"
    },
-   "detail_excerpt": "Alle foto’s bekijken Demcon Engineering 850 werknemers\n€ 49.200 - € 74.400 per jaar\nOpleidingsniveau\nHBO of WO bachelor\nNederlands (Vloeiend)\nAls software system engineer werk je aan de ontwikkeling van het complete softwaresysteem voor onze machines in de photonica-industrie. Van softwarearchitectuur en algoritmes tot de integratie met camera’s, motion contro\nPhotonica maakt de overstap van onderzoek naar productie op industriële schaal. Bij Demcon Photonics ontwikkelen we de apparatuur en technologie die nodig zijn om die overstap mogelijk te maken: schaalbare, geautomatisee\nAls software systeem engineer help je onze producten vanaf de basis op te bouwen. Omdat we onze eigen apparatuur ontwikkelen, reikt je verantwoordelijkheid verder dan het implementeren van afzonderlijke softwaremodules. \nJe software testen, debuggen en implementeren op de daadwerkelijke apparatuur.\nMeewerken aan de verdere ontwikkeling van de softwarearchitectuur naarmate onze machines zich ontwikkelen van prototypes tot industriële producten.\nWil je de software bouwen achter de volgende generatie fotonica-productieapparatuur? Dan willen we je graag ontmoeten."
+   "detail_excerpt": "Alle foto’s bekijken Demcon Engineering 850 werknemers\nOpleidingsniveau\nEngels (Vloeiend)\nYou make smart choices regarding suppliers and contracts and ensure that agreements are actually honored;\nA good, market-based salary;"
   },
   {
-   "id": "543474eb122e",
+   "id": "a0d7a220ec47",
    "source": "demcon",
-   "title": "Corporate recruiter",
-   "url": "https://magnet.me/nl-NL/vacature/1121444/corporate-recruiter",
-   "first_seen": "2026-12-04T05:22:02+00:00",
-   "card": "Demcon\nEngineering\n•\n850 medewerkers\nCorporate recruiter\nEnschede\n2 - 5 jaar ervaring\nHBO of WO\n€ 37.320 - € 60.072 per jaar\nLiken\nSolliciteren",
+   "title": "Senior Mechatronic Systems Engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1003080/senior-mechatronic-systems-engineer",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Demcon\nEngineering\n•\n850 medewerkers\nSenior Mechatronic Systems Engineer\nGroningen\n5 - 15 jaar ervaring\nHBO of WO\nLiken\nSolliciteren",
    "hints": {
-    "pay_min": 37320.0,
-    "pay_max": 60072.0,
-    "pay_unit": "year",
-    "pay_month_min": 2880,
-    "pay_month_max": 4635,
     "posting_lang": "en",
     "track": "?",
-    "shifts": true,
     "edu": [
      "bachelor",
      "hbo",
      "master",
      "wo"
     ],
+    "senior": true,
     "exp_years": 5
    },
-   "detail_excerpt": "Alle foto’s bekijken Demcon Engineering 850 werknemers\n€ 37.320 - € 60.072 per jaar\nOpleidingsniveau\nEngels (Vloeiend)\nDemcon is constantly evolving. That is why we are looking for a corporate recruiter who effortlessly connects talent with our organization, from the first interaction through to signing the contract. In a dynamic, techni\nStarter / junior\nYou manage the entire recruitment process, from vacancy intake, recruitment strategy and active sourcing to selection, discussing employment conditions and contract signing;\nYou ensure a personal and professional candidate experience, from the first interaction through to the offer;\nYou will be part of a nationwide recruitment team of four recruiters, based across Best, Delft and Enschede. While you will work independently on many of your responsibilities, you actively connect with your fellow recru\nA completed bachelor’s or master’s degree;\nDemonstrable experience as a corporate recruiter, preferably within a technical, high-tech or engineering environment;\nExperience with active sourcing and proactively approaching and engaging scarce talent;\nYou have a clear vision of recruitment and continuously identify opportunities to improve processes and the candidate experience;"
+   "agent": {
+    "level": "senior",
+    "dutch": "required",
+    "english": "required",
+    "diploma": "hbo",
+    "experience_years": 5,
+    "skills": [
+     "systems engineering",
+     "mechanics",
+     "control engineering",
+     "mechatronics",
+     "technical leadership",
+     "project management"
+    ],
+    "place": "Groningen",
+    "diploma_field": "relevant engineering field, e.g. mechanical engineering or m",
+    "summary": "Senior systems engineer designing mechatronic production system concepts and leading technical projects at Demcon in Groningen.",
+    "at": "2026-12-04T10:24:37"
+   },
+   "detail_excerpt": "Alle foto’s bekijken Demcon Engineering 850 werknemers\nOpleidingsniveau\nTaalvereisten\nEngels (Vloeiend)\nNederlands (Vloeiend)\nFor our location in Groningen, Demcon is looking for an experienced, versatile, enthusiastic, and driven Senior Mechatronic Systems Engineer.\nAs an experienced systems engineer with a background in mechatronics or mechanics, you are looking for a technical challenge. At Demcon, you will work on innovative mechatronic projects in mechanical engineering, togethe\nYou are responsible for designing system concepts for a wide range of products and production systems. You understand the customer's language and translate it into solutions, in collaboration with your colleagues. You ar\nYou have a bachelor's or master's degree in a relevant field (e.g., mechanical engineering, engineering physics, electrical engineering) with a specialization in or affinity for mechatronics and/or mechanics.\nYou have at least 5 years of experience as a systems engineer, lead engineer, or mechatronic designer;\nGood command of the Dutch and English languages\nA good, market-based salary;"
   },
   {
-   "id": "4e546af7a02a",
+   "id": "685a91665f71",
    "source": "demcon",
-   "title": "mechanical engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1121443/mechanical-engineer",
-   "first_seen": "2026-12-04T05:22:02+00:00",
-   "card": "Demcon\nEngineering\n•\n850 medewerkers\nmechanical engineer\nEindhoven\n5 - 10 jaar ervaring\nHBO of WO\n€ 58.152 - € 67.008 per jaar\nLiken\nSolliciteren",
+   "title": "MAIT Lead Engineer - FSO",
+   "url": "https://magnet.me/nl-NL/vacature/1079219/mait-lead-engineer---fso",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Demcon\nEngineering\n•\n850 medewerkers\nMAIT Lead Engineer - FSO\nAlmelo\n5 - 10 jaar ervaring\nHBO of WO\nLiken\nSolliciteren",
    "hints": {
-    "pay_min": 58152.0,
-    "pay_max": 67008.0,
-    "pay_unit": "year",
-    "pay_month_min": 4487,
-    "pay_month_max": 5170,
     "posting_lang": "en",
     "track": "?",
     "shifts": true,
@@ -174,587 +1125,310 @@
     ],
     "exp_years": 10
    },
-   "detail_excerpt": "Alle foto’s bekijken Demcon Engineering 850 werknemers\n€ 58.152 - € 67.008 per jaar\nOpleidingsniveau\nEngels (Vloeiend)\nPhotonics is making the transition from research to industrial-scale production. At Demcon Photonics, we develop the machinery and technology required to make that transition possible: scalable, automated production solu\nYou are an experienced mechanical engineer with a solid grounding in precision engineering and design principles, including the design principles widely associated with Eindhoven’s high-tech ecosystem and the work of Wim\nA competitive salary between €58,152 and €67,008 per year (excluding 8% holiday pay), depending on your experience;\n8% holiday pay, with the option to have this paid out in May or monthly with your salary;\nPartial remote working arrangement: up to 2 days per week for full-time employees, always in consultation with your manager;"
+   "agent": {
+    "level": "medior",
+    "english": "required",
+    "diploma": "hbo",
+    "remote": "hybrid",
+    "experience_years": 5,
+    "skills": [
+     "verification and validation of complex s",
+     "test strategy and verification matrices",
+     "integration, alignment and test",
+     "advanced test setup design",
+     "root-cause analysis",
+     "technical documentation"
+    ],
+    "place": "Almelo",
+    "diploma_field": "technical (aerospace, mechanical, applied physics, systems e",
+    "summary": "Lead the MAIT and verification of optical communication terminals for space at FSO Instruments (Demcon/VDL joint venture).",
+    "at": "2026-12-04T10:24:37"
+   },
+   "detail_excerpt": "Alle foto’s bekijken Demcon Engineering 850 werknemers\nOpleidingsniveau\nEngels (Vloeiend)\nLead the documentation effort, starting with plans and procedures going and ending with test reports.\nExtensive experience in manufacturing, assembly, integration, and testing of high-tech or precision systems.\nStrong experience with verification and validation of complex systems, preferably in a regulated or high-reliability environment.\nExperience defining and using advanced test setups and measurement methods for optical, mechatronic, electrical, or environmental performance.\nExperience interpreting test data, troubleshooting anomalies, and leading root-cause analysis to closure.\nExcellent communication skills in English, with the ability to explain technical choices clearly to engineers, project teams, and stakeholders.\nA good, market-based salary;"
   },
   {
-   "id": "cd0a34b64c1b",
+   "id": "cea22e200fa9",
    "source": "demcon",
-   "title": "software system engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1121442/software-system-engineer",
-   "first_seen": "2026-12-04T05:22:02+00:00",
-   "card": "Demcon\nEngineering\n•\n850 medewerkers\nsoftware system engineer\nEindhoven\n2 - 5 jaar ervaring\nHBO of WO\n€ 49.200 - € 74.400 per jaar\nLiken\nSolliciteren",
+   "title": "MAIT Lead Engineer - FSO",
+   "url": "https://magnet.me/nl-NL/vacature/1079220/mait-lead-engineer---fso",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Demcon\nEngineering\n•\n850 medewerkers\nMAIT Lead Engineer - FSO\nDelft\n5 - 10 jaar ervaring\nHBO of WO\nLiken\nSolliciteren",
    "hints": {
-    "pay_min": 49200.0,
-    "pay_max": 74400.0,
-    "pay_unit": "year",
-    "pay_month_min": 3796,
-    "pay_month_max": 5741,
     "posting_lang": "en",
-    "track": "dev",
+    "track": "?",
     "shifts": true,
     "edu": [
-     "bachelor",
+     "bsc",
      "hbo",
+     "msc",
+     "wo"
+    ],
+    "exp_years": 10
+   },
+   "agent": {
+    "level": "medior",
+    "english": "required",
+    "diploma": "hbo",
+    "remote": "hybrid",
+    "experience_years": 5,
+    "skills": [
+     "verification and validation of complex s",
+     "test strategy and verification matrices",
+     "integration and test campaigns",
+     "test setup and measurement design",
+     "root-cause analysis",
+     "technical documentation"
+    ],
+    "place": "Delft",
+    "diploma_field": "technical (e.g. aerospace, mechanical engineering, applied p",
+    "summary": "Lead the MAIT and verification approach for optical space communication terminals at FSO Instruments in Delft.",
+    "at": "2026-12-04T10:24:37"
+   },
+   "detail_excerpt": "Alle foto’s bekijken Demcon Engineering 850 werknemers\nOpleidingsniveau\nEngels (Vloeiend)\nLead the documentation effort, starting with plans and procedures going and ending with test reports.\nExtensive experience in manufacturing, assembly, integration, and testing of high-tech or precision systems.\nStrong experience with verification and validation of complex systems, preferably in a regulated or high-reliability environment.\nExperience defining and using advanced test setups and measurement methods for optical, mechatronic, electrical, or environmental performance.\nExperience interpreting test data, troubleshooting anomalies, and leading root-cause analysis to closure.\nExcellent communication skills in English, with the ability to explain technical choices clearly to engineers, project teams, and stakeholders.\nA good, market-based salary;"
+  },
+  {
+   "id": "e1a95534f406",
+   "source": "demcon",
+   "title": "MAIT Lead Engineer - FSO",
+   "url": "https://magnet.me/nl-NL/vacature/1079212/mait-lead-engineer---fso",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Demcon\nEngineering\n•\n850 medewerkers\nMAIT Lead Engineer - FSO\nDelft\n5 - 10 jaar ervaring\nHBO of WO\nLiken\nSolliciteren",
+   "hints": {
+    "posting_lang": "en",
+    "track": "?",
+    "shifts": true,
+    "edu": [
+     "bsc",
+     "hbo",
+     "msc",
+     "wo"
+    ],
+    "exp_years": 10
+   },
+   "agent": {
+    "level": "senior",
+    "english": "required",
+    "diploma": "hbo",
+    "remote": "hybrid",
+    "experience_years": 5,
+    "skills": [
+     "verification and validation",
+     "test strategy and test planning",
+     "system integration and alignment",
+     "root-cause analysis",
+     "test setup design",
+     "technical documentation"
+    ],
+    "place": "Delft",
+    "diploma_field": "Technical (aerospace, mechanical, applied physics, systems e",
+    "summary": "Lead the integration, verification and test strategy for optical space communication terminals at FSO Instruments in Delft.",
+    "at": "2026-12-04T10:24:37"
+   },
+   "detail_excerpt": "Alle foto’s bekijken Demcon Engineering 850 werknemers\nOpleidingsniveau\nEngels (Vloeiend)\nFSO Instruments is at the forefront of developing advanced laser satellite communication technology. Together with our partners and shareholders we are committed to strengthening the Dutch space industry and pushing the \nHigh tech contract manufacturing expertise for cost-effective high-volume production.\nLead the documentation effort, starting with plans and procedures going and ending with test reports.\nExtensive experience in manufacturing, assembly, integration, and testing of high-tech or precision systems.\nStrong experience with verification and validation of complex systems, preferably in a regulated or high-reliability environment.\nExperience defining and using advanced test setups and measurement methods for optical, mechatronic, electrical, or environmental performance.\nExperience interpreting test data, troubleshooting anomalies, and leading root-cause analysis to closure.\nExcellent communication skills in English, with the ability to explain technical choices clearly to engineers, project teams, and stakeholders.\nA good, market-based salary;"
+  },
+  {
+   "id": "b838d801887d",
+   "source": "demcon",
+   "title": "Senior mechatronic systems engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1003078/senior-mechatronic-systems-engineer",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Demcon\nEngineering\n•\n850 medewerkers\nSenior mechatronic systems engineer\nGroningen\n5 - 10 jaar ervaring\nWO master\nLiken\nSolliciteren",
+   "hints": {
+    "posting_lang": "nl",
+    "track": "?",
+    "shifts": true,
+    "edu": [
      "master",
      "wo"
     ],
+    "senior": true,
     "exp_years": 5
    },
-   "detail_excerpt": "Alle foto’s bekijken Demcon Engineering 850 werknemers\n€ 49.200 - € 74.400 per jaar\nOpleidingsniveau\nEngels (Vloeiend)\nDemcon has more than 30 years of experience in developing high-tech systems. Demcon Photonics builds on that foundation as a young product company, combining expertise in photonics, precision engineering, metrology and a\nA small product team, backed by a larger software community. You will work in a multidisciplinary team, software, optics, mechanical and mechatronic system-engineers. This gives you real influence over a young product an\nSeveral years of professional experience in software development, preferably in an environment where software and hardware come together;\nA bachelor’s or master’s degree in Computer Science, Embedded Systems, Software Engineering or a related technical field;\nExperience with machine vision, image processing, scientific computing, motion control or similar high-tech applications;\nExperience with photonics is a plus, but not required.\nA competitive salary between €49.200,- and €74.400,-per year (excluding 8% holiday pay), depending on your experience;\n8% holiday pay, with the option to have this paid out in May or monthly with your salary;"
+   "agent": {
+    "level": "senior",
+    "dutch": "required",
+    "english": "required",
+    "diploma": "wo",
+    "experience_years": 5,
+    "skills": [
+     "systems engineering",
+     "mechanics",
+     "control engineering (regeltechniek)",
+     "mechatronics"
+    ],
+    "place": "Groningen",
+    "diploma_field": "werktuigbouwkunde, technische natuurkunde, elektrotechniek",
+    "summary": "Senior mechatronic systems engineer designing and integrating industrial production systems for clients at Demcon Groningen, with a technical lead role.",
+    "at": "2026-12-04T10:24:37"
+   },
+   "detail_excerpt": "Alle foto’s bekijken Demcon Engineering 850 werknemers\nOpleidingsniveau\nTaalvereisten\nEngels (Vloeiend)\nNederlands (Vloeiend)\nJe bent verantwoordelijk voor het ontwerp van systeemconcepten voor uiteenlopende producten en productiesystemen. Je verstaat de taal van de klant en vertaalt naar oplossingen, in samenwerking met je collega’s. Ook de re\nJe bent afgestudeerd of gepromoveerd in een relevante WO opleiding (m.n. werktuigbouwkunde, technische natuurkunde, elektrotechniek) met specialisme in/affiniteit met mechatronica en/of mechanica;\nJe hebt minimaal 5 jaar ervaring als systems engineer, lead engineer of mechatronisch ontwerper;\nJe bent ondernemend en creatief, herkent en vertaalt technische problemen of nieuwe technische ontwikkelingen in mogelijke projecten en oplossingen;\nGoede beheersing van de Nederlandse en Engelse taal\nEen goed, marktconform salaris;\nDe mogelijkheid om opleidingen en cursussen te volgen via de Demcon Academy waarmee jij jouw kennis verder kunt ontwikkelen;"
   },
   {
-   "id": "72c9244f031a",
-   "source": "rijksoverheid-ict",
-   "title": "Medewerker informatiemanagement en changemanagement P&O domein",
-   "url": "https://www.werkenvoornederland.nl/vacatures/medewerker-informatiemanagement-en-changemanagement-p-o-domein-DEF-2026-5752",
-   "first_seen": "2026-12-04T05:22:02+00:00",
-   "card": "Medewerker informatiemanagement en changemanagement P&O domein\nMinisterie van Defensie\nUtrecht\n38 uur\nSchaal 11\n€5.184 - €7.114 (bruto)\nHbo\nSolliciteer voor 23 december 2026\nTijdelijke aanstelling met uitzicht op vaste aanstelling\nVacature\nPlaatsingsdatum: 1 december 2026\nKrijg je energie van het geven van een goed advies op het gebied van P&O-bedrijfsvoering en informatievoorziening? Ben je in staat om de samenhang te zien tussen processen, systemen en mensen en vind je het leuk om dit (projectmatig) vorm...\nBekijk vacature\nBewaar vacature: Medewerker informatiemanagement en changemanagement",
+   "id": "60e1eac1e3f1",
+   "source": "tempo-team",
+   "title": "Warehouse worker English fulltime up to 29.98,- an hour",
+   "url": "https://www.tempo-team.nl/vacatures/761795/warehouse-worker-english-fulltime-up-to-29.98%2C--an-hour",
+   "first_seen": "2026-12-04T10:28:34+00:00",
+   "card": "Warehouse worker English fulltime up to 29.98,- an hour\nZwolle\n€ 15 - 30 per maand\n32 - 40 uur, 4 - 5 dagen per week\nVMBO/MAVO\nKuehne + Nagel Zwolle\nBekijk vacature",
    "hints": {
-    "pay_min": 5184.0,
-    "pay_max": 7114.0,
-    "pay_unit": "month",
-    "pay_month_min": 5184,
-    "pay_month_max": 7114,
-    "posting_lang": "nl",
-    "track": "?",
+    "pay_min": 29.98,
+    "pay_max": 29.98,
+    "pay_unit": "hour",
+    "pay_month_min": 5197,
+    "pay_month_max": 5197,
+    "hours": 40,
+    "english_ok": true,
+    "posting_lang": "en",
+    "track": "stepup",
+    "heavy": true,
+    "shifts": true,
     "edu": [
-     "bachelor",
-     "hbo"
+     "vmbo"
     ]
    },
-   "detail_excerpt": "Naar overzicht Medewerker informatiemanagement en changemanagement P&O domein Ministerie van Defensie Utrecht\nSchaal 11 / €5.184 - €7.114 (bruto)\nDe afdeling Bedrijfsvoering en informatievoorziening (BV/IV) van de Divisie Personeel & Organisatie Defensie (DPOD) treedt vanuit de Staf op als informatiemanager voor het defensie brede P&O domein. Samen met collega’s b\nHet P&O domein binnen defensie staat aan de vooravond van een transitie; het programma HR-IT transitie. Het is een groot verandertraject waarbij de diverse applicaties in het P&O landschap worden zoveel mogelijk naar een\n€5.184 - €7.114 (bruto)\nHet salaris is gebaseerd op een 38-urige werkweek.\nVanaf 2025 ontvangen defensiemedewerkers voortaan het vakantiegeld en de eindejaarsuitkering niet meer als afzonderlijke uitkeringen, maar bouwen ze dit maandelijks op via het Individueel Keuze Budget (IKB). Het IKB voor\nMaximaal 15 procent van het salaris kan maandelijks worden benut voor de uitruil van de tegemoetkoming woon-werkverkeer.\nJe hebt een HBO opleiding of HBO werk- en denkniveau op het gebied van informatica/ informatiemanagement of bedrijfskunde of HRM;\nRelevante ervaring op het gebied van projectmanagement is een pré;"
-  },
-  {
-   "id": "bfa4b9422506",
-   "source": "gamesjobsdirect-nl",
-   "title": "Performance Marketing Specialist",
-   "url": "https://www.gamesjobsdirect.com/job/miniclip/performance-marketing-specialist/367309",
-   "first_seen": "2026-12-04T05:22:02+00:00",
-   "card": "Performance Marketing Specialist\nZOETERMEER, NETHERLANDSMINICLIPMARKETING\nThe Performance Marketing Specialist independently manages and optimises user acquisition and monetisation initiatives across Miniclip's mobile gaming portfolio. Building on foundational experience, this role requires the ability to execute...\nPosted - 19 Nov 2026\nVIEW & APPLY\nSHORTLIST",
-   "hints": {
-    "track": "?"
-   }
-  },
-  {
-   "id": "ee8f65ac9263",
-   "source": "magnet-ict",
-   "title": "Databricks Solution Architect",
-   "url": "https://magnet.me/nl-NL/vacature/1121487/databricks-solution-architect",
-   "first_seen": "2026-12-04T05:22:02+00:00",
-   "card": "Valcon\nICT\n•\n350 medewerkers\nDatabricks Solution Architect\nUtrecht\n5 - 10 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
-   "hints": {
-    "posting_lang": "nl",
-    "track": "dev",
-    "shifts": true,
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
+   "agent": {
+    "contract": "agency",
+    "remote": "onsite",
+    "pay_per": "hour",
+    "hours_min": 32,
+    "hours_max": 40,
+    "pay_min": 14.99,
+    "pay_max": 29.98,
+    "schedule": [
+     "day",
+     "shifts",
+     "evening",
+     "night",
+     "weekend",
+     "flexible"
     ],
-    "senior": true,
-    "exp_years": 10
+    "place": "Zwolle",
+    "summary": "Warehouse worker sorting and unloading returned supermarket bottles, cans, and crates for Kuehne + Nagel in Zwolle, hired via Tempo-Team.",
+    "lifting": true,
+    "at": "2026-12-04T10:24:37"
    },
-   "detail_excerpt": "Alle foto’s bekijken Valcon ICT 350 werknemers\nOpleidingsniveau\nHBO of WO bachelor\nNederlands (Vloeiend)\nDatabricks Solution Architect — Experienced Data, Netherlands\nAls Databricks Solution Architect combineer je hands-on technische expertise met sterke klantgerichte en commerciële vaardigheden. Je ondersteunt sales tijdens het verkoopproces: je onderzoekt de klantvraag, maakt de waa\nJe vertaalt klantvragen naar concrete use cases, een oplossingsarchitectuur en een aanpak met heldere scope, aannames en succescriteria.\nJe bespreekt architectuurkeuzes en beantwoordt vragen over onder meer security, governance, integratie, performance en kosten.\nJe zorgt samen met sales en delivery voor een duidelijke overdracht van afspraken, ontwerpen en resultaten zodra een opdracht start.\nAantoonbare hands-on ervaring met Databricks en met het bouwen en naar productie brengen van data- en/of AI-oplossingen.\nGoede kennis van zowel Microsoft Azure als AWS. Je kunt Databricks op beide platformen positioneren en architectuurkeuzes toelichten rond storage, identity, netwerk en integratie. Je hebt hands-on implementatie-ervaring \nErvaring met Git, CI/CD en deployment automation voor Databricks-workloads."
-  },
-  {
-   "id": "3aa5df0b50fe",
-   "source": "magnet-ict",
-   "title": "Scrum Master",
-   "url": "https://magnet.me/nl-NL/vacature/1121480/scrum-master",
-   "first_seen": "2026-12-04T05:22:02+00:00",
-   "card": "a.s.r.\nVerzekeringen\n•\n7.000 medewerkers\nScrum Master\nUtrecht\n2 - 5 jaar ervaring\nHBO\n€ 4.600 - € 6.800 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 4600.0,
-    "pay_max": 6800.0,
-    "pay_unit": "month",
-    "pay_month_min": 4600,
-    "pay_month_max": 6800,
-    "hours": 38,
-    "posting_lang": "nl",
-    "track": "dev",
-    "edu": [
-     "hbo",
-     "master"
-    ],
-    "exp_years": 5
-   },
-   "detail_excerpt": "Alle foto’s bekijken a.s.r. Verzekeringen 7.000 werknemers\n€ 4.600 - € 6.800 per maand\nOpleidingsniveau\nNederlands (Vloeiend)\nWil jij DevOps-teams helpen groeien én bijdragen aan betere digitale dienstverlening voor werkgevers en adviseurs? Ga dan aan de slag als Scrum Master bij a.s.r. en krijg veel ruimte om teams sterker te maken en jezelf v\nAls Scrum Master bij a.s.r. werk je voor de klantreizen Klant Worden en Klant Zijn binnen MKB & Grootzakelijk. Je begeleidt DevOps-teams met verbeteringen, vergroot hun zelfstandigheid en helpt belemmeringen wegnemen. In\nDit ga je doen als Scrum Master bij a.s.r.\nSalaris en extra's\neen bruto salaris van € 4.600 - € 6.800 op basis van 38 uur per week, een 13e maand en 8% vakantievergoeding. Een thuiswerkvergoeding en korting op verzekeringen\nhybride werken: gemiddeld tenminste 40% op kantoor en veel ruimte om je eigen werktijden te bepalen\nwerk waarmee je een positieve invloed hebt op de samenleving van morgen; samen stropen we onze mouwen op voor een eerlijkere en duurzamere toekomst\nhebt hbo-werk- en denkniveau\nhebt aantoonbare ervaring als Scrum Master in een agile werkomgeving\nhebt ervaring met het verbeteren van samenwerking en prestaties binnen DevOps-teams\nHier ga je werken als Scrum Master in Utrecht"
-  },
-  {
-   "id": "f0e561a65d65",
-   "source": "magnet-ict",
-   "title": "Enterprise Architect",
-   "url": "https://magnet.me/nl-NL/vacature/1121474/enterprise-architect",
-   "first_seen": "2026-12-04T05:22:02+00:00",
-   "card": "a.s.r.\nVerzekeringen\n•\n7.000 medewerkers\nEnterprise Architect\nUtrecht\n5 - 10 jaar ervaring\nWO master\n€ 6.400 - € 9.400 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 6400.0,
-    "pay_max": 9400.0,
-    "pay_unit": "month",
-    "pay_month_min": 6400,
-    "pay_month_max": 9400,
-    "hours": 38,
-    "posting_lang": "nl",
-    "track": "dev",
-    "shifts": true,
-    "edu": [
-     "master",
-     "wo"
-    ],
-    "senior": true,
-    "exp_years": 10
-   },
-   "detail_excerpt": "Alle foto’s bekijken a.s.r. Verzekeringen 7.000 werknemers\n€ 6.400 - € 9.400 per maand\nOpleidingsniveau\nNederlands (Vloeiend)\nAls Enterprise Architect bij a.s.r., één van de grootste verzekeraars van Nederland, zit je vroeg aan tafel bij grote veranderingen en blijf je betrokken van besluitvorming tot uitvoering, ook als plannen moeten worden b\nje vertaalt businessambities en technologische mogelijkheden naar een organisatiebrede doelarchitectuur en strategische keuzes\nje ontwikkelt architectuurprincipes, standaarden, referentiearchitecturen en bouwblokken waarmee teams zelfstandig kunnen werken\nSalaris en extra's\neen bruto salaris van € 6.400 - € 9.400 op basis van 38 uur per week, een 13e maand en 8% vakantievergoeding. Een thuiswerkvergoeding en korting op verzekeringen\nhybride werken: gemiddeld tenminste 40% op kantoor en veel ruimte om je eigen werktijden te bepalen\nwerk waarmee je een positieve invloed hebt op de samenleving van morgen; samen stropen we onze mouwen op voor een eerlijkere en duurzamere toekomst\nhebt wo-werk- en -denkniveau en ruime ervaring als architect, senior IT-consultant of IT-strategieconsultant in een complexe organisatie"
-  },
-  {
-   "id": "b0c0b0920c77",
-   "source": "magnet-ict",
-   "title": "Netwerk Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1121467/netwerk-engineer",
-   "first_seen": "2026-12-04T05:22:02+00:00",
-   "card": "Royal Cosun\nVoedsel\n•\n5.000 medewerkers\nNetwerk Engineer\nDinteloord\n2 - 5 jaar ervaring\nHBO of WO bachelor\n€ 4.200 - € 5.100 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 4200.0,
-    "pay_max": 5100.0,
-    "pay_unit": "month",
-    "pay_month_min": 4200,
-    "pay_month_max": 5100,
-    "posting_lang": "nl",
-    "track": "dev",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 5
-   },
-   "detail_excerpt": "Royal Cosun Voedsel 5.000 werknemers Netwerk Engineer\n€ 4.200 - € 5.100 per maand\nOpleidingsniveau\nHBO of WO bachelor\nNederlands (Vloeiend)\nVoor het Cloud & Connectivity team binnen Cosun SSC ICT zijn wij op zoek naar een Netwerk Engineer. Je komt terecht in het netwerkteam en werkt mee aan het beheren, verbeteren en verder ontwikkelen van onze netwerkinfras\nJe configureert en beheert Cisco-netwerkapparatuur\nConsignatie: 3 à 4 keer per jaar draai je een week 24x7. Je kunt dan ook 's nachts gebeld worden. Je neemt op en helpt je collega's, met alle voortkomende problemen. Voor de consignatie krijg je een vergoeding boven op j\nErvaring met Cisco switching (CCNA is een pré)\nErvaring met Check Point firewalls\nErvaring met het analyseren en oplossen van netwerkproblemen\nJe ziet incidenten en piketdienst als onderdeel van het vak\nJe maakt deel uit van SSC IT, binnen het Cloud & Connectivity team. We werken samen aan een infrastructuur die beschikbaar, veilig en toekomstbestendig blijft. Het team ondersteunt verschillende technologiegebieden en om\nEen uitstekend salaris tussen: € 4.200 tot € 5.100 per maand\n13e maand (8,33% eindejaarsuitkering, uitbetaald in januari)"
-  },
-  {
-   "id": "c3f2c858598e",
-   "source": "magnet-ict",
-   "title": "Netwerk Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1121466/netwerk-engineer",
-   "first_seen": "2026-12-04T05:22:02+00:00",
-   "card": "Royal Cosun\nVoedsel\n•\n5.000 medewerkers\nNetwerk Engineer\nSteenderen\n2 - 5 jaar ervaring\nHBO of WO bachelor\n€ 4.200 - € 5.100 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 4200.0,
-    "pay_max": 5100.0,
-    "pay_unit": "month",
-    "pay_month_min": 4200,
-    "pay_month_max": 5100,
-    "posting_lang": "nl",
-    "track": "dev",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 5
-   },
-   "detail_excerpt": "Royal Cosun Voedsel 5.000 werknemers Netwerk Engineer\n€ 4.200 - € 5.100 per maand\nOpleidingsniveau\nHBO of WO bachelor\nNederlands (Vloeiend)\nVoor het Cloud & Connectivity team binnen Cosun SSC ICT zijn wij op zoek naar een Netwerk Engineer. Je komt terecht in het netwerkteam en werkt mee aan het beheren, verbeteren en verder ontwikkelen van onze netwerkinfras\nJe configureert en beheert Cisco-netwerkapparatuur\nConsignatie: 3 à 4 keer per jaar draai je een week 24x7. Je kunt dan ook 's nachts gebeld worden. Je neemt op en helpt je collega's, met alle voortkomende problemen. Voor de consignatie krijg je een vergoeding boven op j\nErvaring met Cisco switching (CCNA is een pré)\nErvaring met Check Point firewalls\nErvaring met het analyseren en oplossen van netwerkproblemen\nJe ziet incidenten en piketdienst als onderdeel van het vak\nJe maakt deel uit van SSC IT, binnen het Cloud & Connectivity team. We werken samen aan een infrastructuur die beschikbaar, veilig en toekomstbestendig blijft. Het team ondersteunt verschillende technologiegebieden en om\nEen uitstekend salaris tussen: € 4.200 tot € 5.100 per maand\n13e maand (8,33% eindejaarsuitkering, uitbetaald in januari)"
-  },
-  {
-   "id": "69555f4e2326",
-   "source": "magnet-ict",
-   "title": "Netwerk Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1121465/netwerk-engineer",
-   "first_seen": "2026-12-04T05:22:02+00:00",
-   "card": "Royal Cosun\nVoedsel\n•\n5.000 medewerkers\nNetwerk Engineer\nSteenderen\n2 - 5 jaar ervaring\nHBO of WO bachelor\n€ 4.200 - € 5.100 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 4200.0,
-    "pay_max": 5100.0,
-    "pay_unit": "month",
-    "pay_month_min": 4200,
-    "pay_month_max": 5100,
-    "posting_lang": "nl",
-    "track": "dev",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 5
-   },
-   "detail_excerpt": "Royal Cosun Voedsel 5.000 werknemers Netwerk Engineer\n€ 4.200 - € 5.100 per maand\nOpleidingsniveau\nHBO of WO bachelor\nNederlands (Vloeiend)\nVoor het Cloud & Connectivity team binnen Cosun SSC ICT zijn wij op zoek naar een Netwerk Engineer. Je komt terecht in het netwerkteam en werkt mee aan het beheren, verbeteren en verder ontwikkelen van onze netwerkinfras\nJe configureert en beheert Cisco-netwerkapparatuur\nConsignatie: 3 à 4 keer per jaar draai je een week 24x7. Je kunt dan ook 's nachts gebeld worden. Je neemt op en helpt je collega's, met alle voortkomende problemen. Voor de consignatie krijg je een vergoeding boven op j\nErvaring met Cisco switching (CCNA is een pré)\nErvaring met Check Point firewalls\nErvaring met het analyseren en oplossen van netwerkproblemen\nJe ziet incidenten en piketdienst als onderdeel van het vak\nJe maakt deel uit van SSC IT, binnen het Cloud & Connectivity team. We werken samen aan een infrastructuur die beschikbaar, veilig en toekomstbestendig blijft. Het team ondersteunt verschillende technologiegebieden en om\nEen uitstekend salaris tussen: € 4.200 tot € 5.100 per maand\n13e maand (8,33% eindejaarsuitkering, uitbetaald in januari)"
-  },
-  {
-   "id": "8f05c8bfe700",
-   "source": "magnet-ict",
-   "title": "Netwerk Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1121464/netwerk-engineer",
-   "first_seen": "2026-12-04T05:22:02+00:00",
-   "card": "Royal Cosun\nVoedsel\n•\n5.000 medewerkers\nNetwerk Engineer\nDinteloord\n2 - 5 jaar ervaring\nHBO of WO bachelor\n€ 4.200 - € 5.100 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 4200.0,
-    "pay_max": 5100.0,
-    "pay_unit": "month",
-    "pay_month_min": 4200,
-    "pay_month_max": 5100,
-    "posting_lang": "nl",
-    "track": "dev",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 5
-   },
-   "detail_excerpt": "Royal Cosun Voedsel 5.000 werknemers Netwerk Engineer\n€ 4.200 - € 5.100 per maand\nOpleidingsniveau\nHBO of WO bachelor\nNederlands (Vloeiend)\nVoor het Cloud & Connectivity team binnen Cosun SSC ICT zijn wij op zoek naar een Netwerk Engineer. Je komt terecht in het netwerkteam en werkt mee aan het beheren, verbeteren en verder ontwikkelen van onze netwerkinfras\nJe configureert en beheert Cisco-netwerkapparatuur\nConsignatie: 3 à 4 keer per jaar draai je een week 24x7. Je kunt dan ook 's nachts gebeld worden. Je neemt op en helpt je collega's, met alle voortkomende problemen. Voor de consignatie krijg je een vergoeding boven op j\nErvaring met Cisco switching (CCNA is een pré)\nErvaring met Check Point firewalls\nErvaring met het analyseren en oplossen van netwerkproblemen\nJe ziet incidenten en piketdienst als onderdeel van het vak\nJe maakt deel uit van SSC IT, binnen het Cloud & Connectivity team. We werken samen aan een infrastructuur die beschikbaar, veilig en toekomstbestendig blijft. Het team ondersteunt verschillende technologiegebieden en om\nEen uitstekend salaris tussen: € 4.200 tot € 5.100 per maand\n13e maand (8,33% eindejaarsuitkering, uitbetaald in januari)"
-  },
-  {
-   "id": "65cf66733888",
-   "source": "magnet-ict",
-   "title": "Business Intelligence Specialist",
-   "url": "https://magnet.me/nl-NL/vacature/1121458/business-intelligence-specialist",
-   "first_seen": "2026-12-04T05:22:02+00:00",
-   "card": "Business Intelligence Specialist\nSchiphol-Oost\n3 - 25 jaar ervaring\nHBO of WO\n€ 4.392 - € 6.275 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 4392.0,
-    "pay_max": 6275.0,
-    "pay_unit": "month",
-    "pay_month_min": 4392,
-    "pay_month_max": 6275,
-    "hours": 40,
-    "dutch_required": true,
-    "posting_lang": "en",
-    "track": "dev",
-    "shifts": true,
-    "edu": [
-     "bachelor",
-     "hbo",
-     "master",
-     "wo"
-    ],
-    "exp_years": 3
-   },
-   "detail_excerpt": "Alle foto’s bekijken KLM Lucht- & Ruimtevaart 33.000 werknemers\n€ 4.392 - € 6.275 per maand\nOpleidingsniveau\nTaalvereisten\nEngels (Vloeiend)\nNederlands (Vloeiend)\nYou have a completed Bachelor’s or Master’s degree in a relevant field\nYou have at least 3 years of experience as a Business Intelligence Specialist or in a similar role, and are familiar with data warehousing, data modelling, data quality and data governance principles\nYou are experienced in analysing data and translating it into actionable insights\nYou have experience working with agile methodologies, such as Scrum\nYou are fluent in Dutch and English, both written and spoken.\nA gross monthly salary between € 4.392,47 and € 6.274,96;\nKLM, waar innovatie, diversiteit en groei samenkomen. Wij zijn al ruim 100 jaar een pionier in de luchtvaart en Nederlands trots. Heb jij de drive om te vernieuwen en verbeteren, bijvoorbeeld op duurzaamheid en de wijze \nStagiair Business Intelligence (HBO)"
-  },
-  {
-   "id": "1a77f113570f",
-   "source": "magnet-ict",
-   "title": "Senior/Principal OT Security Consultant",
-   "url": "https://magnet.me/nl-NL/vacature/1121452/senior-principal-ot-security-consultant",
-   "first_seen": "2026-12-04T05:22:02+00:00",
-   "card": "DNV GL\nEnergie\n•\n2.400 medewerkers\nSenior/Principal OT Security Consultant\nAmsterdam\n3 - 5 jaar ervaring\nHBO of WO\nLiken\nSolliciteren",
-   "hints": {
-    "posting_lang": "en",
-    "track": "?",
-    "shifts": true,
-    "edu": [
-     "bachelor",
-     "hbo",
-     "master",
-     "wo"
-    ],
-    "senior": true,
-    "exp_years": 5
-   },
-   "detail_excerpt": "Alle foto’s bekijken DNV GL Energie 2.400 werknemers\nOpleidingsniveau\nTaalvereisten\nEngels (Vloeiend)\nNederlands (Vloeiend)\nContract type: Permanent Employee\nThis role will offer you the opportunity to work alongside some of the most experienced specialists in the Industrial cyber security field. We aim to provide you with a fast-paced career that brings you opportunities to \nBroad general knowledge of cyber security governance and management in OT environments with specific experience in:\nBachelor’s or Master’s degree in Computer Science, Industrial Engineering, Engineering Management, System Engineering, Cyber Security, Security Management, or similar\nMinimum 3-5 years experience in industrial & OT environment\nExperience as Information Security Officer/Analyst and/or security advisory/consulting\nExperience in Maritime or Energy industry domain\nExperience with NIS2 & CER Directives and national transpositions\nFluent language skills in English, and either Dutch or German\nWillingness to travel for approx. 25% of your time\nWe believe in the 70/20/10 learning model, where 70% of your learning comes from performing your everyday tasks and working on different projects, new areas and initiatives to gain new skills. 20% from working with other"
-  },
-  {
-   "id": "23bbabf94dff",
-   "source": "magnet-ict",
-   "title": "OT Security Consultant",
-   "url": "https://magnet.me/nl-NL/vacature/1121451/ot-security-consultant",
-   "first_seen": "2026-12-04T05:22:02+00:00",
-   "card": "DNV GL\nEnergie\n•\n2.400 medewerkers\nOT Security Consultant\nAmsterdam\n2 - 4 jaar ervaring\nHBO of WO\nLiken\nSolliciteren",
-   "hints": {
-    "posting_lang": "en",
-    "track": "?",
-    "shifts": true,
-    "edu": [
-     "bachelor",
-     "hbo",
-     "master",
-     "wo"
-    ],
-    "exp_years": 4
-   },
-   "detail_excerpt": "Alle foto’s bekijken DNV GL Energie 2.400 werknemers\nOpleidingsniveau\nTaalvereisten\nEngels (Vloeiend)\nNederlands (Vloeiend)\nContract type: Permanent Employee\nThis role will offer you the opportunity to work alongside some of the most experienced specialists in the Industrial cyber security field. We aim to provide you with a fast-paced career that brings you opportunities to \nBroad general knowledge of cyber security governance and management in OT environments with specific experience in:\nThis role is based in our Amsterdam office, which is our preferred location. We will also consider candidates based in Hamburg, Paris, London or Marseille. You will work alongside some of the most experienced specialists\nWe believe in the 70/20/10 learning model, where 70% of your learning comes from performing your everyday tasks and working on different projects, new areas and initiatives to gain new skills. 20% from working with other\nWe focus on work/life balance and offer employees flexible working hours and workplace, annual vacation allowance, competitive pension, insurance, and a global profit share scheme."
-  },
-  {
-   "id": "dc4cfb9405f7",
-   "source": "magnet-ict",
-   "title": "Senior Back-end Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1121437/senior-back-end-engineer",
-   "first_seen": "2026-12-04T05:22:02+00:00",
-   "card": "Belsimpel\nTelecom\n•\n700 medewerkers\nSenior Back-end Engineer\nGroningen\n6 - 25 jaar ervaring\nWO master\nLiken\nSolliciteren",
-   "hints": {
-    "posting_lang": "en",
-    "track": "dev",
-    "shifts": true,
-    "edu": [
-     "master",
-     "wo"
-    ],
-    "senior": true
-   },
-   "detail_excerpt": "Alle foto’s bekijken Belsimpel Telecom 700 werknemers\nOpleidingsniveau\nEngels (Vloeiend)\nOur backend is built for performance, reliability, and scale. We combine powerful languages, frameworks, and tools to support complex logic and high data volumes with clarity and control.\nLanguages: PHP, TypeScript\nIn addition to a good salary, a favorable pension scheme, and 25 vacation days per year (option to buy 5 more), you can also count on:\nTools & hybrid working\nFlexible starting times (between 8:00 and 9:00).\nHybrid working: up to two days working from home.\nYou have strong backend experience, know how to build reliable systems, and enjoy working with others to ship high-quality code.\n6+ years of backend development experience\nExperience with MySQL/MariaDB and caching with Redis\nExperience with GraphQL is a plus"
-  },
-  {
-   "id": "69e7f25bb190",
-   "source": "magnet-ict",
-   "title": "Senior Java developer",
-   "url": "https://magnet.me/nl-NL/vacature/1121418/senior-java-developer",
-   "first_seen": "2026-12-04T05:22:02+00:00",
-   "card": "DHL eCommerce\nTransport & Logistiek\n•\n10.000 medewerkers\nSenior Java developer\nUtrecht\n5 - 10 jaar ervaring\nHBO of WO\n€ 5.000 - € 6.500 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 5000.0,
-    "pay_max": 6500.0,
-    "pay_unit": "month",
-    "pay_month_min": 5000,
-    "pay_month_max": 6500,
-    "hours": 32,
-    "posting_lang": "nl",
-    "track": "dev",
-    "shifts": true,
-    "edu": [
-     "hbo",
-     "wo"
-    ],
-    "senior": true,
-    "exp_years": 10
-   },
-   "detail_excerpt": "Alle foto’s bekijken DHL eCommerce Transport & Logistiek 10.000 werknemers\n€ 5.000 - € 6.500 per maand\nOpleidingsniveau\nNederlands (Vloeiend)\nJij bent minstens 32 uur per week bezig met het:\nMeebouwen aan de toekomst van bezorgen, dat geeft je energie. Telkens wanneer jij een DHL bus voorbij ziet komen, krijg je een trots gevoel. Terecht! Want jij ontwikkelt het. Je bent een doorzetter die het liefst werkt i\nMinimaal hbo of wo werk- en denkvermogen;\nRuime ervaring in Java development\nErvaring met Kafka\nErvaring met cloud based solutions zoals Azure\nEen salaris tussen € 5.000,- en € 6.500,- bruto op basis van 40 uur, gebaseerd op je kennis en ervaring;\nCao a la carte, een budget naar keuze voor extra salaris of vakantiedagen (4,5 dagen per jaar);\nDe mogelijkheid om hybride te werken;\nVanaf dag één uitgebreide opleidings- en trainingsmogelijkheden;\nBij DHL eCommerce geloven we dat mensen het verschil maken. Daarom investeren we in jou. We ondersteunen je gezondheid en vitaliteit met ons programma Nu Voor Later en allerlei sportieve events. Ook jouw maatschappelijke"
-  },
-  {
-   "id": "a1114bcea4a4",
-   "source": "magnet-ict",
-   "title": "Kotlin developer",
-   "url": "https://magnet.me/nl-NL/vacature/1121416/kotlin-developer",
-   "first_seen": "2026-12-04T05:22:02+00:00",
-   "card": "DHL eCommerce\nTransport & Logistiek\n•\n10.000 medewerkers\nKotlin developer\nUtrecht\n5 - 10 jaar ervaring\nHBO of WO bachelor\n€ 5.000 - € 6.500 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 5000.0,
-    "pay_max": 6500.0,
-    "pay_unit": "month",
-    "pay_month_min": 5000,
-    "pay_month_max": 6500,
-    "hours": 32,
-    "posting_lang": "nl",
-    "track": "dev",
-    "shifts": true,
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 10
-   },
-   "detail_excerpt": "Alle foto’s bekijken DHL eCommerce Transport & Logistiek 10.000 werknemers\n€ 5.000 - € 6.500 per maand\nOpleidingsniveau\nHBO of WO bachelor\nNederlands (Vloeiend)\nConcreet betekent dit dat jij minstens 32 uur per week bezig bent met:\nMeebouwen aan de toekomst van bezorgen, dat geeft je energie. Telkens wanneer jij een DHL bus voorbij ziet komen, krijg je een trots gevoel. Terecht! Want jij ontwikkelt het. Je bent een doorzetter die het liefst werkt i\nErvaring met Java en Kotlin in een professionele ontwikkelomgeving;\nEen salaris tussen € 5.000,- en € 6.500,- bruto op basis van 40 uur, gebaseerd op je kennis en ervaring;\nCao a la carte, een budget naar keuze voor extra salaris of vakantiedagen (4,5 dagen per jaar);\nDe mogelijkheid om hybride te werken;\nVanaf dag één uitgebreide opleidings- en trainingsmogelijkheden;\nBij DHL eCommerce geloven we dat mensen het verschil maken. Daarom investeren we in jou. We ondersteunen je gezondheid en vitaliteit met ons programma Nu Voor Later en allerlei sportieve events. Ook jouw maatschappelijke\nDHL eCommerce is het meest toonaangevende logistiek bedrijf ter wereld. Dat klinkt misschien opschepperig, maar zo bedoelen we het niet: we zien het namelijk niet als een verdienste, maar als een verantwoordelijkheid. Da"
+   "detail_excerpt": "Terug naar zoekresultaten Warehouse worker English fulltime up to 29.98,- an hour Solliciteren vacature 41 van 313\nWarehouse worker English fulltime up to 29.98,- an hour\n€ 15 - 30 per maand\n32 - 40 uur, 4 - 5 dagen per week\nGet paid to stay fit and make a massive impact on the environment! ♻️✨ Get started as a warehouse worker at Kuehne + Nagel in Zwolle. You will be the powerhouse behind return logistics! You ensure that bottles, cans, and\nA salary of € 14,99 without allowances!\nEarn up to € 29.98 including allowances!\nPart-time and full-time hours possible!\nTravel allowance of € 0,25 per km!\nChance to get a fixed contract after 10 weeks\nYou are at least 18 years old, due to working hours;\nYou speak Dutch or English, for safety reasons;\nYou are physically capable of lifting crates up to 20 kg;\nWorking days as a warehouse worker at Kuehne + Nagel are from Monday to Sunday. There are many different shifts, but the most common are: 06:00 - 15:00, from 14:45 - 23:45, and 21:15 - 06:15. ⏰ Would you rather work diff\nAt a global company! Kuehne + Nagel in Zwolle mainly deals with logistics. Everything that comes back from the supermarkets ends up here. Cool to work at such an incredibly large company, right?! 🌎♻️ As a warehouse worke"
   }
  ],
  "back": [
   {
-   "id": "4760d119f192",
-   "source": "youngcapital",
-   "title": "Assistent Filiaalmanager",
-   "url": "https://www.youngcapital.nl/vacatures/9576816-assistent-filiaalmanager",
-   "first_seen": "2026-11-28T12:02:55+00:00",
-   "card": "Assistent Filiaalmanager\nZwolle\nIn overeenstemming\n32 - 40 uur per week\nNieuw! Solliciteer als één van de eersten\nLees meer",
+   "id": "edb00f75df21",
+   "source": "gamesjobsdirect-nl",
+   "title": "AI Solution Architect, BytePlus",
+   "url": "https://www.gamesjobsdirect.com/job/bytedance/ai-solution-architect-byteplus/364595",
+   "first_seen": "2026-12-04T00:59:09+00:00",
+   "card": "AI Solution Architect, BytePlus\nAMSTERDAMBYTEDANCESALES\nJoin the Innovative BytePlus Team This is a once in a lifetime opportunity to join the world's fastest growing startup as well as the biggest unicorn by valuation. With ByteDance's vision to build global platforms of creation and interactio...\nPosted - 21 Oct 2026\nVIEW & APPLY\nSHORTLIST",
    "hints": {
-    "hours": 40,
+    "track": "?",
+    "senior": true
+   }
+  },
+  {
+   "id": "d0a21cffbdd8",
+   "source": "gamesjobsdirect-nl",
+   "title": "Strategic Account Executive - Innovative Technical Sales (AI)",
+   "url": "https://www.gamesjobsdirect.com/job/bytedance/strategic-account-executive-innovative-technical-sales-ai/364899",
+   "first_seen": "2026-12-04T00:59:09+00:00",
+   "card": "Strategic Account Executive - Innovative Technical Sales (AI)\nAMSTERDAMBYTEDANCESALES\nThis is a once in a lifetime opportunity to join the world's fastest growing startup as well as the biggest unicorn by valuation. With ByteDance's vision to build global platforms of creation and interaction, BytePlus is devoted to developi...\nPosted - 24 Oct 2026\nVIEW & APPLY\nSHORTLIST",
+   "hints": {
     "track": "?"
    }
   },
   {
-   "id": "11faeb4a81e1",
+   "id": "9ed95961f3ea",
    "source": "rijksoverheid-ict",
-   "title": "Senior Ketenbeheerder - Toegangsvoorzieningen en Wallet",
-   "url": "https://www.werkenvoornederland.nl/vacatures/senior-ketenbeheerder-toegangsvoorzieningen-en-wallet-LOG-2026-8375",
-   "first_seen": "2026-11-30T21:16:29+00:00",
-   "card": "Senior Ketenbeheerder - Toegangsvoorzieningen en Wallet\nLogius (Ministerie van BZK)\nDen Haag\n36 uur\nSchaal 10, Schaal 11\n€3.496 - €6.275 (bruto)\nHbo\nSolliciteer voor 21 december 2026\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 30 november 2026\nWil jij als Senior Ketenbeheerder bijdragen aan digitale dienstverlening waar heel Nederland op kan vertrouwen? Dankzij de diensten van Logius kunnen burgers veilig inloggen, hun gegevens bekijken en kunnen bedrijven en overheden op een gestandaardiseerde manier gegevens met elkaar uitwisselen....\nBeki",
+   "title": "Junior Netwerkbeheerder NAFIN Glas",
+   "url": "https://www.werkenvoornederland.nl/vacatures/junior-netwerkbeheerder-nafin-glas-DEF-2026-3314",
+   "first_seen": "2026-12-01T10:26:24+00:00",
+   "card": "Junior Netwerkbeheerder NAFIN Glas\nMinisterie van Defensie\nHuis ter Heide (Ut)\n38 uur\nSchaal 8\n€3.736 - €5.015 (bruto)\nMbo\nSolliciteer voor 22 december 2026\nTijdelijke aanstelling met uitzicht op vaste aanstelling\nVacature\nPlaatsingsdatum: 1 december 2026\nWerken bij het ministerie van Defensie maar niet als militair? Als je kiest voor een baan bij Defensie, dan kies je voor maatschappelijk relevant werk. Je draagt echt iets bij aan een veilig Nederland. Naast ongeveer 53.000 beroepsmilitairen en reservisten...\nBekijk vacature\nBewaar vacature: Junior Netwerkbeheerder NAFIN Glas",
    "hints": {
-    "pay_min": 3496.0,
-    "pay_max": 6275.0,
+    "pay_min": 3736.0,
+    "pay_max": 5015.0,
     "pay_unit": "month",
-    "pay_month_min": 3496,
-    "pay_month_max": 6275,
+    "pay_month_min": 3736,
+    "pay_month_max": 5015,
     "posting_lang": "nl",
     "track": "dev",
-    "shifts": true,
     "edu": [
-     "hbo",
-     "wo"
-    ],
-    "senior": true,
-    "exp_years": 3
-   },
-   "agent": {
-    "level": "senior",
-    "diploma": "hbo",
-    "contract": "temporary",
-    "pay_per": "month",
-    "hours_min": 36,
-    "hours_max": 36,
-    "pay_min": 3496,
-    "pay_max": 6275,
-    "experience_years": 3,
-    "skills": [
-     "Agile/SAFe",
-     "ITIL",
-     "BiSL",
-     "Jira",
-     "Confluence",
-     "test automation"
-    ],
-    "place": "Den Haag",
-    "summary": "Senior Ketenbeheerder at Logius (Ministry of BZK) managing access services and the wallet for DigiD and related government digital services.",
-    "at": "2026-11-30T21:10:28"
-   },
-   "detail_excerpt": "Naar overzicht Senior Ketenbeheerder - Toegangsvoorzieningen en Wallet Logius (Ministerie van BZK) Den Haag\nSchaal 10, Schaal 11 / €3.496 - €6.275 (bruto)\nWil jij als Senior Ketenbeheerder bijdragen aan digitale dienstverlening waar heel Nederland op kan vertrouwen?\nDankzij de diensten van Logius kunnen burgers veilig inloggen, hun gegevens bekijken en kunnen bedrijven en overheden op een gestandaardiseerde manier gegevens met elkaar uitwisselen. Achter deze dienstverlening staat ee\nAls Ketenbeheerder binnen de directie Productiehuis zorg jij ervoor dat onze voorzieningen en infrastructuur niet alleen vandaag goed functioneren, maar ook klaar zijn voor morgen. Als Ketenbeheerder bij de ART \"Toegangs\nVanuit jouw rol als Ketenbeheerder richt je je zowel op de bestaande als op toekomstige dienstverlening, zoals DigiD Zakelijk voor de Belastingdienst en de authenticatieserver voor MijnBetaaloverzicht. Je coördineert de \nBinnen het ontwikkelteam neem je deel aan alle Scrum-events, zoals refinements. Daarnaast denk je mee over technische oplossingsrichtingen, waarbij langdurig en eenvoudig beheer centraal staat. Je zorgt ervoor dat proces"
-  },
-  {
-   "id": "cc3a5cf44405",
-   "source": "rijksoverheid-ict",
-   "title": "Business Architect",
-   "url": "https://www.werkenvoornederland.nl/vacatures/business-architect-KLU-2026-7635",
-   "first_seen": "2026-11-30T10:22:56+00:00",
-   "card": "Business Architect\nMinisterie van Defensie\nBreda\n38 uur\nSchaal 12\n€6.244 - €8.067 (bruto)\nHbo\nSolliciteer voor 8 januari 2027\nTijdelijke aanstelling met uitzicht op vaste aanstelling\nVacature\nPlaatsingsdatum: 27 november 2026\nWil jij bijdragen aan de veiligheid en vrede in binnen- en buitenland? Naast de ruim 47.000 beroepsmilitairen en 10.000 reservisten werken er ook bijna 30.000 burgers bij Defensie, samen zorgen we voor een professionele omgeving. Nu is het jouw moment...\nBekijk vacature\nBewaar vacature: Business Architect",
-   "hints": {
-    "pay_min": 6244.0,
-    "pay_max": 8067.0,
-    "pay_unit": "month",
-    "pay_month_min": 6244,
-    "pay_month_max": 8067,
-    "posting_lang": "nl",
-    "track": "?",
-    "edu": [
-     "bachelor",
-     "hbo"
-    ],
-    "senior": true,
-    "exp_years": 3
-   },
-   "agent": {
-    "diploma": "hbo",
-    "contract": "temporary",
-    "remote": "onsite",
-    "pay_per": "month",
-    "hours_min": 38,
-    "hours_max": 38,
-    "pay_min": 6244,
-    "pay_max": 8067,
-    "skills": [
-     "TOGAF",
-     "ArchiMate",
-     "enterprise architectuur",
-     "architectuur-kaders ontwikkelen",
-     "governance en compliance"
-    ],
-    "place": "Breda",
-    "diploma_field": "bestuurskunde, bedrijfskundige informatica, business en IT",
-    "summary": "Business architect at the Dutch Ministry of Defence (Air Force, CLRS) in Breda, developing architecture frameworks and governance, 38 hours a week on a temporary contract with a possible permanent pos",
-    "at": "2026-11-30T21:10:28"
-   },
-   "detail_excerpt": "Naar overzicht Business Architect Ministerie van Defensie Breda\nHbo, Hbo bachelor\nSchaal 12 / €6.244 - €8.067 (bruto)\nArchitectuur en infrastructuur\nBouw mee aan de digitale ruggengraat van de Nederlandse Luchtmacht\nMet jouw expertise in architectuur zorg je ervoor dat onze militairen altijd beschikken over juiste en betrouwbare informatie‑ en technologische fundamenten. Zo lever je een directe bijdrage aan wereldwijde veiligheid en\nBinnen het Commando Lucht‑ en Ruimtestrijdkrachten (CLRS) draag jij als Business Architect bij aan de uitvoering van de missie. Je werkt in een multidisciplinair team van burgers en militairen dat de strategische ambitie\nStrategie ontwikkelen & coördineren – vertaal de strategische ambities naar een samenhangende CLRS‑architectuur (business, data, informatie en technologie).\nKaders & richtlijnen opzetten – ontwikkel en beheer architectuur‑kaders die richting geven aan alle ontwikkelingen binnen het CLRS‑domein.\nAdvies en governance – adviseer het Sectiehoofd Informatieplanning & Strategie (en andere sectiehoofden) over architectuurvraagstukken; waarborg compliance met wet‑ en regelgeving, ethische standaarden en Defensie‑brede "
-  },
-  {
-   "id": "61312d616303",
-   "source": "rijksoverheid-ict",
-   "title": "Data Architect",
-   "url": "https://www.werkenvoornederland.nl/vacatures/data-architect-KLU-2026-1422",
-   "first_seen": "2026-11-30T10:22:56+00:00",
-   "card": "Data Architect\nMinisterie van Defensie\nBreda\n38 uur\nSchaal 11\n€5.184 - €7.114 (bruto)\nHbo\nSolliciteer voor 8 januari 2027\nTijdelijke aanstelling met uitzicht op vaste aanstelling\nVacature\nPlaatsingsdatum: 27 november 2026\nWil jij bijdragen aan de veiligheid en vrede in binnen- en buitenland? Naast de ruim 47.000 beroepsmilitairen en 10.000 reservisten werken er ook bijna 30.000 burgers bij Defensie, samen zorgen we voor een professionele omgeving. Nu is het jouw moment...\nBekijk vacature\nBewaar vacature: Data Architect",
-   "hints": {
-    "pay_min": 5184.0,
-    "pay_max": 7114.0,
-    "pay_unit": "month",
-    "pay_month_min": 5184,
-    "pay_month_max": 7114,
-    "posting_lang": "nl",
-    "track": "?",
-    "edu": [
-     "bachelor",
-     "hbo"
-    ],
-    "senior": true,
-    "exp_years": 2
-   },
-   "agent": {
-    "level": "medior",
-    "diploma": "hbo",
-    "contract": "temporary",
-    "remote": "onsite",
-    "pay_per": "month",
-    "hours_min": 38,
-    "hours_max": 38,
-    "pay_min": 5184,
-    "pay_max": 7114,
-    "experience_years": 2,
-    "skills": [
-     "data architecture design",
-     "data modelling",
-     "data integration",
-     "data storage in complex IT environments",
-     "security clearance level B"
-    ],
-    "place": "Breda",
-    "diploma_field": "Informatica or related technical field",
-    "summary": "Data architect at the Royal Netherlands Air Force HQ in Breda, designing data models and IT architectures; 38 hours, temporary contract with prospect of permanent employment.",
-    "at": "2026-11-30T21:10:28"
-   },
-   "detail_excerpt": "Naar overzicht Data Architect Ministerie van Defensie Breda\nHbo, Hbo bachelor\nSchaal 11 / €5.184 - €7.114 (bruto)\nArchitectuur en infrastructuur\nBinnen de luchtmacht (het Commando Lucht- en Ruimtestrijdkrachten) werken we aan een sterk digitaal fundament. Je maakt deel uit van een team van experts binnen de CIO-office. Hier werk je in een multidisciplinaire omgev\nJe vertaalt complexe technische problemen naar een helder plan van aanpak binnen projecten.\nJe werkt samen met projectteams om de nieuwste architectuuroplossingen te realiseren.\nJe geeft het management advies over de nieuwste trends in data (architectuur) en IT.\n€5.184 - €7.114 (bruto)\nHet salaris is gebaseerd op een werkweek van 38 uur.\nNaast het salaris ontvang je een Individueel Keuzebudget (IKB). Het IKB bestaat uit geld (16,33% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorw\nJe hebt een HBO-diploma in Informatica of een vergelijkbare technische richting.\nJe hebt minimaal 2 jaar relevante ervaring met het ontwerpen van data-architectuur.\nJe hebt ervaring met datamodellering en met het vertalen van informatiebehoeften naar uitvoerbare architectuurkeuzes."
-  },
-  {
-   "id": "3feea6172e61",
-   "source": "rijksoverheid-ict",
-   "title": "Technisch Ontwerper Privileged Access Management",
-   "url": "https://www.werkenvoornederland.nl/vacatures/technisch-ontwerper-privileged-access-management-DEF2650-2063-7821",
-   "first_seen": "2026-11-30T03:07:32+00:00",
-   "card": "Technisch Ontwerper Privileged Access Management\nMinisterie van Defensie\nDen Helder\n38 uur\nSchaal 10\n€3.913 - €6.244 (bruto)\nHbo\nSolliciteer voor 24 december 2026\nTijdelijke aanstelling met uitzicht op vaste aanstelling\nVacature\nPlaatsingsdatum: 19 november 2026\nWe zijn opzoek naar een nieuw teamlid die een bijdrage wil leveren aan de toekomst van de IT-infrastructuur van Defensie. Wij nodigen je daarom uit om te solliciteren op de functie Technisch Ontwerper Privileged Access Management binnen de afdeling IT...\nBekijk vacature\nBewaar vacature: Technisch Ontwerper Privileged Access Management",
-   "hints": {
-    "pay_min": 3913.0,
-    "pay_max": 6244.0,
-    "pay_unit": "month",
-    "pay_month_min": 3913,
-    "pay_month_max": 6244,
-    "posting_lang": "nl",
-    "track": "?",
-    "edu": [
-     "bachelor",
-     "hbo",
      "mbo"
     ]
    },
    "agent": {
-    "level": "medior",
-    "dutch": "required",
-    "english": "required",
-    "diploma": "hbo",
+    "level": "junior",
+    "diploma": "mbo",
     "contract": "temporary",
-    "remote": "onsite",
+    "pay_per": "month",
     "hours_min": 38,
     "hours_max": 38,
-    "pay_min": 3913,
-    "pay_max": 6244,
-    "experience_years": 4,
+    "pay_min": 3736,
+    "pay_max": 5015,
+    "experience_years": 2,
     "schedule": [
      "flexible"
     ],
     "skills": [
-     "ITIL v4",
-     "CyberArk Defender/Sentry certification (",
-     "Privileged Access Management",
-     "IT security",
-     "network components",
-     "test plan development"
+     "Network Engineering",
+     "3e-lijns netwerkbeheer",
+     "ITIL",
+     "Prince2",
+     "Glasvezel- en kopertechniek",
+     "Kabelmanagement"
     ],
-    "place": "Den Helder",
-    "summary": "Technical designer for the Privileged Access Management environment in Defence IT security, based in Den Helder.",
+    "place": "Huis ter Heide",
+    "diploma_field": "Informatica, Telecommunicatie",
+    "summary": "Junior network administrator at the Dutch Ministry of Defence (COMMIT) managing NAFIN network infrastructure and fibre administration, in a temporary contract with prospect of permanent employment.",
+    "at": "2026-12-01T10:22:01"
+   },
+   "detail_excerpt": "Naar overzicht Junior Netwerkbeheerder NAFIN Glas Ministerie van Defensie Huis ter Heide (Ut)\nSchaal 8 / €3.736 - €5.015 (bruto)\nWil jij jouw technische expertise inzetten voor een organisatie waar betrouwbare IT-infrastructuur van cruciaal belang is? Dan is deze functie iets voor jou.\nAls Junior Netwerkbeheerder NAFIN Glas maak en voer je de regie over de totale uitvoeringsplanning van alle NAFIN Glas werkzaamheden. Je bereid dit voor met een Plan van Aanpak, maakt meettekeningen en initieert in voork\nBeheren, bewaken en onderhouden van complexe WAN-infrastructuur;\nOp een normale werkdag weet je welke taken je die dag gepland hebt, welke uitvoeringen moeten worden opgeleverd of juist gestart, en wat er nog geregeld moet worden. Dat is je dagplanning. Maar de dagen gaan niet altijd \n€3.736 - €5.015 (bruto)\nHet genoemde salaris is gebaseerd op een volledige werkweek van 38 uur. Je inschaling wordt gebaseerd op je werkervaring en opleidingsachtergrond.\nBij Defensie bouw je elke maand 16,33% van het bruto salaris op in het Individueel Keuzebudget. Je kunt het gebruiken voor het kopen van extra verlofuren of voor fiscale doeleinden."
+  },
+  {
+   "id": "a5858db716e0",
+   "source": "rijksoverheid-ict",
+   "title": "DevOps Engineer - Team Wallet",
+   "url": "https://www.werkenvoornederland.nl/vacatures/devops-engineer-team-wallet-LOG-2026-1267",
+   "first_seen": "2026-11-30T10:22:56+00:00",
+   "card": "DevOps Engineer - Team Wallet\nLogius (Ministerie van BZK)\nDen Haag\n36 uur\nSchaal 11\n€4.132 - €6.275 (bruto)\nHbo\nSolliciteer voor 14 december 2026 Nog 10 dagen\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 30 november 2026\nBen jij de DevOps Engineer die de nieuwe Wallet software laat landen, configureert en gebruiksklaar maakt? Hoe zorg je ervoor dat burgers en bedrijven veilig en betrouwbaar kunnen inloggen, gegevens kunnen delen en digitaal kunnen ondertekenen, zowel in Nederland als...\nBekijk vacature\nBewaar vacature: DevOps Engineer - Team",
+   "hints": {
+    "pay_min": 4132.0,
+    "pay_max": 6275.0,
+    "pay_unit": "month",
+    "pay_month_min": 4132,
+    "pay_month_max": 6275,
+    "posting_lang": "nl",
+    "track": "dev",
+    "edu": [
+     "hbo",
+     "wo"
+    ]
+   },
+   "agent": {
+    "diploma": "hbo",
+    "contract": "temporary",
+    "hours_min": 36,
+    "hours_max": 36,
+    "pay_min": 4132,
+    "pay_max": 6275,
+    "skills": [
+     "Kubernetes",
+     "Docker",
+     "Kibana",
+     "Grafana",
+     "SAFe/Agile certification"
+    ],
+    "place": "Den Haag",
+    "summary": "DevOps engineer at Logius (Ministry of BZK) who takes over, configures and operates the EU Digital Identity Wallet software on Kubernetes.",
     "pay_per": "month",
     "at": "2026-11-30T21:10:28"
    },
-   "detail_excerpt": "Naar overzicht Technisch Ontwerper Privileged Access Management Ministerie van Defensie Den Helder\nSchaal 10 / €3.913 - €6.244 (bruto)\nWe zijn opzoek naar een nieuw teamlid die een bijdrage wil leveren aan de toekomst van de IT-infrastructuur van Defensie. Wij nodigen je daarom uit om te solliciteren op de functie Technisch Ontwerper Privileged Access M\nHet toetsen en ontwerpen van de functionaliteit van (deel)systemen- en programmatuur binnen de Defensie brede architectuur. Daarbij help je in de overdracht naar de beheerders, op basis van de vastgestelde acceptatiecrit\nJe werkt de Defensie architectuur en kaders uit zodat deze omgezet kunnen worden in een ontwerp. Daarbij maak je een plan van aanpak, een overzicht van de bijbehorende installatie-eisen en het testplan.\n€3.913 - €6.244 (bruto)\nHet genoemde salaris is gebaseerd op een volledige werkweek van 38 uur. Je inschaling wordt gebaseerd op je werkervaring en opleidingsachtergrond.\nNaast jouw salaris ontvang je:\nEen individueel keuzebudget dat bestaat uit 16,33% van het jaarsalaris. Dit budget kan je laten uitbetalen of bijvoorbeeld inzetten voor extra verlofuren en fiscaalvriendelijke doeleinde.\nEen reiskostenvergoeding of een OV-abonnement met onbeperkt reizen door heel Nederland onder gunstige voorwaarden."
+   "detail_excerpt": "Naar overzicht DevOps Engineer - Team Wallet Logius (Ministerie van BZK) Den Haag\nSchaal 11 / €4.132 - €6.275 (bruto)\nHoe zorg je ervoor dat burgers en bedrijven veilig en betrouwbaar kunnen inloggen, gegevens kunnen delen en digitaal kunnen ondertekenen, zowel in Nederland als in andere Europese lidstaten? Daar werkt het programma EDI-\nTeam Wallet is een scrumteam binnen een Agile Release Train (SAFe). Je werkt veel samen met specialisten uit andere ART’s, die de aanpalende voorzieningen, de infrastructuur en de platformen kennen. Omdat de voorzieninge\nJe werk stopt niet bij het werkend krijgen van de software. Je bent medeverantwoordelijk voor het configureren, verbeteren en migreren van de voorzieningen, en je zorgt ervoor dat ze goed blijven functioneren terwijl ze \nArchitectuur en processen: je verbetert deze voor betrouwbaarheid en prestaties en draagt bij aan de architectuurroadmap voor een toekomstbestendige infrastructuur;\n€4.132 - €6.275 (bruto)\nVaste dienst voorafgegaan door een jaarcontract\nHet salaris is gebaseerd op een werkweek van 36 uur."
   },
   {
-   "id": "3a3f120ef011",
+   "id": "13316e86d802",
    "source": "rijksoverheid-ict",
-   "title": "UX Designer",
-   "url": "https://www.werkenvoornederland.nl/vacatures/ux-designer-CJIB-2026-1290",
-   "first_seen": "2026-11-30T05:22:24+00:00",
-   "card": "UX Designer\nCentraal Justitieel Incassobureau\nLeeuwarden\n32 - 36 uur\nSchaal 12\n€4.818 - €7.094 (bruto)\nWo\nSolliciteer voor 5 januari 2027\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 18 november 2026\nAls Senior UX Designer bij het CJIB geef je richting aan het UX-vak en positioneer je gebruikersgericht ontwerpen als strategisch onderdeel van onze dienstverlening. Je kijkt verder dan één team of product en zorgt voor samenhang, kwaliteit en borging van...\nBekijk vacature\nBewaar vacature: UX Designer",
+   "title": "Lead DevOps Engineer",
+   "url": "https://www.werkenvoornederland.nl/vacatures/lead-devops-engineer-NFI-2026-5928",
+   "first_seen": "2026-11-30T02:10:32+00:00",
+   "card": "Lead DevOps Engineer\nNederlands Forensisch Instituut\nDen Haag / Ypenburg\n32 - 36 uur\nSchaal 12\n€4.818 - €7.094 (bruto)\nHbo\nSolliciteer voor 15 december 2026 Nog 11 dagen\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 24 november 2026\nHeb je ervaring met het ontwerpen, installeren, ontwikkelen en beheren van een groot aantal (specialistische) ICT-systemen en vind je het gaaf om zo veel mogelijk te automatiseren? Wij zijn op zoek naar een toegewijde lead DevOps engineer die de verantwoordelijkheid...\nBekijk vacature\nBewaar vacature: Lead DevOps E",
    "hints": {
     "pay_min": 4818.0,
     "pay_max": 7094.0,
@@ -763,137 +1437,108 @@
     "pay_month_max": 7094,
     "hours": 36,
     "posting_lang": "nl",
-    "track": "?",
-    "edu": [
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 8
-   },
-   "agent": {
-    "level": "senior",
-    "diploma": "wo",
-    "contract": "temporary",
-    "remote": "hybrid",
-    "pay_per": "month",
-    "hours_min": 32,
-    "hours_max": 36,
-    "pay_min": 4818,
-    "pay_max": 7094,
-    "experience_years": 8,
-    "schedule": [
-     "flexible"
-    ],
-    "skills": [
-     "human-centered design",
-     "design thinking",
-     "usability testing",
-     "UX strategy",
-     "strategic advisory"
-    ],
-    "place": "Leeuwarden",
-    "diploma_field": "relevant field (preferred)",
-    "summary": "Senior UX Designer who leads UX across teams and products at the CJIB in Leeuwarden.",
-    "at": "2026-11-30T21:10:28"
-   },
-   "detail_excerpt": "Naar overzicht UX Designer Centraal Justitieel Incassobureau Leeuwarden\nSchaal 12 / €4.818 - €7.094 (bruto)\nAls Senior UX Designer bij het CJIB geef je richting aan het UX-vak en positioneer je gebruikersgericht ontwerpen als strategisch onderdeel van onze dienstverlening. Je kijkt verder dan één team of product en zorgt voor \nhet ontwerpen en richting geven aan complexe, domein overstijgende digitale producten en diensten, waarbij je de samenhang en kwaliteit organisatie breed bewaakt;\n€4.818 - €7.094 (bruto)\nHet salaris is gebaseerd op een werkweek van 36 uur.\nNaast het salaris ontvang je een individueel keuzebudget (IKB). Het IKB bestaat uit geld (16,5% van je brutojaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorwaa\nJe bent een ervaren Senior UX Designer met een duidelijke visie op de rol van UX binnen een complexe uitvoeringsorganisatie. Je kijkt verder dan afzonderlijke producten of teams en overziet de samenhang tussen dienstverl\nJe beweegt je met gemak binnen een bestuurlijke en dynamische context. Je begrijpt hoe belangen, kaders en verantwoordelijkheden zich tot elkaar verhouden en weet hierin koers te houden. Je neemt eigenaarschap voor de kw"
-  },
-  {
-   "id": "201ff4416d8b",
-   "source": "rijksoverheid-ict",
-   "title": "Learning & Development Adviseur",
-   "url": "https://www.werkenvoornederland.nl/vacatures/learning-development-adviseur-DEF2666-2097-8600",
-   "first_seen": "2026-11-30T05:22:24+00:00",
-   "card": "Learning & Development Adviseur\nMinisterie van Defensie\nUtrecht\n38 uur\nSchaal 11\n€5.184 - €7.114 (bruto)\nHbo\nSolliciteer voor 6 januari 2027\nTijdelijke aanstelling met uitzicht op vaste aanstelling\nVacature\nPlaatsingsdatum: 18 november 2026\nAls Learning & Development Adviseur adviseer en ondersteun je IT medewerkers om zich te blijvend te professionaliseren door de juiste leeroplossingen te ontwerpen en in te zetten. Je signaleert leerbehoeften, vertaalt deze naar interventies en programma’s, en helpt bij het...\nBekijk vacature\nBewaar vacature: Learning & Development Adviseur",
-   "hints": {
-    "pay_min": 5184.0,
-    "pay_max": 7114.0,
-    "pay_unit": "month",
-    "pay_month_min": 5184,
-    "pay_month_max": 7114,
-    "posting_lang": "nl",
-    "track": "?",
+    "track": "dev",
     "shifts": true,
     "edu": [
      "bachelor",
      "hbo",
-     "mbo"
-    ]
-   },
-   "agent": {
-    "diploma": "hbo",
-    "contract": "temporary",
-    "pay_per": "month",
-    "hours_min": 38,
-    "hours_max": 38,
-    "pay_min": 5184,
-    "pay_max": 7114,
-    "skills": [
-     "Instructional design",
-     "Advisory skills",
-     "IT experience",
-     "Training management"
+     "wo"
     ],
-    "place": "Utrecht",
-    "diploma_field": "ICT, onderwijs",
-    "summary": "Learning and development adviser at the Dutch Ministry of Defence IT Academy, designing training for IT staff.",
-    "at": "2026-11-30T21:10:28"
+    "exp_years": 5
    },
-   "detail_excerpt": "Naar overzicht Learning & Development Adviseur Ministerie van Defensie Utrecht\nSchaal 11 / €5.184 - €7.114 (bruto)\nICT, Onderwijs / opleiding\nAls Learning & Development Adviseur adviseer en ondersteun je IT medewerkers om zich te blijvend te professionaliseren door de juiste leeroplossingen te ontwerpen en in te zetten. Je signaleert leerbehoeften, vertaalt de\nAls L&D adviseur onderhoud je je relaties en netwerken, bevordert je de zichtbaarheid van de IT Academy, en stimuleer je een leercultuur binnen de organisatie. Je speelt ook een belangrijke rol in multidisciplinaire proj\n€5.184 - €7.114 (bruto)\nHet genoemde salaris is gebaseerd op een volledige werkweek van 38 uur. Je inschaling wordt gebaseerd op je werkervaring en opleidingsachtergrond.\nBij Defensie bouw je elke maand 16,33% van het bruto salaris op in het Individueel Keuzebudget. Je kunt het gebruiken voor het kopen van extra verlofuren of voor fiscale doeleinden.\nAantoonbaar HBO werk-/denkniveau (Diploma’s, capaciteitentest), bij voorkeur een afgeronde HBO opleiding.\nErvaring binnen IT en/of opleidingsmanagement, bij voorkeur op met leer- en ontwikkelvraagstukken op tactisch-strategisch niveau."
+   "detail_excerpt": "Naar overzicht Lead DevOps Engineer Nederlands Forensisch Instituut Den Haag / Ypenburg\nSchaal 12 / €4.818 - €7.094 (bruto)\nNederlands Forensisch Instituut\nHeb je ervaring met het ontwerpen, installeren, ontwikkelen en beheren van een groot aantal (specialistische) ICT-systemen en vind je het gaaf om zo veel mogelijk te automatiseren? Wij zijn op zoek naar een toegewijde le\nGraag nodigen we je uit om te solliciteren als je een aantal jaar ervaring hebt in een van deze functies: DevOps engineer; IT-architect; platform engineer; infrastructure engineer; systems engineer; HPC engineer of solut\nDe divisie digitale en biometrische sporen (DBS) heeft voor forensisch onderzoek een eigen ICT-omgeving (digitaal laboratorium) dat toegespitst is op het ondersteunen van digitaal forensisch onderzoek. Vanwege het specia\nAls lead DevOps engineer ben je de drijvende kracht achter het ontwerp en de implementatie van de beoogde specialistische ICT-omgeving van de divisie DBS van het Nederlands Forensisch Instituut (NFI) in Den Haag.\nNaast het beheer van bestaande systemen ontwerp je ook (nieuwe) infrastructuur. Je bent goed in staat om het volledige project te overzien en zorgt ervoor dat jouw kennis en expertise worden geborgd.\nJe ontwerpt (nieuwe) infrastructuur."
   },
   {
-   "id": "8d6f1d3324b5",
+   "id": "e2a8db0b63f0",
    "source": "rijksoverheid-ict",
-   "title": "Data Engineer Communicatie en Informatiesystemen Operaties (CISOPS)",
-   "url": "https://www.werkenvoornederland.nl/vacatures/data-engineer-communicatie-en-informatiesystemen-operaties-cisops-KMAR-2026-1096",
+   "title": "System engineer B2B",
+   "url": "https://www.werkenvoornederland.nl/vacatures/system-engineer-b2b-BD2681-2091-5766",
    "first_seen": "2026-11-30T02:10:32+00:00",
-   "card": "Data Engineer Communicatie en Informatiesystemen Operaties (CISOPS)\nMinisterie van Defensie\nHuis ter Heide (Ut)\n38 uur\nSchaal 10\n€3.913 - €6.244 (bruto)\nHbo\nTijdelijke aanstelling met uitzicht op vaste aanstelling\nVacature\nPlaatsingsdatum: 29 september 2026\nAls Data Engineer bij de Marechaussee automatiseer je processen op Milestone XProtect – hét platform dat camera’s, sensoren en systemen samenbrengt tot één krachtig geheel. Geen losse applicatie, maar een ecosysteem dat loopt van datacenter tot mobiele commandocentra en rapid...\nBekijk vacature\nBewaar vacature: Data Engineer Communicatie en",
+   "card": "System engineer B2B\nBelastingdienst\nApeldoorn\n32 - 36 uur\nSchaal 11\n€4.132 - €6.275 (bruto)\nHbo\nSolliciteer voor 9 december 2026 Nog 5 dagen\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 24 november 2026\nWil jij als System engineer Business2Business Gateway (B2B) in Apeldoorn werken aan veilige en soepele gegevensstromen voor de Belastingdienst? In deze functie werk je aan een belangrijk onderdeel binnen het team Integratiediensten. Je werkt in een omgeving waar je veel...\nBekijk vacature\nBewaar vacature: System engineer B2B",
+   "hints": {
+    "pay_min": 4132.0,
+    "pay_max": 6275.0,
+    "pay_unit": "month",
+    "pay_month_min": 4132,
+    "pay_month_max": 6275,
+    "hours": 36,
+    "posting_lang": "nl",
+    "track": "?",
+    "edu": [
+     "hbo"
+    ]
+   }
+  },
+  {
+   "id": "c57238baaf52",
+   "source": "rijksoverheid-ict",
+   "title": "(Senior) Business Controller",
+   "url": "https://www.werkenvoornederland.nl/vacatures/senior-business-controller-SSCI-2026-4150",
+   "first_seen": "2026-11-30T02:10:32+00:00",
+   "card": "(Senior) Business Controller\nSSC-ICT (Ministerie van BZK)\nDen Haag\n36 uur\nSchaal 12\n€4.818 - €7.094 (bruto)\nWo\nSolliciteer voor 5 december 2026 Nog 1 dag\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 19 november 2026\nWil jij impact maken bij één van de grootste ICT-dienstverleners van de Rijksoverheid? Bij SSC-ICT zoeken we een (Senior) Business Controller die in een dynamische omgeving – waar digitalisering, budgettaire druk en agile-werken de financiële sturing continu uitdagen – optreedt...\nBekijk vacature\nBewaar vacature: (Senior) Business",
+   "hints": {
+    "pay_min": 4818.0,
+    "pay_max": 7094.0,
+    "pay_unit": "month",
+    "pay_month_min": 4818,
+    "pay_month_max": 7094,
+    "posting_lang": "nl",
+    "track": "dev",
+    "edu": [
+     "hbo",
+     "mbo",
+     "wo"
+    ],
+    "senior": true,
+    "exp_years": 5
+   },
+   "detail_excerpt": "Naar overzicht (Senior) Business Controller SSC-ICT (Ministerie van BZK) Den Haag\nSchaal 12 / €4.818 - €7.094 (bruto)\nWil jij impact maken bij één van de grootste ICT-dienstverleners van de Rijksoverheid? Bij SSC-ICT zoeken we een (Senior) Business Controller die in een dynamische omgeving – waar digitalisering, budgettaire druk en agil\n€4.818 - €7.094 (bruto)\nHet salaris is gebaseerd op een werkweek van 36 uur.\nNaast het salaris ontvang je een Individueel Keuzebudget (IKB). Het IKB bestaat uit geld (16,50% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorw\nEen afgeronde hbo- of wo-opleiding in Bedrijfseconomie, Accountancy, Bestuurskunde of een gerelateerd vakgebied.\nMinimaal 5 jaar ervaring als Business Controller in een complexe, multidisciplinaire omgeving, bij voorkeur binnen de overheid.\nKennis van financiële sturing, control en rapportage, inclusief ervaring met integrale analyses en prognoses.\nJe wordt ingeschaald op basis van ervaring. Voldoe je nog niet volledig aan het profiel, dan begin je eerst in een aanloopschaal en krijg je de kans door te groeien naar het schaalniveau van deze functie.\nEen Verklaring Omtrent het Gedrag (VOG) is nodig om te kunnen starten als medewerker bij SSC-ICT."
+  },
+  {
+   "id": "975e0e4ef5c4",
+   "source": "rijksoverheid-ict",
+   "title": "Adviseur informatiemanagement",
+   "url": "https://www.werkenvoornederland.nl/vacatures/adviseur-informatiemanagement-DEF-2026-7540",
+   "first_seen": "2026-11-30T02:10:32+00:00",
+   "card": "Adviseur informatiemanagement\nMinisterie van Defensie\nUtrecht\n38 uur\nSchaal 10\n€3.913 - €6.244 (bruto)\nHbo\nSolliciteer voor 5 december 2026 Nog 1 dag\nTijdelijke aanstelling met uitzicht op vaste aanstelling\nVacature\nPlaatsingsdatum: 17 november 2026\nZorg jij dat beleid, processen en digitale ondersteuning goed op elkaar aansluiten? Ken jij jouw klant zo goed dat je weet wat er speelt en dat jouw adviezen leiden tot daadwerkelijke uitvoering? Dan is deze baan voor jou! Wat ga...\nBekijk vacature\nBewaar vacature: Adviseur informatiemanagement",
    "hints": {
     "pay_min": 3913.0,
     "pay_max": 6244.0,
     "pay_unit": "month",
     "pay_month_min": 3913,
     "pay_month_max": 6244,
-    "posting_lang": "nl",
-    "track": "dev",
+    "track": "?",
     "edu": [
-     "bachelor",
-     "hbo",
-     "mbo",
-     "wo"
+     "hbo"
     ]
-   },
-   "detail_excerpt": "Naar overzicht Data Engineer Communicatie en Informatiesystemen Operaties (CISOPS) Ministerie van Defensie Huis ter Heide (Ut)\nHbo bachelor, Wo bachelor\nSchaal 10 / €3.913 - €6.244 (bruto)\nGeen losse applicatie, maar een ecosysteem dat loopt van datacenter tot mobiele commandocentra en rapid response voertuigen die binnen twee uur overal in Nederland operationeel zijn. Jij bouwt mee aan een platform dat co\n€3.913 - €6.244 (bruto)\nHet salaris is gebaseerd op een werkweek van 38 uur.\nNaast het salaris ontvang je een Individueel Keuzebudget (IKB). Het IKB bestaat uit geld (16,33% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorw\nTot de secundaire arbeidsvoorwaarden behoren onder meer verschillende studiefaciliteiten, volledige vergoeding van je OV-reiskosten woon-werkverkeer en gedeeltelijk betaald ouderschapsverlof.\nEen afgeronde hbo- of wo-opleiding.\nMeerdere jaren werkervaring met het ontwikkelen en beheren van systemen in omgevingen met o.a. VMware, Nutanix, Linux OS en Windows Server.\nKennis van informatiebeveiligingskaders zoals BIO, ISO27001 en NIST-II, en ervaring met monitoringtools zoals Prometheus en Grafana.\nErvaring met het automatiseren van processen met bijvoorbeeld Apache Kafka, Kubernetes, Elastic of Python."
-  },
-  {
-   "id": "5b39b3305ab4",
-   "source": "gamesjobsdirect-nl",
-   "title": "Counsel, Privacy and Data Security (EMEA)",
-   "url": "https://www.gamesjobsdirect.com/job/netflix-game-studio/counsel-privacy-and-data-security-emea/367107",
-   "first_seen": "2026-12-04T00:59:09+00:00",
-   "card": "Counsel, Privacy and Data Security (EMEA)\nAMSTERDAM, NETHERLANDSNETFLIX GAME STUDIOOPERATIONS\nNetflix is one of the world's leading entertainment services, with over 300 million paid memberships in over 190 countries enjoying TV series, films and games across a wide variety of genres and languages. Members can play, pause and resume...\nPosted - 17 Nov 2026\nVIEW & APPLY\nSHORTLIST",
-   "hints": {
-    "track": "?"
    }
   },
   {
-   "id": "1bc1180a3be7",
-   "source": "gamesjobsdirect-nl",
-   "title": "Manager, Marketing Partnerships Creative Production, EMEA",
-   "url": "https://www.gamesjobsdirect.com/job/netflix-game-studio/manager-marketing-partnerships-creative-production-emea/367343",
-   "first_seen": "2026-12-04T00:59:09+00:00",
-   "card": "Manager, Marketing Partnerships Creative Production, EMEA\nAMSTERDAM, NETHERLANDSNETFLIX GAME STUDIOMARKETING\nNetflix is one of the world's leading entertainment services, with over 300 million paid memberships in over 190 countries enjoying TV series, films and games across a wide variety of genres and languages. Members can play, pause and resume...\nPosted - 19 Nov 2026\nVIEW & APPLY\nSHORTLIST",
+   "id": "0334a1995641",
+   "source": "rijksoverheid-ict",
+   "title": "Security Engineer Communicatie en Informatiesystemen Operaties (CISOPS)",
+   "url": "https://www.werkenvoornederland.nl/vacatures/security-engineer-communicatie-en-informatiesystemen-operaties-cisops-KMAR-2026-6648",
+   "first_seen": "2026-11-30T02:10:32+00:00",
+   "card": "Security Engineer Communicatie en Informatiesystemen Operaties (CISOPS)\nMinisterie van Defensie\nHuis ter Heide (Ut)\n38 uur\nSchaal 10\n€3.913 - €6.244 (bruto)\nHbo\nTijdelijke aanstelling met uitzicht op vaste aanstelling\nVacature\nPlaatsingsdatum: 29 september 2026\nAls Security Engineer bij de Koninklijke Marechaussee zorg jij ervoor dat het platform dat camera’s, radars en sensoren ontsluit aantoonbaar veilig én geaccrediteerd in productie draait. De beveiligingsmaatregelen zijn bepaald. Jouw werk is om ze te realiseren. Je bedenkt hoe...\nBekijk vacature\nBewaar vacature: Security Engineer Communi",
    "hints": {
-    "track": "?"
+    "pay_min": 3913.0,
+    "pay_max": 6244.0,
+    "pay_unit": "month",
+    "pay_month_min": 3913,
+    "pay_month_max": 6244,
+    "track": "?",
+    "edu": [
+     "hbo"
+    ]
    }
   },
   {
-   "id": "49f1f22e06f8",
-   "source": "gamesjobsdirect-nl",
-   "title": "Specialist, Marketing Partnerships Creative Production, EMEA",
-   "url": "https://www.gamesjobsdirect.com/job/netflix-game-studio/specialist-marketing-partnerships-creative-production-emea/367344",
-   "first_seen": "2026-12-04T00:59:09+00:00",
-   "card": "Specialist, Marketing Partnerships Creative Production, EMEA\nAMSTERDAM, NETHERLANDSNETFLIX GAME STUDIOMARKETING\nNetflix is one of the world's leading entertainment services, with over 300 million paid memberships in over 190 countries enjoying TV series, films and games across a wide variety of genres and languages. Members can play, pause and resume...\nPosted - 19 Nov 2026\nVIEW & APPLY\nSHORTLIST",
+   "id": "e8747ff7c718",
+   "source": "dutch-games",
+   "title": "Careers",
+   "url": "https://www.dutchgamesindustry.nl/job/job_99d5e0ffef6992f19024cb3005544330",
+   "first_seen": "2026-11-30T02:10:32+00:00",
+   "card": "Bohemia Interactive B.V.\nAmsterdam\n1 open position\n8 employees\nCareers\nFirst Found today\n→",
    "hints": {
     "track": "?"
    }
@@ -901,108 +1546,514 @@
  ],
  "gone": [
   {
-   "id": "edb00f75df21",
-   "source": "gamesjobsdirect-nl",
-   "title": "AI Solution Architect, BytePlus",
-   "url": "https://www.gamesjobsdirect.com/job/bytedance/ai-solution-architect-byteplus/364595",
+   "id": "c876803a224c",
+   "source": "gamesjobsindex-nl",
+   "title": "Senior Gameplay Engineer",
+   "url": "https://gamesjobsindex.com/jobs/stellar-entertainment-senior-gameplay-engineer-76037d84.html",
    "first_seen": "2026-12-04T00:59:09+00:00"
   },
   {
-   "id": "d0a21cffbdd8",
-   "source": "gamesjobsdirect-nl",
-   "title": "Strategic Account Executive - Innovative Technical Sales (AI)",
-   "url": "https://www.gamesjobsdirect.com/job/bytedance/strategic-account-executive-innovative-technical-sales-ai/364899",
+   "id": "be45432e0b2f",
+   "source": "gamejobs-co-nl",
+   "title": "Director, Global Operations Excellence",
+   "url": "https://gamejobs.co/Director-Global-Operations-Excellence-at-Sony-Playstation",
    "first_seen": "2026-12-04T00:59:09+00:00"
   },
   {
-   "id": "5e6800955372",
-   "source": "gamesjobsdirect-nl",
-   "title": "UA & Monetisation Specialist",
-   "url": "https://www.gamesjobsdirect.com/job/miniclip/ua-monetisation-specialist/367309",
+   "id": "61d5b6060d9a",
+   "source": "ingamejob-nl",
+   "title": "Community Manager",
+   "url": "https://nl.ingamejob.com/en/job/community-manager-96",
    "first_seen": "2026-12-04T00:59:09+00:00"
   },
   {
-   "id": "9ed95961f3ea",
+   "id": "045840ee108c",
    "source": "rijksoverheid-ict",
-   "title": "Junior Netwerkbeheerder NAFIN Glas",
-   "url": "https://www.werkenvoornederland.nl/vacatures/junior-netwerkbeheerder-nafin-glas-DEF-2026-3314",
-   "first_seen": "2026-12-01T10:26:24+00:00"
+   "title": "Stage: onderzoek naar digitale CO₂-footprint & advies voor data-analyse (CO₂-pre",
+   "url": "https://www.werkenvoornederland.nl/vacatures/stage-onderzoek-naar-digitale-co2-footprint-advies-voor-data-analyse-co2-pre-BZK-2026-9594",
+   "first_seen": "2026-12-03T22:28:15+00:00"
   },
   {
-   "id": "a5858db716e0",
-   "source": "rijksoverheid-ict",
-   "title": "DevOps Engineer - Team Wallet",
-   "url": "https://www.werkenvoornederland.nl/vacatures/devops-engineer-team-wallet-LOG-2026-1267",
-   "first_seen": "2026-11-30T10:22:56+00:00"
-  },
-  {
-   "id": "13316e86d802",
-   "source": "rijksoverheid-ict",
-   "title": "Lead DevOps Engineer",
-   "url": "https://www.werkenvoornederland.nl/vacatures/lead-devops-engineer-NFI-2026-5928",
-   "first_seen": "2026-11-30T02:10:32+00:00"
-  },
-  {
-   "id": "827aa91bd3b7",
-   "source": "rijksoverheid-ict",
-   "title": "Junior Beheerder OpenShift",
-   "url": "https://www.werkenvoornederland.nl/vacatures/junior-beheerder-openshift-DEF-2026-3640",
-   "first_seen": "2026-11-30T02:10:32+00:00"
-  },
-  {
-   "id": "98e26032d49d",
-   "source": "rijksoverheid-ict",
-   "title": "Beheerder Linux DataCenters",
-   "url": "https://www.werkenvoornederland.nl/vacatures/beheerder-linux-datacenters-DEF2536-2074-6779",
-   "first_seen": "2026-11-30T02:10:32+00:00"
-  },
-  {
-   "id": "878a0dd74de2",
+   "id": "337ff0de771b",
    "source": "magnet-ict",
-   "title": "AI Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1111548/ai-engineer",
+   "title": "Data Engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1120272/data-engineer",
+   "first_seen": "2026-12-02T10:26:29+00:00"
+  },
+  {
+   "id": "f399390fea59",
+   "source": "magnet-ict",
+   "title": "Mendix DevOps Developer",
+   "url": "https://magnet.me/nl-NL/vacature/1119888/mendix-devops-developer",
+   "first_seen": "2026-12-01T22:21:36+00:00"
+  },
+  {
+   "id": "5a0f18a5ced4",
+   "source": "startpeople",
+   "title": "Klik hier voor de vacature leerling operator BBL",
+   "url": "https://www.startpeople.nl/vacatures/doc-kaas-opleiding-leerling-operator-b-3957886",
+   "first_seen": "2026-12-01T06:27:58+00:00"
+  },
+  {
+   "id": "4cede3f3750f",
+   "source": "rijksoverheid-ict",
+   "title": "Junior Software Asset Manager",
+   "url": "https://www.werkenvoornederland.nl/vacatures/junior-software-asset-manager-JIO-2026-7621",
    "first_seen": "2026-11-30T02:10:32+00:00"
   },
   {
-   "id": "28495dd2453f",
-   "source": "manpower",
-   "title": "Technisch Project- en Automatiseringsengineer Genemuiden",
-   "url": "https://www.manpower.nl/nl/vacatures/230684/technisch-project-en-automatiseringsengineer-genemuiden",
+   "id": "61279de66097",
+   "source": "rijksoverheid-ict",
+   "title": "Business analist",
+   "url": "https://www.werkenvoornederland.nl/vacatures/business-analist-BD2697-2074-9166",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "2c17402ef9dd",
+   "source": "rijksoverheid-ict",
+   "title": "ML OPS Engineer",
+   "url": "https://www.werkenvoornederland.nl/vacatures/ml-ops-engineer-KLU-2026-7056",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "47a1643b00df",
+   "source": "rijksoverheid-ict",
+   "title": "Informatiemanager",
+   "url": "https://www.werkenvoornederland.nl/vacatures/informatiemanager-KM-2026-3203",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "b949d53ff189",
+   "source": "rijksoverheid-ict",
+   "title": "Assistent Informatiemanager",
+   "url": "https://www.werkenvoornederland.nl/vacatures/assistent-informatiemanager-KM-2026-4469",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "1120013fb630",
+   "source": "rijksoverheid-ict",
+   "title": "Procesmanager Security",
+   "url": "https://www.werkenvoornederland.nl/vacatures/procesmanager-security-CJIB-2026-5589",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "fb8298ed0716",
+   "source": "dutch-games",
+   "title": "C++ programming internship",
+   "url": "https://www.dutchgamesindustry.nl/job/job_21469b26b850477b4518be622e0caa15",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "43dca029ed7e",
+   "source": "dutch-games",
+   "title": "Senior Gameplay Engineer",
+   "url": "https://www.dutchgamesindustry.nl/job/job_a80a3c64e194b3e0d4b0276fca174fcc",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "477113786e5f",
+   "source": "dutch-games",
+   "title": "Programming Internship",
+   "url": "https://www.dutchgamesindustry.nl/job/job_d30a5faa795211fba64ec2333a36a9d2",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "1ab9fe4bc35e",
+   "source": "dutch-games",
+   "title": "Game Art Internship",
+   "url": "https://www.dutchgamesindustry.nl/job/job_a6227969cb43f268c66c458beb1c99cf",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "b9429b1345f0",
+   "source": "academictransfer-bioinf",
+   "title": "PhD in Audio Machine Learning for Low-Tech Hardware (Bioacoustic Permacomputing)",
+   "url": "https://www.academictransfer.com/en/jobs/365870/phd-in-audio-machine-learning-for-low-tech-hardware-bioacoustic-permacomputing/",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "b838b927c0e6",
+   "source": "magnet-ict",
+   "title": "Junior Data Engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1119443/junior-data-engineer",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "06e5d89269c1",
+   "source": "magnet-ict",
+   "title": "QA Engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1076924/qa-engineer",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "0f8cf6965a36",
+   "source": "magnet-ict",
+   "title": "Information Security Officer",
+   "url": "https://magnet.me/nl-NL/vacature/999952/information-security-officer",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "5aac1b3e4868",
+   "source": "magnet-ict",
+   "title": "Capability Lead Asset Management",
+   "url": "https://magnet.me/nl-NL/vacature/1114132/capability-lead-asset-management",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "a3c615f154d4",
+   "source": "magnet-ict",
+   "title": "Business Analyst - Workday",
+   "url": "https://magnet.me/nl-NL/vacature/1113863/business-analyst---workday",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "3310ca16d5b6",
+   "source": "magnet-ict",
+   "title": "SEO Full Stack Engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1113399/seo-full-stack-engineer",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "c56c7de6d262",
+   "source": "magnet-ict",
+   "title": "Cybersecurity Monitoring & Reporting Expert",
+   "url": "https://magnet.me/nl-NL/vacature/1113239/cybersecurity-monitoring---reporting-expert",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "c49b50df4e1e",
+   "source": "magnet-ict",
+   "title": "Solution Architect Finance",
+   "url": "https://magnet.me/nl-NL/vacature/1072230/solution-architect-finance",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "33251bb4d448",
+   "source": "magnet-ict",
+   "title": "Adviseur informatiemanagement",
+   "url": "https://magnet.me/nl-NL/vacature/1112190/adviseur-informatiemanagement",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "6c31bdcece24",
+   "source": "magnet-ict",
+   "title": "Business Analyst",
+   "url": "https://magnet.me/nl-NL/vacature/1112112/business-analyst",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "553027bb5dd6",
+   "source": "magnet-ict",
+   "title": "AI & Automation Engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1111768/ai---automation-engineer",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "ddcd6c85bfd8",
+   "source": "magnet-ict",
+   "title": "Generative AI Artist Fashion - Freelance",
+   "url": "https://magnet.me/nl-NL/vacature/1069145/generative-ai-artist-fashion---freelance",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "c25f327294e9",
+   "source": "magnet-ict",
+   "title": "Senior Adviseur Informatievoorziening",
+   "url": "https://magnet.me/nl-NL/vacature/1109839/senior-adviseur-informatievoorziening",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "d766672d7ca8",
+   "source": "magnet-ict",
+   "title": "Staff Forward Deployed Engineer, EMEA",
+   "url": "https://magnet.me/nl-NL/vacature/1109759/staff-forward-deployed-engineer--emea",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "ed81ae66af3b",
+   "source": "magnet-ict",
+   "title": "Collaboration Services Engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1107999/collaboration-services-engineer",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "35772ddabaeb",
+   "source": "magnet-ict",
+   "title": "Collaboration Services Engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1107998/collaboration-services-engineer",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "2c51ea876287",
+   "source": "magnet-ict",
+   "title": "Solution Architect",
+   "url": "https://magnet.me/nl-NL/vacature/1066575/solution-architect",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "d27c494b701f",
+   "source": "magnet-ict",
+   "title": "Lead Java Software Engineer (v/m/x)",
+   "url": "https://magnet.me/nl-NL/vacature/1107738/lead-java-software-engineer--v-m-x-",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "f9e5d4f85986",
+   "source": "magnet-ict",
+   "title": "Embedded Firmware Engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1105394/embedded-firmware-engineer",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "8c810ba7d720",
+   "source": "magnet-ict",
+   "title": "Software Development Engineer II - Data Platform Engineering",
+   "url": "https://magnet.me/nl-NL/vacature/1103002/software-development-engineer-ii---data-platform-engineering",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "296c4ed74c34",
+   "source": "magnet-ict",
+   "title": "DevOps Engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1101842/devops-engineer",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "6a02435ff7fb",
+   "source": "magnet-ict",
+   "title": "Principal Engineer - Privacy",
+   "url": "https://magnet.me/nl-NL/vacature/984622/principal-engineer---privacy",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "5974f6a9146c",
+   "source": "magnet-ict",
+   "title": "DevOps Engineer Backup & Recovery (Dutch speaking)",
+   "url": "https://magnet.me/nl-NL/vacature/1091766/devops-engineer-backup---recovery--dutch-speaking-",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "3a7c27689536",
+   "source": "magnet-ict",
+   "title": "DevOps Engineer Backup & Recovery (Dutch speaking)",
+   "url": "https://magnet.me/nl-NL/vacature/1090853/devops-engineer-backup---recovery--dutch-speaking-",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "56726db66591",
+   "source": "magnet-ict",
+   "title": "Data Steward",
+   "url": "https://magnet.me/nl-NL/vacature/1089109/data-steward",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "a381a7dbfcd2",
+   "source": "magnet-ict",
+   "title": "Hybrid Systems Engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1054623/hybrid-systems-engineer",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "0be3b012c266",
+   "source": "magnet-ict",
+   "title": "Data Specialist",
+   "url": "https://magnet.me/nl-NL/vacature/1086397/data-specialist",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "612161b45918",
+   "source": "magnet-ict",
+   "title": "Teamleider Software Testing",
+   "url": "https://magnet.me/nl-NL/vacature/1084994/teamleider-software-testing",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "03673792d82d",
+   "source": "magnet-ict",
+   "title": "Team Lead Software Testing",
+   "url": "https://magnet.me/nl-NL/vacature/1084992/team-lead-software-testing",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "ee071e441353",
+   "source": "magnet-ict",
+   "title": "Senior Full Stack Engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1084636/senior-full-stack-engineer",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "cd1ac60ab543",
+   "source": "magnet-ict",
+   "title": "Solutions Architect (Pre-sales) - Benelux Strategic Accounts",
+   "url": "https://magnet.me/nl-NL/vacature/1080066/solutions-architect--pre-sales----benelux-strategic-accounts",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "585a8fb11c38",
+   "source": "magnet-ict",
+   "title": "Software Implementatie Consultant: Transport & Logistiek",
+   "url": "https://magnet.me/nl-NL/vacature/1079161/software-implementatie-consultant--transport---logistiek",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "a008114b7b66",
+   "source": "magnet-ict",
+   "title": "Allround Systeembeheerder",
+   "url": "https://magnet.me/nl-NL/vacature/1079139/allround-systeembeheerder",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "f5e33380588b",
+   "source": "magnet-ict",
+   "title": "Senior Systeembeheerder",
+   "url": "https://magnet.me/nl-NL/vacature/1079138/senior-systeembeheerder",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "e5c6f95f2984",
+   "source": "magnet-ict",
+   "title": "Senior Cloud Platform Engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1079137/senior-cloud-platform-engineer",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "959756472ef3",
+   "source": "randstad",
+   "title": "(Leerling) monteur zonwering, Randstad",
+   "url": "https://www.randstad.nl/vacatures/755823/%28leerling%29-monteur-zonwering",
    "first_seen": "2026-11-28T12:02:55+00:00"
   },
   {
-   "id": "4c5cc6f6ae19",
+   "id": "7f4c6fe3cd00",
+   "source": "tempo-team",
+   "title": "Warehouse worker English fulltime (Earn up to 29.98,- an hour)",
+   "url": "https://www.tempo-team.nl/vacatures/756548/warehouse-worker-english-fulltime-%28earn-up-to-29.98%2C--an-hour%29",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "49417de71179",
+   "source": "tempo-team",
+   "title": "Customer service support",
+   "url": "https://www.tempo-team.nl/vacatures/759104/customer-service-support",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "3d3b95cbb2a4",
+   "source": "tempo-team",
+   "title": "Bijbaan magazijnmedewerker Vriezenveen",
+   "url": "https://www.tempo-team.nl/vacatures/759874/bijbaan-magazijnmedewerker-vriezenveen",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "8907e555e0e8",
+   "source": "tempo-team",
+   "title": "Forklift driver (English)",
+   "url": "https://www.tempo-team.nl/vacatures/759681/forklift-driver-%28english%29",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "122ad7725dee",
+   "source": "tempo-team",
+   "title": "Bijbaan zaterdag Vriezenveen",
+   "url": "https://www.tempo-team.nl/vacatures/758409/bijbaan-zaterdag-vriezenveen",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "25dbbcea44a9",
+   "source": "startpeople",
+   "title": "Operator 5-ploegendienst fulltime",
+   "url": "https://www.startpeople.nl/vacatures/operator-5-ploegendienst-fulltime-4026189",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "4a87e7cc3006",
+   "source": "startpeople",
+   "title": "Productiemedewerker 5-ploegen Abbott",
+   "url": "https://www.startpeople.nl/vacatures/productiemedewerker-5-ploegen-abbott-4025272",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "3d42cc750c69",
+   "source": "startpeople",
+   "title": "Woonbegeleider AMV Tijdelijk COA Regio Zwolle",
+   "url": "https://www.startpeople.nl/vacatures/woonbegeleider-amv-tijdelijk-coa-regio-zwolle-4015234",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "4b268f612307",
+   "source": "startpeople",
+   "title": "Woonbegeleider AMV COA",
+   "url": "https://www.startpeople.nl/vacatures/woonbegeleider-amv-coa-4012858",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "2c9c086ffa29",
+   "source": "startpeople",
+   "title": "Logistiek medewerker Hulpmiddelen",
+   "url": "https://www.startpeople.nl/vacatures/logistiek-medewerker-hulpmiddelen-4006680",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "d6df8bd7cca1",
+   "source": "startpeople",
+   "title": "Meewerkend voorman timmerman",
+   "url": "https://www.startpeople.nl/vacatures/meewerkend-voorman-timmerman-4009647",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "0ce95ac67bf6",
+   "source": "startpeople",
+   "title": "Begeleider jonge Asielzoekers COA",
+   "url": "https://www.startpeople.nl/vacatures/begeleider-jonge-asielzoekers-coa-4012870",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "476b737f8bd4",
+   "source": "startpeople",
+   "title": "Medewerker Klantlijn",
+   "url": "https://www.startpeople.nl/vacatures/medewerker-klantlijn-4012185",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "663eb61b40ee",
+   "source": "startpeople",
+   "title": "Planner",
+   "url": "https://www.startpeople.nl/vacatures/planner-4014113",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "487f06073a27",
+   "source": "adecco",
+   "title": "Technisch kwaliteits controleur",
+   "url": "https://www.adecco.com/nl-nl/vacature/technisch-kwaliteits-controleur-regio-lelystad/jn-0030309",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "d73b26552150",
+   "source": "demcon",
+   "title": "Business Developer Metrology & Inspection – Semicon & Quantum",
+   "url": "https://magnet.me/nl-NL/vacature/1072784/business-developer-metrology---inspection--semicon---quantum",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "61caa600f74a",
    "source": "demcon",
    "title": "System engineer high-tech systems BV",
-   "url": "https://magnet.me/nl-NL/vacature/1112830/system-engineer-high-tech-systems-bv",
+   "url": "https://magnet.me/nl-NL/vacature/1112835/system-engineer-high-tech-systems-bv",
    "first_seen": "2026-11-28T12:02:55+00:00"
   },
   {
-   "id": "1bdfbc953750",
+   "id": "6f9f7ad3f4d4",
    "source": "demcon",
    "title": "Mechatronic engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1112829/mechatronic-engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1112834/mechatronic-engineer",
    "first_seen": "2026-11-28T12:02:55+00:00"
   },
   {
-   "id": "3c5958da582e",
+   "id": "e6d6e61184e1",
    "source": "demcon",
    "title": "Lead Product Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1112827/lead-product-engineer",
-   "first_seen": "2026-11-28T12:02:55+00:00"
-  },
-  {
-   "id": "14e64b8c82ad",
-   "source": "demcon",
-   "title": "Electronics engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1109833/electronics-engineer",
-   "first_seen": "2026-11-28T12:02:55+00:00"
-  },
-  {
-   "id": "073f35edab8f",
-   "source": "demcon",
-   "title": "Payroll officer",
-   "url": "https://magnet.me/nl-NL/vacature/1109832/payroll-officer",
+   "url": "https://magnet.me/nl-NL/vacature/1112831/lead-product-engineer",
    "first_seen": "2026-11-28T12:02:55+00:00"
   }
  ]
