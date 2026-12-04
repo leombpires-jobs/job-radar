@@ -250,7 +250,7 @@ async function openOverview() {
     if (!window.JobOverview) {
       await new Promise((resolve, reject) => {
         const s = document.createElement('script');
-        s.src = 'overview.js?v=2';
+        s.src = 'overview.js?v=3';
         s.onload = resolve;
         s.onerror = () => reject(new Error('overview.js did not load'));
         document.head.append(s);

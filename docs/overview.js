@@ -19,7 +19,7 @@
   const groupOf = (f) => (f.id === 'trainee' ? 'trainee' : f.track === 'dev' ? 'dev' : 'stepup');
   const DAY = 86400000;
   // the job table's columns, sortable; a job without the value (no pay, no level, no place) always goes last
-  const LEVEL_RANK = { intern: 0, trainee: 1, junior: 2, medior: 3, senior: 4 };
+  const LEVEL_RANK = { intern: 0, trainee: 1, junior: 2, open: 2.5, medior: 3, senior: 4 };
   const SORT_KEYS = ['title', 'field', 'level', 'where', 'source', 'date', 'pay'];
 
   // Colours: three validated slots (colour-blind safe as a set, light and dark), always the same
@@ -132,6 +132,7 @@
       remote: ['', 'hybrid', 'remote'][r[col.remote]] || '', gone: !!r[col.gone], first: r[col.first_seen],
       goneSince: r[col.gone_since], payMin: r[col.pay_month_min], payMax: r[col.pay_month_max], url: r[col.url],
       baseline: !!r[col.baseline], checked: col.checked !== undefined && !!r[col.checked],
+      repeat: col.repeat !== undefined && !!r[col.repeat],   // the same ad already counted in another city
     }));
     return { updated: raw.updated, fields, levels: raw.levels, places, jobs, days: raw.timeline ? raw.timeline.days : [],
       credit: raw.places_credit || '' };
@@ -143,16 +144,21 @@
     const key = opts.storageKey || 'jr-overview';
     let saved = {};
     try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch (e) { /* no storage: start fresh */ }
+    // the filters are kept as what he switched off, so a field or level added later shows up on its own
+    const off = (all, hidden) => new Set(all.filter((id) => !(saved.v === 2 && (hidden || []).includes(id))));
     const S = {
-      fields: new Set(saved.fields || D.fields.map((f) => f.id)),
-      levels: new Set(saved.levels || D.levels.map((l) => l.id)),
+      fields: off(D.fields.map((f) => f.id), saved.hiddenFields),
+      levels: off(D.levels.map((l) => l.id), saved.hiddenLevels),
       gone: !!saved.gone,
       sort: saved.sort && SORT_KEYS.includes(saved.sort.key) ? saved.sort : { key: 'date', dir: 'desc' },
       place: null,
       shown: 50,
     };
     const remember = () => {
-      try { localStorage.setItem(key, JSON.stringify({ fields: [...S.fields], levels: [...S.levels], gone: S.gone, sort: S.sort })); } catch (e) { /* fine */ }
+      try {
+        localStorage.setItem(key, JSON.stringify({ v: 2, hiddenFields: D.fields.map((f) => f.id).filter((id) => !S.fields.has(id)),
+          hiddenLevels: D.levels.map((l) => l.id).filter((id) => !S.levels.has(id)), gone: S.gone, sort: S.sort }));
+      } catch (e) { /* fine */ }
     };
     const colorOf = (g) => `var(--ov-s${GROUPS.find((x) => x.id === g).slot})`;
 
@@ -339,7 +345,7 @@
       payCard.append(h('h3', { text: 'Pay where the ad states it (gross per month)' }));
       const rows = [];
       for (const f of D.fields) {
-        const pays = jobs.filter((j) => j.field.id === f.id && j.payMin).map((j) => (j.payMin + (j.payMax || j.payMin)) / 2);
+        const pays = jobs.filter((j) => j.field.id === f.id && j.payMin && !j.repeat).map((j) => (j.payMin + (j.payMax || j.payMin)) / 2);
         if (pays.length >= 3) rows.push({ f, n: pays.length, q1: quantile(pays, 0.25), med: quantile(pays, 0.5), q3: quantile(pays, 0.75) });
       }
       if (!rows.length) { payCard.append(h('p', { class: 'ov-note', text: 'Not enough ads with a salary in this selection.' })); return; }
@@ -358,7 +364,7 @@
         row.addEventListener('pointerleave', hideTip);
         list.append(row);
       }
-      payCard.append(list, h('p', { class: 'ov-note', text: `Bar: the middle half of the stated salaries; mark: the median. Range ${euro(lo)} - ${euro(hi)}.` }));
+      payCard.append(list, h('p', { class: 'ov-note', text: `Bar: the middle half of the stated salaries; mark: the median. An ad listed in several cities counts once. Range ${euro(lo)} - ${euro(hi)}.` }));
     }
 
     // --- appeared (up) and disappeared (down) per day, stacked by colour group
