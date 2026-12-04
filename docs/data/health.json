@@ -2,11 +2,6 @@
  "history": {
   "randstad": [
    {
-    "at": "2026-11-28T12:33:41+00:00",
-    "status": "ok",
-    "count": 254
-   },
-   {
     "at": "2026-11-29T05:12:45+00:00",
     "status": "ok",
     "count": 254
@@ -100,14 +95,14 @@
     "at": "2026-12-04T10:28:34+00:00",
     "status": "ok",
     "count": 246
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
+    "status": "ok",
+    "count": 244
    }
   ],
   "tempo-team": [
-   {
-    "at": "2026-11-28T12:33:41+00:00",
-    "status": "ok",
-    "count": 309
-   },
    {
     "at": "2026-11-29T05:12:45+00:00",
     "status": "ok",
@@ -202,14 +197,14 @@
     "at": "2026-12-04T10:28:34+00:00",
     "status": "ok",
     "count": 312
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
+    "status": "ok",
+    "count": 313
    }
   ],
   "olympia": [
-   {
-    "at": "2026-11-28T12:33:41+00:00",
-    "status": "blocked",
-    "count": 0
-   },
    {
     "at": "2026-11-29T05:12:45+00:00",
     "status": "blocked",
@@ -304,14 +299,14 @@
     "at": "2026-12-04T10:28:34+00:00",
     "status": "ok",
     "count": 343
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
+    "status": "ok",
+    "count": 343
    }
   ],
   "youngcapital": [
-   {
-    "at": "2026-11-28T12:33:41+00:00",
-    "status": "ok",
-    "count": 214
-   },
    {
     "at": "2026-11-29T05:12:45+00:00",
     "status": "ok",
@@ -406,14 +401,14 @@
     "at": "2026-12-04T10:28:34+00:00",
     "status": "ok",
     "count": 206
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
+    "status": "ok",
+    "count": 208
    }
   ],
   "startpeople": [
-   {
-    "at": "2026-11-28T12:33:41+00:00",
-    "status": "ok",
-    "count": 248
-   },
    {
     "at": "2026-11-29T05:12:45+00:00",
     "status": "ok",
@@ -508,14 +503,14 @@
     "at": "2026-12-04T10:28:34+00:00",
     "status": "ok",
     "count": 253
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
+    "status": "ok",
+    "count": 250
    }
   ],
   "adecco": [
-   {
-    "at": "2026-11-28T12:33:41+00:00",
-    "status": "ok",
-    "count": 102
-   },
    {
     "at": "2026-11-29T05:12:45+00:00",
     "status": "ok",
@@ -610,14 +605,14 @@
     "at": "2026-12-04T10:28:34+00:00",
     "status": "ok",
     "count": 89
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
+    "status": "ok",
+    "count": 87
    }
   ],
   "manpower": [
-   {
-    "at": "2026-11-28T12:33:41+00:00",
-    "status": "ok",
-    "count": 295
-   },
    {
     "at": "2026-11-29T05:12:45+00:00",
     "status": "ok",
@@ -712,14 +707,14 @@
     "at": "2026-12-04T10:28:34+00:00",
     "status": "ok",
     "count": 301
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
+    "status": "ok",
+    "count": 299
    }
   ],
   "otto": [
-   {
-    "at": "2026-11-28T12:33:41+00:00",
-    "status": "ok",
-    "count": 6
-   },
    {
     "at": "2026-11-29T05:12:45+00:00",
     "status": "ok",
@@ -812,17 +807,17 @@
    },
    {
     "at": "2026-12-04T10:28:34+00:00",
+    "status": "ok",
+    "count": 6
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
     "status": "ok",
     "count": 6
    }
   ],
   "randstad-scania": [
    {
-    "at": "2026-11-28T12:33:41+00:00",
-    "status": "ok",
-    "count": 3
-   },
-   {
     "at": "2026-11-29T05:12:45+00:00",
     "status": "ok",
     "count": 3
@@ -914,17 +909,17 @@
    },
    {
     "at": "2026-12-04T10:28:34+00:00",
+    "status": "ok",
+    "count": 3
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
     "status": "ok",
     "count": 3
    }
   ],
   "randstad-fokker": [
    {
-    "at": "2026-11-28T12:33:41+00:00",
-    "status": "ok",
-    "count": 22
-   },
-   {
     "at": "2026-11-29T05:12:45+00:00",
     "status": "ok",
     "count": 22
@@ -1018,14 +1013,14 @@
     "at": "2026-12-04T10:28:34+00:00",
     "status": "ok",
     "count": 23
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
+    "status": "ok",
+    "count": 23
    }
   ],
   "topicus": [
-   {
-    "at": "2026-11-28T12:33:41+00:00",
-    "status": "ok",
-    "count": 59
-   },
    {
     "at": "2026-11-29T05:12:45+00:00",
     "status": "ok",
@@ -1120,14 +1115,14 @@
     "at": "2026-12-04T10:28:34+00:00",
     "status": "ok",
     "count": 58
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
+    "status": "ok",
+    "count": 58
    }
   ],
   "sqills": [
-   {
-    "at": "2026-11-28T12:33:41+00:00",
-    "status": "ok",
-    "count": 12
-   },
    {
     "at": "2026-11-29T05:12:45+00:00",
     "status": "ok",
@@ -1222,14 +1217,14 @@
     "at": "2026-12-04T10:28:34+00:00",
     "status": "ok",
     "count": 9
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
+    "status": "ok",
+    "count": 9
    }
   ],
   "careervalue": [
-   {
-    "at": "2026-11-28T12:33:41+00:00",
-    "status": "ok",
-    "count": 153
-   },
    {
     "at": "2026-11-29T05:12:45+00:00",
     "status": "ok",
@@ -1324,14 +1319,14 @@
     "at": "2026-12-04T10:28:34+00:00",
     "status": "ok",
     "count": 148
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
+    "status": "ok",
+    "count": 148
    }
   ],
   "trainee-company": [
-   {
-    "at": "2026-11-28T12:33:41+00:00",
-    "status": "ok",
-    "count": 5
-   },
    {
     "at": "2026-11-29T05:12:45+00:00",
     "status": "ok",
@@ -1426,14 +1421,14 @@
     "at": "2026-12-04T10:28:34+00:00",
     "status": "ok",
     "count": 3
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
+    "status": "ok",
+    "count": 3
    }
   ],
   "trinamics": [
-   {
-    "at": "2026-11-28T12:33:41+00:00",
-    "status": "ok",
-    "count": 428
-   },
    {
     "at": "2026-11-29T05:12:45+00:00",
     "status": "ok",
@@ -1528,14 +1523,14 @@
     "at": "2026-12-04T10:28:34+00:00",
     "status": "ok",
     "count": 443
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
+    "status": "ok",
+    "count": 448
    }
   ],
   "rabobank-starters": [
-   {
-    "at": "2026-11-28T12:33:41+00:00",
-    "status": "blocked",
-    "count": 0
-   },
    {
     "at": "2026-11-29T05:12:45+00:00",
     "status": "blocked",
@@ -1630,6 +1625,11 @@
     "at": "2026-12-04T10:28:34+00:00",
     "status": "ok",
     "count": 9
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
+    "status": "ok",
+    "count": 10
    }
   ],
   "science-at-work": [
@@ -1695,11 +1695,6 @@
    }
   ],
   "picnic-nl": [
-   {
-    "at": "2026-11-28T12:33:41+00:00",
-    "status": "ok",
-    "count": 91
-   },
    {
     "at": "2026-11-29T05:12:45+00:00",
     "status": "ok",
@@ -1794,14 +1789,14 @@
     "at": "2026-12-04T10:28:34+00:00",
     "status": "drop",
     "count": 33
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
+    "status": "drop",
+    "count": 33
    }
   ],
   "demcon": [
-   {
-    "at": "2026-11-28T12:33:41+00:00",
-    "status": "ok",
-    "count": 20
-   },
    {
     "at": "2026-11-29T05:12:45+00:00",
     "status": "ok",
@@ -1894,17 +1889,17 @@
    },
    {
     "at": "2026-12-04T10:28:34+00:00",
+    "status": "ok",
+    "count": 20
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
     "status": "ok",
     "count": 20
    }
   ],
   "mploy": [
    {
-    "at": "2026-11-28T12:33:41+00:00",
-    "status": "ok",
-    "count": 4
-   },
-   {
     "at": "2026-11-29T05:12:45+00:00",
     "status": "ok",
     "count": 4
@@ -1996,17 +1991,17 @@
    },
    {
     "at": "2026-12-04T10:28:34+00:00",
+    "status": "ok",
+    "count": 4
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
     "status": "ok",
     "count": 4
    }
   ],
   "laborie": [
    {
-    "at": "2026-11-28T12:33:41+00:00",
-    "status": "ok",
-    "count": 65
-   },
-   {
     "at": "2026-11-29T05:12:45+00:00",
     "status": "ok",
     "count": 64
@@ -2100,15 +2095,15 @@
     "at": "2026-12-04T10:28:34+00:00",
     "status": "ok",
     "count": 67
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
+    "status": "ok",
+    "count": 66
    }
   ],
   "ats-global": [
    {
-    "at": "2026-11-28T12:33:41+00:00",
-    "status": "empty",
-    "count": 0
-   },
-   {
     "at": "2026-11-29T05:12:45+00:00",
     "status": "empty",
     "count": 0
@@ -2200,17 +2195,17 @@
    },
    {
     "at": "2026-12-04T10:28:34+00:00",
+    "status": "none",
+    "count": 0
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
     "status": "none",
     "count": 0
    }
   ],
   "nedfinity": [
    {
-    "at": "2026-11-28T12:33:41+00:00",
-    "status": "empty",
-    "count": 0
-   },
-   {
     "at": "2026-11-29T05:12:45+00:00",
     "status": "empty",
     "count": 0
@@ -2302,6 +2297,11 @@
    },
    {
     "at": "2026-12-04T10:28:34+00:00",
+    "status": "none",
+    "count": 0
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
     "status": "none",
     "count": 0
    }
@@ -2396,6 +2396,11 @@
     "at": "2026-12-04T10:28:34+00:00",
     "status": "ok",
     "count": 48
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
+    "status": "ok",
+    "count": 48
    }
   ],
   "rijksoverheid-ict": [
@@ -2488,6 +2493,11 @@
     "at": "2026-12-04T10:28:34+00:00",
     "status": "ok",
     "count": 286
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
+    "status": "ok",
+    "count": 297
    }
   ],
   "dutch-games": [
@@ -2578,6 +2588,11 @@
    },
    {
     "at": "2026-12-04T10:28:34+00:00",
+    "status": "ok",
+    "count": 110
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
     "status": "ok",
     "count": 110
    }
@@ -2672,6 +2687,11 @@
     "at": "2026-12-04T10:28:34+00:00",
     "status": "ok",
     "count": 10
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
+    "status": "ok",
+    "count": 10
    }
   ],
   "magnet-ict": [
@@ -2764,6 +2784,11 @@
     "at": "2026-12-04T10:28:34+00:00",
     "status": "ok",
     "count": 3533
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
+    "status": "ok",
+    "count": 3535
    }
   ],
   "house-of-beta": [
@@ -2846,6 +2871,11 @@
     "at": "2026-12-04T10:28:34+00:00",
     "status": "ok",
     "count": 17
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
+    "status": "ok",
+    "count": 17
    }
   ],
   "magnet-traineeships": [
@@ -2921,6 +2951,11 @@
    },
    {
     "at": "2026-12-04T10:28:34+00:00",
+    "status": "ok",
+    "count": 61
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
     "status": "ok",
     "count": 61
    }
@@ -3000,6 +3035,11 @@
     "at": "2026-12-04T10:28:34+00:00",
     "status": "ok",
     "count": 7
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
+    "status": "ok",
+    "count": 7
    }
   ],
   "gamesjobsindex-nl": [
@@ -3020,6 +3060,11 @@
    },
    {
     "at": "2026-12-04T10:28:34+00:00",
+    "status": "ok",
+    "count": 68
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
     "status": "ok",
     "count": 68
    }
@@ -3044,6 +3089,11 @@
     "at": "2026-12-04T10:28:34+00:00",
     "status": "ok",
     "count": 23
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
+    "status": "ok",
+    "count": 23
    }
   ],
   "gamejobs-co-nl": [
@@ -3064,6 +3114,11 @@
    },
    {
     "at": "2026-12-04T10:28:34+00:00",
+    "status": "ok",
+    "count": 21
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
     "status": "ok",
     "count": 21
    }
@@ -3088,6 +3143,11 @@
     "at": "2026-12-04T10:28:34+00:00",
     "status": "ok",
     "count": 73
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
+    "status": "ok",
+    "count": 73
    }
   ],
   "gamedevjobs-nl": [
@@ -3108,6 +3168,11 @@
    },
    {
     "at": "2026-12-04T10:28:34+00:00",
+    "status": "ok",
+    "count": 3
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
     "status": "ok",
     "count": 3
    }
@@ -3132,6 +3197,11 @@
     "at": "2026-12-04T10:28:34+00:00",
     "status": "ok",
     "count": 13
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
+    "status": "ok",
+    "count": 13
    }
   ],
   "workwithindies": [
@@ -3154,6 +3224,11 @@
     "at": "2026-12-04T10:28:34+00:00",
     "status": "ok",
     "count": 43
+   },
+   {
+    "at": "2026-12-04T22:27:38+00:00",
+    "status": "ok",
+    "count": 43
    }
   ]
  },
@@ -3163,10 +3238,10 @@
    "kind": "agency",
    "url": "https://www.randstad.nl/vacatures?locatie=Zwolle&afstand=50&vakgebied=Logistiek&vakgebied=Industrieel%20%2F%20Productie&vakgebied=Techniek&vakgebied=ICT&vakgebied=Engineering&vakgebied=Overig&vakgebied=Schoonmaak&vakgebied=Supply%20chain%20%26%20procurement",
    "status": "ok",
-   "count": 246,
+   "count": 244,
    "pages": 9,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
+   "message": "from your computer 2026-12-04 22:24",
    "usual": 246
   },
   "tempo-team": {
@@ -3174,11 +3249,11 @@
    "kind": "agency",
    "url": "https://www.tempo-team.nl/vacatures?locatie=Zwolle&afstand=50",
    "status": "ok",
-   "count": 312,
+   "count": 313,
    "pages": 24,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
-   "usual": 314
+   "message": "from your computer 2026-12-04 22:24",
+   "usual": 313
   },
   "olympia": {
    "name": "Olympia (50 km)",
@@ -3188,7 +3263,7 @@
    "count": 343,
    "pages": 36,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
+   "message": "from your computer 2026-12-04 22:24",
    "usual": 341
   },
   "youngcapital": {
@@ -3196,32 +3271,32 @@
    "kind": "agency",
    "url": "https://www.youngcapital.nl/vacatures-in/zwolle",
    "status": "ok",
-   "count": 206,
+   "count": 208,
    "pages": 8,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
-   "usual": 211
+   "message": "from your computer 2026-12-04 22:24",
+   "usual": 206
   },
   "startpeople": {
    "name": "Start People (50 km)",
    "kind": "agency",
    "url": "https://www.startpeople.nl/vacatures?page=1&location=Zwolle&radius=50000",
    "status": "ok",
-   "count": 253,
-   "pages": 27,
+   "count": 250,
+   "pages": 26,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
-   "usual": 256
+   "message": "from your computer 2026-12-04 22:24",
+   "usual": 253
   },
   "adecco": {
    "name": "Adecco (50 km)",
    "kind": "agency",
    "url": "https://www.adecco.com/nl-nl/vacatures?jobLocation=Zwolle%2C+Netherlands&radius=50&pg=1",
    "status": "ok",
-   "count": 89,
+   "count": 87,
    "pages": 10,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
+   "message": "from your computer 2026-12-04 22:24",
    "usual": 90
   },
   "manpower": {
@@ -3229,10 +3304,10 @@
    "kind": "agency",
    "url": "https://www.manpower.nl/nl/zoek-vacatures?page=1&latitude=52.5167747&longitude=6.083021899999999&place=Zwolle%2C+Netherlands&selectedDistance=50&ids=%7BselectedDistance%3A%5B0-50+km%5D%7D&sf=radius",
    "status": "ok",
-   "count": 301,
-   "pages": 32,
+   "count": 299,
+   "pages": 31,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
+   "message": "from your computer 2026-12-04 22:24",
    "usual": 297
   },
   "otto": {
@@ -3243,7 +3318,7 @@
    "count": 6,
    "pages": 1,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
+   "message": "from your computer 2026-12-04 22:24",
    "usual": 6
   },
   "randstad-scania": {
@@ -3254,7 +3329,7 @@
    "count": 3,
    "pages": 1,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
+   "message": "from your computer 2026-12-04 22:24",
    "usual": 3
   },
   "randstad-fokker": {
@@ -3265,8 +3340,8 @@
    "count": 23,
    "pages": 1,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
-   "usual": 22
+   "message": "from your computer 2026-12-04 22:24",
+   "usual": 23
   },
   "topicus": {
    "name": "Topicus (werkenbijtopicus.nl)",
@@ -3276,7 +3351,7 @@
    "count": 58,
    "pages": 7,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
+   "message": "from your computer 2026-12-04 22:24",
    "usual": 57
   },
   "sqills": {
@@ -3287,7 +3362,7 @@
    "count": 9,
    "pages": 1,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
+   "message": "from your computer 2026-12-04 22:24",
    "usual": 9
   },
   "careervalue": {
@@ -3298,7 +3373,7 @@
    "count": 148,
    "pages": 7,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
+   "message": "from your computer 2026-12-04 22:24",
    "usual": 148
   },
   "trainee-company": {
@@ -3309,7 +3384,7 @@
    "count": 3,
    "pages": 1,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
+   "message": "from your computer 2026-12-04 22:24",
    "usual": 3
   },
   "trinamics": {
@@ -3317,10 +3392,10 @@
    "kind": "agency",
    "url": "https://www.trinamics.nl/nl/technische-vacatures?page=1",
    "status": "ok",
-   "count": 443,
+   "count": 448,
    "pages": 20,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
+   "message": "from your computer 2026-12-04 22:24",
    "usual": 443
   },
   "rabobank-starters": {
@@ -3328,10 +3403,10 @@
    "kind": "company",
    "url": "https://rabobank.jobs/nl/vacatures/?job_branch[]=student-starter",
    "status": "ok",
-   "count": 9,
+   "count": 10,
    "pages": 1,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
+   "message": "from your computer 2026-12-04 22:24",
    "usual": 8
   },
   "science-at-work": {
@@ -3364,7 +3439,7 @@
    "count": 20,
    "pages": 1,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
+   "message": "from your computer 2026-12-04 22:24",
    "usual": 20
   },
   "mploy": {
@@ -3375,7 +3450,7 @@
    "count": 4,
    "pages": 1,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
+   "message": "from your computer 2026-12-04 22:24",
    "usual": 4
   },
   "laborie": {
@@ -3383,10 +3458,10 @@
    "kind": "company",
    "url": "https://jobs.jobvite.com/laborie/jobs",
    "status": "ok",
-   "count": 67,
+   "count": 66,
    "pages": 1,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
+   "message": "from your computer 2026-12-04 22:24",
    "usual": 67
   },
   "ats-global": {
@@ -3397,8 +3472,8 @@
    "count": 0,
    "pages": 1,
    "duration_s": 0,
-   "message": "no openings right now (your computer 2026-12-04 10:24)",
-   "usual": 1
+   "message": "no openings right now (your computer 2026-12-04 22:24)",
+   "usual": null
   },
   "nedfinity": {
    "name": "Nedfinity careers",
@@ -3408,7 +3483,7 @@
    "count": 0,
    "pages": 1,
    "duration_s": 0,
-   "message": "no openings right now (your computer 2026-12-04 10:24)",
+   "message": "no openings right now (your computer 2026-12-04 22:24)",
    "usual": null
   },
   "magnet-it-traineeships": {
@@ -3419,7 +3494,7 @@
    "count": 48,
    "pages": 4,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
+   "message": "from your computer 2026-12-04 22:24",
    "usual": 48
   },
   "rijksoverheid-ict": {
@@ -3427,10 +3502,10 @@
    "kind": "board",
    "url": "https://www.werkenvoornederland.nl/vacatures?vakgebied=CVG.08",
    "status": "ok",
-   "count": 286,
+   "count": 297,
    "pages": 16,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
+   "message": "from your computer 2026-12-04 22:24",
    "usual": 285
   },
   "dutch-games": {
@@ -3441,7 +3516,7 @@
    "count": 110,
    "pages": 1,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
+   "message": "from your computer 2026-12-04 22:24",
    "usual": 113
   },
   "gamesjobsindex-nl": {
@@ -3452,7 +3527,7 @@
    "count": 68,
    "pages": 1,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
+   "message": "from your computer 2026-12-04 22:24",
    "usual": 69
   },
   "gamesjobsdirect-nl": {
@@ -3463,7 +3538,7 @@
    "count": 23,
    "pages": 4,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
+   "message": "from your computer 2026-12-04 22:24",
    "usual": 19
   },
   "gamejobs-co-nl": {
@@ -3474,7 +3549,7 @@
    "count": 21,
    "pages": 1,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
+   "message": "from your computer 2026-12-04 22:24",
    "usual": 22
   },
   "ingamejob-nl": {
@@ -3485,7 +3560,7 @@
    "count": 73,
    "pages": 4,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
+   "message": "from your computer 2026-12-04 22:24",
    "usual": 74
   },
   "gamedevjobs-nl": {
@@ -3496,7 +3571,7 @@
    "count": 3,
    "pages": 1,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
+   "message": "from your computer 2026-12-04 22:24",
    "usual": 3
   },
   "remotegamejobs": {
@@ -3507,7 +3582,7 @@
    "count": 13,
    "pages": 1,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
+   "message": "from your computer 2026-12-04 22:24",
    "usual": 13
   },
   "workwithindies": {
@@ -3518,7 +3593,7 @@
    "count": 43,
    "pages": 1,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
+   "message": "from your computer 2026-12-04 22:24",
    "usual": 43
   },
   "academictransfer-bioinf": {
@@ -3529,7 +3604,7 @@
    "count": 10,
    "pages": 1,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
+   "message": "from your computer 2026-12-04 22:24",
    "usual": 10
   },
   "magnet-ict": {
@@ -3537,11 +3612,11 @@
    "kind": "board",
    "url": "https://magnet.me/nl-NL/banen/nederland/it",
    "status": "ok",
-   "count": 3533,
+   "count": 3535,
    "pages": 178,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
-   "usual": 3563
+   "message": "from your computer 2026-12-04 22:24",
+   "usual": 3549
   },
   "house-of-beta": {
    "name": "House of Bèta traineeships (via Magnet.me)",
@@ -3551,7 +3626,7 @@
    "count": 17,
    "pages": 1,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
+   "message": "from your computer 2026-12-04 22:24",
    "usual": 17
   },
   "magnet-traineeships": {
@@ -3562,7 +3637,7 @@
    "count": 61,
    "pages": 27,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
+   "message": "from your computer 2026-12-04 22:24",
    "usual": 61
   },
   "youngcapital-traineeships": {
@@ -3573,11 +3648,11 @@
    "count": 7,
    "pages": 4,
    "duration_s": 0,
-   "message": "from your computer 2026-12-04 10:24",
+   "message": "from your computer 2026-12-04 22:24",
    "usual": 7
   }
  },
- "run_at": "2026-12-04T10:28:34+00:00",
+ "run_at": "2026-12-04T22:27:38+00:00",
  "problems": [
   "Picnic (NL jobs): drop - only 33 jobs, usually ~93 - not marking anything gone"
  ]
