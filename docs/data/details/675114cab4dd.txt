@@ -1,0 +1,136 @@
+Naar overzicht
+Test engineer
+Justitiële informatiedienst (Justid)
+Den Haag en thuis
+- route
+Hbo
+32 - 36 uur
+Schaal 10 / €3.496 - €5.535 (bruto)
+ICT, Development en testing
+Solliciteren
+Bewaar vacature: Test engineer
+Print
+Kenmerk: 484, Plaatsingsdatum: 4 december 2026
+Solliciteer voor 4 januari 2027
+Test engineer
+Justitiële informatiedienst (Justid)
+Bewaar vacature: Test engineer
+Solliciteren
+voor 4 januari 2027
+Op deze pagina:
+Dit ga je doen
+Dit krijg je
+Dit bieden we nog meer
+Dit vragen wij
+Hier kom je te werken
+Bijzonderheden
+Over de functiegroep
+Stel gerust je vraag
+Dit ga je doen
+Wil jij jouw interesse in geautomatiseerd testen uitbouwen? Bij ons kun je onder begeleiding van een ervaren collega, doorgroeien van Functioneel tester naar Automated tester.
+Wil je ook bijdragen aan een efficiënte, veilige en betrouwbare informatie-uitwisseling binnen het ministerie van Justitie en Veiligheid? Lees dan snel verder.
+WAT GA JE DOEN?
+Op het gebied van testen hebben we de basis staan en de tools in huis. Denk dan aan Selenium, Specflow en Visual studio tools maar we blijven onszelf ontwikkelen en werken elke dag aan verbeteringen, sneller releases doen, automatiseren of sneller “Live gaan” met onze applicaties.
+Jij bent primair verantwoordelijk voor het functioneel testen. Op dit moment wordt een groot onderhoud en vernieuwing (frond-end angular migratie) van de applicatie gerealiseerd. Hiervoor zijn we de functionele testen aan het omzetten naar automated testen. Jij ondersteunt de automated tester die samen met de development engineers alle geautomatiseerde tests migreert.
+Het Devops team Travel Information Portal (TRIP) hanteert de Agile/Devops methodiek in combinatie met Continuous Delivery Engineering Practices voor het ontwerpen, bouwen, testen en het in productie nemen van applicaties. Samen met je collega’s werk je aan het realiseren van de applicatie en configuratie wijzigingen.
+Concreet betekent dat
+Uitvoeren van de functionele testen en op termijn implementeren van geautomatiseerd testen.
+Standaarden en richtlijnen voor het inrichten en gebruiken van testomgevingen en tooling ontwikkelen;
+Uitvoeren van testen: o.a. het ontwerpen/uitvoeren van de geplande testen, het evalueren van de testplannen, het bijhouden van de voortgang, het inrichten/beheren van de testomgevingen en het verzorgen van testrapportages;
+Coördineren van de gebruikers- en acceptatietesten: voorbereiden van testcasussen, installeren/ontwikkelen van de testomgeving, uitvoeren van de (geautomatiseerde) testen;
+Coördineren van de release/sprint naar productie. Je kan zelfstandig geautomatiseerde testen opstellen en beheren.
+Samen met de collega’s houd je de documentatie, kennisdatabank en het versiebeheer actueel.
+Let op als je gaat solliciteren.
+Wij stellen een aantal vragen om je beter te leren kennen. Je hoeft dus geen sollicitatiebrief te schrijven.
+Dit krijg je
+Schaal 10
+€3.496 - €5.535 (bruto)
+Arbeidsovereenkomst voor onbepaalde tijd
+32 - 36 uur
+Het salaris is gebaseerd op een werkweek van 36 uur.
+Dit bieden we nog meer
+Onze secundaire arbeidsvoorwaarden zijn prima geregeld volgens de CAO Rijk. Wat belangrijke punten op een rij:
+Salarisstappen: jaarlijks stijgt jouw salaris een trede op jouw indiensttredingsdatum tot het maximum van de schaal. Daarnaast zijn er CAO indexeringen. Daardoor kun je op meerdere momenten in het jaar een salarisverhoging krijgen.
+Individueel Keuze Budget: met het IKB, van 16,5% van jouw jaarsalaris, maak jij de keuzes die bij jou passen. Je kunt kiezen voor uitbetaling wanneer jij dat wilt. Ook kun je dit budget omzetten in verlof of besteden aan fiscaal vriendelijke doelen als bijvoorbeeld bedrijfsfitness, het aanschaffen van een fiets, verduurzamen van je woning of jaarlijks een gedeelte van jouw studieschuld bij DUO afbetalen.
+Doorgroeimogelijkheden: in je Fit gesprek (Functioneren, Inzetbaarheid, Talenten) bespreek je jouw wensen en hoe je jouw talenten verder kunt inzetten of verder ontwikkelen. Daarnaast kun je ook bij onze eigen Justid Academy allerlei trainingen volgen.
+Flexibiliteit en Werk-privébalans: een fulltime werkweek is 36 uren en je bent vrij om je werkdagen flexibel in te delen. Ons uitgangspunt is hybride werken waarbij je zeker de kantoordagen vanaf kantoor werkt.
+Vakanties en vrije dagen: je hebt 144 vakantie- en 64 keuzebudget-uren op basis van een 36-urige werkweek. Dat is dus 5,7 werkweek. De 64 keuzebudget uren vervallen niet en je kunt ze sparen (tot een maximum van 3600 uren) voor bijvoorbeeld een vervroegd pensioen.
+Verlof: naast je vakantiedagen zijn er diverse verlofsoorten die (gedeeltelijk) bovenwettelijk vergoed worden. Denk aan ouderschapsverlof, zorgverlof of mantelzorgverlof.
+Pensioen: de inleg bij het ABP is ongeveer 27% van jouw brutojaarloon minus franchise. Hierdoor kun je van een goed pensioen genieten als het zover is.
+Naast de prima secundaire arbeidsvoorwaarden bieden we ook:
+Informele cultuur en inclusieve werkomgeving - Een gedreven en behulpzaam team met korte lijntjes naar leidinggevenden en/of directie. Een rode draad uit gesprekken met nieuwe collega's is dat iedereen zeer behulpzaam is om elkaar te helpen.
+Maatschappelijke opgave - Samen en in verbinding werken we met vele ketenpartners in het Justitie en Veiligheidsdomein aan een veilige samenleving.
+Dit vragen wij
+Je hebt minimaal vijf jaar testervaring en al zijdelings meegekeken met testautomatisering;
+Gedegen kennis van TMAP;
+Je hebt ervaring met Agile (Devops) werken en Azure DevOps;
+Affiniteit met programmeren (C#);
+Bekend met (het inrichten van) geautomatiseerd testen van webapplicatie en backend van applicatie (met Selenium, Playwright en SpecFlow);
+Goede beheersing Nederlands niveau C1 en Engels niveau B2;
+Je hebt een afgeronde HBO opleiding, bij voorkeur richting ICT;
+Het is een pré als je ervaring hebt met: .NET ontwikkelplatform, Visual Studio Professional, Azure Devops (Team Foundation Server), Elastic, Kibana, ELK-Stack, Virtualisatiesoftware en ITIL.
+Mocht je hier nog niet volledig zijn, dan kijken we samen hoe je jezelf hier naartoe kunt ontwikkelen.
+Hier kom je te werken
+Meer over jouw toekomstige plek in de organisatie
+Het DevOps team Trip, waar jij deel van uit gaat maken, bestaat uit de Productowner, 4 Dev-engineers, 2 Ops-engineers en 2 Test-engineers. We hanteren de Agile/DevOps methodiek in combinatie met Continuous Delivery Engineering Practices voor het ontwerpen, bouwen, testen en het in productie nemen van applicaties. Het is een zeer gemengd team qua leeftijden, kennis, interesses en persoonlijkheden. Allen zijn gedreven om een goede kwaliteit af te leveren. De sfeer is te kenmerken als informeel waar een grote mate van vrijheid heerst en waar vragen vrij staat.
+Het team werkt vanuit Den Haag en huis. Woensdag en donderdag is de kantoordag
+De Travel Information Portal (TRIP) is een technische voorziening voor het verzamelen, aanleveren, opslaan en verdere verwerken van reisgegevens waarover de Douane en de Passagiersinformatie-eenheid Nederland (Pi-NL), op basis van hun respectievelijke wettelijke bevoegdheden kunnen beschikken.
+Het DevOpsteam TRIP is onderdeel van het Informatiepunt Bijzondere Opsporingsonderzoeken (IBO). Zij beheren informatiesystemen voor de opsporings- en inlichtingendiensten. Hierbij gaat het om reisgegevens, bankgegevens en telefonie en internet. Samen leveren we een waardevolle bijdrage een efficiënte, veilige en betrouwbare informatie-uitwisseling binnen het ministerie van Justitie en Veiligheid.
+Over Justitiële informatiedienst (Justid)
+Justitiële informatiedienst (Justid)
+Meer dan ooit vraagt de samenleving om betrouwbare informatie en slimme (ICT) oplossingen om Nederland veilig en rechtvaardig te houden.
+De Justitiële informatiedienst (Justid) is dé specialist op het gebied van het ontvangen, verzamelen, verwerken, verrijken, bewaren en verspreiden van strikt vertrouwelijke digitale informatie. We zorgen dat onze partners in met name de strafrecht- migratie- en jeugdketen beschikken over cruciale informatie, op het juiste moment. Daartoe zetten we onze kennis in en werken we dagelijks met grote hoeveelheden data en slimme IT-oplossingen. Het zorgen voor een juiste informatiepositie is immers heel belangrijk. Denk aan informatie over een strafverleden, de geldigheid van een verblijfsvergunning of om slachtoffers van misdrijven te kunnen informeren.
+Met onze ruim 500 professionals in Almelo, Zutphen, Leeuwarden, Den Haag of thuis, werken we aan producten met innovatieve tools en technieken, vanuit deskundigheid en vakmanschap. Zo is ons voortbrengingsproces agile ingericht en werken we continue aan verbetering van onze diensten.
+Op onze website lees je meer over wie we zijn en ook ervaringsverhalen van collega's. Als je meer wilt weten over onze diensten, dan kun je dat lezen in onze Producten- en diensten catalogus.
+Justitiële informatiedienst (Justid)
+Bijzonderheden
+We beginnen met een arbeidsovereenkomst voor een jaar. Bij ongewijzigde omstandigheden en gebleken geschiktheid wordt deze omgezet in onbepaalde tijd.
+Voor deze functie is een uitgebreide screening (AIVD onderzoek) nodig. Je begint pas met de werkzaamheden als de ‘Verklaring van geen bezwaar’ is afgegeven.
+Bij Justid is de voertaal Nederlands.
+Een social media onderzoek kan plaatsvinden.
+Om jou snel duidelijkheid te geven, starten we direct met gesprekken voeren. Hierdoor kan de vacature ook al vóór de sluitingsdatum sluiten. Reageer dus snel.
+Als je (nog) niet aan alle functie-eisen voldoet, voel je dan toch vrij om je interesse kenbaar te maken. Wellicht kunnen we dan samen een opleidingsprogramma opstellen.
+Als je nog niet alle kennis in je bezit hebt, kun je in de aanloopschaal beloond worden.
+Acquisitie kunnen we niet op ingaan.
+Over de functiegroep Senior Medewerker Iv
+Door het Functiegebouw Rijk worden medewerkers en leidinggevenden geholpen bij het maken van resultaat- en ontwikkelafspraken in functioneringsgesprekken en krijgt men inzicht in de loopbaanmogelijkheden binnen de Rijksoverheid.
+Meer informatie op Functiegebouw Rijksoverheid
+Stel gerust je vraag
+Meer informatie over deze vacature
+Inge ter Horst
+vacatures@justid.nl
+0889989000
+Meer informatie over de sollicitatieprocedure
+Inge ter Horst
+vacatures@justid.nl
+0889989000
+Solliciteren
+Justitiële informatiedienst (Justid) nodigt je uit op hun site te solliciteren. Via onderstaande knop verlaat je deze site en ga je direct naar het sollicitatieformulier. Het Rijk hecht waarde aan een diverse en inclusieve organisatie. Werken in divers samengestelde teams maakt ons effectiever, innovatiever en het werk leuker. Eenieder wordt daarom uitgenodigd te solliciteren.
+Solliciteren op externe site
+Relevante vacatures
+Developer Angular en .NET (Den Haag en thuis)
+Justitiële informatiedienst (Justid)
+Den Haag en thuis
+Hbo
+32 - 36 uur
+Schaal 10
+€3.496 - €5.535 (bruto)
+Bekijk de vacature
+senior Java & springboot developer
+Justitiële informatiedienst (Justid)
+Leeuwarden en thuis
+Hbo
+32 - 36 uur
+Schaal 11
+€4.132 - €6.275 (bruto)
+Bekijk de vacature
+Technisch (applicatie) beheerder
+Justitiële informatiedienst (Justid)
+Almelo & thuis
+Hbo
+Mbo
+32 - 36 uur
+Schaal 10
+€3.496 - €5.535 (bruto)
+Bekijk de vacature
+Scroll naar de top van de pagina

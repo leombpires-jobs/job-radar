@@ -1,15 +1,747 @@
 {
- "run_at": "2026-12-04T00:59:09+00:00",
- "duration_s": 988,
+ "run_at": "2026-12-04T02:08:24+00:00",
+ "duration_s": 0,
  "counts": {
-  "active": 6923,
-  "new": 0,
-  "gone": 0,
-  "back": 0,
-  "baseline": 243
+  "active": 6909,
+  "new": 12,
+  "gone": 29,
+  "back": 3,
+  "baseline": 0
  },
- "problems": [],
- "new": [],
- "back": [],
- "gone": []
+ "problems": [
+  "Manpower (50 km): drop - only 50 jobs, usually ~296 - not marking anything gone"
+ ],
+ "new": [
+  {
+   "id": "fce4f4d8d804",
+   "source": "rijksoverheid-ict",
+   "title": "Delivery Manager Agro Klantinteractie en Telecom",
+   "url": "https://www.werkenvoornederland.nl/vacatures/delivery-manager-agro-klantinteractie-en-telecom-DICT-2026-2132",
+   "first_seen": "2026-12-04T02:08:24+00:00",
+   "card": "Delivery Manager Agro Klantinteractie en Telecom\nDienst ICT Uitvoering (DICTU)\nAssen\n36 uur\nSchaal 12\n€4.818 - €7.094 (bruto)\nGepromoveerd, Wo, Hbo, Mbo\nSolliciteer voor 31 december 2026\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 4 december 2026\nDe digitale dienstverlening van de Rijksdienst voor Ondernemend Nederland (RVO) moet betrouwbaar, veilig en toekomstbestendig zijn. Dat vraagt om goede ICT-oplossingen en sterke samenwerking. Als Delivery Manager bij DICTU voer jij de regie over complexe ICT-dienstverlening en de doorontwikkeling va",
+   "hints": {
+    "pay_min": 4818.0,
+    "pay_max": 7094.0,
+    "pay_unit": "month",
+    "pay_month_min": 4818,
+    "pay_month_max": 7094,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "bachelor",
+     "hbo",
+     "master",
+     "mbo",
+     "wo"
+    ]
+   },
+   "agent": {
+    "level": "medior",
+    "diploma": "hbo",
+    "contract": "temporary",
+    "remote": "hybrid",
+    "pay_per": "month",
+    "hours_min": 36,
+    "hours_max": 36,
+    "pay_min": 4818,
+    "pay_max": 7094,
+    "experience_years": 3,
+    "skills": [
+     "Agile",
+     "DevOps",
+     "service level management",
+     "contract management",
+     "financial processes in ICT",
+     "risk management"
+    ],
+    "place": "Assen",
+    "summary": "Delivery Manager steering ICT service delivery and application development for RVO at DICTU in Assen.",
+    "at": "2026-12-04T02:06:00"
+   },
+   "detail_excerpt": "Naar overzicht Delivery Manager Agro Klantinteractie en Telecom Dienst ICT Uitvoering (DICTU) Assen\nGepromoveerd, Wo, Universitair oude stijl, Universitair Master, Hbo, Hbo oude stijl, Hbo bachelor, Wo bachelor, Mbo, Mbo - 4, Mbo - 3, Mbo - 2, Mbo - 1\nSchaal 12 / €4.818 - €7.094 (bruto)\nDienst ICT Uitvoering (DICTU)\nDe digitale dienstverlening van de Rijksdienst voor Ondernemend Nederland (RVO) moet betrouwbaar, veilig en toekomstbestendig zijn. Dat vraagt om goede ICT-oplossingen en sterke samenwerking. Als Delivery Manager bij DIC\nAls Delivery Manager ben je verantwoordelijk voor de dienstverlening en doorontwikkeling van een portfolio aan applicaties voor RVO. Je verbindt de klant, DevOps-teams, het management en andere betrokkenen. Je bewaakt af\nJe opereert vooral op tactisch niveau en schakelt met management en stakeholders. Je maakt afspraken over dienstverlening en doorontwikkeling en stuurt op kwaliteit, kosten en resultaten. Je signaleert ontwikkelingen en \nRegie op dienstverlening en klantrelaties: je bent eerste aanspreekpunt voor RVO en bespreekt dienstverlening, contracten, resultaten en toekomstige ontwikkelingen. Je onderhandelt over afspraken en creëert draagvlak bij"
+  },
+  {
+   "id": "675114cab4dd",
+   "source": "rijksoverheid-ict",
+   "title": "Test engineer",
+   "url": "https://www.werkenvoornederland.nl/vacatures/test-engineer-JUID-2026-7888",
+   "first_seen": "2026-12-04T02:08:24+00:00",
+   "card": "Test engineer\nJustitiële informatiedienst (Justid)\nDen Haag en thuis\n32 - 36 uur\nSchaal 10\n€3.496 - €5.535 (bruto)\nHbo\nSolliciteer voor 4 januari 2027\nArbeidsovereenkomst voor onbepaalde tijd\nVacature\nPlaatsingsdatum: 4 december 2026\nWil jij jouw interesse in geautomatiseerd testen uitbouwen? Bij ons kun je onder begeleiding van een ervaren collega, doorgroeien van Functioneel tester naar Automated tester. Wil je ook bijdragen aan een efficiënte, veilige en betrouwbare informatie-uitwisseling binnen het ministerie van...\nBekijk vacature\nBewaar vacature: Test engineer",
+   "hints": {
+    "pay_min": 3496.0,
+    "pay_max": 5535.0,
+    "pay_unit": "month",
+    "pay_month_min": 3496,
+    "pay_month_max": 5535,
+    "hours": 36,
+    "posting_lang": "nl",
+    "track": "dev",
+    "edu": [
+     "hbo",
+     "mbo"
+    ]
+   },
+   "agent": {
+    "level": "senior",
+    "dutch": "required",
+    "english": "required",
+    "diploma": "hbo",
+    "contract": "permanent",
+    "remote": "hybrid",
+    "pay_per": "month",
+    "hours_min": 32,
+    "hours_max": 36,
+    "pay_min": 3496,
+    "pay_max": 5535,
+    "experience_years": 5,
+    "schedule": [
+     "flexible"
+    ],
+    "skills": [
+     "C#",
+     "Selenium",
+     "Playwright",
+     "SpecFlow",
+     "TMAP",
+     "Azure DevOps"
+    ],
+    "place": "Den Haag",
+    "diploma_field": "ICT preferred",
+    "summary": "Functional tester moving toward automated testing on a DevOps team for the Justid travel information portal (Ministry of Justice and Security), 32-36 hours per week.",
+    "at": "2026-12-04T02:06:00"
+   },
+   "detail_excerpt": "Naar overzicht Test engineer Justitiële informatiedienst (Justid) Den Haag en thuis\nSchaal 10 / €3.496 - €5.535 (bruto)\nJustitiële informatiedienst (Justid)\nHet Devops team Travel Information Portal (TRIP) hanteert de Agile/Devops methodiek in combinatie met Continuous Delivery Engineering Practices voor het ontwerpen, bouwen, testen en het in productie nemen van applicaties\n€3.496 - €5.535 (bruto)\nHet salaris is gebaseerd op een werkweek van 36 uur.\nSalarisstappen: jaarlijks stijgt jouw salaris een trede op jouw indiensttredingsdatum tot het maximum van de schaal. Daarnaast zijn er CAO indexeringen. Daardoor kun je op meerdere momenten in het jaar een salarisverhogi\nIndividueel Keuze Budget: met het IKB, van 16,5% van jouw jaarsalaris, maak jij de keuzes die bij jou passen. Je kunt kiezen voor uitbetaling wanneer jij dat wilt. Ook kun je dit budget omzetten in verlof of besteden aan\nFlexibiliteit en Werk-privébalans: een fulltime werkweek is 36 uren en je bent vrij om je werkdagen flexibel in te delen. Ons uitgangspunt is hybride werken waarbij je zeker de kantoordagen vanaf kantoor werkt."
+  },
+  {
+   "id": "a6d52192eb00",
+   "source": "rijksoverheid-ict",
+   "title": "Directeur Veiligheidsregio's, Crisisbeheersing en Meldkamer (VCM)",
+   "url": "https://www.werkenvoornederland.nl/vacatures/directeur-veiligheidsregio-s-crisisbeheersing-en-meldkamer-vcm-JUSB-2026-6979",
+   "first_seen": "2026-12-04T02:08:24+00:00",
+   "card": "Directeur Veiligheidsregio's, Crisisbeheersing en Meldkamer (VCM)\nMinisterie van Justitie en Veiligheid\nDen Haag\n36 uur\nSchaal 17\n€8.505 - €11.334 (bruto)\nWo\nSolliciteer voor 18 december 2026 Nog 14 dagen\nArbeidsovereenkomst voor onbepaalde tijd\nVacature\nPlaatsingsdatum: 4 december 2026\nOf het nu gaat om een grootschalige infectieziekte, elektriciteitsuitval, een digitale dreiging of brandbestrijding: veiligheidsregio’s, meldkamers, brandweer, politie en andere crisispartners zorgen ervoor dat Nederland voorbereid is op de rampen en crises van vandaag en morgen. Als directeur VCM draag...\nBeki",
+   "hints": {
+    "pay_min": 8505.0,
+    "pay_max": 11334.0,
+    "pay_unit": "month",
+    "pay_month_min": 8505,
+    "pay_month_max": 11334,
+    "posting_lang": "nl",
+    "track": "?",
+    "edu": [
+     "wo"
+    ]
+   },
+   "agent": {
+    "level": "senior",
+    "diploma": "wo",
+    "contract": "permanent",
+    "remote": "hybrid",
+    "hours_min": 36,
+    "hours_max": 36,
+    "pay_min": 8505,
+    "pay_max": 11334,
+    "place": "Den Haag",
+    "summary": "Director of crisis management and emergency control rooms (VCM) at the Ministry of Justice and Security, leading national crisis-preparedness policy with safety regions and police.",
+    "pay_per": "month",
+    "at": "2026-12-04T02:06:00"
+   },
+   "detail_excerpt": "Naar overzicht Directeur Veiligheidsregio's, Crisisbeheersing en Meldkamer (VCM) Ministerie van Justitie en Veiligheid Den Haag\nSchaal 17 / €8.505 - €11.334 (bruto)\nAls directeur VCM draag je bij aan de maatschappelijke opgave om de weerbaarheid van Nederland bij rampen en crises te versterken, in een tijd waarin dreigingen vaker en gelijktijdig optreden. Je verbindt de landelijke s\nDe opgaven richten zich op de versterking en doorontwikkeling van de crisisbeheersing in Nederland en Caribisch Nederland en op moderne informatievoorziening voor openbare orde en hulpdiensten. Belangrijke vraagstukken z\nOok werk je aan betrouwbare landelijke informatievoorzieningen. Samen met publieke en private partners zorg je voor goede communicatie tussen hulpverleners bij incidenten, rampen en crises, een goede bereikbaarheid van h\nHet politiek-bestuurlijke en maatschappelijke speelveld is volop in beweging. Grote veranderingen staan op de agenda bij de brandweer en er wordt gewerkt aan de verdere ontwikkeling van de Wet veiligheidsregio’s, de mode\nDaarnaast draag je bij aan de meldkamer van de toekomst binnen de Landelijke Meldkamer Samenwerking (LMS) en aan de verdere ontwikkeling van onder meer 112, de militair-civiele waarschuwingsketen, NL-Alert en netcentrisc\n€8.505 - €11.334 (bruto)"
+  },
+  {
+   "id": "634dcd447cb0",
+   "source": "rijksoverheid-ict",
+   "title": "Privacy Officer HDBV JenV",
+   "url": "https://www.werkenvoornederland.nl/vacatures/privacy-officer-hdbv-jenv-JUSB-2026-2944",
+   "first_seen": "2026-12-04T02:08:24+00:00",
+   "card": "Privacy Officer HDBV JenV\nMinisterie van Justitie en Veiligheid\nDen Haag\n32 - 36 uur\nSchaal 12\n€4.818 - €7.094 (bruto)\nWo, Hbo\nSolliciteer voor 18 december 2026 Nog 14 dagen\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 4 december 2026\nBinnen de Hoofddirectie Bedrijfsvoering (HDBV) van het Bestuursdepartement van het Ministerie van Jusitie en Veiligheid zet jij je in voor verantwoord en toekomstbestendig digitaliseren. Je vertaalt privacywet- en regelgeving naar oplossingen, houdt overzicht in een complexe omgeving en helpt teams...\nBekijk vac",
+   "hints": {
+    "pay_min": 4818.0,
+    "pay_max": 7094.0,
+    "pay_unit": "month",
+    "pay_month_min": 4818,
+    "pay_month_max": 7094,
+    "hours": 36,
+    "posting_lang": "nl",
+    "track": "?",
+    "shifts": true,
+    "edu": [
+     "hbo",
+     "master",
+     "wo"
+    ]
+   },
+   "agent": {
+    "diploma": "hbo",
+    "contract": "temporary",
+    "hours_min": 32,
+    "hours_max": 36,
+    "pay_min": 4818,
+    "pay_max": 7094,
+    "skills": [
+     "AVG (GDPR) practice",
+     "DPIA",
+     "processor agreements",
+     "privacy by design and by default",
+     "data breach handling",
+     "register of processing activities"
+    ],
+    "place": "Den Haag",
+    "diploma_field": "Rechten, Bestuurskunde, Informatiekunde or similar (preferre",
+    "summary": "Privacy officer advising the HDBV JenV department on GDPR compliance and privacy in digital projects, at the Dutch Ministry of Justice and Security.",
+    "pay_per": "month",
+    "at": "2026-12-04T02:06:00"
+   },
+   "detail_excerpt": "Naar overzicht Privacy Officer HDBV JenV Ministerie van Justitie en Veiligheid Den Haag\nUniversitair Master, Hbo\nSchaal 12 / €4.818 - €7.094 (bruto)\nBinnen de Hoofddirectie Bedrijfsvoering (HDBV) van het Bestuursdepartement van het Ministerie van Jusitie en Veiligheid zet jij je in voor verantwoord en toekomstbestendig digitaliseren. Je vertaalt privacywet- en regelg\nVanuit de concernrol adviseer je het HDBV-cluster en ondersteun je meerdere directies, en waar relevant ook over JenV-brede vraagstukken. Je bent het eerstelijns aanspreekpunt voor de Algemene Verordening Gegevensbescher\nOp dit moment wordt de rol tijdelijk ingevuld door een externe collega. We plannen bewust een periode van overlap tussen de lopende inhuur en jouw start, zodat je een zorgvuldige overdracht krijgt, lopende dossiers en pr\n• Bijdragen aan continue verbetering van privacy-werkwijzen en dienstverlening richting de uitvoeringsorganisaties.\n€4.818 - €7.094 (bruto)\nHet salaris is gebaseerd op een werkweek van 36 uur.\nNaast het salaris ontvang je een Individueel Keuzebudget (IKB). Het IKB bestaat uit geld (16,50% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorw"
+  },
+  {
+   "id": "ab7d72403bff",
+   "source": "magnet-ict",
+   "title": "Core Data Engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1121410/core-data-engineer",
+   "first_seen": "2026-12-04T02:08:24+00:00",
+   "card": "Flow Traders\nFinancieel & Banken\n•\n375 medewerkers\nCore Data Engineer\nAmsterdam\n5 - 25 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
+   "hints": {
+    "posting_lang": "en",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "bachelor",
+     "hbo",
+     "master",
+     "wo"
+    ],
+    "exp_years": 5
+   },
+   "agent": {
+    "level": "senior",
+    "english": "required",
+    "diploma": "hbo",
+    "experience_years": 5,
+    "skills": [
+     "Python",
+     "SQL",
+     "data modelling",
+     "data quality checks",
+     "version control",
+     "big data solutions"
+    ],
+    "place": "Amsterdam",
+    "summary": "Own the end-to-end lifecycle of Flow Traders' core data products (security master, ETF compositions, market and trade data), building automated pipelines and quality checks.",
+    "at": "2026-12-04T02:06:00"
+   },
+   "detail_excerpt": "Alle foto’s bekijken Flow Traders Financieel & Banken 375 werknemers\nOpleidingsniveau\nHBO of WO bachelor\nEngels (Vloeiend)\nFlow Traders is looking for a Core Data Engineer to own the end-to-end lifecycle of our most fundamental data products, including our Security Master; our reconciled ETF Compositions; high-resolution historical market da\nAnalytics or data engineering experience, ideally at a startup or scale-up through a growth phase\nStrong data modelling and data quality practice: tests, contracts, lineage, observability in production\nStrong proficiency in Python (ideally familiarity with another statically-typed language)\nOver 5 years experience working in data engineering\nExperience with financial data: prices, market data, transactions, instruments\nExperience with a modern cloud data stack, such as Spark or Databricks, dbt, a cloud warehouse, and orchestration\nExperience with Airflow, Kafka, and GCP (esp. GKE, Dataproc, and Big Query), strongly preferred\nExperience with Polars, Pandas, Spark, Apache Beam, Apache NiFi\nExperience at a trading firm, systematic fund, brokerage, crypto exchange or market data company\nOn-call or incident response experience"
+  },
+  {
+   "id": "e5e69d685042",
+   "source": "magnet-ict",
+   "title": "Technisch web analist",
+   "url": "https://magnet.me/nl-NL/vacature/1121404/technisch-web-analist",
+   "first_seen": "2026-12-04T02:08:24+00:00",
+   "card": "De Mandemakers Group\nRetail\n•\n5.500 medewerkers\nTechnisch web analist\nWaalwijk\n4 - 8 jaar ervaring\nHBO\n€ 4.500 - € 6.000 per maand\nLiken\nSolliciteren",
+   "hints": {
+    "pay_min": 4500.0,
+    "pay_max": 6000.0,
+    "pay_unit": "month",
+    "pay_month_min": 4500,
+    "pay_month_max": 6000,
+    "hours": 40,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "hbo"
+    ],
+    "exp_years": 8
+   },
+   "agent": {
+    "level": "medior",
+    "dutch": "required",
+    "diploma": "hbo",
+    "remote": "hybrid",
+    "pay_per": "month",
+    "hours_min": 32,
+    "hours_max": 40,
+    "pay_min": 4500,
+    "pay_max": 6000,
+    "experience_years": 4,
+    "schedule": [
+     "flexible"
+    ],
+    "skills": [
+     "Google Tag Manager",
+     "Server-side tagging",
+     "GA4",
+     "SQL",
+     "Google BigQuery",
+     "Looker Studio"
+    ],
+    "place": "Waalwijk",
+    "summary": "Technical web analyst building a central data layer and server-side tagging for De Mandemakers Group's brands at its HQ in Waalwijk.",
+    "at": "2026-12-04T02:06:00"
+   },
+   "detail_excerpt": "De Mandemakers Group Retail 5.500 werknemers Technisch web analist\n€ 4.500 - € 6.000 per maand\nOpleidingsniveau\nNederlands (Vloeiend)\nEen goed salaris\nEen goed salaris afhankelijk van je werkervaring.\nReiskostenvergoeding\nEen reiskostenvergoeding van €0,23 per kilometer of vergoeding voor het openbaar vervoer.\nFlexibele werktijden (je start tussen 7.00 - 9.00 uur en eindigt tussen 16.00 - 18.00 uur).\nEen salaris tussen € 4.500 en € 6.000 per maand, afhankelijk van je kennis en ervaring\nFlexibele werktijden en hybride werken, inclusief ingerichte thuiswerkplek\nBeschik je over HBO werk- en denkniveau\nHeb je minimaal 4 tot 8 jaar ervaring in een soortgelijke technische marketing/web-analytics rol\nHeb je diepgaande, hands-on ervaring met Google Tag Manager (GTM), Server-Side Tagging (sGTM) en GA4\nHeb je ruime ervaring met het inrichten van datalayers en het schrijven van SQL-queries\nHeb je ervaring met of kennis van Google BigQuery en visualisatietools zoals Looker Studio\nFor this vacancy it is required to speak and write fluently Dutch."
+  },
+  {
+   "id": "5769fcf528bf",
+   "source": "magnet-ict",
+   "title": "Cybersecurity & Netwerk engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1121391/cybersecurity---netwerk-engineer",
+   "first_seen": "2026-12-04T02:08:24+00:00",
+   "card": "Royal IHC\nMaritiem\n•\n2.999 medewerkers\nCybersecurity & Netwerk engineer\nKinderdijk\n2 - 5 jaar ervaring\nHBO of WO\n€ 3.558 - € 5.324 per maand\nLiken\nSolliciteren",
+   "hints": {
+    "pay_min": 3558.0,
+    "pay_max": 5324.0,
+    "pay_unit": "month",
+    "pay_month_min": 3558,
+    "pay_month_max": 5324,
+    "posting_lang": "nl",
+    "track": "dev",
+    "edu": [
+     "hbo",
+     "wo"
+    ],
+    "exp_years": 5
+   },
+   "agent": {
+    "level": "medior",
+    "dutch": "required",
+    "english": "required",
+    "diploma": "hbo",
+    "remote": "hybrid",
+    "pay_per": "month",
+    "pay_min": 3558,
+    "pay_max": 5324,
+    "experience_years": 2,
+    "skills": [
+     "Cisco",
+     "FortiGate",
+     "Stratix",
+     "VMware ESXi",
+     "SIEM",
+     "scripting languages"
+    ],
+    "place": "Kinderdijk",
+    "diploma_field": "ICT, Computer Engineering or similar technical field",
+    "summary": "Cybersecurity and network engineer securing ship networks and automation systems at Royal IHC in Kinderdijk.",
+    "at": "2026-12-04T02:06:00"
+   },
+   "detail_excerpt": "Alle foto’s bekijken Royal IHC Maritiem 2.999 werknemers\n€ 3.558 - € 5.324 per maand\nOpleidingsniveau\nTaalvereisten\nEngels (Vloeiend)\nNederlands (Vloeiend)\nJe begeleidt projectteams gedurende het hele proces, van engineering en implementatie tot testen, en draagt actief bij aan een cultuur waarin cybersecurity vanzelfsprekend onderdeel is van het engineeringproces.\nOntwerpen en onderhouden van de cybersecurityarchitectuur en zorgen dat deze voldoet aan relevante industriestandaarden, zoals IEC 62443.\nEen afgeronde hbo- of wo-opleiding in ICT, Computer Engineering of een vergelijkbare technische richting.\nEnkele jaren relevante werkervaring als Network Engineer en/of Cybersecurity Specialist.\nErvaring met virtualisatieplatformen zoals VMware ESXi.\nUitstekende communicatieve vaardigheden in zowel het Nederlands als Engels, mondeling en schriftelijk.\nEen bruto maandsalaris tussen € 3.558,- en € 5.324,- plus 8% vakantiegeld, op basis van een fulltime werkweek.\nEen goede werk-privébalans met 40 vakantiedagen bij een fulltime dienstverband en de mogelijkheid om aanvullend verlof te kopen of verkopen.\nEen reiskostenvergoeding van € 0,21 per kilometer en een netto thuiswerkvergoeding van € 2,45 per dag."
+  },
+  {
+   "id": "33525d67c715",
+   "source": "magnet-ict",
+   "title": "Azure DevOps Engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1121388/azure-devops-engineer",
+   "first_seen": "2026-12-04T02:08:24+00:00",
+   "card": "OGD ict-diensten\nICT\n•\n1.400 medewerkers\nAzure DevOps Engineer\nAmsterdam\n2 - 25 jaar ervaring\nHBO\nLiken\nSolliciteren",
+   "hints": {
+    "pay_min": 5450.0,
+    "pay_max": 5450.0,
+    "pay_unit": "month",
+    "pay_month_min": 5450,
+    "pay_month_max": 5450,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "hbo"
+    ],
+    "exp_years": 2
+   },
+   "agent": {
+    "level": "medior",
+    "dutch": "required",
+    "english": "required",
+    "diploma": "hbo",
+    "contract": "temporary",
+    "remote": "hybrid",
+    "pay_per": "month",
+    "hours_min": 40,
+    "hours_max": 40,
+    "pay_max": 5450,
+    "experience_years": 2,
+    "schedule": [
+     "irregular"
+    ],
+    "skills": [
+     "Azure",
+     "Entra ID",
+     "PowerShell",
+     "Bicep",
+     "Azure DevOps",
+     "AZ-104 certificate"
+    ],
+    "place": "Amsterdam",
+    "summary": "Manage and automate a complex Microsoft Azure environment for a large client, with DevOps pipelines and on-call duty, hybrid in Amsterdam.",
+    "at": "2026-12-04T02:06:00"
+   },
+   "detail_excerpt": "Alle foto’s bekijken OGD ict-diensten ICT 1.400 werknemers\nOpleidingsniveau\nTaalvereisten\nEngels (Vloeiend)\nNederlands (Vloeiend)\nAls Azure DevOps Engineer werk je aan het beheer én de verdere ontwikkeling van een complexe Microsoft Azure-omgeving bij onze grootste klant in Amsterdam. Je combineert operationele verantwoordelijkheid met engineering:\n2 jaar ervaring\nwerken met Azure-diensten op het gebied van Compute en Networking;\nautomatiseren van infrastructuur en beheerwerkzaamheden met PowerShell en Bicep;\nwerken met infrastructuur die zowel cloudomgevingen als datacentercomponenten omvat.\nWe zoeken beheerders die goed willen zijn in hun vak en iedere dag beter willen worden. Je legt de lat hoog, neemt verantwoordelijkheid en streeft naar betrouwbare dienstverlening. Je leert snel, gebruikt feedback en com\nHet huidige DevOps team bestaat uit 5 engineers. De samenwerkvorm is hybride, twee dagen in de week werk je op kantoor van de klant in Amsterdam, waarvan één dag (elke woensdag) een verplichte samenwerkdag van het team i\nminimaal twee jaar aantoonbare relevante werkervaring binnen beheer;\nminimaal hbo-denk- en werkniveau;\ngoede beheersing van zowel de Nederlandse als Engelse taal;\nbereidheid om mee te draaien in piketdiensten;"
+  },
+  {
+   "id": "2384b7ca7242",
+   "source": "magnet-ict",
+   "title": "Modern Workplace Engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1121387/modern-workplace-engineer",
+   "first_seen": "2026-12-04T02:08:24+00:00",
+   "card": "OGD ict-diensten\nICT\n•\n1.400 medewerkers\nModern Workplace Engineer\nAmsterdam\n2 - 25 jaar ervaring\nHBO\nLiken\nSolliciteren",
+   "hints": {
+    "pay_min": 5450.0,
+    "pay_max": 5450.0,
+    "pay_unit": "month",
+    "pay_month_min": 5450,
+    "pay_month_max": 5450,
+    "posting_lang": "nl",
+    "track": "dev",
+    "edu": [
+     "hbo"
+    ]
+   },
+   "agent": {
+    "level": "medior",
+    "dutch": "required",
+    "english": "required",
+    "diploma": "hbo",
+    "contract": "temporary",
+    "remote": "hybrid",
+    "pay_per": "month",
+    "hours_min": 40,
+    "hours_max": 40,
+    "pay_max": 5450,
+    "experience_years": 2,
+    "schedule": [
+     "irregular"
+    ],
+    "skills": [
+     "Microsoft Intune",
+     "Microsoft 365",
+     "Entra ID",
+     "Azure Virtual Desktop",
+     "PowerShell",
+     "Lifecycle Management"
+    ],
+    "place": "Amsterdam",
+    "summary": "Full-time Microsoft workplace engineer managing Intune, M365, Entra ID and Azure Virtual Desktop for a large client in Amsterdam, with on-call duty.",
+    "at": "2026-12-04T02:06:00"
+   },
+   "detail_excerpt": "Alle foto’s bekijken OGD ict-diensten ICT 1.400 werknemers\nOpleidingsniveau\nTaalvereisten\nEngels (Vloeiend)\nNederlands (Vloeiend)\nWe zoeken beheerders die goed willen zijn in hun vak en iedere dag beter willen worden. Je legt de lat hoog, neemt verantwoordelijkheid en streeft naar betrouwbare dienstverlening. Je leert snel, gebruikt feedback en com\nHet huidige DevOps team bestaat uit 5 engineers. De samenwerkvorm is hybride, twee dagen in de week werk je op kantoor van de klant in Amsterdam, waarvan één dag (elke woensdag) een verplichte samenwerkdag van het team i\nminimaal twee jaar aantoonbare relevante werkervaring binnen beheer;\nminimaal hbo werk- en denkniveau;\ngoede beheersing van zowel de Nederlandse als Engelse taal;\nbereidheid om mee te draaien in piketdiensten;\nruime ervaring met Microsoft 365 en Entra ID binnen een complexe enterprise omgeving;\nruime praktijkervaring met Microsoft Intune, waaronder beheer, deployments en troubleshooting;\nervaring met het beheren en troubleshooten van Azure Virtual Desktop;\nervaring met Lifecycle Management;\neen salaris dat op kan lopen tot €5.450,- euro per maand (afhankelijk van je kennis en ervaring);\neen jaarcontract en de intentie om dit na een jaar te verlengen voor onbepaalde tijd;"
+  },
+  {
+   "id": "e4c526cbce75",
+   "source": "gamesjobsdirect-nl",
+   "title": "Graphics Programmer",
+   "url": "https://www.gamesjobsdirect.com/job/sony-interactive-entertainment/graphics-programmer/363685",
+   "first_seen": "2026-12-04T02:08:24+00:00",
+   "card": "Graphics Programmer\nNETHERLANDS, NETHERLANDSSONY INTERACTIVE ENTERTAINMENTPROGRAMMING\nWhy Sony Interactive Entertainment?Sony Interactive Entertainment isn't just the Best Place to Play - it's also the Best Place to Work. Sony Interactive Entertainment (SIE) is the company behind the PlayStation brand. As a subsidiary of Son...\nPosted - 14 Oct 2026\nVIEW & APPLY\nSHORTLIST",
+   "hints": {
+    "track": "dev"
+   }
+  },
+  {
+   "id": "398b84259992",
+   "source": "gamesjobsdirect-nl",
+   "title": "Senior Optimization Programmer",
+   "url": "https://www.gamesjobsdirect.com/job/sony-interactive-entertainment/senior-optimization-programmer/366854",
+   "first_seen": "2026-12-04T02:08:24+00:00",
+   "card": "Senior Optimization Programmer\nNETHERLANDS, NETHERLANDSSONY INTERACTIVE ENTERTAINMENTPROGRAMMING\nWhy Sony Interactive Entertainment?Sony Interactive Entertainment isn't just the Best Place to Play - it's also the Best Place to Work. Sony Interactive Entertainment (SIE) is the company behind the PlayStation brand. As a subsidiary of Son...\nPosted - 14 Nov 2026\nVIEW & APPLY\nSHORTLIST",
+   "hints": {
+    "track": "dev",
+    "senior": true
+   }
+  },
+  {
+   "id": "7d16e23bbd1c",
+   "source": "gamesjobsdirect-nl",
+   "title": "Sr. Account Manager (Benelux)",
+   "url": "https://www.gamesjobsdirect.com/job/netflix-game-studio/sr-account-manager-benelux/364105",
+   "first_seen": "2026-12-04T02:08:24+00:00",
+   "card": "Sr. Account Manager (Benelux)\nAMSTERDAM, NETHERLANDSNETFLIX GAME STUDIOOPERATIONS\nNetflix is one of the world's leading entertainment services, with over 300 million paid memberships in over 190 countries enjoying TV series, films and games across a wide variety of genres and languages. Members can play, pause and resume...\nPosted - 16 Oct 2026\nVIEW & APPLY\nSHORTLIST",
+   "hints": {
+    "track": "?"
+   }
+  }
+ ],
+ "back": [
+  {
+   "id": "b9429b1345f0",
+   "source": "academictransfer-bioinf",
+   "title": "PhD in Audio Machine Learning for Low-Tech Hardware (Bioacoustic Permacomputing)",
+   "url": "https://www.academictransfer.com/en/jobs/365870/phd-in-audio-machine-learning-for-low-tech-hardware-bioacoustic-permacomputing/",
+   "first_seen": "2026-11-30T02:10:32+00:00",
+   "card": "PhD in Audio Machine Learning for Low-Tech Hardware (Bioacoustic Permacomputing)\nWe are looking for a PhD candidate to study at the intersection of machine learning*, the sounds of wildlife (“bioacoustics”), and low-tech hardware. Deep learning for audio can achieve useful things, such as identifying birds and other animals from their sou…\nDeadline 18 Dec ’26\nPublished 26 Nov ’26\nLeiden\nLeiden University",
+   "hints": {
+    "track": "stepup",
+    "edu": [
+     "phd"
+    ]
+   }
+  },
+  {
+   "id": "a40a3a2976de",
+   "source": "rijksoverheid-ict",
+   "title": "Directiesecretaris MT CTO Office",
+   "url": "https://www.werkenvoornederland.nl/vacatures/directiesecretaris-mt-cto-office-BD-2026-6766",
+   "first_seen": "2026-12-03T06:41:02+00:00",
+   "card": "Directiesecretaris MT CTO Office\nBelastingdienst\nApeldoorn\n32 - 36 uur\nSchaal 13\n€5.353 - €7.956 (bruto)\nWo\nSolliciteer voor 24 december 2026\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 4 december 2026\nWil jij werken op het snijvlak van technologie, bestuur en besluitvorming? Als directiesecretaris CTO Office in Apeldoorn ondersteun je het managementteam van het CTO Office van de Belastingdienst, Douane en Toeslagen. Je werkt aan belangrijke organisatorische en beleidsmatige vraagstukken binnen...\nBekijk vacature\nBewaar vacature: Directiesec",
+   "hints": {
+    "pay_min": 5353.0,
+    "pay_max": 7956.0,
+    "pay_unit": "month",
+    "pay_month_min": 5353,
+    "pay_month_max": 7956,
+    "hours": 36,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "hbo",
+     "wo"
+    ]
+   },
+   "agent": {
+    "diploma": "wo",
+    "contract": "temporary",
+    "pay_per": "month",
+    "hours_min": 32,
+    "hours_max": 36,
+    "pay_min": 5353,
+    "pay_max": 7956,
+    "skills": [
+     "analyseren",
+     "netwerken",
+     "omgevingsbewustzijn",
+     "organisatiesensitiviteit",
+     "plannen en organiseren"
+    ],
+    "place": "Apeldoorn",
+    "summary": "Directiesecretaris supporting the management team of the CTO Office at the Belastingdienst's ICT directorate.",
+    "at": "2026-12-03T10:20:59"
+   },
+   "detail_excerpt": "Naar overzicht Directiesecretaris MT CTO Office Belastingdienst Apeldoorn\nSchaal 13 / €5.353 - €7.956 (bruto)\nBelastingdienst\nWil jij werken op het snijvlak van technologie, bestuur en besluitvorming? Als directiesecretaris CTO Office in Apeldoorn ondersteun je het managementteam van het CTO Office van de Belastingdienst, Douane en Toeslagen. J\nDit doe je bij de Belastingdienst\nDe Directie Informatievoorziening zorgt voor de ICT-systemen en diensten van de Belastingdienst, Douane en Toeslagen. Binnen deze directie geven de Chief Technology Officer en het CTO Office richting aan het gebruik van \nAls directiesecretaris ondersteun je het managementteam van het CTO Office en ben je het eerste aanspreekpunt voor managementzaken. Je bereidt vergaderingen voor, stelt agenda's op en bewaakt besluiten en actiepunten. Oo\nje direct bijdraagt aan belangrijke keuzes over technologie binnen de Belastingdienst, Douane en Toeslagen\nje samenwerkt met bestuurders, afdelingshoofden, adviseurs en andere betrokkenen binnen en buiten de organisatie\nje binnen de Belastingdienst ruimte krijgt om jezelf verder te ontwikkelen en door te groeien"
+  },
+  {
+   "id": "88d08e6c1fbf",
+   "source": "rijksoverheid-ict",
+   "title": "Informatie Manager Lucht & Training IT",
+   "url": "https://www.werkenvoornederland.nl/vacatures/informatie-manager-lucht-training-it-DEF-2026-6284",
+   "first_seen": "2026-11-30T02:10:32+00:00",
+   "card": "Informatie Manager Lucht & Training IT\nMinisterie van Defensie\nUtrecht\n38 uur\nSchaal 10\n€3.913 - €6.244 (bruto)\nHbo\nSolliciteer voor 11 december 2026 Nog 7 dagen\nTijdelijke aanstelling\nVacature\nPlaatsingsdatum: 20 november 2026\nWerken bij het ministerie Defensie, maar niet als militair? Als je kiest voor een baan bij Defensie, dan kies je voor maatschappelijk relevant werk. Je draagt echt iets bij aan een veilig Nederland. Naast 44.500 beroepsmilitairen en 8.500 reservisten werken...\nBekijk vacature\nBewaar vacature: Informatie Manager Lucht & Training IT",
+   "hints": {
+    "pay_min": 3913.0,
+    "pay_max": 6244.0,
+    "pay_unit": "month",
+    "pay_month_min": 3913,
+    "pay_month_max": 6244,
+    "track": "?",
+    "edu": [
+     "hbo"
+    ]
+   }
+  }
+ ],
+ "gone": [
+  {
+   "id": "5b39b3305ab4",
+   "source": "gamesjobsdirect-nl",
+   "title": "Counsel, Privacy and Data Security (EMEA)",
+   "url": "https://www.gamesjobsdirect.com/job/netflix-game-studio/counsel-privacy-and-data-security-emea/367107",
+   "first_seen": "2026-12-04T00:59:09+00:00"
+  },
+  {
+   "id": "1bc1180a3be7",
+   "source": "gamesjobsdirect-nl",
+   "title": "Manager, Marketing Partnerships Creative Production, EMEA",
+   "url": "https://www.gamesjobsdirect.com/job/netflix-game-studio/manager-marketing-partnerships-creative-production-emea/367343",
+   "first_seen": "2026-12-04T00:59:09+00:00"
+  },
+  {
+   "id": "49f1f22e06f8",
+   "source": "gamesjobsdirect-nl",
+   "title": "Specialist, Marketing Partnerships Creative Production, EMEA",
+   "url": "https://www.gamesjobsdirect.com/job/netflix-game-studio/specialist-marketing-partnerships-creative-production-emea/367344",
+   "first_seen": "2026-12-04T00:59:09+00:00"
+  },
+  {
+   "id": "c6cd40876037",
+   "source": "adecco",
+   "title": "Medewerker planning",
+   "url": "https://www.adecco.com/nl-nl/vacature/medewerker-planning-zwolle/jn-0035036",
+   "first_seen": "2026-12-03T22:28:15+00:00"
+  },
+  {
+   "id": "64a303b9eb3b",
+   "source": "rijksoverheid-ict",
+   "title": "Product Owner Web & App Services",
+   "url": "https://www.werkenvoornederland.nl/vacatures/product-owner-web-app-services-DICT-2026-4315",
+   "first_seen": "2026-12-03T06:41:02+00:00"
+  },
+  {
+   "id": "721bb329a367",
+   "source": "magnet-ict",
+   "title": "Cloud Software Developer - Team Oase",
+   "url": "https://magnet.me/nl-NL/vacature/1119902/cloud-software-developer---team-oase",
+   "first_seen": "2026-12-01T22:21:36+00:00"
+  },
+  {
+   "id": "4f820518d15d",
+   "source": "magnet-ict",
+   "title": "Business analist",
+   "url": "https://magnet.me/nl-NL/vacature/1119611/business-analist",
+   "first_seen": "2026-11-30T21:16:29+00:00"
+  },
+  {
+   "id": "9c1aa0dcdb18",
+   "source": "magnet-ict",
+   "title": "Mendix Developer",
+   "url": "https://magnet.me/nl-NL/vacature/1119604/mendix-developer",
+   "first_seen": "2026-11-30T21:16:29+00:00"
+  },
+  {
+   "id": "11faeb4a81e1",
+   "source": "rijksoverheid-ict",
+   "title": "Senior Ketenbeheerder - Toegangsvoorzieningen en Wallet",
+   "url": "https://www.werkenvoornederland.nl/vacatures/senior-ketenbeheerder-toegangsvoorzieningen-en-wallet-LOG-2026-8375",
+   "first_seen": "2026-11-30T21:16:29+00:00"
+  },
+  {
+   "id": "cc3a5cf44405",
+   "source": "rijksoverheid-ict",
+   "title": "Business Architect",
+   "url": "https://www.werkenvoornederland.nl/vacatures/business-architect-KLU-2026-7635",
+   "first_seen": "2026-11-30T10:22:56+00:00"
+  },
+  {
+   "id": "61312d616303",
+   "source": "rijksoverheid-ict",
+   "title": "Data Architect",
+   "url": "https://www.werkenvoornederland.nl/vacatures/data-architect-KLU-2026-1422",
+   "first_seen": "2026-11-30T10:22:56+00:00"
+  },
+  {
+   "id": "201ff4416d8b",
+   "source": "rijksoverheid-ict",
+   "title": "Learning & Development Adviseur",
+   "url": "https://www.werkenvoornederland.nl/vacatures/learning-development-adviseur-DEF2666-2097-8600",
+   "first_seen": "2026-11-30T05:22:24+00:00"
+  },
+  {
+   "id": "3a3f120ef011",
+   "source": "rijksoverheid-ict",
+   "title": "UX Designer",
+   "url": "https://www.werkenvoornederland.nl/vacatures/ux-designer-CJIB-2026-1290",
+   "first_seen": "2026-11-30T05:22:24+00:00"
+  },
+  {
+   "id": "3feea6172e61",
+   "source": "rijksoverheid-ict",
+   "title": "Technisch Ontwerper Privileged Access Management",
+   "url": "https://www.werkenvoornederland.nl/vacatures/technisch-ontwerper-privileged-access-management-DEF2650-2063-7821",
+   "first_seen": "2026-11-30T03:07:32+00:00"
+  },
+  {
+   "id": "70bf5797c2fc",
+   "source": "rijksoverheid-ict",
+   "title": "Strategisch adviseur mobiliteitsdata",
+   "url": "https://www.werkenvoornederland.nl/vacatures/strategisch-adviseur-mobiliteitsdata-RWS-2026-9488",
+   "first_seen": "2026-11-30T03:07:32+00:00"
+  },
+  {
+   "id": "e2a8db0b63f0",
+   "source": "rijksoverheid-ict",
+   "title": "System engineer B2B",
+   "url": "https://www.werkenvoornederland.nl/vacatures/system-engineer-b2b-BD2681-2091-5766",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "38c13774217a",
+   "source": "rijksoverheid-ict",
+   "title": "UX Designer",
+   "url": "https://www.werkenvoornederland.nl/vacatures/ux-designer-DUO2634-2045-2680",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "ad2d1889d7b2",
+   "source": "rijksoverheid-ict",
+   "title": "UX Designer Groningen",
+   "url": "https://www.werkenvoornederland.nl/vacatures/ux-designer-groningen-DUO-2026-1157",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "c57238baaf52",
+   "source": "rijksoverheid-ict",
+   "title": "(Senior) Business Controller",
+   "url": "https://www.werkenvoornederland.nl/vacatures/senior-business-controller-SSCI-2026-4150",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "afb17487a503",
+   "source": "rijksoverheid-ict",
+   "title": "Specialist (ITIL) Beheerprocessen",
+   "url": "https://www.werkenvoornederland.nl/vacatures/specialist-itil-beheerprocessen-DEF-2026-9598",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "b6906ab6107f",
+   "source": "rijksoverheid-ict",
+   "title": "Adviseur informatiemanagement",
+   "url": "https://www.werkenvoornederland.nl/vacatures/adviseur-informatiemanagement-DEF-2026-5071",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "5a971314854a",
+   "source": "rijksoverheid-ict",
+   "title": "Senior Adviseur Informatievoorziening",
+   "url": "https://www.werkenvoornederland.nl/vacatures/senior-adviseur-informatievoorziening-DEF-2026-6237",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "315513592ec7",
+   "source": "rijksoverheid-ict",
+   "title": "Communication System Integrator",
+   "url": "https://www.werkenvoornederland.nl/vacatures/communication-system-integrator-DEF-2026-7055",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "abbaf2d459f1",
+   "source": "rijksoverheid-ict",
+   "title": "Informatiemanager",
+   "url": "https://www.werkenvoornederland.nl/vacatures/informatiemanager-ZMW-2026-9639",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "0334a1995641",
+   "source": "rijksoverheid-ict",
+   "title": "Security Engineer Communicatie en Informatiesystemen Operaties (CISOPS)",
+   "url": "https://www.werkenvoornederland.nl/vacatures/security-engineer-communicatie-en-informatiesystemen-operaties-cisops-KMAR-2026-6648",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "8d6f1d3324b5",
+   "source": "rijksoverheid-ict",
+   "title": "Data Engineer Communicatie en Informatiesystemen Operaties (CISOPS)",
+   "url": "https://www.werkenvoornederland.nl/vacatures/data-engineer-communicatie-en-informatiesystemen-operaties-cisops-KMAR-2026-1096",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "3087b79dd432",
+   "source": "academictransfer-bioinf",
+   "title": "PhD position: Visualization and comparison of pangenomes",
+   "url": "https://www.academictransfer.com/en/jobs/365736/phd-position-visualization-and-comparison-of-pangenomes/",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "240b105cc2a7",
+   "source": "magnet-ict",
+   "title": "Testautomatiseerder Serviceprocessen - Team Cheeta",
+   "url": "https://magnet.me/nl-NL/vacature/1118756/testautomatiseerder-serviceprocessen---team-cheeta",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "e70179fe55a6",
+   "source": "magnet-ict",
+   "title": "OT O&M Manager – Information & Data",
+   "url": "https://magnet.me/nl-NL/vacature/1112146/ot-o-m-manager--information---data",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  }
+ ]
 }
