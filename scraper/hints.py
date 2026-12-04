@@ -14,9 +14,19 @@ PAY_RX = re.compile(
     r"(?:\s*(?:-|–|—|tot|to|t/m|a|à)\s*(?:€\s?)?(?P<b>" + NUM + r")(?:\s?,-)?)?",
     re.I,
 )
+# "tussen €3.000 en €3.400" / "between €42,000 and €50,000": one range, not two separate amounts
+BETWEEN_RX = re.compile(
+    r"(?:tussen|between)\s+(?:de\s+|the\s+)?€\s?(?P<a>" + NUM + r")(?:\s?,-)?\s+(?:en|and)\s+(?:€\s?)?(?P<b>" + NUM + r")(?:\s?,-)?",
+    re.I,
+)
+# "3000 – 4500 euro" (salary fields written without the € sign)
+EURO_WORD_RX = re.compile(
+    r"(?<![\d.,€])(?P<a>" + NUM + r")(?:\s*(?:-|–|—|tot|to|t/m)\s*(?P<b>" + NUM + r"))?\s*(?:euro|eur)\b",
+    re.I,
+)
 UNIT_RX = [
     ("hour", re.compile(r"^\W{0,3}(per\s+uur|p/u|/\s?uur|/\s?u\b|uur\b|per\s+hour|/\s?h(ou)?r?\b|an\s+hour|hourly|bruto\s+per\s+uur)", re.I)),
-    ("month", re.compile(r"^\W{0,3}(per\s+maand|p/m|/\s?maand|/\s?mnd|maand\b|per\s+month|/\s?month|a\s+month|monthly|bruto\s+per\s+maand|pm\b)", re.I)),
+    ("month", re.compile(r"^\W{0,3}(per\s+maand|p/m|/\s?maand|/\s?mnd|maand\b|per\s+month|/\s?month|a\s+month|monthly|bruto\s+per\s+maand|pm\b|bpm\b|b\.p\.m)", re.I)),
     ("year", re.compile(r"^\W{0,3}(per\s+jaar|/\s?jaar|jaar\b|per\s+year|/\s?year|a\s+year|annual|yearly|bruto\s+per\s+jaar)", re.I)),
     ("week", re.compile(r"^\W{0,3}(per\s+week|/\s?week)", re.I)),
 ]
@@ -42,28 +52,88 @@ def guess_unit(v):
 
 
 def find_pay(text):
-    """All plausible pay ranges in the text, as (min, max, unit, explicit_unit)."""
-    out = []
-    for m in PAY_RX.finditer(text or ""):
-        try:
-            a = to_number(m.group("a"))
-            b = to_number(m.group("b")) if m.group("b") else a
-        except ValueError:
-            continue
-        if b < a:
-            a, b = b, a
-        tail = text[m.end():m.end() + 40]
-        unit, explicit = None, False
-        for name, rx in UNIT_RX:
-            if rx.search(tail):
-                unit, explicit = name, True
-                break
-        if unit is None:
-            unit = guess_unit(b)
-        lo, hi = PLAUSIBLE[unit]
-        if lo <= a <= hi and lo <= b <= hi and b <= a * 3:
-            out.append((a, b, unit, explicit))
-    return out
+    """All plausible pay ranges in the text, as (min, max, unit, explicit_unit), in the order they appear."""
+    text = text or ""
+    found, taken = [], []
+    for rx in (BETWEEN_RX, PAY_RX, EURO_WORD_RX):
+        for m in rx.finditer(text):
+            if any(m.start() < e and s < m.end() for s, e in taken):
+                continue                    # already read as part of a longer match
+            try:
+                a = to_number(m.group("a"))
+                b = to_number(m.group("b")) if m.group("b") else a
+            except ValueError:
+                continue
+            if b < a:
+                a, b = b, a
+            tail = text[m.end():m.end() + 40]
+            if rx is EURO_WORD_RX:
+                tail = re.sub(r"^\s*(?:euro|eur)\b", "", tail, flags=re.I)
+            unit, explicit = None, False
+            for name, urx in UNIT_RX:
+                if urx.search(tail):
+                    unit, explicit = name, True
+                    break
+            if unit is None:
+                unit = guess_unit(b)
+            lo, hi = PLAUSIBLE[unit]
+            if lo <= a <= hi and lo <= b <= hi and b <= a * 3:
+                found.append((m.start(), (a, b, unit, explicit)))
+                taken.append((m.start(), m.end()))
+    return [p for _, p in sorted(found, key=lambda x: x[0])]
+
+
+# Pages often show more amounts than the job's own pay: bonuses, a growth path ("doorgroeien tot ...") and,
+# under the ad, other jobs with their salaries. The job's pay is the one labelled or worded as salary,
+# the first such one, never simply the highest number on the page.
+
+# a page's list of *other* vacancies starts with a heading like these; amounts below it belong to those jobs
+OTHER_JOBS_RX = re.compile(
+    r"^\W*(?:(?:gerelateerde|vergelijkbare|soortgelijke|andere|meer|recente|nieuwste|populaire|uitgelichte|"
+    r"related|similar|other|more|recent|latest|featured)\s+(?:vacatures|banen|jobs|vacancies|positions|openings)\b"
+    r"|bekijk ook\b|(?:misschien )?ook interessant\b|recent bekeken\b|you (?:may|might) also like\b|"
+    r"people also viewed\b|jobs you (?:may|might) like\b)",
+    re.I | re.M)
+SALARY_WORDS = re.compile(
+    r"\b(salaris\w*|salary|salaries|loon|uurloon|maandloon|startsalaris|maandsalaris|jaarsalaris|bruto|gross|"
+    r"verdien\w*|earn\w*|beloning|compensation|inkomen|wage|pay|schaal|scale)\b", re.I)
+# a salary field: "Salaris: € 3.100 - € 3.600" or "Salaris:" with the amount on the next line
+SALARY_LABEL = re.compile(
+    r"^\W*(?:salaris(?:indicatie|schaal)?|salary(?:\s+range|\s+indication)?|beloning|uurloon|maandsalaris|"
+    r"compensation|pay)\s*:\s*(?P<rest>.*)$", re.I)
+
+
+def own_ad(text):
+    """The ad without the other jobs some sites list under it. A heading near the very top is the
+    site's menu, not the end of the ad, so only one after the first few lines counts."""
+    text = text or ""
+    for m in OTHER_JOBS_RX.finditer(text):
+        if m.start() >= 200:
+            return text[:m.start()]
+    return text
+
+
+def pay_from(card, detail, hours=None):
+    """The job's own pay as (min, max, unit, explicit): the card's salary badge if it has one,
+    otherwise the ad's salary field or the first amount worded as salary."""
+    pays = find_pay(card)
+    if pays:
+        # the badge: explicit units first, then the higher figure (a badge range is one offer)
+        return max(pays, key=lambda p: (p[3], monthly(p[1], p[2], hours)))
+    best = None
+    lines = own_ad(detail).splitlines()
+    for i, line in enumerate(lines):
+        prev = lines[i - 1] if i else ""
+        here, before = SALARY_LABEL.match(line), SALARY_LABEL.match(prev)
+        labelled = bool(here) or bool(before and not before.group("rest").strip())
+        worded = labelled or bool(SALARY_WORDS.search(line)) or bool(SALARY_WORDS.search(prev))
+        for p in find_pay(line):
+            if not (p[3] or worded):
+                continue                    # a bare number with no unit and no salary word: not pay
+            rank = 0 if labelled else 1 if worded and p[3] else 2 if worded else 3
+            if best is None or (rank, i) < best[0]:
+                best = ((rank, i), p)
+    return best[1] if best else None
 
 
 def monthly(v, unit, hours):
@@ -158,11 +228,9 @@ def analyse(title, card_text="", detail_text=""):
     allt = "\n".join([title, card, detail])
     h = {}
 
-    hours = find_hours(card) or find_hours(detail)
-    pays = find_pay(card) or [p for p in find_pay(detail) if p[3]]
-    if pays:
-        # best monthly figure, explicit units first
-        best = max(pays, key=lambda p: (p[3], monthly(p[1], p[2], hours)))
+    hours = find_hours(card) or find_hours(own_ad(detail))
+    best = pay_from(card, detail, hours)
+    if best:
         h["pay_min"], h["pay_max"], h["pay_unit"] = best[0], best[1], best[2]
         h["pay_month_min"] = round(monthly(best[0], best[2], hours))
         h["pay_month_max"] = round(monthly(best[1], best[2], hours))

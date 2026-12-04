@@ -86,6 +86,7 @@ LEVELS = [
     ("intern", "Internship / student"),
     ("trainee", "Traineeship"),
     ("junior", "Junior / entry"),
+    ("open", "Open to all levels"),
     ("medior", "Medior"),
     ("senior", "Senior / lead"),
     ("unknown", "Not stated"),
@@ -104,9 +105,13 @@ _LEVEL_TITLE = [
 _NO_EXPERIENCE = re.compile(r"\b(geen (werk)?ervaring (nodig|vereist|nodig\.)|zonder ervaring|no (prior )?experience "
                             r"(needed|required)|ervaring is niet nodig|ervaring niet vereist)\b", re.I)
 _EXP_YEARS = re.compile(r"(\d{1,2})\+?\s*(?:jaar|years?)\s*(?:aan\s+|of\s+)?(?:relevante\s+|werk)?(?:ervaring|experience)", re.I)
-# "0 - 2 jaar ervaring", "3-5 years of experience" (Magnet.me cards): the lower end is what he'd need
-_EXP_RANGE = re.compile(r"(\d{1,2})\s*(?:-|–|tot|to)\s*\d{1,2}\s*(?:jaar|years?)\s*(?:aan\s+|of\s+)?(?:relevante\s+|werk)?"
+# "0 - 2 jaar ervaring", "3-5 years of experience" (Magnet.me cards). The lower end is what he'd need, but a range
+# that runs from beginner far up ("0 - 5 jaar", "0 - 25 jaar") is an ad for any level, not a junior job: on the
+# radar's own data "0 - 2" and "0 - 3" ads pay about €3,100-3,250, "1 - 3" about €3,700, but "0 - 5" about €4,500,
+# close to the "2 - 5" medior ads (about €5,000)
+_EXP_RANGE = re.compile(r"(\d{1,2})\s*(?:-|–|tot|to)\s*(\d{1,2})\s*(?:jaar|years?)\s*(?:aan\s+|of\s+)?(?:relevante\s+|werk)?"
                         r"(?:ervaring|experience)", re.I)
+JUNIOR_TOP = 3     # a range starting at 0-1 years and ending at 3 or less is a junior job; ending higher, open to all levels
 
 _REMOTE = re.compile(r"\b(remote|volledig thuis\w*|100\s?% thuis\w*|thuiswerk(en|plek)?|werken vanuit huis|work from home|"
                      r"home[- ]?based|volledig op afstand|fully remote)\b", re.I)
@@ -148,8 +153,13 @@ def level_of(title, text="", detail=""):
     body = f"{text} {detail}"
     if _NO_EXPERIENCE.search(body):
         return "junior"
-    years = [int(y) for y in _EXP_RANGE.findall(body)] or [int(y) for y in _EXP_YEARS.findall(body)]
-    years = [y for y in years if y < 30]
+    ranges = sorted((int(a), int(b)) for a, b in _EXP_RANGE.findall(body) if int(a) <= int(b) < 60)
+    if ranges:
+        lo, hi = ranges[0]                  # the lowest experience the ad asks for
+        if lo <= 1:
+            return "junior" if hi <= JUNIOR_TOP else "open"
+        return "medior" if lo <= 4 else "senior"
+    years = [int(y) for y in _EXP_YEARS.findall(body) if int(y) < 30]
     if years:
         y = min(years)
         return "junior" if y <= 1 else "medior" if y <= 4 else "senior"
@@ -195,6 +205,25 @@ def place_of(text):
     if _places is None:
         _places = Places()
     return _places.find(text or "")
+
+
+AD_KEY_MIN = 40   # letters a card needs beyond its title and towns before two equal cards count as one ad
+
+
+def same_ad_key(title, text):
+    """A fingerprint of a job card with its place names taken out: an ad listed once per city (Magnet.me gives
+    each city its own vacancy number) gets one key, so pay figures can count it once. None when the card
+    says too little beyond the title, the town and the pay to tell two different jobs apart."""
+    global _places
+    if _places is None:
+        _places = Places()
+    card = _places.rx.sub(" ", text or "")
+    title_words = set(re.findall(r"[a-zà-ÿ]+", (title or "").lower()))
+    rest = [w for w in re.findall(r"[a-zà-ÿ]+", card.lower()) if w not in title_words]
+    if len(" ".join(rest)) < AD_KEY_MIN:
+        return None
+    norm = lambda x: " ".join(re.findall(r"[a-z0-9à-ÿ€]+", x.lower()))
+    return norm(title or "") + "|" + norm(card)
 
 
 def label(title, text="", detail="", scope=""):

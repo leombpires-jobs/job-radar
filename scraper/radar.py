@@ -64,10 +64,13 @@ BLOCKED_TITLE = re.compile(r"just a moment|attention required|access denied|veri
 NO_OPENINGS = "no openings right now"
 GOOD = ("ok", "none")
 GENERIC_TITLE = re.compile(r"^(bekijk( de)?( vacature)?|lees meer|meer (info|informatie|lezen)|details|bekijken|solliciteer( direct| nu)?|"
-                           r"apply( now)?|view( job)?|more info|read more|learn more|ga naar vacature|vacature bekijken|>|→|"
+                           r"apply( now| here| today)?|view( job)?|view (&|and) apply|(view|see) (the )?(job|vacancy|position|role|details)|"
+                           r"(job|more) details|more info|read more|learn more|ga naar vacature|vacature bekijken|>|→|"
                            r"nieuw|new|uitgelicht|featured|top( ?vacature)?|vandaag|today|gisteren|yesterday|"
                            r"(recent|eerder) bekeken|recently viewed|bekeken|opgeslagen|saved|"
                            r"\d+ (dagen|dag|uur|weken|days?|hours?|weeks?) (geleden|ago)|\d{1,2}[-/.]\d{1,2}[-/.]\d{2,4})$", re.I)
+
+HIRING = re.compile(r"\b(?:is|are|now) hiring(?: (?:an?|for(?: an?)?))?\b\s*:?\s*(?P<rest>.*)$", re.I)
 
 COOKIE_SELECTORS = [
     "#onetrust-reject-all-handler",
@@ -180,6 +183,17 @@ def fix_title(title, text):
     # a first line that shows up again on the card is a badge ("Randstad Professional ... Randstad Professional")
     if t and len(lines) > 1 and t == lines[0] and lines.count(t) > 1 and len(lines[1]) > len(t):
         t = lines[1]
+    # cards written as a sentence: "Nacho Media Games / is hiring a / 2D Character Animator / to work from / Anywhere"
+    # (the studio comes first, so it got picked as the title)
+    for i, line in enumerate(lines):
+        m = HIRING.search(line)
+        if not m:
+            continue
+        before = line[:m.start()].strip() or (lines[i - 1] if i else "")
+        role = re.split(r"\s+to (?:work|join)\b", m.group("rest") or (lines[i + 1] if i + 1 < len(lines) else ""), flags=re.I)[0].strip()
+        if t and t == before and len(role) > 3 and not GENERIC_TITLE.match(role):
+            t = role
+        break
     if t and not GENERIC_TITLE.match(t) and len(t) > 3:
         return t
     for line in lines:
@@ -277,6 +291,36 @@ def parse_robots(text):
     return groups
 
 
+def crawl_delay(text, agent=AGENT, cap=30.0):
+    """Seconds robots.txt asks between requests (Crawl-delay) for our agent, else for *. Capped: a delay meant
+    for a search engine's thousands of hits isn't one a few pages a day need, but up to 30 s is kept."""
+    named, star, agents, last = None, None, [], None
+    for raw in (text or "").splitlines():
+        line = raw.split("#", 1)[0].strip()
+        if ":" not in line:
+            continue
+        k, v = [x.strip() for x in line.split(":", 1)]
+        k = k.lower()
+        if k == "user-agent":
+            if last != "agent":
+                agents = []
+            agents.append(v.lower())
+            last = "agent"
+            continue
+        last = "rule"
+        if k == "crawl-delay":
+            try:
+                d = float(v)
+            except ValueError:
+                continue
+            if any(a != "*" and a in agent for a in agents):
+                named = d
+            elif "*" in agents:
+                star = d
+    d = named if named is not None else star
+    return min(max(d or 0.0, 0.0), cap)
+
+
 def robots_allows(groups, url, agent=AGENT):
     p = urlsplit(url)
     path = (p.path or "/") + ("?" + p.query if p.query else "")
@@ -299,24 +343,39 @@ def robots_allows(groups, url, agent=AGENT):
 class Robots:
     def __init__(self):
         self.cache = {}
+        self.last = {}      # when each site was last asked for a page (for its Crawl-delay)
 
     def check(self, ctx, url):
         """(allowed, note)"""
         p = urlsplit(url)
         base = f"{p.scheme}://{p.netloc}"
         if base not in self.cache:
-            note = ""
+            note, delay = "", 0.0
             try:
                 r = ctx.request.get(base + "/robots.txt", timeout=15000)
                 if r.status == 200 and "html" not in (r.headers.get("content-type") or ""):
-                    groups = parse_robots(r.text())
+                    text = r.text()
+                    groups, delay = parse_robots(text), crawl_delay(text)
                 else:
                     groups, note = [], f"robots.txt status {r.status}"
             except Exception as e:  # unreachable robots.txt: no rules known
                 groups, note = [], f"robots.txt unreachable ({type(e).__name__})"
-            self.cache[base] = (groups, note)
-        groups, note = self.cache[base]
+            self.cache[base] = (groups, note, delay)
+        groups, note, _ = self.cache[base]
         return robots_allows(groups, url), note
+
+    def delay(self, url):
+        """The site's Crawl-delay in seconds (0 when it asks for none or robots.txt wasn't read yet)."""
+        p = urlsplit(url)
+        return (self.cache.get(f"{p.scheme}://{p.netloc}") or ([], "", 0.0))[2]
+
+    def wait_turn(self, url):
+        """Sleep until the site's Crawl-delay has passed since our last page there."""
+        p = urlsplit(url)
+        base, d = f"{p.scheme}://{p.netloc}", self.delay(url)
+        if d and base in self.last:
+            time.sleep(max(0.0, self.last[base] + d - time.time()))
+        self.last[base] = time.time()
 
 
 # ---------------------------------------------------------------------------
@@ -653,6 +712,10 @@ def run_source(browser, src, cfg, robots):
         allowed, note = robots.check(ctx, first_url(src))
         if note:
             res["message"] = note
+        delay = robots.delay(first_url(src))
+        if delay:   # robots.txt asks for pauses: never go faster than that between this site's pages
+            lo, hi = cfg["polite_ms"]
+            cfg = cfg | {"polite_ms": [max(lo, delay * 1000), max(hi, delay * 1000 + 500)]}
         if src.get("mode") == "fetchhtml" and allowed:
             # the ajax urls get the same robots.txt check as the page
             base = first_url(src)
@@ -712,6 +775,7 @@ def fetch_details(browser, jobs, order, cfg, data_dir, robots, verbose=False):
             job["detail_status"] = "robots"
             job["detail_tries"] = cfg["detail_tries"]     # don't ask again
             continue
+        robots.wait_turn(job["url"])
         try:
             open_page(page, job["url"], cfg)
             page.wait_for_timeout(1500)
@@ -895,6 +959,7 @@ def write_overview(data_dir, jobs, names, run_at, scopes=None):
     since = (datetime.fromisoformat(run_at) - timedelta(days=OVERVIEW_DAYS)).date().isoformat()
     places, pidx, rows = [], {}, []
     new_by_day, gone_by_day = {}, {}
+    ads_seen = set()        # the same ad listed in several cities: its pay counts once (column "repeat")
     for j in sorted(jobs.values(), key=lambda j: j.get("first_seen", ""), reverse=True):
         first = (j.get("first_seen") or "")[:10]
         gone = (j.get("gone_since") or "")[:10] if j.get("status") != "active" else ""
@@ -933,10 +998,16 @@ def write_overview(data_dir, jobs, names, run_at, scopes=None):
         pay_lo, pay_hi = labels.agent_pay_month(ag) if ag else (None, None)
         if pay_lo is None:
             pay_lo, pay_hi = h.get("pay_month_min"), h.get("pay_month_max")
+        repeat = 0
+        ad = labels.same_ad_key(j.get("title", ""), j.get("text", "")) if pay_lo else None
+        if ad:
+            k = (j["source"], j.get("status") == "active", ad, pay_lo, pay_hi)
+            repeat = 1 if k in ads_seen else 0
+            ads_seen.add(k)
         rows.append([j["id"], (j.get("title") or "")[:140], sidx[j["source"]], f, lidx[lab["level"]], p,
                      {"": 0, "hybrid": 1, "remote": 2}[lab["remote"]], 0 if j.get("status") == "active" else 1,
                      first, gone or None, pay_lo, pay_hi, j.get("url", ""),
-                     1 if j.get("baseline") else 0, 1 if ag else 0])
+                     1 if j.get("baseline") else 0, 1 if ag else 0, repeat])
     # the timeline starts at the radar's first day (or 60 days back once it's older than that)
     firsts = [(j.get("first_seen") or "")[:10] for j in jobs.values() if j.get("first_seen")]
     d = datetime.fromisoformat(max(since, min(firsts or [today])))
@@ -948,7 +1019,7 @@ def write_overview(data_dir, jobs, names, run_at, scopes=None):
     save_json(data_dir / "overview.json", {
         "updated": run_at,
         "columns": ["id", "title", "source", "field", "level", "place", "remote", "gone", "first_seen", "gone_since",
-                    "pay_month_min", "pay_month_max", "url", "baseline", "checked"],
+                    "pay_month_min", "pay_month_max", "url", "baseline", "checked", "repeat"],
         "fields": fields, "levels": levels,
         "sources": [{"id": sid, "name": names.get(sid, sid)} for sid in sources],
         "places": places,
@@ -960,12 +1031,24 @@ def write_overview(data_dir, jobs, names, run_at, scopes=None):
 
 
 def keep_his_fields(src, items):
-    """A list that covers every field (all of Magnet.me's traineeships) keeps only the fields he asked for: "only_fields"."""
+    """What a list keeps. One that covers every field (all of Magnet.me's traineeships) keeps only the fields he
+    asked for: "only_fields". A worldwide board keeps only cards whose text says the job is open to him:
+    "keep_text" must match the title + card, "drop_text" mustn't (regexes, e.g. remote "Anywhere" yes, "USA" no)."""
     want = src.get("only_fields")
-    if not want:
+    keep = re.compile(src["keep_text"], re.I) if src.get("keep_text") else None
+    drop = re.compile(src["drop_text"], re.I) if src.get("drop_text") else None
+    if not (want or keep or drop):
         return items
     scope = src.get("scope", "")
-    return [it for it in items if labels.field_of(it.get("title", ""), it.get("text", ""), scope) in want]
+    out = []
+    for it in items:
+        blob = f"{it.get('title', '')}\n{it.get('text', '')}"
+        if want and labels.field_of(it.get("title", ""), it.get("text", ""), scope) not in want:
+            continue
+        if (keep and not keep.search(blob)) or (drop and drop.search(blob)):
+            continue
+        out.append(it)
+    return out
 
 
 def read_inbox_file(f):
@@ -1085,7 +1168,7 @@ def main(argv=None):
             res, items = run_source(browser, src, cfg, robots)
             kept = keep_his_fields(src, items)
             if len(kept) != len(items):
-                res["message"] = (res.get("message", "") + f" ({len(items) - len(kept)} outside his fields left out)").strip()
+                res["message"] = (res.get("message", "") + f" ({len(items) - len(kept)} left out: not his fields or not open to him)").strip()
                 items, res["count"] = kept, len(kept)
             res = judge_health(src["id"], res, health, cfg)
             results[src["id"]] = items
@@ -1167,6 +1250,7 @@ def main(argv=None):
         return 0
 
     purge(jobs, data_dir, cfg["keep_gone_days"], run_at)
+    refresh_hints(jobs, data_dir)
     hist = health.setdefault("history", {})
     for sid, r in report.items():
         hist.setdefault(sid, []).append({"at": run_at, "status": r["status"], "count": r["count"]})
@@ -1183,6 +1267,20 @@ def main(argv=None):
         f.unlink()
     # all sources broken at once is worth a red run in GitHub
     return 1 if report and all(r["status"] not in GOOD for r in report.values()) else 0
+
+
+def refresh_hints(jobs, data_dir):
+    """Every job's hints read again from its card and saved ad text, each run: a better reading (or a card
+    that changed) then reaches the jobs the radar already had, not only the new ones."""
+    ddir = Path(data_dir) / "details"
+    for j in jobs.values():
+        detail = ""
+        if j.get("detail"):
+            try:
+                detail = (ddir / f"{j['id']}.txt").read_text(encoding="utf-8")
+            except OSError:
+                pass
+        j["hints"] = hints.analyse(j.get("title", ""), j.get("text", ""), detail)
 
 
 def sources_by_id(sources):
