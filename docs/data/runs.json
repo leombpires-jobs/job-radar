@@ -304,5 +304,17 @@
   "gone": 30,
   "back": 9,
   "baseline": 0
+ },
+ {
+  "run_at": "2026-12-05T22:26:47+00:00",
+  "duration_s": 0,
+  "problems": [
+   "Picnic (NL jobs): drop - only 33 jobs, usually ~93 - not marking anything gone"
+  ],
+  "active": 6870,
+  "new": 7,
+  "gone": 18,
+  "back": 4,
+  "baseline": 0
  }
 ]
