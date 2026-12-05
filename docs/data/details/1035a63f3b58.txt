@@ -1,0 +1,131 @@
+Alle foto’s bekijken
+ChipSoft
+ICT
+1.000 werknemers
+DevOps Engineer
+Baan
+•
+Amsterdam, NL
+Geplaatst 22 nov. 2026
+Vacature delen
+Werkervaring
+0 tot 3 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+WO master
+Taalvereiste
+Nederlands (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Bouw mee aan schaalbare infrastructuur en innovatieve DevOps oplossingen. Wij zoeken een gedreven DevOps Engineer die energie krijgt van automatiseren, optimaliseren en het bouwen aan een toekomstbestendige infrastructuur. Je werkt aan complexe architecturen, moderne cloudoplossingen en uitdagende DevOps vraagstukken. Niet alle opdrachten liggen volledig uitgewerkt klaar, en juist dat is waar jij het verschil maakt. Met jouw initiatief, onderzoek, technische nieuwsgierigheid en drive help je teams vooruit.
+Jouw baan
+In deze functie ontwerp, bouw en onderhoud je de complete build en teststraten voor meerdere softwareproducten. Je werkt met moderne Microsoft technologie en cloud infrastructuur en zoekt actief naar nieuwe oplossingen, verbeterkansen en innovaties.
+Wat je gaat doen:
+Ontwerpen en optimaliseren van geautomatiseerde build-, test- en deploymentstraten.
+Meedenken over en bouwen aan de nieuwe infrastructuur voor testen en deployen van onze volgende generatie applicaties.
+Daarbij onderzoek je onder meer:
+Hoe richten we nieuwe testomgevingen in?
+Hoe schalen we applicaties/pipelines slim en robuust?
+Hoe stroomlijnen we deploymentprocessen?
+Zelfstandig nieuwe technologieën onderzoeken, toepasbaar maken en het team overtuigen van de beste oplossingen.
+Complexe technische bottlenecks analyseren, zoals trage .NET compiler of performanceproblemen in pipelines.
+Ontwikkelaars ondersteunen bij build issues, tooling vragen en infrastructuurkeuzes.
+Oplossingen bouwen die betrouwbaar, schaalbaar en eenvoudig bruikbaar zijn voor andere teams.
+Initiatief tonen: je krijgt niet altijd een kant en klare opdracht — je onderzoekt, bedenkt, bouwt en verbetert zelf.
+Je bent dus niet alleen uitvoerend bezig, maar hebt ook een belangrijke inhoudelijke en adviserende rol richting de organisatie.
+Technieken waar je mee werkt
+Je krijgt de kans om te werken met moderne technologieën en infrastructuurcomponenten zoals:
+Azure (cloud, infra, services)
+Azure DevOps (CI/CD, boards, repos, YAML pipelines, Git)
+Terraform (Infrastructure as Code)
+Docker & Packer
+Blazor, .NET, C#
+PowerShell automatisering & scripts
+YAML gebaseerde pipelines en configbeheer
+Deze stack is continu in ontwikkeling — jouw input en innovaties maken daadwerkelijk impact.
+Jouw team
+Je maakt deel uit van het DevOps team binnen de afdeling Research & Development in Amsterdam. Het team is klein, deskundig en gericht op samenwerking. Je krijgt veel ruimte voor eigen initiatief, het aandragen van ideeën en het zelfstandig uitvoeren van onderzoeken of verbeterprojecten.
+Buiten het team werk je intensief samen met ontwikkelaars en testers. Je bent een inhoudelijke sparringpartner en helpt hen vooruit met jouw technische inzichten.
+Jouw werkdag
+Je start met een korte check van de nachtelijke pipelines. Tijdens de stand up stem je af waar iedereen staat en welke uitdagingen er zijn.
+Daarna duik je in een performanceonderzoek: waarom duurt een .NET build langer dan verwacht? Je experimenteert met compiler instellingen, pipeline stappen en cachingstrategieën.
+In de middag werk je aan de architectuur voor de nieuwe test- en deploy infrastructuur van onze volgende generatie applicaties. Je onderzoekt bijvoorbeeld hoe we toekomstige workloads slim kunnen schalen in Azure.
+Later op de dag help je een ontwikkelaar die vastloopt met zijn lokale build. Daarna sluit je af met een brainstormsessie met het team over het optimaliseren van de pipeline en hoe we de developer experience verder kunnen verbeteren.
+Wat bied jij?
+De Nederlandse taal machtig zijn / Mastery of the Dutch language
+Minimaal WO werk en denkniveau.
+Je bent zelfstandig, initiatiefrijk en voelt je thuis in een omgeving zonder volledig uitgewerkte opdrachten.
+Sterk analytisch inzicht en probleemoplossend vermogen.
+Communicatief vaardig: je weet ontwikkelaars effectief te ondersteunen en oplossingen helder uit te leggen.
+Ervaring met procesautomatisering.
+Affiniteit met cloud infra, moderne CI/CD en Infrastructure as Code.
+Kennis van SQL Server en databases.
+Je werkt nauwkeurig én bent niet bang om nieuwe technologie te verkennen.
+Wat je van ons krijgt
+Een salaris waar je blij van wordt
+Een 13e maand*
+8,25% vakantiegeld in mei
+25 vakantiedagen om de batterij weer helemaal op te laden
+Een premievrij pensioen bij ChipSoft vanaf je 18e, voor een zorgeloze toekomst
+Flexibel werken: samen op kantoor voor de gezelligheid en afstemming, soms thuis voor de focus (in overleg met je teamleider)
+Veel vrijheid om je werk op jouw manier te doen
+Alle ruimte om te groeien: via onze ChipSoft Academy en met een persoonlijk opleidingsbudget twv € 1.000, wat jaarlijks beschikbaar wordt gesteld voor jouw persoonlijke ontwikkeling
+Een relaxte en informele werksfeer, met genoeg gezelligheid buiten werktijd
+Onbeperkt sporten in onze gloednieuwe gym: zelfstandig of onder begeleiding van een personal trainer
+Dagelijks genieten van ontbijt, lunch, snacks en avondeten, vers bereid door de chefs van ons eigen ChipCafé
+* De 13e maand wordt uitgekeerd als ChipSoft winst maakt en je in december bij ons in dienst bent. De uitkering is pro rato en niet contractueel vastgelegd.
+Volledige vacaturetekst bekijken
+ChipSoft
+Connecten
+ChipSoft levert met het EPD HiX een volledig geïntegreerd systeem dat professionals in de zorg op slimme wijze ondersteunt tijdens hun werkproces. Ons team bestaat uit ruim 1000 enthousiastelingen met hart voor de zorg en één gemeenschappelijk doel: het ontwikkelen van de allerbeste software voor de zorgsector.
+Samen naar betere zorg! Dát is waar we met ChipSoft voor staan én gaan!…
+Meer lezen
+ICT
+Amsterdam
+Actief in 2 landen
+1.000 medewerkers
+50% mannen - 50% vrouwen
+Gemiddeld 32 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+DevOps Engineer Akamai
+Schuberg Philis
+Schiphol-Rijk, NL
+DevOps Engineer
+Rentman
+Utrecht, NL
+DevOps engineer - Endpoints
+Politie Nederland
+Odijk, NL
+DevOps Engineer
+De Rechtspraak
+Utrecht, NL
+DevOps Engineer
+Sogeti
+Utrecht, NL
+DevOps Engineer Utrecht
+Capgemini
+Utrecht, NL
+DevOps Engineer
+Conclusion
+Driebergen-Rijsenburg, NL
+DevOps engineer
+Solcon Internetdiensten B.V.
+Dronten, NL
+DevOps Engineer
+Vattenfall
+Amsterdam, NL
+DevOps Engineer
+CGI
+Rotterdam, NL
+DevOps Engineer
+Deployteq
+Zeist, NL
+Siebel DevOps Engineer
+ANWB
+Den Haag, NL

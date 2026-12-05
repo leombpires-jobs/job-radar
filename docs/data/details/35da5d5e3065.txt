@@ -1,0 +1,124 @@
+Alle foto’s bekijken
+ON THAT ASS
+Retail
+100 werknemers
+Data Engineer
+Baan
+•
+Rosmalen, NL
+Geplaatst 25 nov. 2026
+Vacature delen
+Werkervaring
+3 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO
+Taalvereiste
+Nederlands (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Bouw jij mee aan de datafundering achter ON THAT ASS?
+Ben jij een Data Engineer die graag zelfstandig bouwt aan slimme, betrouwbare en schaalbare data-oplossingen? Krijg je energie van het verbinden van databronnen, ontwikkelen van pipelines en automatiseren van processen? En wil je met jouw technische oplossingen direct bijdragen aan de groei van een internationaal merk?
+Dan zoeken wij jou!
+Als Data Engineer bij ON THAT ASS bouw je aan de technische basis van onze datagedreven organisatie. Je zorgt dat data uit verschillende systemen samenkomt, betrouwbaar wordt verwerkt en beschikbaar is voor analyses, forecasting, dashboards en Data Activation.
+Je werkt met Python, SQL, Snowflake en Qlik en krijgt volop ruimte om zelfstandig oplossingen te ontwikkelen en onze dataomgeving verder te verbeteren.
+Locatie: HQ - ON THAT ASS
+Werkvorm: Op locatie
+Team: Data & intelligence
+Over ON THAT ASS
+Wat ooit begon als een wild idee, is inmiddels uitgegroeid tot een internationaal subscription-based underwearmerk. Iedere maand verrassen we meer dan 800.000 members in 18 Europese landen met unieke boxershorts en hipsters. En dat doen we met een team van ruim 100 collega's, een flinke dosis ambitie en de drive om het morgen nog beter te doen dan vandaag!
+Het Data & Intelligence-team
+Je wordt onderdeel van ons Data & Intelligence-team van zeven collega's, dat midden in de organisatie staat. Samen vormen we het hart van onze datagedreven bedrijfssturing: van het ontsluiten en structureren van data tot het vertalen van inzichten naar concrete verbeteringen en strategische keuzes.
+We werken volgens een medallion-architectuur, waarin we data ontsluiten (Bronze), structureren en betrouwbaar maken (Silver) en beschikbaar stellen voor analyses, dashboards en forecasting (Gold). Daarnaast bouwen we aan Data Activation, waarmee we data direct inzetten voor slimmere processen en klantinteracties.
+Als Data Engineer werk je samen met onze Engineering Lead en Data Governance-specialist aan de technische basis van onze dataomgeving. Je schakelt daarnaast met Data- en Business Analisten, onze Web Analyst en externe technologiepartners.
+Wat ons team bijzonder maakt, is dat we niet alleen data leveren, maar actief meebouwen aan de koers van de organisatie. Binnen ons abonnementsmodel analyseren we dagelijks de businessperformance, voorspellen we toekomstige ontwikkelingen en monitoren we de voortgang richting onze doelstellingen. We helpen die doelstellingen vanaf het begin formuleren en vertalen ze samen met de business naar concrete organisatie- en team-KPI's.
+Zo verbinden we techniek, data en business. En zorgen we ervoor dat inzichten niet alleen zichtbaar worden, maar ook daadwerkelijk bijdragen aan betere beslissingen en duurzame groei.
+Wat ga je doen?
+In deze rol krijg je de ruimte om zelfstandig technische oplossingen te ontwerpen, bouwen en verbeteren. Je bent betrokken bij het hele proces: van het ontsluiten van nieuwe databronnen tot het ontwikkelen, automatiseren en beheren van betrouwbare datastromen.
+Je houdt je onder andere bezig met:
+Data warehouse & architectuur: beheren, optimaliseren en doorontwikkelen van ons Snowflake data warehouse en de Bronze- en Silverlagen.
+Data-integraties & pipelines: ontsluiten van nieuwe databronnen, API's en externe platformen en bouwen van betrouwbare pipelines met Python, SQL en Qlik Talend Cloud.
+Datamodellering & BI: transformeren van brondata naar betrouwbare datamodellen en datasets voor analyses, dashboards en forecasting.
+Data-applicaties & automatisering: ontwikkelen, deployen en schedulen van data-applicaties via Snowpark Container Services en automatiseren van operationele en commerciële processen.
+Data Activation: ontwikkelen van technische oplossingen waarmee data direct wordt ingezet voor slimmere klantinteracties en commerciële toepassingen.
+Datakwaliteit & security: testen, monitoren en verbeteren van datastromen, inclusief performance, betrouwbaarheid, veilige gegevensverwerking en toegangsrechten.
+Development & documentatie: beheren van code en deployments via GitLab en vastleggen van technische processen, datadefinities en datastromen.
+Je signaleert actief verbeterkansen en denkt mee over hoe we onze dataomgeving slimmer, betrouwbaarder en toekomstbestendiger maken.
+Wat neem je mee?
+Je hebt een stevige technische basis, bouwt zelfstandig betrouwbare oplossingen en begrijpt hoe jouw werk bijdraagt aan de business.
+Dit vragen we van jou:
+Minimaal 3 jaar werkervaring als Data Engineer of Analytics Engineer.
+Sterke Python-vaardigheden: je bouwt zelfstandig productiewaardige scripts, API-integraties en pipelines, inclusief authenticatie, paginering en foutafhandeling.
+Uitstekende SQL-kennis en ervaring met MySQL, complexe queries, joins, window functions, scheduled queries en datamodellering.
+Ervaring met een cloud data warehouse, bij voorkeur Snowflake, of soortgelijke cloud solutions
+Kennis van gelaagde data-architecturen, incrementeel laden en deduplicatie.
+Ervaring met Git, versiebeheer en CI/CD.
+Ervaring binnen een B2C-omgeving, bij voorkeur e-commerce of abonnementsmodellen, met inzicht in commerciële processen rondom klantacquisitie, conversie, klantbehoud en reactivatie.
+Hbo- of wo-denkniveau.
+Je werkt gestructureerd, hebt oog voor datakwaliteit en neemt verantwoordelijkheid voor je oplossingen. Je kunt zelfstandig technische uitdagingen oplossen en zoekt actief de samenwerking op.
+Mooi meegenomen:
+Ervaring met moderne Python-tooling zoals uv en FastAPI.
+Ervaring met Snowpark Container Services, Docker of Google Cloud-technologieën zoals BigQuery, Qlik (load-script, datamodellen en set analysis)
+Wat krijg je van ons?
+Een rol waarin je niet alleen bouwt aan slimme data-oplossingen, maar ook een centrale rol speelt in de ontwikkeling en aansturing van onze organisatie. Je krijgt volop technische uitdaging, de ruimte om je ideeën tot leven te brengen en de kans om direct te zien wat jouw werk oplevert. En natuurlijk zorgen we ook dat de rest goed geregeld is.
+Een salaris tot € 6.000 bruto per maand, afhankelijk van je ervaring;
+De kans om te werken met moderne technologieën zoals Python, Snowflake en Qlik en mee te bouwen aan onze data-architectuur, Data Activation en slimme automatiseringen;
+26 vakantiedagen, vakantiegeld en pensioenopbouw conform Pensioenfonds Detailhandel;
+Een netto reiskostenvergoeding van € 0,25 per kilometer;
+Iedere dag een volledig verzorgde lunch op ons kantoor;
+Teamuitjes, borrels en sportieve activiteiten met collega's. Want hard werken en plezier maken gaan bij ons prima samen.
+Bij ON THAT ASS kom je terecht in een ambitieuze organisatie waar de lijnen kort zijn, ideeën welkom zijn en we niet bang zijn om dingen anders aan te pakken.
+Volledige vacaturetekst bekijken
+ON THAT ASS
+Connecten
+ON THAT ASS is een internationaal subscription-based underwear merk dat elke maand meer dan 800k members verrast met unieke boxershorts of hipsters via een innovatief abonnementsmodel. Wat begon als een wild idee, is uitgegroeid tot een high-performance organisatie met ruim 100 collega’s, actief in 18 landen. Ook is het mogelijk om diverse add-on abonnementen, zoals sokken of undershirts, toe te voegen.
+Onze cultuur? Energiek, ambitieus, professioneel en altijd met een flinke dosis fun.
+Retail
+Rosmalen
+Actief in 18 landen
+100 medewerkers
+60% mannen - 40% vrouwen
+Gemiddeld 30 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Data Engineer
+ANWB
+Den Haag, NL
+Data engineer
+Witteveen+Bos
+Deventer, NL
+Data Engineer
+STACH-food
+IJsselstein, NL
+Data Engineer
+CGI
+Rotterdam, NL
+Data Engineer
+DDi
+Veenendaal, NL
+Data Engineer
+LINKIT
+Utrecht, NL
+Data Engineer
+Omgevingsdienst Brabant Noord
+'s-Hertogenbosch, NL
+Data Engineer
+EIFFEL
+Arnhem, NL
+Data Engineer
+Beter Bed
+Uden, NL
+Data Engineer
+HANOS Internationale Horecagroothandel
+Apeldoorn, NL
+Data Engineer
+UWV
+Amsterdam, NL
+Data Engineer
+OFI Services
+Amsterdam, NL

@@ -1,0 +1,106 @@
+Alle foto’s bekijken
+Mediahuis Nederland B.V.
+Media
+1.000 werknemers
+Data Engineer (Interim)
+Baan
+•
+Amsterdam, NL
+Geplaatst 18 nov. 2026
+Vacature delen
+Werkervaring
+5 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereisten
+Engels (Vloeiend)
+Nederlands (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Van ruwe advertentiedata naar aanbevelingen die campagnes aantoonbaar beter maken
+Wij zoeken een Data Engineer (Interim).
+Wil jij de datafundering bouwen van een advertentieproduct dat nog volop in ontwikkeling is? Als freelance Data Engineer werk je aan de pipelines en datasets achter de voorspellings- en recommendation-features van Serve, het advertentie-ecosysteem van Mediahuis Nederland. Jouw werk bepaalt hoe betrouwbaar, actueel en bruikbaar onze aanbevelingen zijn voor adverteerders.
+Amsterdam
+Dit ga je doen
+Samen met onze Machine Learning Engineer bouw je de datafundering voor de voorspellingsfeatures binnen Serve. Je ontwerpt en ontwikkelt schaalbare datapipelines die campagne-, inventory- en performancedata uit onze AdTech-stack betrouwbaar en op tijd beschikbaar maken.
+Je zet feature pipelines en datasets op waarmee recommendation-modellen kunnen worden getraind, gevalideerd en in productie gebracht. Daarbij zorg je voor een gesloten feedbackloop. Wat een adverteerder met een aanbeveling doet, komt terug als data waarmee het model verder kan worden verbeterd.
+Je bewaakt de datakwaliteit, lineage en monitoring. Daardoor kunnen onze Machine Learning Engineer, product engineers en het AdTech-team vertrouwen op de data die zij gebruiken. Ook verbind je databronnen aan de verschillende onderdelen van Serve, waaronder Planner, Dealmaker, Creative Manager en Reporting.
+Serve wordt momenteel opgebouwd. Dat betekent dat je niet instapt in een vastomlijnde omgeving, maar invloed hebt op de data-architectuur en technische keuzes. Je levert eerst een werkende oplossing en verbetert die vervolgens op basis van nieuwe inzichten en gebruiksdata.
+Daarnaast:
+Ontwerp je batch- en streamingpipelines voor campagne- en performancedata.
+Richt je monitoring, CI/CD en controles voor datakwaliteit in.
+Breng je samen met product-, AdTech- en ML-collega’s in kaart welke data nog ontbreekt voor betere aanbevelingen.
+Dit wordt je plek
+Je voert deze opdracht uit voor Mediahuis Nederland, het mediabedrijf achter onder meer De Telegraaf, Dumpert en verschillende regionale nieuwsmerken. Samen bereiken deze merken dagelijks miljoenen Nederlanders.
+Binnen Mediahuis werk je in het team B2B Product. Dit team is verantwoordelijk voor de advertentieproducten en het onderliggende technologielandschap. Je werkt samen met productmanagers, developers, een Data Strategist, het AdTech-team en een Machine Learning Engineer. Met die laatste trek je intensief op bij het ontwikkelen, testen en in productie brengen van de feature pipelines.
+Het team bouwt momenteel aan Serve: één omgeving waarin adverteerders mediacampagnes kunnen inkopen, opzetten en volgen, via een dashboard of rechtstreeks via een API. Serve wordt intern en met geselecteerde klanten getest en wordt naar verwachting in 2027 breed geïntroduceerd.
+Je werkt hybride. We verwachten je gemiddeld twee tot drie dagen per week op ons kantoor in Amsterdam. Daar werk je met het team aan refinement, technische afstemming en pairing. De overige dagen kun je werken vanaf een locatie die voor jou passend is.
+Dit neem je mee
+Je werkt zelfstandig, neemt verantwoordelijkheid voor technische keuzes en zoekt actief de samenwerking op. Je kunt complexe datavraagstukken helder uitleggen aan technische én niet-technische collega’s. Daarbij werk je pragmatisch: je maakt oplossingen niet ingewikkelder dan nodig, levert snel iets bruikbaars op en verbetert dit gericht.
+Ervaring met advertentiedata, zoals ad servers, programmatic advertising en campagne- en performancedata, helpt je om snel van waarde te zijn. Hetzelfde geldt voor ervaring met recommendation-modellen of andere machine-learningtoepassingen in productie.
+Hard skills:
+Minimaal vijf jaar relevante ervaring als Data Engineer, met een sterke beheersing van Python en SQL.
+Ervaring met een cloud-dataplatform, zoals Google Cloud Platform, AWS of Microsoft Azure.
+Ervaring met data-orkestratie en transformatie, bijvoorbeeld met Apache Airflow, dbt of vergelijkbare tooling.
+Ervaring met batch- en streamingpipelines, bijvoorbeeld via Apache Kafka, Google Cloud Pub/Sub of een vergelijkbare technologie.
+Aantoonbare ervaring met feature pipelines voor machine learning, datakwaliteit, monitoring en CI/CD voor data.
+Je beheerst het Nederlands en/of Engels goed en bent als freelancer fulltime beschikbaar voor 40 uur per week.
+Dit hebben we voor jou in huis
+Bij Mediahuis nemen we een goede samenwerking met freelancers serieus. Je krijgt een fulltime opdracht van 40 uur per week voor een initiële periode van minimaal zes maanden. Bij een goede samenwerking en een blijvende behoefte bestaat de mogelijkheid om de opdracht te verlengen.
+Je werkt aan een product dat vanaf de basis wordt opgebouwd. Daardoor krijg je ruimte om de data-architectuur van Serve mede vorm te geven en jouw expertise direct toe te passen. De lijnen met het B2B Product-team, de Machine Learning Engineer en het AdTech-team zijn kort.
+Het uurtarief stemmen we af op basis van je ervaring, expertise en de definitieve invulling van de opdracht. De beoogde startdatum wordt in overleg bepaald.
+Volledige vacaturetekst bekijken
+Mediahuis Nederland B.V.
+Connecten
+Wij bieden een thuis aan invloedrijke mediamerken en innovatieve mediabedrijven. We zijn één van de grootste van Nederland en daar zijn we best trots op. Maar om dat te blijven, moet je niet alleen meebewegen, maar ook anders bewegen. Dat begint bij nieuwsgierig zijn, nieuwe kennis opdoen en elke dag samen willen groeien. Ook met jou. Doorgewinterd in het medialandschap…
+Meer lezen
+Media
+Amsterdam
+Actief in 4 landen
+1.000 medewerkers
+50% mannen - 50% vrouwen
+Gemiddeld 35 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Interim Data Engineer
+ANWB
+Den Haag, NL
+Data Engineer
+OFI Services
+Amsterdam, NL
+Data Engineer
+ON THAT ASS
+Rosmalen, NL
+Data engineer
+Traineeships Gemeente Amsterdam
+Amsterdam, NL
+Data Engineer
+CSU Total Care
+Uden, NL
+Data engineer
+Witteveen+Bos
+Deventer, NL
+Data Engineer
+Happy Horizon
+Nijmegen, NL
+Data Engineer
+RET
+Rotterdam, NL
+Data Engineer
+STACH-food
+IJsselstein, NL
+Data Engineer
+Den Hartogh Logistics
+Rotterdam, NL
+Data Engineer
+HANOS Internationale Horecagroothandel
+Apeldoorn, NL
+Data Engineer
+CGI
+Rotterdam, NL

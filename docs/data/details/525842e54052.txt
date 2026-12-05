@@ -1,0 +1,129 @@
+Alle foto’s bekijken
+Deployteq
+Marketing & Communicatie
+100 werknemers
+DevOps Engineer
+Baan
+•
+Huis Ter Heide, NL
+Geplaatst 19 nov. 2026
+Vacature delen
+Werkervaring
+5 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Deployteq's in-house developed Marketing Automation Platform and Costomer Data Platforms are taking the world by storm. We are continuously developing state-of-the-art techniques and wish to uphold our brilliant reputation. That’s where you come in! You, as a strategic DevOps Engineer will think creatively alongside our product owner to take deployteq to the next level. Besides, we are developing a brand new and innovative platform, deployteq Data. Your involvement and contribution to this project will be highly appreciated!
+DevOps Engineer
+Hybrid
+Development
+Full time
+Huis ter Heide, Utrecht, Netherlands
+Your Role
+Deployteq has always been at the forefront of innovation. Always bringing through the most advanced technology. In order to keep up with this trend, we’re looking for a driven DevOps Engineer. You will lead the troops in development execution and keep your ear to the ground for customer requests and market developments. Ensuring our platform is always relevant and exciting for our customers.
+Purpose of the role
+To manage, with a high degree of autonomy, the infrastructure of both Deployteq platforms — the Marketing Automation platform and the Customer Data Platform (CDP) across the entire DTAP pipeline (Development, Test, Acceptance, Production), as well as the path followed during software development, with the aim of achieving a controlled roll-out of Deployteq’s software. The two platforms have different requirements: the Marketing Automation platform is characterised by high-volume campaign and email processing with strict availability requirements, whereas the CDP revolves around ingesting, linking and querying large volumes of customer data in near real time. The DevOps Engineer is responsible for an infrastructure that supports both profiles reliably and at scale.
+Requirements
+Areas of responsibility
+Setting up, managing and continuously optimising a complete DTAP pipeline, ensuring the efficient operation of the development, test, acceptance and production environments of both platforms.
+Advising the DevOps team lead and the Product Director, on the basis of seniority, on developments, optimisation and efficiency within their own field, and acting as a sparring partner for colleagues within the Product divisions.
+Providing (technical) guidance to Junior/ Intermediate DevOps Engineers;
+Developing, making explicit and sharing knowledge within the division to increase efficiency, effectiveness and innovation;
+Working in accordance with the established quality and security systems, methods and procedures (ISO 27001 and SOC 2), and handling confidential information of clients and Deployteq appropriately and discreetly;
+Supporting, at infrastructure level, the GDPR obligations relating to personal data — including data minimisation, encryption, retention and deletion policies, access management and logging — in particular for customer data within the CDP.
+Core tasks
+Independently, but as part of a team, managing the DTAP environments of both the Marketing Automation platform and the CDP, ensuring the optimal operation of the entire path from development to production;
+Continuously evaluating and further automating the deployment pipeline to shorten lead time from code to production;
+Monitoring processes and performance, and achieving the agreed availability of both production platforms in line with the applicable SLAs;
+Handling infrastructure incidents promptly and correctly, reducing recovery time and demonstrably following up on the resulting improvement proposals;
+Taking part in the on-call (standby) rota within the Dev & DevOps team, including the associated response times and allowance scheme;
+Carrying out maintenance to keep the infrastructure up to date, including hardware and software upgrades and timely security updates and patches across all environments;
+Making backups of data in all DTAP environments in line with the agreed guidelines;
+Carrying out provisioning: granting facilities and permissions to the relevant employees;
+Building and maintaining technical documentation on the infrastructure and providing related information (e.g. change management).
+Meetings with the direct line managers, Project teams and specific consultations;
+Daily consultation within the own DevOps team and, where relevant, with the Dev or Support team.
+Requirements
+Higher professional education (HBO) level of thinking and working;
+At least five years’ experience managing complex, high-volume SaaS platforms and/or web applications, preferably with both application-intensive and data-intensive workloads;
+In-depth knowledge of:
+Linux (Debian/Ubuntu)
+Web servers and PHP (Apache, Nginx, mod_php, php_fpm)
+Web technologies (HTML, CSS, JavaScript/AJAX, REST)
+Networking and protocols (TCP/IP, HTTP/HTTPS, SMTP, load balancing, firewalls, Varnish cache, proxy servers
+Database servers (MySQL, ClickHouse)
+Storage (iSCSI, NetApp, S3-compatible object storage)
+Messaging and data processing for the CDP (Kafka or RabbitMQ, ETL/ELT pipelines, analytical storage)
+Containers and orchestration (Docker, Kubernetes)
+CI/CD and Infrastructure as Code (GitLab CI or GitHub Actions, Terraform, Ansible)
+Cloud and/or hybrid hosting (AWS, Azure or GCP)
+Monitoring and observability (Prometheus, Grafana, ELK/Loki, alerting and tracing)
+Security tooling (secrets management, patch policy and vulnerability scanning)
+Strong technical insight and actively engaged with new technologies;
+Excellent written and verbal command of English.
+Benefits
+Why Deployteq
+Make a direct impact on a critical platform (CDP) at the core of our product ecosystem
+Real influence on technical direction, data architecture, and product quality
+A culture built on ownership, trust, and thoughtful decision-making
+Flexible, remote-friendly working environment
+A team of smart, collaborative colleagues solving complex data challenges together
+In One Sentence
+You are the technical leader of the Customer Data Platform, ensuring that customer data becomes a scalable, reliable, and powerful foundation for all product innovation at Deployteq.
+Volledige vacaturetekst bekijken
+Deployteq
+Connecten
+Wij zijn het leukste technology-led marketingbureau van Nederland en zijn er ongelofelijk trots op dat wij zijn uitgeroepen tot het #1 bureau in Digital Marketing & E-commerce. Wij ontwikkelen innovatieve marketing automation campagnes via ons platform Deployteq. Jaarlijks worden er zo ruim 3,5 miljard emails verstuurd. Dat doen wij oa voor Transavia, Eneco, Greetz, Loavies, het Rijksmuseum. Maar wat ons écht bijzonder maakt, zijn onze mensen. Zij vormen het hart van alles wat wij doen!
+Marketing & Communicatie
+Zeist
+Actief in 5 landen
+100 medewerkers
+50% mannen - 50% vrouwen
+Gemiddeld 32 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+DevOps engineer
+Solcon Internetdiensten B.V.
+Dronten, NL
+DevOps Engineer
+ANWB
+Den Haag, NL
+DevOps Engineer
+Conclusion
+Driebergen-Rijsenburg, NL
+DevOps Engineer
+Vattenfall
+Amsterdam, NL
+DevOps Engineer
+ilionx
+Amersfoort, NL
+DevOps Engineer
+CGI
+Rotterdam, NL
+DevOps Engineer Utrecht
+Capgemini
+Utrecht, NL
+DevOps Engineer
+Sterksen
+Den Haag, NL
+DevOps engineer - Endpoints
+Politie Nederland
+Odijk, NL
+DevOps Engineer
+Sogeti
+Utrecht, NL
+DevOps Engineer
+De Rechtspraak
+Utrecht, NL
+DevOps Engineer
+ChipSoft
+Amsterdam, NL

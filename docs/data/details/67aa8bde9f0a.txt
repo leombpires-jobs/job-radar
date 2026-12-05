@@ -1,0 +1,110 @@
+Nebius
+ICT
+1.782 werknemers
+Detection & Response Engineer
+Baan
+•
+Op afstand
+Geplaatst 4 dec. 2026
+Vacature delen
+Werkervaring
+6 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+We're hiring a Detection & Response Engineer to build and run our D&R capability from the ground up. You'll work on detection engineering, threat intelligence, and incident response functions across Nebius Cloud.
+Remote - Europe
+Applicants must be authorized to work in the country in which they apply and will be required to provide proof of employment eligibility as a condition of hire.
+About Nebius:
+Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.
+Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.
+Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&D.
+Detection and Response
+The Detection and Response team is responsible for detection engineering, threat intelligence, and incident response across Nebius Cloud. Its goal is to improve and maintain Nebius's security monitoring capabilities, as well as to build and maintain an end-to-end Security Incident Response program - people, processes, and tools.
+The Role
+You'll be responsible for detection development, handling complex security incidents, forensics, and shaping the D&R strategy.
+What you’ll do
+Detection development: maintain low false-positive and false-negative rates. Work closely with alerts consumers (20+ teams) to keep noise low and signal high, ensuring they can act quickly without missing genuine threats.
+Architect and operate detection coverage across our cloud and bare-metal environments
+Build and extend our internal D&R tools and pipelines - onboard new logs, build and automate response runbooks.
+Integrate threat intelligence into detection logic and IR playbooks, tracking adversary TTPs relevant to Cloud infrastructure
+Lead incident response end-to-end: scoping, containment, root cause analysis, post-incident reviews and controlling critical action items are closed to prevent future possible incidents.
+Partner with Compliance and Engineering teams to detect real threats while meeting the needs of both engineers and regulators.
+Define and report on D&R metrics: MTTD, MTTR, detection coverage, false positive rates, etc.
+Build and maintain Security Incident Response program: people, processes, tools.
+Build tools, runbooks, and on-call processes that scale as the company grows.
+What we look for
+6+ years in security operations, detection engineering, or incident response.
+Deep hands-on experience with cloud-native environments (Kubernetes, Linux workloads, container-based infrastructure).
+Strong detection engineering skills: writing and tuning rules/detections in SIEM platforms (e.g., Chronicle, Splunk, Elastic) and SQL.
+Experience building or operating SOAR workflows and automating response at scale (ideally with Golang and Temporal).
+Working knowledge of threat intelligence frameworks (MITRE ATT&CK, Pyramid of Pain, Kill Chain) and how to operationalize them in detections.
+Solid IR fundamentals: memory forensics, log analysis, network traffic analysis, and post-incident reporting.
+Stakeholder management: able to coordinate across engineers, compliance, legal, executives during active incident phase. Serve as the primary owner and driver for complex changes, as a result of incidents post-mortem.
+Nice to have
+Experience with AI/ML and GPU clusters related threats.
+Familiarity with eBPF-based detection or runtime security tooling (Falco, Tetragon).
+Background in threat hunting.
+Why this role at Nebius
+Build D&R at a company scaling from startup to global infrastructure provider in real time.
+Ability to evolve our internal D&R platform into a new cloud security product, delivering novel security observability for a range of neocloud customers - from big tech to AI startups.
+Work alongside world-class engineers on infrastructure that powers frontier AI.
+Competitive compensation with equity upside in a Nasdaq-listed, high-growth company.
+Flexible, remote-first culture.
+Benefits & Perks:
+Career growth and learning opportunities
+Flexibility and ownership
+Collaborative and innovative culture
+Opportunity to work on impactful AI projects
+International environment and talented teams
+Volledige vacaturetekst bekijken
+Nebius
+Connecten
+Nebius provides AI cloud infrastructure, offering a full-stack cloud platform for AI developers, enterprises, and research institutes to build and deploy generative AI applications and train and run machine learning models in a secure, high-performance, and cost-optimized environment.
+ICT
+Amsterdam
+1.782 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Detection & Response Engineer
+Nebius
+Amsterdam, NL
+Senior Security Engineer, Detection & Response
+Flexport
+Amsterdam, NL
+Security Detection & Automation Engineer
+Alliander
+Haarlem, NL
+Security Engineer – Detection Engineering (MDR)
+Schuberg Philis
+Schiphol-Rijk, NL
+Senior Detection Engineer
+Deloitte
+Amsterdam, NL
+Specialist - Resilience & Response
+McKinsey & Company
+Amsterdam, NL
+Analyst Incident Response
+Albert Heijn
+Zaandam, NL
+Senior Consultant Incident Response
+KPMG
+Amstelveen, NL
+Senior Security Engineer (SOC / Detection)
+Info Support Nederland
+Veenendaal, NL
+Staff Security Engineer, Incident Response
+Databricks
+Amsterdam, NL
+Manager Fraud Detection & Investigations
+bol
+Utrecht, NL

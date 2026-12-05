@@ -1,0 +1,123 @@
+Fastned
+Energie
+490 werknemers
+Engineering Manager, Roaming & Charging
+Baan
+•
+Amsterdam, NL
+Geplaatst 4 dec. 2026
+Vacature delen
+Werkervaring
+7 tot 15 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Fastned is building a European network of fast-charging stations powered by renewable energy. Our mission is to give freedom to electric drivers and accelerate the transition to sustainable mobility.
+Behind every charging session are two teams: Charging, whose software talks to every charger in our network, and Roaming, which connects us with charging networks across Europe so drivers can charge anywhere with the card they already have. Both teams are mostly senior back-end engineers, and both are growing next year as we reshape engineering around business domains and bring agentic ways of working into how we build software. We are now looking for an Engineering Manager, Roaming & Charging to lead both teams, help great engineers grow even further, and keep the core of Fastned running reliably as it scales.
+Hybrid
+Amsterdam, Noord-Holland, Netherlands
+Software Engineering
+Your role
+As Engineering Manager, you lead the engineers in two teams at the heart of Fastned: Charging and Roaming.
+Charging builds the software that talks to every charger in our network using the OCPP protocol: authenticating and configuring chargers, and handling every message to start, stop and follow a charging session. It is the core of what Fastned does.
+Roaming connects Fastned with other charging companies across Europe through the OCPI protocol, so drivers can use charge cards from other providers at our stations, and our app can show other networks’ locations, availability and prices. From next year, Roaming also owns the map and wayfinding in the Fastned app.
+Both teams are back-end heavy today, made up mostly of senior engineers, and both will grow next year with front-end and mobile engineers. You’ll lead around six engineers today, growing to around eight. You work in a matrix set-up, partnering closely with the product manager and designer in each team.
+What you’ll do
+Lead and grow your engineers. Coach your engineers, have regular career conversations, give honest feedback and address underperformance early. Most of the team is senior, so help people grow in breadth and new directions, not only up the ladder.
+Stay technically involved. You won’t be on the critical path or doing code reviews, but you join refinement and design sessions, ask the critical questions (“Did we consider this? Are we making this too complicated?”) and help the team make good technical decisions. You keep your technical knowledge up to date.
+Shape how the teams work. Set up and continuously improve how the teams plan, deliver and reflect, using Scrum or an approach that fits. Remove blockers so engineers can focus on high-quality work.
+Lead the adoption of AI. We’re rolling out AI and agentic ways of working across engineering. Help your teams experiment, learn and use AI in practice to work better and faster.
+Partner with product. Work closely with the product managers and designers on priorities and roadmaps, and translate between technical and business needs.
+Grow the teams. Hire and onboard new engineers as both teams expand next year.
+What the teams are working on
+Upgrading to newer versions of OCPP and supporting Plug & Charge, so a car is recognized as soon as it’s plugged in.
+Making more data available to troubleshoot chargers, and staged remote updates of chargers together with network operations.
+Growing compliance reporting to landowners, countries and governments.
+Better wayfinding: richer station information in the app and better findability in other apps and in-car navigation.
+What you’ll bring
+Must-haves
+Experience as an Engineering Manager with direct people responsibility, in one or two previous roles leading a team or teams.
+A background as a software engineer, ideally back end. Front-end or mobile can work too. You know the daily work of engineers from the inside.
+The ability to engage in technical discussions, challenge designs and keep your technical knowledge current.
+A track record of growing engineers, including senior engineers.
+Enthusiasm for AI and agentic ways of working, and real curiosity about how they change software development.
+Experience setting up and improving agile ways of working, such as Scrum.
+Strong communication skills in English, with technical and non-technical colleagues.
+Nice-to-haves
+Experience with APIs, standards and third-party integrations, for example building integration or API layers.
+Experience with OCPP, OCPI or the EV charging industry.
+Familiarity with our tech stack.
+A passion for the energy transition and Fastned’s mission.
+Our tech stack
+Back end: Kotlin (JVM)
+Mobile: React Native
+Web and internal tools: React and Next.js
+Cloud: AWS
+Join us in building the better future
+We work hard to change the world, but we don’t forget to recognise & celebrate our successes, big and small. We focus on work-life balance, provide genuine work flexibility, and have family-friendly policies in place. Electric mobility is new territory for you? Don’t worry! As part of your onboarding, you will participate in a series of exciting workshops where you will learn everything about our industry and fast-charging infrastructure. Our benefits package includes:
+A training and development budget of €3,000 per year per employee, because development and training are important to us and our sector offers endless opportunities.
+Daily vegetarian lunches, snacks & drinks are provided at our office.
+To fully embrace the EV lifestyle we provide you with a fully electric company car..
+29 holidays + 2 Mission Days you can use to contribute to Fastned’s mission or to support a cause that is important to you.
+Pension plan fully covered by Fastned.
+Stock option plan: We believe in shared value creation.
+Mental Wellbeing with nilo health: Access to a confidential mental health platform offering 1-on-1 coaching with psychologists, group sessions, and a variety of digital self-care tools.
+Enjoy a sponsored membership providing flexible access to a wide network of gyms, fitness classes, and wellness facilities across the NL.
+Going the extra mile for parents: Beyond offering paid parental leave that goes well above the legal minimum, we provide personalised coaching through Foundree to support your well-being and confidence at every stage of your parental journey.
+Understanding women’s health is beneficial for all of us, fostering empathy, improving communication, and creating a more inclusive workplace. That’s why we teamed up with Flouria, providing you with quick access to a broad range of women’s health professionals.
+Other perks include food and drinks available all day at the office, various social gatherings, and exciting yearly company trips (ski-trip in January)!
+Volledige vacaturetekst bekijken
+Fastned
+Connecten
+Fastned is a European fast-charging company building and operating ultrafast charging stations for electric cars, vans, motorcycles and trucks. The company operates a growing network of reliable charging stations across prime European locations, powered by 100% renewable electricity, and focuses on making electric driving convenient, fast and people-centered.
+Energie
+Amsterdam
+Actief in 9 landen
+490 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Engineering Manager
+DHL eCommerce
+Utrecht, NL
+Engineering Manager
+TicketSwap
+Amsterdam, NL
+Engineering Manager
+SendCloud
+Eindhoven, NL
+Engineering Manager
+Focus Engineering
+Rotterdam, NL
+Engineering Manager
+Mollie
+Amsterdam, NL
+Engineering Manager
+FeedbackFruits
+Amsterdam, NL
+Engineering Manager
+Jumbo Supermarkten
+Veghel, NL
+Engineering Manager
+Insify
+Amsterdam, NL
+Data Engineering Manager
+Metyis
+Amsterdam, NL
+Software Engineering Manager
+SHV
+Utrecht, NL
+Software Engineering Manager
+Kiwa Nederland
+Apeldoorn, NL
+Engineering Manager (Hands-on with Java)
+Picnic
+Amsterdam, NL

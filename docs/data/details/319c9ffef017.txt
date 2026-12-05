@@ -1,0 +1,126 @@
+Alle foto’s bekijken
+Vitestro
+Engineering
+48 werknemers
+Cloud Architect
+Baan
+•
+Utrecht, NL
+Geplaatst 19 nov. 2026
+Vacature delen
+Werkervaring
+5 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+About Vitestro
+Founded in 2017 in Utrecht, Vitestro is pioneering the future of blood collection with the Aletta® Autonomous Robotic Phlebotomy Device™ (ARPD™). This groundbreaking medical device combines advanced multi-modal imaging (near-infrared, ultrasound, and Doppler ultrasound) with robotics and AI to perform the entire diagnostic blood draw procedure autonomously.
+By addressing critical healthcare staffing shortages and improving patient experience, Vitestro is transforming one of the most common and essential medical procedures. With more than 130 team members and growing rapidly, we are scaling our impact. As we placed our first devices with customers, we are now expanding our team to ensure successful implementation and long-term reliability.
+At Vitestro, we are committed to continuous innovation and improvement.
+We are looking for a Cloud Architect to shape and implement Vitestro's cloud platform with a clear, pragmatic technical direction. Our infrastructure runs on AWS and supports mission-critical, regulated medical device software. Vitestro is also realizing its first integration with Laboratory Information System (LIS) over the cloud, and delivering that connection is a core part of this role. We need someone who translates real operational and business constraints into working systems — someone whose first instinct is "what does this actually need to do, reliably and affordably," not "what's the most sophisticated way to solve this."
+You will join the Platform & Connectivity team and build alongside its cloud, backend, and DevOps engineers. This is an individual-contributor technical leadership role, not a people-management position — you carry the architectural vision and build it hands-on with the team, rather than designing something for others to execute.
+If you'd rather ship a solid, working solution than iterate endlessly toward a theoretically ideal one, and you have a track record of keeping cloud costs under control at scale, you'll thrive in this role.
+Utrecht, Netherlands
+First months at Vitestro
+In your first months, you get to know our cloud platform, the device connectivity and the team. You review the current architecture, its costs and its production-readiness, and identify where the biggest risks and quick wins are. You take ownership of the cloud architecture for our first LIS integration, and you agree with the team on the first architectural standards for observability, logging and infrastructure as code.
+This is what success looks like:
+After 12 months, our first LIS integration runs reliably in production, with monitoring, alerting and failure handling in place. Cloud costs are predictable and under control, and key architectural decisions and trade-offs are recorded. The team uses shared patterns instead of reinventing solutions, and is confident running production systems as we move from pre-market to post-market.
+Key Responsibilities:
+Set the technical direction for our AWS-based cloud platform and build it hands-on with the team — weighing cost, operability, and production-readiness as first-class concerns, not afterthoughts
+Own the cloud architecture of Vitestro's first LIS integration over the cloud: secure, reliable, and traceable data exchange between our platform and the hospital laboratory
+Choose solutions on their merits rather than defaulting to the most AWS-native option — including other clouds, self-hosted tooling, or dedicated infrastructure when that's genuinely the better fit
+Take implementations from a working prototype to something that's production-ready — monitoring, alerting, and failure handling included. You bring experience with production systems and advise the team on how to navigate from pre-market to post-market stages.
+Establish architectural standards and patterns so similar problems (e.g. observability, logging, data pipelines) get solved consistently instead of reinvented each time
+Keep cloud costs in check as part of everyday engineering decisions, catching expensive mistakes before they show up on an invoice
+Balance short-term solutions driven by business needs and deadlines against the long-term architecture: make each trade-off explicit, record it, and plan the path from the tactical fix to the durable solution
+Diagnose and resolve production issues across the cloud platform from logs, metrics, and traces
+What You’ll Bring:
+Deep, hands-on production experience with AWS at scale — not certification-level familiarity, but real experience with what breaks and what gets expensive as usage grows
+Proven experience running production systems end to end, from design and release through monitoring and incident response, and the ability to advise a team that is new to production
+Genuine experience building outside an AWS-only mindset — another cloud, self-hosted/open-source alternatives, or dedicated/on-premise infrastructure — enough to make an informed trade-off, not just AWS as the only tool you reach for
+A track record of finishing what others started: turning a partial or unstable implementation into something genuinely reliable in production
+Strong Infrastructure as Code practice (Terraform, OpenTofu, Pulumi, or AWS CDK) as the authoritative source of environment configuration
+Comfortable operating in a regulated, security-conscious environment where architecture decisions have compliance implications
+Familiarity with AWS cost structure, along with the ability to factor in cost-related considerations when designing infrastructure
+Professional English; Dutch is a plus
+Nice to have:
+Experience specifically with observability/logging platforms at scale (e.g. OpenSearch, Grafana/Loki stacks, or equivalent) — bringing an implementation to production-hardened state, not just standing it up
+Experience in medical device, healthcare, or another regulated industry
+Familiarity with multi-tenant, per-customer cloud architectures (e.g. isolated accounts or workloads per client/region)
+Experience in a startup or scale-up environment
+How We Work
+At Vitestro, ownership is not a slogan - it is an expectation. We trust people to take responsibility, make decisions, and drive work forward.
+We believe breakthroughs happen when talented people combine dedication, accountability, and teamwork. That means:
+We take initiative rather than wait for direction.
+We focus on execution and delivering results.
+We proactively remove blockers and help each other succeed.
+We challenge ideas, not people.
+We continuously learn, improve, and raise the bar.
+We celebrate team success over individual heroics.
+We move fast, but we do so thoughtfully. We care deeply about quality because the technology we build ultimately impacts patients and healthcare professionals.
+If you are looking for an environment where you can make a significant contribution, take ownership of meaningful work, and be surrounded by highly motivated colleagues, we'd love to meet you.
+What we offer
+Competitive salary including a pension plan
+25 days of annual leave (full-time position)
+A high-skilled team based in Utrecht
+Frequent out-of-work team activities and an annual company weekend away
+A training budget
+The chance to help shape the new niche of autonomous medical robotics
+We’re big fans of working from the office – this is where team spirit comes alive. At the same time, we offer flexibility, allowing up to two (out of 5) days of working from home for those who prefer it.
+Volledige vacaturetekst bekijken
+Vitestro
+Connecten
+Vitestro ontwikkelt een medisch roboticasysteem. Door 3D echografie te combineren met AI precissie robotica wordt autonome bloed afname verwezenlijkt. Dit systeem heeft de potentie een miljard patiënten te bereiken.
+Engineering
+Utrecht
+Actief in 1 land
+48 medewerkers
+80% mannen - 20% vrouwen
+Gemiddeld 35 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Cloud Architect
+Highberg B.V.
+Zoetermeer, NL
+Azure Cloud Architect
+Info Support Nederland
+Veenendaal, NL
+SAP Cloud ERP Architect
+Conclusion
+Maarssen, NL
+AWS Cloud Architect (m/v/x)
+Capgemini
+Utrecht, NL
+Cloud Solutions Architect
+NetApp
+Schiphol, NL
+Dataplatform Architect
+Future Facts B.V.
+Amsterdam, NL
+Dataplatform Architect
+Hot ITem
+Amsterdam, NL
+Senior Cloud Engineer/Architect
+Delta-N
+Den Haag, NL
+Cloud Solution Architect
+ANWB
+Den Haag, NL
+Cloud Solution Architect
+Cegeka
+Zoetermeer, NL
+Cloud Solution Architect
+CGI
+Rotterdam, NL
+Transit architect
+Arcadis
+Amersfoort, NL
