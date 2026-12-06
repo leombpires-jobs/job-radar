@@ -1,0 +1,116 @@
+Schuberg Philis
+ICT
+300 werknemers
+Security Engineer – Infrastructure & Cyber Resilience
+Baan
+•
+Rotterdam, NL
+Geplaatst 6 dec. 2026
+Vacature delen
+Werkervaring
+2 tot 5 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Nederlands (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Bij Schuberg Philis is security onderdeel van engineering. Het is niet iets wat we achteraf toevoegen.
+Als Security Engineer met een focus op Infrastructure & Cyber Resilience werk je als Mission Critical Engineer (MCE) binnen een dedicated klantteam in het Rijksoverheidsdomein. Samen ben je verantwoordelijk voor de beschikbaarheid, veiligheid, digitale weerbaarheid en herstelbaarheid van een mission-critical IT-omgeving. Als er bij onze klanten iets misgaat, kan heel Nederland daar de gevolgen van ondervinden.
+Rotterdam
+32-40 uur
+Jouw focus ligt op het beveiligen en weerbaar maken van complexe IT-infrastructuren. Je onderzoekt hoe systemen functioneren, waar kwetsbaarheden en risico's liggen en hoe je deze structureel kunt wegnemen. Je werkt met technologieën zoals Linux, Windows, Kubernetes, Infrastructure as Code en securitymonitoring. Van security hardening en vulnerability management tot incident response en disaster recovery: je zorgt ervoor dat securitymaatregelen daadwerkelijk werken.
+Je vertaalt security- en compliance vereisten vanuit onder andere ISO 27001, CIS Controls en klantspecifieke beveiligingskaders naar concrete technische oplossingen. Daarbij kijk je voortdurend hoe je securitycontroles, monitoring, compliance en herstelprocessen slimmer en beter kunt automatiseren.
+Dit is geen traditionele SOC- of security compliance functie. We zoeken een hands-on engineer die niet alleen begrijpt waar de risico's liggen, maar ook zelf de technische oplossingen bouwt, implementeert en beheert. Een engineer die verder kijkt dan het voorkomen van incidenten en ervoor zorgt dat systemen ook tijdens en na een incident weerbaar en herstelbaar zijn.
+Wat ga je doen?
+Je verdiepen in het IT-landschap van de klant en begrijpen welke systemen, diensten en assets het meest kritisch zijn.
+Linux-, Windows- en Kubernetes-omgevingen beveiligen, “hardenen”, beheren en continu verbeteren.
+Securityrisico's en kwetsbaarheden identificeren, analyseren, prioriteren en structureel oplossen.
+Vulnerability management, patchmanagement en secure configuration management inrichten, uitvoeren en automatiseren.
+Securityvereisten vanuit ISO 27001, CIS Controls en klantspecifieke beveiligingskaders vertalen naar concrete technische maatregelen.
+Securitycontroles, compliance checks, audit evidence en remediation automatiseren met behulp van Infrastructure as Code en scripting.
+Logging, securitymonitoring, threat detection en alerting ontwikkelen en verbeteren met technologieën zoals OpenSearch, Elasticsearch, ELK en EFK.
+Securityalerts en incidenten onderzoeken en technische mitigatie- en herstelmaatregelen implementeren.
+Identity & Access Management (IAM), firewalls, netwerksegmentatie, toegangsbeveiliging en secrets management verbeteren.
+Backup-, restore- en disaster-recoveryprocedures ontwikkelen, testen en verbeteren om de digitale weerbaarheid van de klantomgeving te versterken.
+Onderzoeken en gecontroleerd toepassen van AI voor threat detection, alert-triage en geautomatiseerde remediation.
+Nauw samenwerken met infrastructure-, platform- en security-engineers en securitykennis binnen het klantteam vergroten door middel van documentatie, runbooks, peer reviews en kennisdeling.
+Wat breng je mee?
+Je hebt een solide technische engineeringachtergrond en begrijpt hoe complexe IT-infrastructuren worden ontworpen, gebouwd, beheerd en beveiligd. Misschien werk je momenteel als Security Engineer, Infrastructure Engineer, Platform Engineer, Systems Engineer of DevOps Engineer met een sterke focus op security.
+Je bent een T-shaped engineer: breed inzetbaar binnen infrastructuur, platform engineering en IT-operations, met een duidelijke verdieping in security. Je hoeft niet alle technologieën die wij gebruiken te beheersen, maar je bent nieuwsgierig en voelt je comfortabel bij het onderzoeken en verbeteren van systemen die je nog niet kent.
+We zoeken iemand met:
+Hands-on engineeringervaring binnen complexe of bedrijfskritische IT-omgevingen.
+Een goede technische kennis van Linux, Windows en/of Kubernetes.
+Aantoonbare ervaring met security hardening, secure configuration management en het oplossen van technische securityrisico's.
+Ervaring met vulnerability management en/of patchmanagement.
+Praktische affiniteit met defensive security, security operations en het onderzoeken en mitigeren van securityrisico's.
+Kennis van logging, monitoring en troubleshooting. Ervaring met OpenSearch, Elasticsearch, ELK of EFK is sterk gewenst.
+Kennis van Identity & Access Management (IAM), netwerkbeveiliging, firewalls, netwerksegmentatie en toegangsbeveiliging.
+Ervaring met Infrastructure as Code (IaC), scripting en automatisering.
+Kennis van backup, restore, disaster recovery en het belang van periodieke restore-tests.
+Het vermogen om security- en compliancevereisten te vertalen naar praktische technische oplossingen.
+Goede communicatieve vaardigheden in het Nederlands en het vermogen om technische keuzes helder te documenteren en toe te lichten.
+Ervaring met ISO 27001, CIS Controls, BIO, SIEM, SOC-processen, incident response, threat detection, forensisch onderzoek, pentesting, container security, Kubernetes security, HashiCorp Vault, policy enforcement, geautomatiseerde compliance checks of AI-ondersteunde securityoplossingen is waardevol, maar niet essentieel.
+Ook ervaring met audittrajecten, het verzamelen van audit evidence, relevante securitycertificeringen of ervaring binnen de Rijksoverheid, publieke sector of andere sterk gereguleerde IT-omgevingen is een plus.
+Wie ben jij?
+Je bent nieuwsgierig! Hoe kan ik deze omgeving beter beveiligen? Waar bevinden zich de grootste risico's? Wat gebeurt er als een systeem wordt gecompromitteerd? Kunnen we dit eerder detecteren of voorkomen? Hoe snel kunnen we herstellen? En hoe kunnen we aantoonbaar maken dat onze securitymaatregelen daadwerkelijk werken?
+Je vindt het leuk om complexe technische vraagstukken te onderzoeken en praktische oplossingen te bouwen. Je beweegt je gemakkelijk tussen security, infrastructuur en engineering. Je kijkt kritisch naar bestaande oplossingen en zoekt voortdurend naar mogelijkheden om handmatig werk, foutgevoeligheid en reactietijd te verminderen.
+Je neemt eigenaarschap! Wanneer je een kwetsbaarheid of securityrisico ontdekt, beperk je je niet tot het rapporteren ervan. Je helpt het daadwerkelijk op te lossen en zorgt ervoor dat de oplossing duurzaam wordt geborgd in configuratie, code, monitoring en operationele processen.
+Je wacht niet op een audit of securityincident om verbeteringen door te voeren. Je verdiept je proactief in veranderende dreigingen, securityvereisten en klantafspraken. Ook onder druk blijf je gestructureerd werken en weet je risico's, impact en technische haalbaarheid zorgvuldig tegen elkaar af te wegen.
+Bovenal werk je graag samen met anderen. Security is bij Schuberg Philis een gedeelde verantwoordelijkheid, niet de taak van een afzonderlijk team ergens anders in de organisatie. Je maakt deel uit van een dedicated klantteam binnen het Rijksoverheidsdomein. Dit wordt jouw thuisbasis. Vanuit jouw expertise help je het hele team om securitykennis, vakmanschap en digitale weerbaarheid verder te ontwikkelen.
+Wat kun je verwachten?
+Bij Schuberg Philis werk je samen met engineers die daadwerkelijk verantwoordelijkheid nemen voor mission-critical klantomgevingen. We hechten meer waarde aan kwaliteit en impact dan aan declarabele uren. Dat noemen we freedom and responsibility. Je krijgt de ruimte om zelf te bepalen hoe je de meeste waarde kunt toevoegen.
+Daarnaast krijg je volop mogelijkheden om jouw expertise verder te ontwikkelen. Door middel van trainingen, mentoring, kennisdeling, labs, meetups, conferenties en bovenal door samen te werken met ervaren engineers.
+Wil jij complexe IT-infrastructuren niet alleen beveiligen, maar ook aantoonbaar veiliger, weerbaarder en herstelbaar maken? En wil je met jouw technische expertise bijdragen aan de digitale veiligheid en continuïteit van Nederland?
+Volledige vacaturetekst bekijken
+Schuberg Philis
+Connecten
+We help our customers achieve their digital transformation by creating sustainable velocity in their business. As the premium auditable IT outsourcing company, we believe in complete transparency and ensure adherence to regulatory controls, while being flexible in helping customers realize their business ambitions.
+Our customers include Jumbo, Eneco Energy Trade, Enexis, Business Lease Group, Air France-KLM, BKWI, Loodswezen, Hartwig Medical Foundation, ING, Rabobank International Direct Banking, Argenta, ABN AMRO, MoneYou, LeasePlan Bank, NIBC, BNP Paribas, ASR Nederland and Achmea Investment Management.
+ICT
+Schiphol-Rijk
+300 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Cyber Security Engineer
+Damen Shipyards Group
+Vlissingen, NL
+Security Engineer
+Picnic
+Amsterdam, NL
+Security Engineer
+DHL eCommerce
+Utrecht, NL
+Security engineer
+Quooker
+Ridderkerk, NL
+Security Engineer
+PinkRoccade Healthcare
+Apeldoorn, NL
+Security Engineer
+Baker Tilly
+Utrecht, NL
+Security Engineer
+ANWB
+Den Haag, NL
+Security Engineer
+Axians
+Capelle aan den IJssel, NL
+Security Engineer
+Capgemini
+Groningen, NL
+Security Engineer
+Zeeman
+Alphen aan den Rijn, NL
+Security Engineer
+de Volksbank
+'s-Hertogenbosch, NL
+Security Engineer
+SLTN Inter Access
+Hilversum, NL
