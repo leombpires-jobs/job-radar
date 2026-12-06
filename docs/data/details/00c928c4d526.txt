@@ -1,0 +1,84 @@
+Schuberg Philis
+ICT
+300 werknemers
+VMware Cloud Foundation Engineer
+Baan
+•
+Rotterdam, NL
+Geplaatst 8 nov. 2026
+Vacature delen
+Werkervaring
+8 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Nederlands (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+VMware Cloud Foundation Engineer — Rotterdam, 32-40 uur.
+Een nieuwe private cloudomgeving vanaf nul opbouwen gebeurt niet vaak. Een platform bouwen waarop mission-critical applicaties gaan draaien, al helemaal niet. Voor een van onze klanten bouwen we een volledig nieuwe private cloudomgeving. Geen bestaande omgeving waar je alleen beheer op doet, maar een greenfield platform waarin je vanaf het begin invloed hebt op technische keuzes, architectuur en de manier waarop het platform straks wordt gerund.
+De basis wordt VMware Cloud Foundation (VCF). Samen met het team bouw je een betrouwbaar, veilig en zoveel mogelijk geautomatiseerd private-cloudplatform. Je werkt daarbij over de volledige stack: van compute, storage en networking tot virtualisatie, automation, monitoring en lifecycle management.
+Na de bouw draag je het platform niet over aan een operationeel team: je blijft verantwoordelijk voor wat je hebt neergezet. Zo werken we bij Schuberg Philis: plan, build en run.
+Bouw een private cloud die letterlijk niet stil mag vallen
+Wat ga je doen?
+Je stapt vroeg in het traject in, waardoor er nog veel te bepalen en te bouwen is. We zoeken daarom niet iemand die alleen een bestaande VMware-omgeving kan beheren, maar een ervaren engineer die weet hoe je een robuust platform ontwerpt, bouwt én runt.
+Je brengt ervaring uit eerdere omgevingen mee en gebruikt die om samen met het team technische keuzes te maken. Daarbij werk je onder andere aan:
+het ontwerpen, bouwen en runnen van een nieuwe VMware Cloud Foundation-omgeving;
+het neerzetten en verder ontwikkelen van de virtualisatie-, compute-, storage- en netwerkfundamenten;
+het bouwen van een gestandaardiseerd en zoveel mogelijk geautomatiseerd private-cloudplatform;
+het integreren en ondersteunen van een on-premises Kubernetes-platform op basis van Rancher binnen de nieuwe private-cloudomgeving;
+lifecycle management, monitoring, security, beschikbaarheid en capaciteitsmanagement;
+het automatiseren van repeterend werk en verder ontwikkelen van Infrastructure as Code;
+integraties tussen VMware, networking, storage en de onderliggende hardware;
+troubleshooting over verschillende lagen van de infrastructuur heen;
+het continu verbeteren van het platform zodra het in productie draait.
+Je kijkt daarbij verder dan alleen VMware. Als een probleem buiten de hypervisorlaag ligt, stopt jouw verantwoordelijkheid daar niet. Je wilt begrijpen hoe het volledige platform werkt en pakt samen met je collega's ownership over de oplossing.
+Wat breng je mee?
+We zoeken nadrukkelijk een senior, hands-on engineer. Iemand die VMware door en door kent, maar ook begrijpt wat er onder en rondom de virtualisatielaag gebeurt.
+We maken graag kennis met je als je:
+minimaal 8 jaar relevante hands-on ervaring hebt als VMware-, Virtualization-, Infrastructure- of Private Cloud Engineer;
+diepgaande praktische ervaring hebt met VMware vSphere en vCenter, bij voorkeur vSphere 8 of nieuwer;
+ervaring hebt met VMware Cloud Foundation (VCF), of vanuit een sterke VMware-achtergrond aantoonbaar klaar bent om die stap te maken;
+kennis hebt van on-premises Kubernetes-platformen; ervaring met Rancher is een pré;
+begrijpt hoe compute, storage, networking en hardware samenkomen binnen een private-cloudplatform;
+voldoende netwerkkennis hebt om mee te denken over connectivity, switching, routing en netwerkafhankelijkheden;
+ervaring hebt met automation, configuration management en/of Infrastructure as Code;
+gewend bent te werken aan omgevingen waar beschikbaarheid, security en operationele stabiliteit belangrijk zijn;
+ownership wilt nemen over de volledige lifecycle: plan, build, run en improve;
+uitstekende beheersing van het Nederlands in woord en geschrift.
+Ervaring met public cloud, bijvoorbeeld Microsoft Azure, is mooi meegenomen, maar geen vereiste. De technische kern van deze rol ligt bij VMware en private cloud.
+Jouw technologielandschap
+VMware Cloud Foundation vormt het hart van het nieuwe platform.
+Je werkt met technologieën en concepten rondom VMware Cloud Foundation (VCF), VMware vSphere, vCenter, NSX, Kubernetes, Rancher, compute, storage, networking, automation, Infrastructure as Code, monitoring, security en lifecycle management.
+We verwachten niet dat je ieder product of iedere technologie al tot in detail kent. Belangrijker is dat je vanuit je VMware-expertise het volledige platform kunt overzien, verbanden tussen verschillende infrastructuurlagen begrijpt en nieuwe technologie snel eigen maakt.
+Jouw team
+Je wordt onderdeel van een groter Customer Team van ongeveer 15 tot 20 engineers. Binnen dit team werkt een kleinere groep van ongeveer vier tot vijf engineers specifiek aan het private-cloudplatform. Hier komen verschillende expertises samen, waaronder VMware, networking en cloud- en containertechnologie.
+Bij Schuberg Philis werken we niet volgens een model waarin een architect iets bedenkt, een projectteam het bouwt en operations het vervolgens overneemt. Als engineer zit je zelf aan tafel wanneer technische keuzes worden gemaakt. Je bouwt mee aan de oplossing en blijft er verantwoordelijk voor wanneer deze live staat.
+Dat betekent veel vrijheid, maar ook veel verantwoordelijkheid. Je krijgt de kans om een nieuw VMware Cloud Foundation-platform vanaf de basis op te bouwen, in plaats van alleen een bestaande VMware-omgeving in stand te houden.
+Je kunt je ervaring uit eerdere enterprise VMware-omgevingen direct gebruiken bij ontwerpkeuzes en technische standaarden. Tegelijkertijd krijg je ruimte om je verder te ontwikkelen richting moderne private cloud, automation en platform engineering.
+Je werkt in een omgeving waar engineers zelf technische beslissingen nemen en waar betrouwbaarheid, security en kwaliteit geen aparte verantwoordelijkheden zijn, maar onderdeel van het dagelijkse engineeringwerk.
+Volledige vacaturetekst bekijken
+Schuberg Philis
+Connecten
+We help our customers achieve their digital transformation by creating sustainable velocity in their business. As the premium auditable IT outsourcing company, we believe in complete transparency and ensure adherence to regulatory controls, while being flexible in helping customers realize their business ambitions.
+Our customers include Jumbo, Eneco Energy Trade, Enexis, Business Lease Group, Air France-KLM, BKWI, Loodswezen, Hartwig Medical Foundation, ING, Rabobank International Direct Banking, Argenta, ABN AMRO, MoneYou, LeasePlan Bank, NIBC, BNP Paribas, ASR Nederland and Achmea Investment Management.
+ICT
+Schiphol-Rijk
+300 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+VMware Cloud Foundation Consultant (VCF)
+Bechtle Direct B.V.
+Utrecht, NL
+VMware Administrator
+Erasmus MC
+Rotterdam, NL
+Coachopleiding Foundation
+GORTcoaching
+Amsterdam, NL

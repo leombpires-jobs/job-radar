@@ -1,0 +1,106 @@
+Alle foto’s bekijken
+Monumental
+Bouw
+25 werknemers
+Software Engineer, Autonomy/Robotics
+Baan
+•
+Amsterdam, NL
+Geplaatst 15 nov. 2026
+Vacature delen
+Werkervaring
+2 tot 6 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Monumental is automating on-site construction with robotics and software. Our mission is to make construction software-defined and autonomous - a future where beautiful, bespoke buildings go up in a single day, with minimal labour.
+We're a growing team of engineers, operators and technicians from companies like Palantir, Qualcomm, Dyson, Shopify, Tesla, Meta and Google DeepMind. It's still the early days of building the company, and this is a chance to make an outsized impact on a problem that matters. From day one, you’ll be working with an experienced founding team.
+Monumental is based in the city centre of Amsterdam, in a beautiful facility with an fully equipped workshop and robot testing floor. We build the whole stack in-house - hardware and software. We're explicitly not a hybrid or remote-first company - you can't build robots or walls from home, so we're onsite five days a week.
+About the role
+We’re looking for software engineers with deep knowledge of software engineering and controls engineering to join our team. Help us bring our robots to life and join our mission to bring automation to the construction industry to create affordable, beautiful, high-quality housing for everyone.
+We’re building an operating system to make on-site construction possible with robotics. Our software stack allows us to do everything from 3D reconstruction (through photogrammetry) of a construction site, design of 3D structures that will be built, supply chain, path planning, and inverse/forward kinematics of our robots.
+Some of the types of challenges you might be working on:
+Designing and modeling a localization and control system for our autonomous ground vehicles that can move around a construction site
+Designing or optimizing specific control loops, e.g. for mortar flow control through different sensors (e.g. a load cell, or time-of-flight sensors)
+Design and explore adding a new degree of freedom to the system
+Implementing production-level code at whatever level makes sense (embedded firmware in C++, or our application layer in Rust) necessary to bring your algorithms to life.
+What you'll do
+Design and implementation of controls algorithms, both prototype quality for early experiments and production quality for real-world use. We expect you to write C, C++, Rust or Python code, not doing simulations in Matlab.
+Design and implement localization algorithms (e.g., visual-inertial SLAM) and ensure we use the right sensors and logic to figure out where we are in world-space, using sensor fusion when required.
+Design and build tools that allow debugging, analysis, and performance evaluation of your algorithms.
+Bringing software engineering best practices to our team. You should be able to write production-level code that will stand on its own.
+Root cause analysis and general debugging skills whenever things fail.
+Taking full ownership of a project, going from idea to prototype to finished project.
+What we’re looking for
+Experience implementing algorithms for the calibration and motion control, and path planning of complex robotic systems.
+Practical and theoretical knowledge on modelling, signal processing, motion planning, sensor fusion, collision avoidance.
+Industry experience building and deploying production systems in C, C++, Python, Rust, or comparable languages.
+Software engineering skills and best practices. You use git for version control, know how to do unit tests or how to automate deployment of your code.
+Basic familiarity with Linux systems and conventions. E.g., you’re comfortable SHH’ing into other machines to figure out why something isn't working.
+Experience in troubleshooting issues and conducting root cause analysis.
+Preferred experience in building prototypes in a zero-to-one environment and/or top student teams.
+B.Sc. in Computer Science, Mechanical-, Mechatronics-, Controls System Engineering or equivalent.
+Why Monumental?
+Joining Monumental means being at the forefront of a movement aimed at making significant strides in the construction industry. Here, your work has the potential to impact not just the company but the future of how we build. If you're driven by innovation, eager to tackle complex challenges, and ready to make a tangible difference, we want to hear from you.
+Unfortunately we do not currently support internships.
+If you don’t meet all the qualifications here but are excited about Monumental and feel you’d still be able to help us solve difficult problems, do get in touch. We welcome generalists who focus on outcomes and are eager to learn on the job.
+Volledige vacaturetekst bekijken
+Monumental
+Connecten
+Monumentals mission is to make construction primarily software-defined and work towards a future where beautiful, bespoke buildings are built within a single day with minimal labor.
+Were automating construction with AI-driven robots capable of building walls autonomously.
+Our bricklaying robots are being deployed on construction sites all over the Netherlands.
+Our team spans a wide spectrum of expertise (mechanical, electrical, software, machine vision and machine shop).
+Bouw
+Amsterdam
+Actief in 1 land
+25 medewerkers
+80% mannen - 20% vrouwen
+Gemiddeld 28 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+C++ Software Engineer
+Royal IHC
+Kinderdijk, NL
+Robotics Specialist
+Van Oers
+Breda, NL
+Software engineer
+AFAS
+Leusden, NL
+Robotics Engineer
+Humanoid Application Center
+Schiedam, NL
+Software Engineer, Robotics
+Monumental
+Amsterdam, NL
+Haskell Software Engineer - Creatives Team
+Channable
+Utrecht, NL
+Software Engineer
+Atlassian
+Amsterdam, NL
+software engineer
+TCPM Ingenieurs & Adviseurs
+Apeldoorn, NL
+Software Engineer
+Itility
+Eindhoven, NL
+Software Engineer
+Batenburg Techniek N.V.
+Schiedam, NL
+Software Engineer
+Croonwolter&dros
+Amsterdam, NL
+Software engineer
+Enexis Groep B.V.
+'s-Hertogenbosch, NL

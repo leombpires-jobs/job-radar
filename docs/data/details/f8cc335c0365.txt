@@ -1,0 +1,137 @@
+SkinVision
+Zorg & Welzijn
+50 werknemers
+DevOps Engineer
+Baan
+•
+Amsterdam, NL
+Geplaatst 8 nov. 2026
+Vacature delen
+Werkervaring
+6 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+For this role, we will only consider candidates who are currently based in the Netherlands.
+Hybrid
+Amsterdam, Noord-Holland, Netherlands
+Product Development
+As a DevOps Engineer at SkinVision, you will play a key role in building, scaling, and securing the infrastructure that powers our AI-driven health platform.
+About SkinVision
+Skin cancer is highly treatable when caught early, but limited access to specialist care and long wait times delay diagnosis, increasing the risk of late-stage cases and driving up treatment costs. SkinVision exists to close that gap. Our proprietary AI — certified as a Class IIa medical device under EU regulation, with over 90% sensitivity and 89% specificity — has already helped nearly 3 million people worldwide detect early signs of skin cancer. Today, SkinVision has a database of more than 6 million skin spot assessments and can reach 20 million people through insurer partnerships. High-risk cases are reviewed by a team of dermatologists, who support users in taking the right next step — from urgent care to a specialist referral. We are extending this further, connecting users faster to the specialist care they need. We're a focused, international team, active globally, united by one goal: making early detection accessible to everyone, everywhere. If you join us, you're not just building a product — you're helping close the gap between a person noticing something and getting the care they need.
+DevOps at SkinVision
+As a DevOps Engineer at SkinVision, you will play a key role in building, scaling, and securing the infrastructure that powers our AI-driven health platform. You’ll design and maintain our cloud-based systems in AWS, implement CI/CD pipelines, enhance observability using Datadog, and drive operational excellence through automation and monitoring.
+Your work will directly impact the reliability and scalability of a medical-grade system that serves users globally. You’ll collaborate closely with backend, ML, and product teams to ensure smooth delivery, rapid deployments, and resilient operations — ultimately enabling us to deliver life-saving technology with confidence.
+Beyond hands-on expertise with AWS and modern DevOps tooling, we’re looking for someone who thinks architecturally. You’ll get to know our current setup, form your own view of how it should evolve, and help define a target vision for our infrastructure, then drive its implementation. Day-to-day operational work is part of the role, but we value someone who thinks before building and takes ownership of where our infrastructure goes next.
+What you will do
+Cloud Infrastructure & Automation
+Design, build, and manage AWS-based infrastructure, ensuring high availability, scalability, and cost efficiency.
+Implement and manage infrastructure as code (IaC) using tools like Terraform or CloudFormation.
+Automate environment provisioning, configuration, and deployments using CI/CD pipelines.
+Ensure system resilience, security, and performance through automated monitoring and alerting.
+CI/CD & Deployment
+Design and optimize CI/CD pipelines to support rapid, reliable, and safe deployments across environments.
+Manage deployment workflows using Argo CD and Kubernetes.
+Collaborate with developers and ML engineers to streamline build, test, and release processes.
+Integrate automated testing, rollback strategies, and version control into the deployment lifecycle.
+Observability & Monitoring
+Build a comprehensive observability stack using Datadog for metrics, logs, traces, and alerts.
+Define service-level objectives (SLOs), service-level indicators (SLIs), and dashboards for system performance.
+Proactively detect and resolve performance bottlenecks, capacity issues, and reliability risks.
+Create automated health checks and ensure visibility across production systems.
+Security & Compliance
+Implement security best practices for AWS, containers, and CI/CD pipelines.
+Manage identity, access, and secret handling (IAM, Secrets Manager, Parameter Store).
+Ensure compliance with medical device standards and data privacy regulations (GDPR, HIPAA).
+Partner with the Information Security Officer to embed security controls across infrastructure and deployments.
+Reliability & Incident Management
+Lead incident response and root cause analysis for infrastructure or deployment-related issues.
+Establish SLAs and operational runbooks for production environments.
+Continuously improve system reliability through chaos testing, redundancy, and fault tolerance.
+Mentor engineers on DevOps principles, observability practices, and infrastructure automation.
+Infrastructure Strategy & Architecture
+Assess the current infrastructure and deployment setup, and form a well-reasoned view of how it should evolve.
+Define and maintain a target architecture for our cloud platform, balancing reliability, scalability, security, and cost.
+Translate the target vision into a practical roadmap and drive its implementation incrementally, alongside day-to-day operations.
+Document and communicate architectural decisions, aligning with engineering and leadership on technical direction.
+Essential skills
+Minimum of 6 years of experience in DevOps, Site Reliability Engineering, or Cloud Infrastructure roles.
+Strong expertise with AWS services (EC2, ECS/EKS, S3, RDS, CloudWatch, Lambda, etc.).
+Expert in Kubernetes and Argo CD, deploying and managing production-grade custom Helm charts with secure, automated GitOps workflows in EKS
+Advanced knowledge of CI/CD systems (GitHub Actions, GitLab CI, Jenkins, or similar).
+Proficiency in Datadog for observability, monitoring, and alerting.
+Strong scripting and automation skills in Python, Bash, or Go.
+Experience managing infrastructure with Terraform, CloudFormation, or Ansible.
+Familiarity with networking fundamentals, load balancing, and API gateway configuration.
+Excellent problem-solving and incident management skills.
+Desirable skills
+Experience in regulated industries such as healthcare, MedTech, or FinTech.
+Familiarity with multi-environment architecture (staging, pre-prod, production) and blue-green deployments.
+Exposure to event-driven systems, message queues, and data streaming (Kafka, SNS/SQS).
+Understanding of Zero Trust networking and cloud security best practices.
+Experience in cost optimization and performance tuning in AWS.
+Qualifications
+A degree in Computer Science, Engineering, or a related field (or equivalent experience).
+Certifications such as AWS Certified DevOps Engineer, Kubernetes Administrator (CKA), or Terraform Associate are a plus.
+What we offer
+A competitive salary, additional benefits, and a hybrid working policy
+A vibrant, dynamic, and rapidly growing scale-up in Amsterdam
+An enthusiastic, professional, and international team
+Regular team events, including off-sites and fun activities
+Unlimited skin checks for you
+Volledige vacaturetekst bekijken
+SkinVision
+Connecten
+At SkinVision, every single day is a new opportunity to make a difference!
+We are on a mission to saving the lives of 250.000 people in the next decade. Want to join us in this incredible journey? Please check our careers page for more information.
+SkinVision mobilises and empowers consumers to act on and manage their skin health, being the first CE certified skin cancer app.
+Zorg & Welzijn
+Schiedam
+50 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+DevOps engineer - Endpoints
+Politie Nederland
+Odijk, NL
+DevOps Engineer
+ANWB
+Den Haag, NL
+DevOps Engineer
+Rentman
+Utrecht, NL
+DevOps Engineer Utrecht
+Capgemini
+Utrecht, NL
+DevOps Engineer
+CGI
+Rotterdam, NL
+DevOps Engineer Akamai
+Schuberg Philis
+Schiphol-Rijk, NL
+DevOps Engineer
+Nedap
+Groenlo, NL
+DevOps engineer
+Solcon Internetdiensten B.V.
+Dronten, NL
+DevOps Engineer
+ChipSoft
+Amsterdam, NL
+DevOps Engineer
+De Rechtspraak
+Utrecht, NL
+DevOps Engineer
+Conclusion
+Driebergen-Rijsenburg, NL
+DevOps Engineer
+Sogeti
+Utrecht, NL

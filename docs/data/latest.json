@@ -1,11 +1,11 @@
 {
- "run_at": "2026-12-05T22:26:47+00:00",
- "duration_s": 0,
+ "run_at": "2026-12-06T05:12:19+00:00",
+ "duration_s": 2498,
  "counts": {
-  "active": 6870,
-  "new": 7,
-  "gone": 18,
-  "back": 4,
+  "active": 6871,
+  "new": 15,
+  "gone": 24,
+  "back": 10,
   "baseline": 0
  },
  "problems": [
@@ -13,398 +13,286 @@
  ],
  "new": [
   {
-   "id": "13b8bfe73f9a",
-   "source": "youngcapital",
-   "title": "Onderhoudsmonteur technische dienst Zwolle",
-   "url": "https://www.youngcapital.nl/vacatures/9618770-onderhoudsmonteur-technische-dienst-zwolle",
-   "first_seen": "2026-12-05T22:26:47+00:00",
-   "card": "Onderhoudsmonteur technische dienst Zwolle\nZwolle\nIn overeenstemming\n1 - 40 uur per week\nNieuw! Solliciteer als één van de eersten\nLees meer",
+   "id": "0869b4901eb7",
+   "source": "magnet-ict",
+   "title": "Business Analyst Level 1",
+   "url": "https://magnet.me/nl-NL/vacature/1122145/business-analyst-level-1",
+   "first_seen": "2026-12-06T05:12:19+00:00",
+   "card": "Business Analyst Level 1\nDeadline minder dan 1 dag geleden\nSchiphol\n5 - 25 jaar ervaring\nHBO of WO\n€ 4.349 - € 6.213 per maand",
    "hints": {
-    "pay_min": 3000.0,
-    "pay_max": 5000.0,
+    "pay_min": 4349.0,
+    "pay_max": 6213.0,
     "pay_unit": "month",
-    "pay_month_min": 3000,
-    "pay_month_max": 5000,
-    "hours": 40,
+    "pay_month_min": 4349,
+    "pay_month_max": 6213,
     "posting_lang": "nl",
-    "track": "?",
+    "track": "dev",
+    "edu": [
+     "hbo",
+     "master",
+     "wo"
+    ]
+   },
+   "detail_excerpt": "Alle foto’s bekijken KLM Lucht- & Ruimtevaart 33.000 werknemers\n€ 4.349 - € 6.213 per maand\nOpleidingsniveau\nEngels (Vloeiend)\nDe organisatie optimaliseert haar dienstverlening voortdurend, met als doel de best mogelijke bedrijfsarchitectuur en optimale processen te realiseren. Je maakt deel uit van deze voortdurende verbetering, waardoor je je \nEen master- of bachelordiploma, bijvoorbeeld in bedrijfskunde, informatica of IT.\nMeer dan vijf jaar relevante ervaring als Business Analyst, waarvan minimaal drie jaar met SAP ECC6.\nErvaring met de agile werkwijze en deelname aan een Scrum-team.\nEen goede beheersing van het Engels; dit is een vereiste. Beheersing van het Nederlands en Frans is een pluspunt.\nAantoonbare ervaring met functionele SAP-ondersteuning binnen een SAP ECC6-omgeving.\nErvaring met het ondersteunen van zakelijke gebruikers in een operationele omgeving.\nErvaring met incidentafhandeling, het beheren van serviceverzoeken en gebruikersondersteuning.\nAls je functie dit toelaat: thuiswerken en tot 8 weken werken vanuit het buitenland (EU en Caribisch gebied)\nFikse korting op vliegtickets (als je minimaal 6 maanden in dienst bent)\nEen uitdagende rol bij een uniek Nederlands bedrijf;\nEen brutosalaris tussen € 4.348,98 en € 6.212,83 bruto per maand;"
+  },
+  {
+   "id": "129478880a96",
+   "source": "magnet-ict",
+   "title": "Senior Software ontwikkelaar",
+   "url": "https://magnet.me/nl-NL/vacature/1122144/senior-software-ontwikkelaar",
+   "first_seen": "2026-12-06T05:12:19+00:00",
+   "card": "Solcon Internetdiensten B.V.\nTelecom\n•\n100 medewerkers\nSenior Software ontwikkelaar\nDronten\n5 - 10 jaar ervaring\nHBO\n€ 3.073 - € 5.082 per maand\nLiken\nSolliciteren",
+   "hints": {
+    "pay_min": 3073.0,
+    "pay_max": 5082.0,
+    "pay_unit": "month",
+    "pay_month_min": 3073,
+    "pay_month_max": 5082,
+    "hours": 32,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "hbo"
+    ],
+    "senior": true,
+    "exp_years": 10
+   },
+   "detail_excerpt": "Solcon Internetdiensten B.V. Telecom 100 werknemers Senior Software ontwikkelaar\n€ 3.073 - € 5.082 per maand\nOpleidingsniveau\nTaalvereisten\nEngels (Vloeiend)\nNederlands (Vloeiend)\nhbo werk- en denkniveau hebt;\nruime kennis en ervaring hebt van SOLID principles en DDD;\nervaring hebt met CI/CD pipelines;\ngoede beheersing van de Nederlandse en Engelse taal hebt.\nAls senior software ontwikkelaar bij Solcon heb je natuurlijk een super uitdagende functie met veel afwisseling. Vanzelfsprekend werken wij met een goede techstack. Je kunt jouw expertise bij veel verschillende projecten\nEen fulltime bruto salaris tussen de € 3.073 en € 5.082 per maand.\nHybride werken, met een richtlijn van 60% op kantoor en 40% vanuit huis.\nBeschikbaarheid van minimaal 32 uur per week.\n26 vakantiedagen o.b.v. 40 uur.\n€ 0,23 netto per kilometer aan reiskostenvergoeding\n€ 2,45 netto per dag aan thuiswerkvergoeding.\nStatus werken op afstand: Hybride.\nSolcon Internetdiensten B.V.\nAl vanaf onze oprichting in 1996. Zo waren we de eerste Nederlandse internet serviceprovider die digitale telefonie en gefilterde internettoegang op de markt bracht. En die voortvarendheid, dat innovatieve, zijn we nooit"
+  },
+  {
+   "id": "91191669d8af",
+   "source": "magnet-ict",
+   "title": "Managed Services Platform Engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1122129/managed-services-platform-engineer",
+   "first_seen": "2026-12-06T05:12:19+00:00",
+   "card": "Future Facts B.V.\nICT\n•\n31 medewerkers\nManaged Services Platform Engineer\nAmsterdam\n2 - 25 jaar ervaring\nHBO\nLiken\nSolliciteren",
+   "hints": {
+    "posting_lang": "nl",
+    "track": "dev",
     "heavy": true,
     "shifts": true,
     "edu": [
+     "hbo"
+    ],
+    "exp_years": 2
+   },
+   "detail_excerpt": "Alle foto’s bekijken Future Facts B.V. ICT 31 werknemers\nOpleidingsniveau\nNederlands (Vloeiend)\nAls Medior Managed Services Platform Engineer ben je bij ons meer dan alleen een beheerder; met jouw expertise zorg je ervoor dat de cloudplatformen van onze klanten altijd op topniveau presteren. Jij bent de drijvende k\nInfrastructuur te automatiseren als een pro met behulp van Terraform.\nMonitoring, logging en alerting naar een hoger plan te tillen, zodat we problemen voor zijn.\nDe vertaalslag te maken van complexe klantvragen naar robuuste technische oplossingen.\nWat kun je verwachten? Een dynamische werkomgeving waar innovatie, betrouwbaarheid en elkaar helpen voorop staan. We verkennen en passen nieuwe technologieën toe om onze diensten voortdurend te verbeteren.\nEen salaris passend bij jouw ervaring en expertise, volgens ons salarishuis\nJouw groei staat centraal met een persoonlijk ontwikkelingsplan en een groot aanbod aan cursussen, trainingen en opleidingen.\nHBO+ werk‑ en denkniveau\nMinimaal 2 jaar relevante ervaring als Cloud / DevOps / Platform Engineer\nRuime hands-on ervaring met Azure en DevOps tooling\nKennis en ervaring met Infrastructure as Code (Terraform)\nErvaring met monitoring, alerting, logging & cloud‑security"
+  },
+  {
+   "id": "682eb3a26bef",
+   "source": "magnet-ict",
+   "title": "(Embedded) Software Development Engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1122092/-embedded--software-development-engineer",
+   "first_seen": "2026-12-06T05:12:19+00:00",
+   "card": "DeltaQuad\nLucht- & Ruimtevaart\n•\n25 medewerkers\n(Embedded) Software Development Engineer\nDuivendrecht\n5 - 7 jaar ervaring\nHBO of WO\nLiken\nSolliciteren",
+   "hints": {
+    "posting_lang": "en",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "bachelor",
+     "hbo",
+     "master",
+     "wo"
+    ],
+    "exp_years": 7
+   },
+   "detail_excerpt": "Alle foto’s bekijken DeltaQuad Lucht- & Ruimtevaart 25 werknemers\nOpleidingsniveau\nEngels (Vloeiend)\nA completed Bachelor’s or Master’s degree in Computer Science, Software Engineering, or a related field.\n5–7 years of experience as a software engineer or developer, ideally in aerospace, robotics, or embedded systems.\nHands-on experience with C++, Python, Go, or similar programming languages.\nExperience with debugging tools, testing methodologies, and automation.\nTravel reimbursement of €0.23 per km or a fully covered NS Business Card.\nFlexible working hours and a healthy work-life balance.\nAfstudeerstage – Opleiding HBO‑ICT Software Development"
+  },
+  {
+   "id": "a11cae384c11",
+   "source": "magnet-ict",
+   "title": "Senior functioneel beheerder AFAS",
+   "url": "https://magnet.me/nl-NL/vacature/1122041/senior-functioneel-beheerder-afas",
+   "first_seen": "2026-12-06T05:12:19+00:00",
+   "card": "HagaZiekenhuis\nZorg & Welzijn\n•\n3.225 medewerkers\nSenior functioneel beheerder AFAS\nDen Haag\n5 - 10 jaar ervaring\nHBO\n€ 4.246 - € 6.220 per maand\nLiken\nSolliciteren",
+   "hints": {
+    "pay_min": 4246.0,
+    "pay_max": 6220.0,
+    "pay_unit": "month",
+    "pay_month_min": 4246,
+    "pay_month_max": 6220,
+    "hours": 36,
+    "posting_lang": "nl",
+    "track": "?",
+    "shifts": true,
+    "edu": [
+     "hbo",
      "mbo"
+    ],
+    "senior": true,
+    "exp_years": 10
+   },
+   "detail_excerpt": "HagaZiekenhuis Zorg & Welzijn 3.225 werknemers Senior functioneel beheerder AFAS\n€ 4.246 - € 6.220 per maand\nOpleidingsniveau\nNederlands (Vloeiend)\nAls senior AFAS-beheerder ben je onderdeel van de dagelijkse praktijk van het HagaZiekenhuis. Je draagt direct bij aan het optimaliseren van HR-processen en stuurinformatie zodat zorgmedewerkers, leidinggevenden en onder\n32 - 36 uur per week\nHbo werk- en denkniveau;\nSeniorervaring als functioneel beheerder op het gebied van AFAS HRM;\nErvaring met relevante verbeterprojecten op het gebied van AFAS binnen een grote complexe organisatie.\nSamen met twee collega’s ben je verantwoordelijk voor het optimaal benutten van de mogelijkheden van AFAS. Als Senior deel je actief je kennis en ervaring met collega’s en draag je bij aan de verdere ontwikkeling van het\nOptimale inzet en gebruik van AFAS. Dit betekent dat je veel in contact staat met de gebruikers, zoals leidinggevenden, medewerkers en M&O-collega’s. Je inventariseert en vertaalt gebruikerswensen naar processen voor de \nMet diverse teams vormen wij de afdeling Mens en Organisatie. Ieder met zijn eigen expertise, kennis en ervaring binnen de teams Arbo & Gezondheid, HR-Advies, Arbeidsmarkt & Recruitment, HR-Services, Beleid, Arbeids-juri"
+  },
+  {
+   "id": "684039a79fb4",
+   "source": "magnet-ict",
+   "title": "CERT-adviseur",
+   "url": "https://magnet.me/nl-NL/vacature/1122038/cert-adviseur",
+   "first_seen": "2026-12-06T05:12:19+00:00",
+   "card": "Kennisnet\nICT\n•\n130 medewerkers\nCERT-adviseur\nZoetermeer\n3 - 25 jaar ervaring\nHBO\n€ 5.171 - € 6.320 per maand\nLiken\nSolliciteren",
+   "hints": {
+    "pay_min": 5171.0,
+    "pay_max": 6320.0,
+    "pay_unit": "month",
+    "pay_month_min": 5171,
+    "pay_month_max": 6320,
+    "hours": 40,
+    "posting_lang": "nl",
+    "track": "dev",
+    "edu": [
+     "hbo"
+    ],
+    "exp_years": 3
+   },
+   "detail_excerpt": "Kennisnet ICT 130 werknemers CERT-adviseur\n€ 5.171 - € 6.320 per maand\nOpleidingsniveau\nNederlands (Vloeiend)\nDe digitale veiligheid in het Nederlandse onderwijs? Eerlijk is eerlijk, die kan stukken beter. En daar ga jij als adviseur voor zorgen! Hoe? Door in ons School Computer Emergency Response Team (School-CERT) sectorbreed \nDe digitale veiligheid in het onderwijs versterken, dát is jouw missie. Je vertaalt dreigingsinformatie naar bruikbare inzichten voor scholen, duidt trends en risico’s in begrijpelijke taal en zorgt dat bestuurders weten\nOmdat deze dienstverlening nog in ontwikkeling is, draag je in belangrijke mate bij aan het verbeteren en uitbreiden ervan. Zo maak jij écht impact op een veilige digitale leer- en werkomgeving voor leerlingen, leraren e\nHet onderwijs kan niet meer zonder ICT, zowel in de klas als in de bedrijfsvoering. Digitalisering is cruciaal om talenten van leerlingen en studenten tot bloei te brengen en noodzakelijk om het onderwijs goed te kunnen \nDigitale veiligheid in de sector primair en voortgezet onderwijs, dat vind je superinteressant. Je schakelt gemakkelijk tussen verschillende werkzaamheden in een omgeving waar processen nog in ontwikkeling zijn. Je weet "
+  },
+  {
+   "id": "aea33576bdea",
+   "source": "magnet-ict",
+   "title": "Ervaren Back-end Developer",
+   "url": "https://magnet.me/nl-NL/vacature/1122035/ervaren-back-end-developer",
+   "first_seen": "2026-12-06T05:12:19+00:00",
+   "card": "Ervaren Back-end Developer\nZwijndrecht\n3 - 25 jaar ervaring\nHBO of WO bachelor\n€ 3.500 - € 6.000 per maand\nLiken\nSolliciteren",
+   "hints": {
+    "pay_min": 3500.0,
+    "pay_max": 6000.0,
+    "pay_unit": "month",
+    "pay_month_min": 3500,
+    "pay_month_max": 6000,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "bachelor",
+     "hbo",
+     "wo"
     ]
    },
-   "agent": {
-    "level": "junior",
-    "diploma": "mbo",
-    "pay_per": "month",
-    "hours_min": 1,
-    "hours_max": 40,
-    "pay_min": 3000,
-    "pay_max": 5000,
-    "schedule": [
-     "day"
-    ],
-    "skills": [
-     "mechanische systemen",
-     "elektrotechniek",
-     "hydrauliek",
-     "pneumatiek",
-     "preventief en correctief onderhoud"
-    ],
-    "place": "Zwolle",
-    "diploma_field": "Mechatronica, Elektrotechniek of Werktuigbouwkunde",
-    "summary": "Maintenance technician in the technical department of a production company in Zwolle, fixing and preventing machine faults on the day shift.",
-    "at": "2026-12-05T22:24:18"
-   },
-   "detail_excerpt": "Nieuw! Solliciteer als één van de eersten Onderhoudsmonteur technische dienst Zwolle SOLLICITEER DIRECT Dit kan al binnen twee minuten\nAchter elke productielijn die soepel draait, staat een sterke technische dienst. Als onderhoudsmonteur ben jij daar de vakman die storingen niet alleen oplost, maar ook voorkomt. In de dagdienst in de regio Zwolle krijg \nAls Monteur Technische Dienst in de dagdienst ben jij de spil op de werkvloer. Terwijl de productie volop draait, zorg jij dat het machinepark in topconditie blijft. Geen brandjes blussen, maar échte technische diepgang.\nSamenwerking: Korte en directe lijnen onderhouden met de productieafdeling en je collega's in de technische dienst.\nTechnische basis: Een MBO 3- of 4-diploma richting Mechatronica, Elektrotechniek of Werktuigbouwkunde.\nRelevante ervaring: Meerdere jaren ervaring in een technische (productie)omgeving.\nErvaring met automatisering: Heb je al gewerkt met robots of geautomatiseerde lijnen? Dan heb je direct een streepje voor!\nTop salaris: Een stevig bruto maandsalaris tussen de € 3.000,- en € 5.000,- (afhankelijk van jouw ervaring).\nLeaseauto of € 0,25 p/km: Kies voor een strakke leaseauto (die je ook privé mag rijden) óf een uitstekende kilometervergoeding.\nOnbeperkte ontwikkeling: Jij kiest de opleidingen en trainingen die je wilt volgen."
+   "detail_excerpt": "Alle foto’s bekijken Notive ICT 25 werknemers\n€ 3.500 - € 6.000 per maand\nOpleidingsniveau\nHBO of WO bachelor\nNederlands (Vloeiend)\nWij zijn op zoek naar een Back-end Developer voor 40 uur in de week, maar 32 uur is ook bespreekbaar.\nMinimaal 3 jaar relevante werkervaring\nErvaring met PHP, Python of Golang\nJe hebt ervaring met het managen van je eigen werkweek\nJe spreekt en schrijft Nederlands\nJe hebt ervaring met onderwerpen zoals Continuous Integration, Docker en Kubernetes, of bent er nieuwsgierig naar\nJe hebt ervaring met cloud platforms zoals Google Cloud en Digital Ocean\nJe hebt ervaring met Big Data projecten\nBij Notive krijg je meer dan alleen een goed salaris. Jouw groei en ontwikkeling vinden we belangrijk. We bieden je alle ruimte om te leren en je ambities waar te maken. Of je nu een interessante cursus wilt volgen, een \nEen salaris tussen €3.500,- en €6.000,- op basis van jouw skills en ervaring.\n25 vakantiedagen o.b.v. 40 uur.\nJe werklaptop regelen wij natuurlijk.\nTelefoon- en thuiswerkvergoeding.\nDaarnaast ontwerpen en bouwen we natuurlijk ook websites, webshops en mobiele apps!"
   },
   {
-   "id": "8eb174a9b470",
+   "id": "aca3b3cc63d6",
    "source": "magnet-ict",
-   "title": "Frontend developer (React)",
-   "url": "https://magnet.me/nl-NL/vacature/1121971/frontend-developer--react-",
-   "first_seen": "2026-12-05T22:26:47+00:00",
-   "card": "iotspot B.V.\nICT\n•\n9 medewerkers\nFrontend developer (React)\n's-Hertogenbosch\n3 - 25 jaar ervaring\nHBO\n€ 4.500 - € 6.000 per maand\nLiken\nSolliciteren",
+   "title": "Junior Back-end Developer",
+   "url": "https://magnet.me/nl-NL/vacature/1122034/junior-back-end-developer",
+   "first_seen": "2026-12-06T05:12:19+00:00",
+   "card": "Junior Back-end Developer\nZwijndrecht\n1 - 25 jaar ervaring\nHBO of WO bachelor\n€ 2.500 - € 3.500 per maand\nLiken\nSolliciteren",
    "hints": {
-    "pay_min": 4500.0,
-    "pay_max": 6000.0,
+    "pay_min": 2500.0,
+    "pay_max": 3500.0,
     "pay_unit": "month",
-    "pay_month_min": 4500,
-    "pay_month_max": 6000,
-    "hours": 40,
+    "pay_month_min": 2500,
+    "pay_month_max": 3500,
     "posting_lang": "nl",
     "track": "dev",
-    "edu": [
-     "hbo"
-    ],
-    "exp_years": 3
-   },
-   "agent": {
-    "level": "medior",
-    "dutch": "required",
-    "english": "required",
-    "diploma": "hbo",
-    "remote": "hybrid",
-    "pay_per": "month",
-    "hours_min": 32,
-    "hours_max": 40,
-    "pay_min": 4500,
-    "pay_max": 6000,
-    "experience_years": 3,
-    "skills": [
-     "React",
-     "JavaScript or TypeScript",
-     "REST APIs",
-     "HTML and CSS",
-     "Jest, Vitest or React Testing Library",
-     "Git"
-    ],
-    "place": "'s-Hertogenbosch",
-    "summary": "Frontend developer building React features and dashboards for a smart-office platform, hybrid in 's-Hertogenbosch.",
-    "at": "2026-12-05T22:24:18"
-   },
-   "detail_excerpt": "iotspot B.V. ICT 9 werknemers Frontend developer (React)\n€ 4.500 - € 6.000 per maand\nOpleidingsniveau\nTaalvereisten\nEngels (Vloeiend)\nNederlands (Vloeiend)\nElke dag lopen tienduizenden mensen een kantoor binnen waarbij ze gebruik maken van het Smart Workplace platform van iotspot. Een combinatie van eigen sensoren en software waarmee organisaties hun hybride kantoor slimmer\nJe zorgt voor goede prestaties, toegankelijkheid en een prettige gebruikerservaring op desktop en mobiel\nJe denkt mee over architectuur en security, binnen onze ISO 27001-werkwijze\nMinimaal 3 jaar ervaring als frontend developer, met React en moderne JavaScript of TypeScript\nErvaring met state management, data fetching en het werken met REST API's\nErvaring met het testen van frontend-code (bijvoorbeeld Jest, Vitest of React Testing Library)\nHbo-werk- en denkniveau\nJe spreekt en schrijft goed Nederlands en Engels\nJe bent nieuwsgierig, neemt eigenaarschap en denkt graag mee over de beste gebruikerservaring\nErvaring met Next.js, TypeScript of Storybook\nErvaring met datavisualisatie, zoals D3, Recharts of vergelijkbare libraries\nErvaring met real-time data, bijvoorbeeld via WebSockets\nEen baan van 32 tot 40 uur per week"
-  },
-  {
-   "id": "dba3c83c72cc",
-   "source": "magnet-ict",
-   "title": "Backend developer (Laravel)",
-   "url": "https://magnet.me/nl-NL/vacature/1121970/backend-developer--laravel-",
-   "first_seen": "2026-12-05T22:26:47+00:00",
-   "card": "iotspot B.V.\nICT\n•\n9 medewerkers\nBackend developer (Laravel)\n's-Hertogenbosch\n3 - 25 jaar ervaring\nHBO\n€ 4.500 - € 6.000 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 4500.0,
-    "pay_max": 6000.0,
-    "pay_unit": "month",
-    "pay_month_min": 4500,
-    "pay_month_max": 6000,
-    "hours": 40,
-    "posting_lang": "nl",
-    "track": "dev",
-    "edu": [
-     "hbo"
-    ],
-    "exp_years": 3
-   },
-   "agent": {
-    "level": "medior",
-    "dutch": "required",
-    "english": "required",
-    "diploma": "hbo",
-    "remote": "hybrid",
-    "pay_per": "month",
-    "hours_min": 32,
-    "hours_max": 40,
-    "pay_min": 4500,
-    "pay_max": 6000,
-    "experience_years": 3,
-    "skills": [
-     "PHP",
-     "Laravel",
-     "MySQL",
-     "REST APIs",
-     "Git",
-     "PHPUnit or Pest"
-    ],
-    "place": "'s-Hertogenbosch",
-    "summary": "Backend developer building REST APIs, sensor data processing and integrations for the iotspot Smart Workplace platform.",
-    "at": "2026-12-05T22:24:18"
-   },
-   "detail_excerpt": "iotspot B.V. ICT 9 werknemers Backend developer (Laravel)\n€ 4.500 - € 6.000 per maand\nOpleidingsniveau\nTaalvereisten\nEngels (Vloeiend)\nNederlands (Vloeiend)\nElke dag lopen tienduizenden mensen een kantoor binnen waarbij ze gebruik maken van het Smart Workplace platform van iotspot. Een combinatie van eigen sensoren en software waarmee organisaties hun hybride kantoor slimmer\n's-Hertogenbosch, hybride\n€4.500 – €6.000 per maand\nJe denkt mee over architectuur, schaalbaarheid en security, binnen onze ISO 27001-werkwijze\nMinimaal 3 jaar ervaring als backend developer met PHP en Laravel\nErvaring met het bouwen van REST API's en het koppelen van externe systemen\nHbo-werk- en denkniveau\nJe spreekt en schrijft goed Nederlands en Engels\nErvaring met AWS (bijvoorbeeld EC2, RDS, S3, Lambda of SQS)\nErvaring met queues, event-driven architectuur of het verwerken van grotere hoeveelheden data\nEen baan van 32 tot 40 uur per week\nHybride werken: we geloven in samenwerken op kantoor, dus je werkt minimaal 50% van je tijd op ons kantoor aan de Veemarktkade in 's-Hertogenbosch\nEen salaris van €4.500 – €6.000 per maand, afhankelijk van je ervaring\nVakantiedagen, reiskostenvergoeding, laptop (MacBook) en overige secundaire voorwaarden"
-  },
-  {
-   "id": "c989187db688",
-   "source": "magnet-ict",
-   "title": "Frontend Developer (React)",
-   "url": "https://magnet.me/nl-NL/vacature/1121969/frontend-developer--react-",
-   "first_seen": "2026-12-05T22:26:47+00:00",
-   "card": "iotspot B.V.\nICT\n•\n9 medewerkers\nFrontend Developer (React)\n's-Hertogenbosch\n3 - 25 jaar ervaring\nHBO\n€ 4.500 - € 6.000 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 4500.0,
-    "pay_max": 6000.0,
-    "pay_unit": "month",
-    "pay_month_min": 4500,
-    "pay_month_max": 6000,
-    "hours": 40,
-    "dutch_required": true,
-    "posting_lang": "en",
-    "track": "dev",
     "shifts": true,
     "edu": [
-     "hbo"
-    ],
-    "exp_years": 3
-   },
-   "agent": {
-    "level": "medior",
-    "dutch": "required",
-    "english": "required",
-    "diploma": "hbo",
-    "remote": "hybrid",
-    "pay_per": "month",
-    "hours_min": 32,
-    "hours_max": 40,
-    "pay_min": 4500,
-    "pay_max": 6000,
-    "experience_years": 3,
-    "skills": [
-     "React",
-     "JavaScript or TypeScript",
-     "REST APIs",
-     "HTML and CSS",
-     "frontend testing (Jest, Vitest or React ",
-     "Git"
-    ],
-    "place": "'s-Hertogenbosch",
-    "summary": "Build and maintain React frontend features and dashboards for iotspot's Smart Workplace platform in 's-Hertogenbosch.",
-    "at": "2026-12-05T22:24:18"
-   },
-   "detail_excerpt": "iotspot B.V. ICT 9 werknemers Frontend Developer (React)\n€ 4.500 - € 6.000 per maand\nOpleidingsniveau\nTaalvereisten\nEngels (Vloeiend)\nNederlands (Vloeiend)\nEvery day, thousands of people walk into an office using the Smart Workplace platform from iotspot. A combination of our own sensors and software that helps organizations set up their hybrid office more intelligently.\nYou ensure good performance, accessibility and a pleasant user experience on desktop and mobile\nAt least 3 years of experience as a frontend developer, with React and modern JavaScript or TypeScript\nExperience with state management, data fetching and working with REST APIs\nExperience testing frontend code (for example Jest, Vitest or React Testing Library)\nHBO level of work and thinking\nYou speak and write Dutch and English well\nYou are curious, take ownership and enjoy thinking about the best user experience\nExperience with Next.js, TypeScript or Storybook\nExperience with data visualization, such as D3, Recharts or similar libraries\nExperience with real-time data, for example via WebSockets\nA job of 32 to 40 hours per week"
-  },
-  {
-   "id": "dc4cc4019043",
-   "source": "magnet-ict",
-   "title": "Backend Developer (Laravel)",
-   "url": "https://magnet.me/nl-NL/vacature/1121968/backend-developer--laravel-",
-   "first_seen": "2026-12-05T22:26:47+00:00",
-   "card": "iotspot B.V.\nICT\n•\n9 medewerkers\nBackend Developer (Laravel)\n's-Hertogenbosch\n3 - 25 jaar ervaring\nHBO\n€ 4.500 - € 6.000 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 4500.0,
-    "pay_max": 6000.0,
-    "pay_unit": "month",
-    "pay_month_min": 4500,
-    "pay_month_max": 6000,
-    "hours": 40,
-    "dutch_required": true,
-    "posting_lang": "en",
-    "track": "dev",
-    "shifts": true,
-    "edu": [
-     "hbo"
-    ],
-    "exp_years": 3
-   },
-   "agent": {
-    "level": "medior",
-    "dutch": "required",
-    "english": "required",
-    "diploma": "hbo",
-    "remote": "hybrid",
-    "pay_per": "month",
-    "hours_min": 32,
-    "hours_max": 40,
-    "pay_min": 4500,
-    "pay_max": 6000,
-    "experience_years": 3,
-    "skills": [
-     "PHP",
-     "Laravel",
-     "MySQL",
-     "REST APIs",
-     "Git",
-     "PHPUnit or Pest"
-    ],
-    "place": "'s-Hertogenbosch",
-    "summary": "Backend developer building APIs, data processing and integrations for iotspot's Smart Workplace platform.",
-    "at": "2026-12-05T22:24:18"
-   },
-   "detail_excerpt": "iotspot B.V. ICT 9 werknemers Backend Developer (Laravel)\n€ 4.500 - € 6.000 per maand\nOpleidingsniveau\nTaalvereisten\nEngels (Vloeiend)\nNederlands (Vloeiend)\nEvery day, thousands of people walk into an office using the Smart Workplace platform from iotspot. A combination of our own sensors and software that helps organizations set up their hybrid office more intelligently.\nAt least 3 years of experience as a backend developer with PHP and Laravel\nExperience building REST APIs and integrating external systems\nHBO level of work and thinking\nYou speak and write Dutch and English well\nExperience with AWS (for example EC2, RDS, S3, Lambda or SQS)\nExperience with queues, event-driven architecture or processing large volumes of data\nA job of 32 to 40 hours per week\nHybrid working: we believe in collaborating in the office, so you work at least 50% of your time at our office on the Veemarktkade in 's-Hertogenbosch\nA salary of €4,500 – €6,000 per month, depending on your experience\nHoliday days, travel allowance, laptop (MacBook) and other secondary conditions\niotspot makes the Smart Workplace: a combination of our own sensors and software that helps organizations set up their hybrid office more intelligently.\nWe make hybrid work!"
-  },
-  {
-   "id": "f6b19d8795bb",
-   "source": "magnet-ict",
-   "title": "Machine Learning Engineer (Humanoid Robotics)",
-   "url": "https://magnet.me/nl-NL/vacature/1121940/machine-learning-engineer--humanoid-robotics-",
-   "first_seen": "2026-12-05T22:26:47+00:00",
-   "card": "Humanoid Application Center\nEngineering\n•\n10 medewerkers\nMachine Learning Engineer (Humanoid Robotics)\nSchiedam\n2 - 5 jaar ervaring\nHBO of WO master\nLiken\nSolliciteren",
-   "hints": {
-    "english_ok": true,
-    "posting_lang": "en",
-    "track": "both",
-    "shifts": true,
-    "edu": [
+     "bachelor",
      "hbo",
-     "master",
-     "msc",
-     "phd",
+     "wo"
+    ]
+   },
+   "detail_excerpt": "Alle foto’s bekijken Notive ICT 25 werknemers\n€ 2.500 - € 3.500 per maand\nOpleidingsniveau\nHBO of WO bachelor\nNederlands (Vloeiend)\nJij hebt een passie voor het vinden van oplossingen voor schijnbare onmogelijke problemen. De kick die jij daarvan krijgt zorgt ervoor dat jij elke dag weer met veel plezier aan het werk gaat. Je komt te werken in een he\nWij zijn op zoek naar een Back-end Developer voor 40 uur in de week, maar 32 uur is ook bespreekbaar.\nMinimaal 1 jaar relevante werkervaring\nAantoonbare ervaring in Golang of PHP of Python\nErvaring in Symfony en/of Django\nBij Notive krijg je meer dan alleen een goed salaris. Jouw groei en ontwikkeling vinden we belangrijk. We bieden je alle ruimte om te leren en je ambities waar te maken. Of je nu een interessante cursus wilt volgen, een \nEen salaris tussen €2.500,- en €3.500,- op basis van jouw skills en ervaring.\n25 vakantiedagen o.b.v. 40 uur.\nJe werklaptop regelen wij natuurlijk.\nTelefoon- en thuiswerkvergoeding.\nDaarnaast ontwerpen en bouwen we natuurlijk ook websites, webshops en mobiele apps!\nAppian Developer – Experienced"
+  },
+  {
+   "id": "0c063c191d65",
+   "source": "magnet-ict",
+   "title": "Software Architect (Python/PHP)",
+   "url": "https://magnet.me/nl-NL/vacature/1122033/software-architect--python-php-",
+   "first_seen": "2026-12-06T05:12:19+00:00",
+   "card": "Software Architect (Python/PHP)\nZwijndrecht\n5 - 25 jaar ervaring\nHBO of WO bachelor\n€ 4.500 - € 6.000 per maand\nLiken\nSolliciteren",
+   "hints": {
+    "pay_min": 4500.0,
+    "pay_max": 6000.0,
+    "pay_unit": "month",
+    "pay_month_min": 4500,
+    "pay_month_max": 6000,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "bachelor",
+     "hbo",
+     "wo"
+    ],
+    "senior": true
+   },
+   "detail_excerpt": "Alle foto’s bekijken Notive ICT 25 werknemers\n€ 4.500 - € 6.000 per maand\nOpleidingsniveau\nHBO of WO bachelor\nNederlands (Vloeiend)\nWij zijn op zoek naar een Software Architect voor 40 uur in de week, maar 32 uur is ook bespreekbaar.\nMinimaal 5 jaar relevante werkervaring\nErvaring met PHP, Python, JavaScript, Golang\nJe hebt ervaring met het ontwerpen van schaalbare architecturen en denkt mee op technisch strategisch niveau\nJe hebt ervaring met het managen van je eigen werkweek\nJe spreekt en schrijft Nederlands\nJe hebt ervaring met onderwerpen zoals Continuous Integration, Docker en Kubernetes, of bent er nieuwsgierig naar\nJe hebt ervaring met cloud platforms zoals Google Cloud en Digital Ocean\nJe hebt ervaring met Big Data projecten\nErvaring met het coachen of begeleiden van junior/medior developers\nBij Notive krijg je meer dan alleen een goed salaris. Jouw groei en ontwikkeling vinden we belangrijk. We bieden je alle ruimte om te leren en je ambities waar te maken. Of je nu een interessante cursus wilt volgen, een \nEen salaris tussen € 4.500,- en € 6.000,- op basis van jouw skills en ervaring.\n25 vakantiedagen o.b.v. 40 uur.\nDe nieuwste MacBook pro regelen wij natuurlijk.\nTelefoon- en thuiswerkvergoeding."
+  },
+  {
+   "id": "8fe41219fbba",
+   "source": "magnet-ict",
+   "title": "Product Specialist Keyhub",
+   "url": "https://magnet.me/nl-NL/vacature/1122027/product-specialist-keyhub",
+   "first_seen": "2026-12-06T05:12:19+00:00",
+   "card": "Five Degrees\nICT\n•\n125 medewerkers\nProduct Specialist Keyhub\nDeventer\n0 - 3 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
+   "hints": {
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "bachelor",
+     "hbo",
+     "wo"
+    ],
+    "exp_years": 3
+   },
+   "detail_excerpt": "Five Degrees ICT 125 werknemers Product Specialist Keyhub\nOpleidingsniveau\nHBO of WO bachelor\nNederlands (Vloeiend)\nDuik jij graag in technische security vraagstukken om te ontdekken hoe alles samenwerkt? Als Product Specialist Keyhub los je complexe klantvragen op en houd je nauw contact met onze klanten. Wat je daarbij ontdekt, gebr\nHybride werken\nToegang tot de juiste systemen moet gewoon kloppen. Dat geldt ook als iemand van functie verandert, uit dienst gaat of andere rechten nodig heeft. Met KeyHub helpen we organisaties om daar grip op te houden.\nJe herkent terugkerende problemen en vertaalt wat je bij klanten tegenkomt naar concrete feedback waarmee we KeyHub verder kunnen ontwikkelen;\nNa de livegang draagt onze technisch consultant de klant aan je over. Samen nemen jullie de inrichting, koppelingen en bijzonderheden door. Bij vragen over installatie, infrastructuur of een nieuwe integratie betrek je d\nIAM-ervaring is een pre;\nJij stuurt je eigen groei, met tools zoals de Topicus University om zelf passende, relevante trainingen te kiezen. Kennisdelen zit in ons DNA, via lunchlezingen, kennissessies of gewoon bij het koffieapparaat."
+  },
+  {
+   "id": "1768712bf089",
+   "source": "magnet-ict",
+   "title": "Backend Developer Zorg",
+   "url": "https://magnet.me/nl-NL/vacature/1122024/backend-developer-zorg",
+   "first_seen": "2026-12-06T05:12:19+00:00",
+   "card": "Five Degrees\nICT\n•\n125 medewerkers\nBackend Developer Zorg\nDeventer\n2 - 5 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
+   "hints": {
+    "posting_lang": "nl",
+    "track": "dev",
+    "edu": [
+     "bachelor",
+     "hbo",
      "wo"
     ],
     "exp_years": 5
    },
-   "agent": {
-    "level": "medior",
-    "english": "required",
-    "diploma": "hbo",
-    "remote": "onsite",
-    "experience_years": 2,
-    "skills": [
-     "Python",
-     "PyTorch or JAX",
-     "deep learning model training",
-     "model deployment to embedded hardware (q"
-    ],
-    "place": "Schiedam",
-    "diploma_field": "ML, AI, robotics or CS",
-    "summary": "Train, fine-tune and deploy ML models (imitation and reinforcement learning) for humanoid robots in a lab in Schiedam.",
-    "at": "2026-12-05T22:24:18"
-   },
-   "detail_excerpt": "Alle foto’s bekijken Humanoid Application Center Engineering 10 werknemers\nOpleidingsniveau\nHBO of WO master\nEngels (Vloeiend)\nAt the Humanoid Application Center (HAC) we believe humanoid robotics will become a flexible, universal automation layer that fundamentally changes how physical work gets done. Together with partner companies, we work on\nHands-on experience training deep learning models yourself, not only using them via APIs\nExperience deploying models to embedded hardware (quantization, TensorRT, ONNX or similar)\nAn MSc or PhD in ML, AI, robotics or CS, or equivalent demonstrated experience\nWe care more about what you’ve built than formal years of experience. We value complementary backgrounds and encourage you to apply even if you don’t tick every box.\nPlease note: we are unable to offer visa sponsorship or relocation support. To be considered, you must already have the right to work in the Netherlands, for example as an EU/EEA or Swiss citizen, or with a valid Dutch r\nHumanoid Application Center (HAC) is a Dutch knowledge center for humanoid robotics and Physical AI at MICS in Schiedam. On our 1,000 m² work floor we test humanoid robots and quadrupeds from brands such as Unitree, UBTe"
+   "detail_excerpt": "Five Degrees ICT 125 werknemers Backend Developer Zorg\nOpleidingsniveau\nHBO of WO bachelor\nNederlands (Vloeiend)\nDat vraagt vooral goed backendwerk. Nieuwe functionaliteit moet betrouwbaar landen in bestaande Java- en Python-systemen. Dat betekent API's ontwerpen, datastromen vormgeven, integraties bouwen en zorgen dat alles schaal\nTechnisch is dit een plek waar je snel veel organisatiebrede kennis op doet. Elk zorgproduct heeft een eigen architectuur en context. Je bouwt herbruikbare componenten die meerdere producten tegelijk vooruithelpen. En je\nJe werkt hands-on aan nieuwe functionaliteit voor verschillende zorgproducten. Je pakt steeds meer zelf op en neemt verantwoordelijkheid voor wat je oplevert. Bij complexe technische keuzes sta je er niet alleen voor. El\nEen hbo- of wo-opleiding in Informatica, Software Engineering of vergelijkbaar.\nProfessionele ervaring met Java en/of Python in een backendomgeving.\nErvaring met cloudplatformen zoals AWS is een pré.\nNieuwsgierigheid naar AI. Ervaring met LLM's is mooi, maar leer je hier ook.\nHybride werken\nOpleidingen en ontwikkelprogramma's"
   },
   {
-   "id": "dbabad04f5a6",
+   "id": "24b9ecbe6230",
    "source": "magnet-ict",
-   "title": "Robotics Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1121939/robotics-engineer",
-   "first_seen": "2026-12-05T22:26:47+00:00",
-   "card": "Humanoid Application Center\nEngineering\n•\n10 medewerkers\nRobotics Engineer\nSchiedam\n2 - 5 jaar ervaring\nHBO of WO master\nLiken\nSolliciteren",
+   "title": "Implementatie Consultant Eduarte",
+   "url": "https://magnet.me/nl-NL/vacature/1122023/implementatie-consultant-eduarte",
+   "first_seen": "2026-12-06T05:12:19+00:00",
+   "card": "Five Degrees\nICT\n•\n125 medewerkers\nImplementatie Consultant Eduarte\nDeventer\n2 - 5 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
    "hints": {
-    "english_ok": true,
-    "posting_lang": "en",
+    "posting_lang": "nl",
     "track": "dev",
     "shifts": true,
     "edu": [
+     "bachelor",
      "hbo",
-     "master",
-     "msc",
+     "mbo",
      "wo"
     ],
     "exp_years": 5
    },
-   "agent": {
-    "level": "medior",
-    "english": "required",
-    "diploma": "hbo",
-    "remote": "onsite",
-    "experience_years": 2,
-    "skills": [
-     "Python",
-     "C++",
-     "ROS 2",
-     "Linux",
-     "robot hardware integration and debugging"
-    ],
-    "place": "Schiedam",
-    "diploma_field": "robotics, mechatronics, mechanical or electrical engineering",
-    "summary": "Hands-on robotics engineer building and integrating AI capabilities on humanoid robots for partner use cases in Schiedam.",
-    "at": "2026-12-05T22:24:18"
-   },
-   "detail_excerpt": "Alle foto’s bekijken Humanoid Application Center Engineering 10 werknemers\nOpleidingsniveau\nHBO of WO master\nEngels (Vloeiend)\nAt the Humanoid Application Center (HAC) we believe humanoid robotics will become a flexible, universal automation layer that fundamentally changes how physical work gets done. Together with partner companies, we work on\nAn MSc in robotics, mechatronics, mechanical or electrical engineering or similar, or equivalent experience\nHands-on experience getting real robots to work: integration, calibration and debugging hardware and software together\nSolid Python and C++, and working experience with ROS 2 and Linux\nStrong pluses: experience with humanoids, manipulators or dexterous hands, imitation learning, RL or VLAs on real robots, simulation (Isaac Sim/Lab, MuJoCo), whole body control, and an affinity with industrial environmen\nWe care more about what you’ve built than formal years of experience. We value complementary backgrounds and encourage you to apply even if you don’t tick every box.\nPlease note: we are unable to offer visa sponsorship or relocation support. To be considered, you must already have the right to work in the Netherlands, for example as an EU/EEA or Swiss citizen, or with a valid Dutch r"
-  }
- ],
- "back": [
-  {
-   "id": "e39176caed0e",
-   "source": "rijksoverheid-ict",
-   "title": "IV-Coördinator",
-   "url": "https://www.werkenvoornederland.nl/vacatures/iv-coordinator-CBP-2026-8253",
-   "first_seen": "2026-11-30T02:10:32+00:00",
-   "card": "IV-Coördinator\nAutoriteit Persoonsgegevens\nDen Haag\n32 - 36 uur\nSchaal 13\n€5.353 - €7.956 (bruto)\nHbo\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 23 november 2026\nWil jij als verbindende IV-Coördinator hét tactische vliegwiel zijn achter de digitale slagkracht van de waakhond van onze privacy? Bij de Autoriteit Persoonsgegevens (AP) voer je de integrale regie over het IV-portfolio, zorg je voor voorspelbare oplevering van producten en...\nBekijk vacature\nBewaar vacature: IV-Coördinator",
-   "hints": {
-    "pay_min": 5353.0,
-    "pay_max": 7956.0,
-    "pay_unit": "month",
-    "pay_month_min": 5353,
-    "pay_month_max": 7956,
-    "hours": 36,
-    "posting_lang": "nl",
-    "track": "stepup",
-    "edu": [
-     "hbo"
-    ]
-   }
+   "detail_excerpt": "Five Degrees ICT 125 werknemers Implementatie Consultant Eduarte\nOpleidingsniveau\nHBO of WO bachelor\nNederlands (Vloeiend)\nWil jij mbo-instellingen helpen slimmer en toekomstbestendig te werken? Als Implementatie Consultant bij Eduarte help jij onderwijsorganisaties het maximale uit ons platform te halen. Je vertaalt complexe processen naar \nHybride werken\nBij Topicus Onderwijs bouwen we software die het mbo vooruithelpt. Met Eduarte ondersteunen we onderwijsinstellingen bij studentadministratie, planning, begeleiding en onderwijslogistiek. Geen ingewikkelde omwegen of los\nMbo-instellingen helpen slimmer en toekomstbestendiger te werken;\nJij zorgt ervoor dat klanten niet alleen met Eduarte werken, maar er ook enthousiast van worden. Je duikt in processen, ontdekt waar kansen liggen en vertaalt klantbehoeften naar slimme oplossingen binnen ons platform. D\nJe hoeft niet alles al te weten. Affiniteit met IT en onderwijs vinden we minstens zo belangrijk als ervaring. We geloven namelijk dat nieuwsgierige en gedreven mensen snel groeien als ze daar de ruimte voor krijgen.\nAffiniteit met mbo-onderwijs;\nHbo of wo werk en denkniveau;"
   },
   {
-   "id": "89fe375e47f1",
-   "source": "rijksoverheid-ict",
-   "title": "Netwerkbeheerder - Anti-DDoS",
-   "url": "https://www.werkenvoornederland.nl/vacatures/netwerkbeheerder-anti-ddos-LOG-2026-2038",
-   "first_seen": "2026-11-30T02:10:32+00:00",
-   "card": "Netwerkbeheerder - Anti-DDoS\nLogius (Ministerie van BZK)\nDen Haag\n36 uur\nSchaal 11\n€4.132 - €6.275 (bruto)\nHbo, Wo\nSolliciteer voor 14 december 2026 Nog 9 dagen\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 23 november 2026\nZorg jij er als Netwerkbeheerder - Anti-DDoS voor dat belangrijke digitale overheidsdiensten bereikbaar blijven, ook wanneer ze onder druk staan? DigiD, MijnOverheid en andere digitale overheidsvoorzieningen moeten dag en nacht beschikbaar zijn. Maar hoe zorg je ervoor dat deze diensten...\nBekijk vacature\nBewaar vacature: N",
-   "hints": {
-    "pay_min": 4132.0,
-    "pay_max": 6275.0,
-    "pay_unit": "month",
-    "pay_month_min": 4132,
-    "pay_month_max": 6275,
-    "track": "?",
-    "edu": [
-     "hbo",
-     "wo"
-    ]
-   }
-  },
-  {
-   "id": "1f7af653f40f",
-   "source": "rijksoverheid-ict",
-   "title": "Platform engineer",
-   "url": "https://www.werkenvoornederland.nl/vacatures/platform-engineer-RO-2026-9682",
-   "first_seen": "2026-11-30T02:10:32+00:00",
-   "card": "Platform engineer\nIVO Rechtspraak\nUtrecht\n32 - 36 uur\nSchaal 10, Schaal 11\n€3.496 - €6.275 (bruto)\nHbo, Wo\nSolliciteer voor 9 december 2026 Nog 4 dagen\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 29 september 2026\nJe zit in een enthousiast en jong Platform team. Bezig zijn met techniek is de kern van je werk. Daarnaast proberen zo veel mogelijk te doen met automation. Zodat jij tijd hebt om je te focussen op wat echt telt:...\nBekijk vacature\nBewaar vacature: Platform engineer",
-   "hints": {
-    "pay_min": 3496.0,
-    "pay_max": 6275.0,
-    "pay_unit": "month",
-    "pay_month_min": 3496,
-    "pay_month_max": 6275,
-    "hours": 36,
-    "posting_lang": "nl",
-    "track": "?",
-    "edu": [
-     "hbo",
-     "wo"
-    ]
-   }
-  },
-  {
-   "id": "ac527ad207ad",
+   "id": "33fd4de3fba1",
    "source": "magnet-ict",
-   "title": "IT Support Specialist",
-   "url": "https://magnet.me/nl-NL/vacature/1069149/it-support-specialist",
-   "first_seen": "2026-11-30T02:10:32+00:00",
-   "card": "INDG|Grip\nMarketing & Communicatie\n•\n150 medewerkers\nIT Support Specialist\nAmsterdam\n2 - 5 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
+   "title": ".NET Developer Zorg-ICT Amsterdam",
+   "url": "https://magnet.me/nl-NL/vacature/1122018/.net-developer-zorg-ict-amsterdam",
+   "first_seen": "2026-12-06T05:12:19+00:00",
+   "card": "ChipSoft\nICT\n•\n1.000 medewerkers\n.NET Developer Zorg-ICT Amsterdam\nAmsterdam\n2 - 5 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
    "hints": {
-    "posting_lang": "en",
+    "hours": 40,
+    "dutch_required": true,
+    "posting_lang": "nl",
     "track": "dev",
     "shifts": true,
     "edu": [
@@ -414,135 +302,428 @@
     ],
     "exp_years": 5
    },
-   "detail_excerpt": "Alle foto’s bekijken INDG|Grip Marketing & Communicatie 150 werknemers\nOpleidingsniveau\nHBO of WO bachelor\nEngels (Vloeiend)\nThis role exists to own that day-to-day technical reality. You will support colleagues across Amsterdam, Romania, remote teams, and third-party partners, while helping modernise how IT operates across a hybrid on-premise\nResolve first-line and second-line support issues for on-site and remote employees, freelancers, and third-party partners.\nOwn clean onboarding and offboarding so access, equipment, licences, and asset records stay accurate.\nThis may include supporting Adobe, Autodesk, shared storage, licence managers, render workstations, peripheral devices, and local production environments.\nKeep documentation current, improve runbooks, track assets and licences, manage IT purchasing from request to delivery, and identify recurring issues that should be automated, standardised, or removed.\nSolid administration experience with Microsoft 365, Exchange, Azure, and Entra ID.\nFluency in English. Dutch is useful, but not required."
+   "detail_excerpt": "Alle foto’s bekijken ChipSoft ICT 1.000 werknemers\nOpleidingsniveau\nHBO of WO bachelor\nNederlands (Vloeiend)\nHBO / WO werk- en denkniveau\n40 uur per week\nErvaring: Professional\nJe bent verantwoordelijk voor het ontwerpen, ontwikkelen, ondersteunen en onderhouden van jouw eigen module. Dit gaat om complexe ICT-producten die feilloos moeten functioneren binnen de complexe omgeving van een zorgorg\nJe bent de Nederlandse taal machtig / Mastery of Dutch language\nJe bezit HBO- of WO werk- en denkniveau\nWerken bij ChipSoft betekent meer dan alleen een baan, je krijgt er namelijk een hele ervaring bij!\nVan een goed salaris tot gezellige borrels en van volop ontwikkelmogelijkheden tot dagelijks genieten in ons eigen ChipCafé. Wij zorgen ervoor dat jij je werk met plezier en energie kunt doen.\nEen salaris waar je blij van wordt\nAlle ruimte om te groeien: via onze ChipSoft Academy en met een persoonlijk opleidingsbudget twv € 1.000, wat jaarlijks beschikbaar wordt gesteld voor jouw persoonlijke ontwikkeling\n* De 13e maand wordt uitgekeerd als ChipSoft winst maakt en je in december bij ons in dienst bent. De uitkering is pro rato en niet contractueel vastgelegd."
+  },
+  {
+   "id": "7fb4b765f853",
+   "source": "magnet-ict",
+   "title": ".NET Developer Zorg-ICT Hoogeveen",
+   "url": "https://magnet.me/nl-NL/vacature/1122014/.net-developer-zorg-ict-hoogeveen",
+   "first_seen": "2026-12-06T05:12:19+00:00",
+   "card": "ChipSoft\nICT\n•\n1.000 medewerkers\n.NET Developer Zorg-ICT Hoogeveen\nHoogeveen\n0 - 3 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
+   "hints": {
+    "hours": 40,
+    "dutch_required": true,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "bachelor",
+     "hbo",
+     "wo"
+    ],
+    "exp_years": 3
+   },
+   "detail_excerpt": "Alle foto’s bekijken ChipSoft ICT 1.000 werknemers\nOpleidingsniveau\nHBO of WO bachelor\nNederlands (Vloeiend)\n40 uur per week\nJe bent verantwoordelijk voor het ontwerpen, ontwikkelen en onderhouden van jouw eigen module. Dit gaat om ICT-producten die feilloos moeten functioneren binnen de complexe omgeving van een zorgorganisatie. ChipSoft maak\nDe Nederlandse taal machtig zijn / Mastery of the Dutch language\nHBO- of WO-niveau\nErvaring met .NET en C#\nWerken bij ChipSoft betekent meer dan alleen een baan, je krijgt er namelijk een hele ervaring bij!\nVan een goed salaris tot gezellige borrels en van volop ontwikkelmogelijkheden tot dagelijks genieten in ons eigen ChipCafé. Wij zorgen ervoor dat jij je werk met plezier en energie kunt doen.\nEen salaris waar je blij van wordt\nAlle ruimte om te groeien: via onze ChipSoft Academy en met een persoonlijk opleidingsbudget twv € 1.000, wat jaarlijks beschikbaar wordt gesteld voor jouw persoonlijke ontwikkeling\n* De 13e maand wordt uitgekeerd als ChipSoft winst maakt en je in december bij ons in dienst bent. De uitkering is pro rato en niet contractueel vastgelegd."
+  },
+  {
+   "id": "23596bc1794e",
+   "source": "magnet-ict",
+   "title": ".NET Developer Zorg-ICT Heerenveen",
+   "url": "https://magnet.me/nl-NL/vacature/1122013/.net-developer-zorg-ict-heerenveen",
+   "first_seen": "2026-12-06T05:12:19+00:00",
+   "card": "ChipSoft\nICT\n•\n1.000 medewerkers\n.NET Developer Zorg-ICT Heerenveen\nHeerenveen\n0 - 10 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
+   "hints": {
+    "hours": 40,
+    "dutch_required": true,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "bachelor",
+     "hbo",
+     "wo"
+    ],
+    "exp_years": 10
+   },
+   "detail_excerpt": "Alle foto’s bekijken ChipSoft ICT 1.000 werknemers\nOpleidingsniveau\nHBO of WO bachelor\nNederlands (Vloeiend)\nHBO / WO-niveau\n40 uur per week\nJe bent verantwoordelijk voor het ontwerpen, ontwikkelen, ondersteunen en onderhouden van jouw eigen module. Dit gaat om complexe ICT-producten die feilloos moeten functioneren binnen de complexe omgeving van een zorgorg\nDe Nederlandse taal machtig zijn / Mastery of the Dutch language\nHBO- of WO-niveau\nErvaring met .NET en C#\nWerken bij ChipSoft betekent meer dan alleen een baan, je krijgt er namelijk een hele ervaring bij!\nEen salaris waar je blij van wordt\nAlle ruimte om te groeien: via onze ChipSoft Academy en met een persoonlijk opleidingsbudget twv € 1.000, wat jaarlijks beschikbaar wordt gesteld voor jouw persoonlijke ontwikkeling\n* De 13e maand wordt uitgekeerd als ChipSoft winst maakt en je in december bij ons in dienst bent. De uitkering is pro rato en niet contractueel vastgelegd."
   }
  ],
- "gone": [
+ "back": [
   {
-   "id": "630f1e397497",
-   "source": "magnet-ict",
-   "title": "Detect & Respond Analyst",
-   "url": "https://magnet.me/nl-NL/vacature/1121038/detect---respond-analyst",
-   "first_seen": "2026-12-02T22:26:21+00:00"
-  },
-  {
-   "id": "849e7aa8311d",
-   "source": "magnet-ict",
-   "title": "Detect & Respond Analyst",
-   "url": "https://magnet.me/nl-NL/vacature/1121037/detect---respond-analyst",
-   "first_seen": "2026-12-02T22:26:21+00:00"
-  },
-  {
-   "id": "d5e3302cf98c",
-   "source": "magnet-ict",
-   "title": "Tester/Testautomatiseerder Omnichannel Content Platform",
-   "url": "https://magnet.me/nl-NL/vacature/1119895/tester-testautomatiseerder-omnichannel-content-platform",
-   "first_seen": "2026-12-01T22:21:36+00:00"
+   "id": "c5adceb74372",
+   "source": "rijksoverheid-ict",
+   "title": "Senior Data Engineer",
+   "url": "https://www.werkenvoornederland.nl/vacatures/senior-data-engineer-KLU-2026-6376",
+   "first_seen": "2026-11-30T02:10:32+00:00",
+   "card": "Senior Data Engineer\nMinisterie van Defensie\nVliegbasis Volkel\n38 uur\nSchaal 11\n€5.184 - €7.114 (bruto)\nHbo\nSolliciteer voor 3 januari 2027\nTijdelijke aanstelling met uitzicht op vaste aanstelling\nVacature\nPlaatsingsdatum: 27 november 2026\nWil je direct bijdragen aan de veiligheid van Nederland én werken met de nieuwste technologie? Als Senior Data Engineer binnen een programma bij het Commando Lucht- en Ruimtestrijdkrachten (CLRS) is dit mogelijk. Je gaat werken in een omgeving die werkt...\nBekijk vacature\nBewaar vacature: Senior Data Engineer",
+   "hints": {
+    "pay_min": 5184.0,
+    "pay_max": 7114.0,
+    "pay_unit": "month",
+    "pay_month_min": 5184,
+    "pay_month_max": 7114,
+    "hours": 38,
+    "posting_lang": "nl",
+    "track": "dev",
+    "edu": [
+     "bachelor",
+     "hbo",
+     "wo"
+    ],
+    "senior": true
+   },
+   "detail_excerpt": "Naar overzicht Senior Data Engineer Ministerie van Defensie Vliegbasis Volkel\nSchaal 11 / €5.184 - €7.114 (bruto)\nWil je direct bijdragen aan de veiligheid van Nederland én werken met de nieuwste technologie? Als Senior Data Engineer binnen een programma bij het Commando Lucht- en Ruimtestrijdkrachten (CLRS) is dit mogelijk. Je gaat\nJe zorgt dat data betrouwbaar, veilig en beschikbaar is voor data science en andere toepassingen. Je werkt aan een robuuste data‑infrastructuur binnen een hoogbeveiligde werkomgeving. Als Senior Data Engineer werk je sam\nBouwt en beheert robuuste data systemen in een toekomstbestendige data-architectuur\n€5.184 - €7.114 (bruto)\nHet salaris is gebaseerd op een werkweek van 38 uur.\nNaast het salaris ontvang je een Individueel Keuzebudget (IKB). Het IKB bestaat uit geld (16,33% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorw\nWO in een van de volgende richtingen: Data, Informatiemanagement, Computer Science (Informatica), Bedrijfskundige Informatica Data Science\nErvaring (minimaal 5 jaar) met data engineering, database beheer, agile werken in een complexe ICT omgeving en waar compliance een grote rol speelt"
   },
   {
    "id": "6cf2887d9d5b",
    "source": "rijksoverheid-ict",
    "title": "Manager IV / Kwartiermaker",
    "url": "https://www.werkenvoornederland.nl/vacatures/manager-iv-kwartiermaker-VWSI-2026-9782",
-   "first_seen": "2026-11-30T02:10:32+00:00"
-  },
-  {
-   "id": "c5adceb74372",
-   "source": "rijksoverheid-ict",
-   "title": "Senior Data Engineer",
-   "url": "https://www.werkenvoornederland.nl/vacatures/senior-data-engineer-KLU-2026-6376",
-   "first_seen": "2026-11-30T02:10:32+00:00"
+   "first_seen": "2026-11-30T02:10:32+00:00",
+   "card": "Manager IV / Kwartiermaker\nIGJ\nUtrecht\n32 - 36 uur\nSchaal 15\n€6.819 - €9.561 (bruto)\nWo\nSolliciteer voor 1 februari 2027\nArbeidsovereenkomst voor bepaalde tijd\nVacature\nPlaatsingsdatum: 27 november 2026\nWil jij een bijdrage leveren aan de informatievoorziening als manager / kwartiermaker IV bij de Inspectie Gezondheidszorg en Jeugd (IGJ)? Bij de Directie bedrijfsvoering, afdeling data & IV zoeken we een nieuwe collega (32-36 uur). In deze rol krijg je...\nBekijk vacature\nBewaar vacature: Manager IV / Kwartiermaker",
+   "hints": {
+    "pay_min": 6819.0,
+    "pay_max": 9561.0,
+    "pay_unit": "month",
+    "pay_month_min": 6819,
+    "pay_month_max": 9561,
+    "hours": 36,
+    "posting_lang": "nl",
+    "track": "?",
+    "edu": [
+     "wo"
+    ]
+   }
   },
   {
    "id": "10d3036aab7e",
    "source": "rijksoverheid-ict",
    "title": "Adviseur Informatiehuishouding",
    "url": "https://www.werkenvoornederland.nl/vacatures/adviseur-informatiehuishouding-KVK-2026-9369",
-   "first_seen": "2026-11-30T02:10:32+00:00"
+   "first_seen": "2026-11-30T02:10:32+00:00",
+   "card": "Adviseur Informatiehuishouding\nKVK\nUtrecht\n32 - 40 uur\nSchaal 11\n€4.132 - €6.275 (bruto)\nHbo\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 26 november 2026\nAls Adviseur Informatiehuishouding (IHH) adviseer je over de richting, verbetering en doorontwikkeling van de informatiehuishouding en vertaal je wet- en regelgeving naar praktische toepassingen en begeleidt je teams bij het inrichten en borgen van duurzame toegankelijkheid en compliance. Wat ga...\nBekijk vacature\nBewaar vacature: Adviseur Informatiehuishouding",
+   "hints": {
+    "pay_min": 4132.0,
+    "pay_max": 6275.0,
+    "pay_unit": "month",
+    "pay_month_min": 4132,
+    "pay_month_max": 6275,
+    "hours": 40,
+    "posting_lang": "nl",
+    "track": "?",
+    "edu": [
+     "hbo"
+    ]
+   }
   },
   {
    "id": "14d168141f69",
    "source": "rijksoverheid-ict",
    "title": "Junior Linux Beheerder Datacenter Monitoring",
    "url": "https://www.werkenvoornederland.nl/vacatures/junior-linux-beheerder-datacenter-monitoring-DEF-2026-7464",
-   "first_seen": "2026-11-30T02:10:32+00:00"
+   "first_seen": "2026-11-30T02:10:32+00:00",
+   "card": "Junior Linux Beheerder Datacenter Monitoring\nMinisterie van Defensie\nUtrecht\n38 uur\nSchaal 8\n€3.736 - €5.015 (bruto)\nMbo\nSolliciteer voor 19 december 2026 Nog 13 dagen\nTijdelijke aanstelling met uitzicht op vaste aanstelling\nVacature\nPlaatsingsdatum: 26 november 2026\nWil je als Linux Beheerder werken aan onze kritieke datacenter infrastructuur? Reageer dan op deze vacature. Als Linux Beheerder kom je te werken binnen het ‘DataCenter Tooling’ team. Dit team is de expert op het gebied van monitoring en beheer...\nBekijk vacature\nBewaar vacature: Junior Linux Beheerder Datacenter Monitoring",
+   "hints": {
+    "pay_min": 3736.0,
+    "pay_max": 5015.0,
+    "pay_unit": "month",
+    "pay_month_min": 3736,
+    "pay_month_max": 5015,
+    "track": "?",
+    "edu": [
+     "mbo"
+    ]
+   }
   },
   {
-   "id": "b416d2ffb850",
+   "id": "da4f7352b80c",
    "source": "rijksoverheid-ict",
-   "title": "Accountregisseur IT & Clouddienstverlening",
-   "url": "https://www.werkenvoornederland.nl/vacatures/accountregisseur-it-clouddienstverlening-DUO-2026-7340",
-   "first_seen": "2026-11-30T02:10:32+00:00"
+   "title": "Applicatiebeheerder Oracle eBS / APRO",
+   "url": "https://www.werkenvoornederland.nl/vacatures/applicatiebeheerder-oracle-ebs-apro-RVB-2026-6285",
+   "first_seen": "2026-11-30T02:10:32+00:00",
+   "card": "Applicatiebeheerder Oracle eBS / APRO\nRijksvastgoedbedrijf (Ministerie van BZK)\nDen Haag\n32 - 36 uur\nSchaal 10, Schaal 9\n€3.496 - €5.535 (bruto)\nHbo\nSolliciteer voor 10 december 2026 Nog 4 dagen\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 18 november 2026\nAls Applicatiebeheerder bij het Rijksvastgoedbedrijf draag je actief bij aan het onderhoud en de verbetering van rechtbanken, paleizen, gevangenissen en ministeries. RVB, als de grootste vastgoedbeheerder van Nederland, beheert, onderhoudt en renoveert het vastgoed van de Rijksoverheid en D",
+   "hints": {
+    "pay_min": 3496.0,
+    "pay_max": 5535.0,
+    "pay_unit": "month",
+    "pay_month_min": 3496,
+    "pay_month_max": 5535,
+    "hours": 36,
+    "posting_lang": "nl",
+    "track": "?",
+    "edu": [
+     "hbo"
+    ]
+   }
+  },
+  {
+   "id": "47a1643b00df",
+   "source": "rijksoverheid-ict",
+   "title": "Informatiemanager",
+   "url": "https://www.werkenvoornederland.nl/vacatures/informatiemanager-KM-2026-3203",
+   "first_seen": "2026-11-30T02:10:32+00:00",
+   "card": "Informatiemanager\nMinisterie van Defensie\nDen Helder\n38 uur\nSchaal 10\n€3.913 - €6.244 (bruto)\nHbo\nSolliciteer voor 15 december 2026 Nog 9 dagen\nVaste aanstelling\nVacature\nPlaatsingsdatum: 18 november 2026\nAls Informatiemanager bij de Staf Opleidingen van de Koninklijke Marine ben je verantwoordelijk voor het vertalen van organisatiedoelen naar concrete digitale ondersteuning. Je analyseert de wensen van medewerkers en leerlingen en vertaalt deze naar effectieve IT-oplossingen. Jouw doel is simpel...\nBekijk vacature\nBewaar vacature: Informatiemanager",
+   "hints": {
+    "pay_min": 3913.0,
+    "pay_max": 6244.0,
+    "pay_unit": "month",
+    "pay_month_min": 3913,
+    "pay_month_max": 6244,
+    "posting_lang": "nl",
+    "track": "?",
+    "edu": [
+     "hbo"
+    ]
+   }
+  },
+  {
+   "id": "5b58f7f5a972",
+   "source": "rijksoverheid-ict",
+   "title": "Sr Instructeur Cyber",
+   "url": "https://www.werkenvoornederland.nl/vacatures/sr-instructeur-cyber-KM-2026-9057",
+   "first_seen": "2026-11-30T02:10:32+00:00",
+   "card": "Sr Instructeur Cyber\nMinisterie van Defensie\nDen Helder\n38 uur\nSchaal 7\n€3.297 - €4.568 (bruto)\nMbo\nSolliciteer voor 7 december 2026 Nog 1 dag\nTijdelijke aanstelling\nVacature\nPlaatsingsdatum: 16 november 2026\nWil jij bijdragen aan een veiligere digitale omgeving? Als Sr Instructeur Cyber binnen de afdeling C2IM bij de NLBEOPS help je lerende medewerkers cyberdreigingen te herkennen en er verantwoord mee om te gaan. Je werkt met verschillende scholen en doelgroepen...\nBekijk vacature\nBewaar vacature: Sr Instructeur Cyber",
+   "hints": {
+    "pay_min": 3297.0,
+    "pay_max": 4568.0,
+    "pay_unit": "month",
+    "pay_month_min": 3297,
+    "pay_month_max": 4568,
+    "track": "?",
+    "edu": [
+     "mbo"
+    ]
+   }
+  },
+  {
+   "id": "827aa91bd3b7",
+   "source": "rijksoverheid-ict",
+   "title": "Junior Beheerder OpenShift",
+   "url": "https://www.werkenvoornederland.nl/vacatures/junior-beheerder-openshift-DEF-2026-3640",
+   "first_seen": "2026-11-30T02:10:32+00:00",
+   "card": "Junior Beheerder OpenShift\nMinisterie van Defensie\nHuis ter Heide (Ut)\n38 uur\nSchaal 8\n€3.736 - €5.015 (bruto)\nMbo\nSolliciteer voor 9 december 2026 Nog 3 dagen\nTijdelijke aanstelling met uitzicht op vaste aanstelling\nVacature\nPlaatsingsdatum: 16 november 2026\nWil je graag werken als OpenShift Beheerder binnen de DataCenter omgeving van Defensie? En daarbij bijdrage aan een veilige, beschikbare en betrouwbare ICT Infrastructuur. Bekijk dan deze vacature. Deze functie is uit te voeren vanuit Maasland, Den Helder of Camp...\nBekijk vacature\nBewaar vacature: Junior Beheerder OpenShift",
+   "hints": {
+    "pay_min": 3736.0,
+    "pay_max": 5015.0,
+    "pay_unit": "month",
+    "pay_month_min": 3736,
+    "pay_month_max": 5015,
+    "track": "?",
+    "shifts": true,
+    "edu": [
+     "mbo"
+    ]
+   }
+  },
+  {
+   "id": "98e26032d49d",
+   "source": "rijksoverheid-ict",
+   "title": "Beheerder Linux DataCenters",
+   "url": "https://www.werkenvoornederland.nl/vacatures/beheerder-linux-datacenters-DEF2536-2074-6779",
+   "first_seen": "2026-11-30T02:10:32+00:00",
+   "card": "Beheerder Linux DataCenters\nMinisterie van Defensie\nUtrecht\n38 uur\nSchaal 9\n€4.087 - €5.878 (bruto)\nMbo\nSolliciteer voor 9 december 2026 Nog 3 dagen\nTijdelijke aanstelling met uitzicht op vaste aanstelling\nVacature\nPlaatsingsdatum: 16 november 2026\nWil je graag werken binnen de Linux DataCenter omgeving van Defensie? En daarbij bijdrage aan een veilige, beschikbare en betrouwbare ICT Infrastructuur. Bekijk dan deze vacature. Deze functie is uit te voeren vanuit Maasland, Den Helder of Camp New Amsterdam...\nBekijk vacature\nBewaar vacature: Beheerder Linux DataCenters",
+   "hints": {
+    "pay_min": 4087.0,
+    "pay_max": 5878.0,
+    "pay_unit": "month",
+    "pay_month_min": 4087,
+    "pay_month_max": 5878,
+    "track": "?",
+    "edu": [
+     "mbo"
+    ]
+   }
   },
   {
    "id": "e31e77142996",
    "source": "rijksoverheid-ict",
    "title": "Platform Engineer - Logging",
    "url": "https://www.werkenvoornederland.nl/vacatures/platform-engineer-logging-LOG-2026-9121",
+   "first_seen": "2026-11-30T02:10:32+00:00",
+   "card": "Platform Engineer - Logging\nLogius (Ministerie van BZK)\nDen Haag\n36 uur\nSchaal 11, Schaal 12\n€4.132 - €7.094 (bruto)\nWo, Hbo\nSolliciteer voor 7 december 2026 Nog 1 dag\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 29 september 2026\nHelp jij de digitale dienstverlening van MijnOverheid betrouwbaar, inzichtelijk en continu beschikbaar te houden? Miljoenen Nederlanders gebruiken MijnOverheid om berichten van de overheid te ontvangen en hun persoonlijke gegevens in te zien. Achter die dienstverlening staat logischerwijs een complexe technische...",
+   "hints": {
+    "pay_min": 4132.0,
+    "pay_max": 7094.0,
+    "pay_unit": "month",
+    "pay_month_min": 4132,
+    "pay_month_max": 7094,
+    "track": "?",
+    "edu": [
+     "hbo",
+     "wo"
+    ]
+   }
+  }
+ ],
+ "gone": [
+  {
+   "id": "13b8bfe73f9a",
+   "source": "youngcapital",
+   "title": "Onderhoudsmonteur technische dienst Zwolle",
+   "url": "https://www.youngcapital.nl/vacatures/9618770-onderhoudsmonteur-technische-dienst-zwolle",
+   "first_seen": "2026-12-05T22:26:47+00:00"
+  },
+  {
+   "id": "344bf8127069",
+   "source": "youngcapital",
+   "title": "Technische dienst dagdienst",
+   "url": "https://www.youngcapital.nl/vacatures/9613040-technische-dienst-dagdienst",
+   "first_seen": "2026-12-04T22:27:38+00:00"
+  },
+  {
+   "id": "edb00f75df21",
+   "source": "gamesjobsdirect-nl",
+   "title": "AI Solution Architect, BytePlus",
+   "url": "https://www.gamesjobsdirect.com/job/bytedance/ai-solution-architect-byteplus/364595",
+   "first_seen": "2026-12-04T00:59:09+00:00"
+  },
+  {
+   "id": "ce91a1566555",
+   "source": "gamesjobsdirect-nl",
+   "title": "Country Lead, BytePlus",
+   "url": "https://www.gamesjobsdirect.com/job/bytedance/country-lead-byteplus/367770",
+   "first_seen": "2026-12-04T00:59:09+00:00"
+  },
+  {
+   "id": "4ff47e8c600d",
+   "source": "rijksoverheid-ict",
+   "title": "Enterprise Architect",
+   "url": "https://www.werkenvoornederland.nl/vacatures/enterprise-architect-DEF-2026-7808",
+   "first_seen": "2026-12-03T10:24:46+00:00"
+  },
+  {
+   "id": "81cc1a0e391a",
+   "source": "rijksoverheid-ict",
+   "title": "Communicatiemedewerker bij de IT-organisatie van Defensie",
+   "url": "https://www.werkenvoornederland.nl/vacatures/communicatiemedewerker-bij-de-it-organisatie-van-defensie-DEF-2026-8971",
+   "first_seen": "2026-12-03T06:41:02+00:00"
+  },
+  {
+   "id": "044e50cd14d8",
+   "source": "magnet-ict",
+   "title": "Business Analyst Level 1",
+   "url": "https://magnet.me/nl-NL/vacature/1121094/business-analyst-level-1",
+   "first_seen": "2026-12-03T06:41:02+00:00"
+  },
+  {
+   "id": "49456461d40b",
+   "source": "magnet-ict",
+   "title": "Senior AI Solution Specialist",
+   "url": "https://magnet.me/nl-NL/vacature/1119946/senior-ai-solution-specialist",
+   "first_seen": "2026-12-02T06:13:15+00:00"
+  },
+  {
+   "id": "201ff4416d8b",
+   "source": "rijksoverheid-ict",
+   "title": "Learning & Development Adviseur",
+   "url": "https://www.werkenvoornederland.nl/vacatures/learning-development-adviseur-DEF2666-2097-8600",
+   "first_seen": "2026-11-30T05:22:24+00:00"
+  },
+  {
+   "id": "3a3f120ef011",
+   "source": "rijksoverheid-ict",
+   "title": "UX Designer",
+   "url": "https://www.werkenvoornederland.nl/vacatures/ux-designer-CJIB-2026-1290",
+   "first_seen": "2026-11-30T05:22:24+00:00"
+  },
+  {
+   "id": "992406b24596",
+   "source": "rijksoverheid-ict",
+   "title": "Java Ontwikkelaar",
+   "url": "https://www.werkenvoornederland.nl/vacatures/java-ontwikkelaar-AIVD-2026-5938",
+   "first_seen": "2026-11-30T05:22:24+00:00"
+  },
+  {
+   "id": "54029cc50a9b",
+   "source": "rijksoverheid-ict",
+   "title": "Functioneel Beheerder",
+   "url": "https://www.werkenvoornederland.nl/vacatures/functioneel-beheerder-FIN-2026-4940",
    "first_seen": "2026-11-30T02:10:32+00:00"
   },
   {
-   "id": "e5c8bb97f5a9",
-   "source": "magnet-ict",
-   "title": "Technical information security officer",
-   "url": "https://magnet.me/nl-NL/vacature/1115076/technical-information-security-officer",
+   "id": "ab35196e81d1",
+   "source": "rijksoverheid-ict",
+   "title": "Kwartiermaker Chief Information Officer (CIO) VWS, beoogd manager van het departementale CIO-office",
+   "url": "https://www.werkenvoornederland.nl/vacatures/kwartiermaker-chief-information-officer-cio-vws-beoogd-manager-van-het-departementale-cio-office-VWS-2026-9387",
    "first_seen": "2026-11-30T02:10:32+00:00"
   },
   {
-   "id": "ab551c53deac",
-   "source": "magnet-ict",
-   "title": "Network Engineer - Innovative Defense Networks",
-   "url": "https://magnet.me/nl-NL/vacature/1114614/network-engineer---innovative-defense-networks",
+   "id": "f4dda5f94d46",
+   "source": "rijksoverheid-ict",
+   "title": "Senior Test Engineer",
+   "url": "https://www.werkenvoornederland.nl/vacatures/senior-test-engineer-RIVM-2026-7353",
    "first_seen": "2026-11-30T02:10:32+00:00"
   },
   {
-   "id": "2ff76513ecbd",
+   "id": "1f85150f81e6",
    "source": "magnet-ict",
-   "title": "Network Engineer - Innovative Defense Networks",
-   "url": "https://magnet.me/nl-NL/vacature/1114613/network-engineer---innovative-defense-networks",
+   "title": "Data Engineer Klantbeeld (Dutch speaking only)",
+   "url": "https://magnet.me/nl-NL/vacature/1118402/data-engineer-klantbeeld--dutch-speaking-only-",
    "first_seen": "2026-11-30T02:10:32+00:00"
   },
   {
-   "id": "f40df071e85d",
+   "id": "bbde97027ccb",
    "source": "magnet-ict",
-   "title": "Microsoft 365 Endpoint & Automation Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1110189/microsoft-365-endpoint---automation-engineer",
+   "title": "Data Streaming Engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1113986/data-streaming-engineer",
    "first_seen": "2026-11-30T02:10:32+00:00"
   },
   {
-   "id": "70a5b406ec4b",
+   "id": "ae68a1b0a2f6",
    "source": "magnet-ict",
-   "title": "Senior Microsoft 365 Platform Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1110179/senior-microsoft-365-platform-engineer",
+   "title": "Data Engineer Klantbeeld",
+   "url": "https://magnet.me/nl-NL/vacature/1113984/data-engineer-klantbeeld",
    "first_seen": "2026-11-30T02:10:32+00:00"
   },
   {
-   "id": "b44f56435568",
+   "id": "db1de4425ba5",
    "source": "magnet-ict",
-   "title": "Information protection engineer - data loss prevention",
-   "url": "https://magnet.me/nl-NL/vacature/1106575/information-protection-engineer---data-loss-prevention",
+   "title": "Systems Support Engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1090830/systems-support-engineer",
    "first_seen": "2026-11-30T02:10:32+00:00"
   },
   {
-   "id": "bfc61c2ee4b4",
-   "source": "magnet-ict",
-   "title": "Senior Application Engineer Dynamics & BC",
-   "url": "https://magnet.me/nl-NL/vacature/1103929/senior-application-engineer-dynamics---bc",
-   "first_seen": "2026-11-30T02:10:32+00:00"
+   "id": "32e8506770b9",
+   "source": "youngcapital",
+   "title": "Monteur Elektrotechniek vacature",
+   "url": "https://www.youngcapital.nl/vacatures/7086249-monteur-elektrotechniek-vacature",
+   "first_seen": "2026-11-28T12:02:55+00:00"
   },
   {
-   "id": "174a5ce82dfc",
-   "source": "magnet-ict",
-   "title": "Senior Application Engineer Dynamics & BC",
-   "url": "https://magnet.me/nl-NL/vacature/1103879/senior-application-engineer-dynamics---bc",
-   "first_seen": "2026-11-30T02:10:32+00:00"
+   "id": "271ee076321a",
+   "source": "youngcapital",
+   "title": "Technische dienst dagdienst",
+   "url": "https://www.youngcapital.nl/vacatures/9265132-technische-dienst-dagdienst",
+   "first_seen": "2026-11-28T12:02:55+00:00"
   },
   {
-   "id": "b4c7d533c870",
-   "source": "magnet-ict",
-   "title": "Software Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1050722/software-engineer",
-   "first_seen": "2026-11-30T02:10:32+00:00"
+   "id": "702815f6d35b",
+   "source": "adecco",
+   "title": "Medewerker klantenservice noodhulp",
+   "url": "https://www.adecco.com/nl-nl/vacature/medewerker-klantenservice-noodhulp-deventer/jn-0034080",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "3dd0d9f059cd",
+   "source": "adecco",
+   "title": "Administratief medewerker",
+   "url": "https://www.adecco.com/nl-nl/vacature/administratief-medewerker-deventer/jn-0034071",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "06c5d6f879d8",
+   "source": "adecco",
+   "title": "Adminstratief medewerker",
+   "url": "https://www.adecco.com/nl-nl/vacature/adminstratief-medewerker-hoogeveen/jn-0034024",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "4467e85d61d0",
+   "source": "adecco",
+   "title": "Jobcoach",
+   "url": "https://www.adecco.com/nl-nl/vacature/jobcoach-beilen/jn-0033982",
+   "first_seen": "2026-11-28T12:02:55+00:00"
   }
  ]
 }
