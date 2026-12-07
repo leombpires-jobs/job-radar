@@ -1,0 +1,119 @@
+Naar overzicht
+Data Scientist
+Ministerie van Buitenlandse Zaken
+Rijnstraat 8 te Den Haag
+- route
+Universitair oude stijl, Universitair Master, Gepromoveerd, Wo
+36 uur
+Schaal 12 / €4.818 - €7.094 (bruto)
+Documentatie en Informatievoorziening, Onderzoek / wetenschap, (Data)analyse, ICT
+Solliciteren
+Bewaar vacature: Data Scientist
+Print
+Kenmerk: 3087, Plaatsingsdatum: 7 december 2026
+Solliciteer voor 6 januari 2027
+Data Scientist
+Ministerie van Buitenlandse Zaken
+Bewaar vacature: Data Scientist
+Solliciteren
+voor 6 januari 2027
+Op deze pagina:
+Dit ga je doen
+Dit krijg je
+Dit bieden we nog meer
+Dit vragen wij
+Hier kom je te werken
+Bijzonderheden
+Over de functiegroep
+Stel gerust je vraag
+Dit ga je doen
+Kom jij als data scientist ons ministerie versterken? De data scientist is verantwoordelijk voor het modeleren en creëren van inzichten van complexe businessproblemen met behulp van data (uit zowel interne als externe bronnen), door o.a. statistiek, algoritmen, mining- en NLP-technieken in te zetten. Ook draagt hij/zij bij aan het ontwikkelen en bouwen van de datainfrastructuur van de organisatie en begeleidt en ondersteunt management en medewerkers bij het verkrijgen van inzichten en maken van besluiten op basis van data. Daarnaast is de datascientist verantwoordelijk voor (functioneel)beheer, onderhoud en (door)ontwikkeling van informatieproducten. Hij biedt hiertoe inhoudelijke ondersteuning aan het ontwerpproces van informatieproducten. Op basis van de informatiebehoefte van het management vertaalt de data scientist dit, samen met domein kennishouders, naar een ontwerp. Vaak zet de datascientist geavanceerde softwaretooling in en definieert algoritmen om de gewenste informatie beschikbaar te krijgen.
+De volgende taken en resultaatgebieden worden onderkend
+Ondersteunt bij het identificeren van vragen vanuit de business en bedrijfsvoering;
+Herkent patronen in ‘big data’ en ontwikkelt hiervoor voorspellende algoritmen;
+Analyseert, selecteert en geeft uitvoering aan de beste statistische methodologie (bijvoorbeeld regressie, cluster analyse, decision trees) voor het beantwoorden van vragen;
+Beheert en optimaliseert (big)data-analyses;
+Ontwikkelt en beheert data producten, variërend van ML modellen via REST-api’s tot volwaardige zoekmachine-webapps vol data verrijkingen;
+Werkt samen met devops teams van leveranciers op tactisch niveau;
+Adviseert het management op basis van een gedegen analyse over de vraag of een data producten zelf wordt uitgevoerd dan wel uitbesteed aan externe leveranciers;
+Signaleert en brengt in kaart de wensen en behoeften binnen een directie op het gebied van data en signaleert en adviseert hierover proactief trends;
+Adviseert over en draagt bij aan de (door)ontwikkeling en inrichting van het data intelligence platform van het Datalab;
+Levert data producten op die productie klaar zijn, en niet eindigen bij een model in een notebook.
+Dit krijg je
+Schaal 12
+€4.818 - €7.094 (bruto)
+Arbeidsovereenkomst voor bepaalde tijd
+24 maanden
+36 uur
+Je salaris is afhankelijk van je kennis en ervaring.
+Dit bieden we nog meer
+Naast het salaris ontvang je een Individueel Keuzebudget (IKB). Het IKB bestaat uit geld (16,50% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorwaarden zelf samenstellen. Je kunt er bijvoorbeeld voor kiezen om een deel van je maandinkomen te laten uitbetalen wanneer jij dat wenst. Ook kun je dit budget omzetten in verlof en andersom of besteden aan fiscaal vriendelijke doelen. De Rijksoverheid hecht sterk aan persoonlijke groei en loopbaanontwikkeling en biedt daarvoor tal van mogelijkheden. Tot de secundaire arbeidsvoorwaarden behoren onder meer verschillende studiefaciliteiten, bedrijfsfitness, volledige vergoeding van je OV-reiskosten woon-werkverkeer en gedeeltelijk betaald ouderschapsverlof.
+Dit vragen wij
+Je beschikt over een WO diploma, bij voorkeur van een datascience gerelateerde WO-master of een andere beta wo-master met statistiek component en aantoonbare ervaring met data science.
+Je beschikt over ervaring met het werken met tools voor text mining en machine learning, zoals embedding modellen en LLMs, en frameworks als OpenAI agents en PydanticAI.
+Je beschikt over ervaring met Big Data Analyse en machine learning met zowel gestructureerde als ongestructureerde data en je hebt expertise met het ontwikkelen in Python en beheren van productie waardige data producten, volgens de laatste ontwikkel best practices.
+Je beschikt over ervaring met econometric modelling technieken, data/text mining algoritmes, NLP (Natural language processing) optimalisatietechnieken en statistiek en je hebt ervaring met Distributed Computingtechnieken (PySpark), CI/CD, git en FastAPI.
+Je bent klantgericht; je weet de behoefte van de klant uit te vragen en je weet je communicatiestijl aan te passen aan je gesprekspartner.
+Je bent innovatief; je komt met nieuwe ideeën en weet deze op een prettige en professionele manier te communiceren.
+Je beheerst Nederlands op C2-niveau.
+Hier kom je te werken
+Meer over IDI/DC
+IDI
+De Directie Informatievoorziening en Digitale Innovatie (IDI) is verantwoordelijk voor de IT-voorziening van het Ministerie van Buitenlandse Zaken. Met ruim 100 medewerkers zorgen we ervoor dat onze BZ-collega’s waar ook ter wereld hun werk kunnen doen met de beste en veiligste ICT en informatievoorziening. Dat doen we door regie te voeren op externe leveranciers (zowel commercieel als overheidspartijen) die IT-diensten aan BZ leveren, zodat de 5000 collega’s in binnen- en buitenland optimaal digitaal kunnen (samen)werken. Maar ook door de strategisch partner te zijn van de departementsleiding op het gebied van digitalisering. En door het departement te ondersteunen in het digitaal professioneel functioneren.
+Onderdeel van de directie IDI is het cluster Data Competence Centre BZ (DCBZ). Dit cluster is verantwoordelijk voor de ondersteuning van het werken met data bij BZ. Dit wordt gedaan door de ontwikkeling van informatieproducten en rapportages, die alle processen van BZ raken. Of het nu gaat om een bijdrage leveren aan inzicht in en voorspellen van de veiligheidssituatie in een land of regio op basis van onder meer open datasets of het inzicht in de uitgaven van BZ voor ontwikkelingssamenwerking. Met data wordt dagelijks een belangrijke bijdrage geleverd aan het werk van BZ. Naast de ontwikkeling van producten staat het DCBZ ook aan de lat voor het ontwikkelen en implementeren van de kaders op het gebied van werken met data. Ook het adviseren over hoe te werken met data en het vergroten van het bewustzijn van de (on)mogelijkheden van werken met gegevens behoren tot de taken van het DCBZ.
+Over Ministerie van Buitenlandse Zaken
+De wereld verandert snel. In een tijd waarin geopolitieke spanningen groeien en de internationale omgeving turbulenter wordt, staat Buitenlandse Zaken (BZ) midden in de wereld van verandering.
+Het werk van Buitenlandse Zaken draait om meer dan beleid alleen: we zorgen dat de belangen van Nederlanders overal ter wereld worden behartigd, dat onze waarden overeind blijven en dat onze vrijheden beschermd worden. Daarbij zoeken we steeds opnieuw de juiste balans tussen waarden, welvaart en weerbaarheid. Dit zijn geen makkelijke afwegingen, maar juist dáár maakt Buitenlandse Zaken het verschil.
+Als één team werkt Buitenlandse Zaken samen met andere departementen, ieder vanuit de eigen rol en expertise, om richting te geven aan keuzes die ons allemaal raken. Vanuit Den Haag én in de rest van de wereld zijn we elke dag actief om Nederland sterker en veiliger te maken.
+Wij zijn de schakel tussen de Nederlandse regering, de regeringen van andere landen en tussen Nederland en internationale organisaties. Het ministerie coördineert het buitenlands beleid van de Nederlandse regering, inclusief de ontwikkelingshulp, en voert dit uit. We bouwen aan stabiliteit en veiligheid, maar ook aan kansen: voor Nederlanders die in het buitenland wonen, werken of reizen en openen deuren voor bedrijven die internationaal hun weg zoeken. Zo dragen we bij aan economische groei waar ook Nederland welvarender van wordt én dragen we bij aan een veilige, rechtvaardige en duurzame wereld.
+Met 157 ambassades, consulaten-generaal en permanente vertegenwoordigingen zijn we wereldwijd aanwezig. Samen met ruim 3.200 collega’s in Den Haag, 800 uitgezonden BZ-medewerkers, 360 attachés en liaisons en meer dan 2.200 lokale medewerkers vormen we een krachtig netwerk dat het Nederlandse buitenlandbeleid uitdraagt.
+Diversiteit en inclusie
+BZ voert een actief diversiteitsbeleid en zet in op een inclusieve organisatie waarin elk team is samengesteld uit collega’s met diverse visies, achtergronden en persoonlijke kenmerken zoals gender (identiteit) en seksuele oriëntatie, cultuur en leeftijd. We bevorderen ook dat BZ een afspiegeling is van de Nederlandse samenleving en dat lokale collega’s op onze posten de lokale samenleving weerspiegelen. We doen dit door de talenten van mensen optimaal in te zetten en te benutten en door bij de samenstelling van teams en bij de aanname van nieuw talent te streven naar diversiteit in onder meer sekse, sociale en culturele achtergrond, en leeftijd.
+Bijzonderheden
+We vragen je te solliciteren via de button ‘solliciteren op externe site’.
+De selectieprocedure bestaat uit een briefselectie en (een) selectiegesprek(ken). Na elke fase bepalen we welke kandidaten doorgaan naar de volgende fase van de selectieprocedure.
+Als je al een arbeidsovereenkomst bij de rijksoverheid hebt, zal bekeken worden welke contractsituatie voor jou van toepassing is.
+De selectiegesprekken vinden in januari 2027 plaats.
+2 dagen per week aanwezigheid op kantoor (in Den Haag) is vereist.
+Over de functiegroep Senior Adviseur Bedrijfsvoering
+Door het Functiegebouw Rijk worden medewerkers en leidinggevenden geholpen bij het maken van resultaat- en ontwikkelafspraken in functioneringsgesprekken en krijgt men inzicht in de loopbaanmogelijkheden binnen de Rijksoverheid.
+Meer informatie op Functiegebouw Rijksoverheid
+Stel gerust je vraag
+Meer informatie over deze vacature
+Liesje Klomp
+liesje.klomp@minbuza.nl
+Meer informatie over de sollicitatieprocedure
+Liesje Klomp
+werkenbijbz@minbuza.nl
+070-3484000
+Solliciteren
+Ministerie van Buitenlandse Zaken nodigt je uit op hun site te solliciteren. Via onderstaande knop verlaat je deze site en ga je direct naar het sollicitatieformulier. Het Rijk hecht waarde aan een diverse en inclusieve organisatie. Werken in divers samengestelde teams maakt ons effectiever, innovatiever en het werk leuker. Eenieder wordt daarom uitgenodigd te solliciteren.
+Solliciteren op externe site
+Relevante vacatures
+Senior Data Engineer
+Ministerie van Buitenlandse Zaken
+Schedeldoekshaven 101 te Den Haag
+Wo
+Gepromoveerd
+36 uur
+Schaal 12
+€4.818 - €7.094 (bruto)
+Bekijk de vacature
+Clusterhoofd privacy
+Ministerie van Buitenlandse Zaken
+Rijnstraat 8 te Den Haag
+Wo
+Gepromoveerd
+36 uur
+Schaal 14
+€6.022 - €8.781 (bruto)
+Bekijk de vacature
+Junior Tester
+Ministerie van Buitenlandse Zaken
+Schedeldoekshaven 101 te Den Haag
+Hbo
+36 uur
+Schaal 9
+€3.579 - €4.999 (bruto)
+Bekijk de vacature
+Scroll naar de top van de pagina

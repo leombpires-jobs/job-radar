@@ -1,0 +1,70 @@
+Als Design lead/ technisch Architect ben je verantwoordelijk voor het vertalen van de Business Epics en Architectuur roadmap naar werkbare en samenhangende features waarmee de developmentteams de verdere uitwerking en realisatie van het product MKO (Multi kanaal Ontvangen) kunnen vormgeven.
+Dit doe je door het doorgronden en samenbrengen van zowel de Business doelstelling, de doel archiectuur, maar ook de technische mogelijkheden, uitdagingen en afhankelijkheden in de developmentteams. Hierin ben je enerzijds verbindend, maar waar nodig ook bepalend op inhoud en technische samenhang.
+De bijbehorende taken en verantwoordelijkheden bestaan o.a. uit:
+• (Mede) Definiëren van Epics en onderliggende features,
+• Helder omschrijven van zowel Epics als Features,
+• Ordenen van de Solution Backlog op samenhang en afhankelijkheden om doelen op de beste manier te behalen,
+• Adviseren en faciliteren van architectuur, productmanagement, productowner en developmentteam in te volgen route naar gevraagde
+oplossing,
+Bovenal heb je uitstekende kennis van afwegingen in het voortbrengingsproces, de toegepaste technologie en de automatisering ervan (development pipeline). Je verbindt de belangen van de business en het technologie perspectief, waarbij je enerzijds oogt houdt voor de eindplaat en anderzijds in staat bent de weg daar naar toe in heldere samenhangede stappen te definiëren. Daarbij stem je continu af met de stakeholders om samen met hen te komen tot een haalbare, concrete en gedragen oplossing van het vraagstuk.
+Hierbij komen jouw technische kennis, ervaring, inzicht, communicatieve vaardigheden en klantgerichtheid goed tot zijn recht.
+De afdeling Ontvangen en Mededelen (O&M) omvat alle applicaties die binnenkomende en uitgaandeinformatiestromen (papier én digitaal) van de Belastingdienst verwerken en/of routeren. Populair gezegd is O&M de digitale postkamer van de bedrijfsprocessen bestaande uit Aangifte, Aanslag, Inning, Gegevens, Douane en Toeslagen. Ten behoeve van de vele informatiestromen is er sprake van informatie-uitwisseling tussen diverse O&M applicaties onderling, maar natuurlijk ook daarbuiten.
+Binnen O&M hebben we een nieuwbouwtraject lopen waarmee we komende jaren het gehele Ontvangen landschap vervangen. Hiervoor maken we gebruik van nieuwe technieken en methoden. We ontwikkelen een microservicelandschap op een containerhosting platform waarbij we zoveel mogelijk geautomatiseerd voortbrengen. Door het landschap in stapjes op te bouwen en naar productie te brengen implementeren we ook DevOps binnen het team.
+Zowel qua techniek als werkwijze zijn we dan ook volop in beweging. Het team is divers qua opbouw en kenmerkt zich door een open en fijne sfeer waarin samen de goede dingen goed doen voorop staat. De focus van ons applicative landschap is met name gericht op: backend, grote verwerkingen, performance, security, schaalbaarheid, robuustheid, configurabel & wendbaar.
+Functie-eisen
+Harde Eisen:
+HBO Werk- en denkniveau
+Achtergrond en ervaring in system ontwikkeling, applicatie architectuur en requirements development
+Minimaal 8 jaar ervaring als architect/ lead design op snijvlak techniek en functioneel
+Minimaal 5 jaar kennis en ervaring met Agile werken
+Wensen:
+Brede en diepgaande kennis van systeemarchitectuur en technieken, waaronder Java, MQ, OpenShift, Container hosting, MicroServices, XML, transactionele verwerking, systeem-to-system integratie, event driven architecture,
+Aantoonbare kennis /certifcaten mbt Agile /SAFe en opstellen /uitwerken van Features en Epis in het bijzinder,
+Kennis van technisch /backend geörienteerde applicatieontwikkeling,
+Kennis en ervaring met DevOps CI/CD werken,
+Ervaring met het opstellen en realsieren via Architectuur Roadmap/Runway
+Je bent in staat om complexe vraagstukken te vereenvoudigen en je omgeving hier mee te nemen en te overtuigen,
+Je bent in staat om samenwerking tussen de diverse stakeholders binnen en buiten de keten te bevorderen,
+Je hebt uitstekende communicatieve vaardigheden.
+Deze opdracht staat ook open voor doorleen (leveranciers). ZZP is niet toegestaan. Ben je zzp’er en sta je open voor een projectcontract? We gaan graag met je in gesprek!
+Competenties
+Organisatiesensitiviteit, Analyseren, Overtuigingskracht, Resultaatgerichtheid, Samenwerken, Omgevingsbewustzijn, Plannen en Organiseren
+Arbeidsvoorwaarden
+Doorleen:
+Deze opdracht staat open voor doorleenkandidaten. Wil je een kandidaat aanbieden? Neem contact op om toegang te krijgen tot ons leveranciersportaal.
+ZZP:
+Ben je zzp'er? Dan biedt Randstad Digital met prolance een aantrekkelijk alternatief voor je volgende opdracht, de vrijheid van het zzp-schap met de fiscale veiligheid van een arbeidsovereenkomst. We gaan graag met je in gesprek over de mogelijkheden voor jouw expertise.
+Detachering:
+Via Randstad digital kun je aan de slag op detacheringsbasis bij het Ministerie van Financiën. Hier krijg je mooie voorwaarden als:
+Een uitstekend salaris;
+Een contract voor de duur van de opdracht, waarbij we graag toewerken naar een onbepaalde tijdscontract;
+Een dertiende maandsalaris of vergelijkbare bonusregeling;
+8% vakantiegeld;
+25 vakantiedagen per jaar o.b.v. 40 uur;
+Een aantrekkelijke Pensioen Plus regeling
+Bedrijfsinformatie
+Het programma Duurzaam in beheer heeft tot doel om de informatiehuishouding van de Belastingdienst op orde te brengen, door: bestaande (incl. fysieke) overheidsinformatie binnen kantoorautomatisering (zoals netwerkschijven, Connect People, Webex en iBabs duurzaam toegankelijk onder beheer te brengen. Voorwaardelijke IV-voorzieningen en middelen voor het bereiken van de voorgaande doelen invullen, zoals: een voorziening voor het toegankelijk maken, analyseren en verrijken van bestaande overheidsinformatie. Een voorziening voor het migreren van bestaande overheidsinformatie naar daarvoor bestemde informatiesystemen (GDA/Digidoc). Een risicogerichte aanpak voor het vernietigen van overheidsinformatie, die voldoende zekerheid biedt om de weerstand en uitstelgedrag weg te nemen. Voorzieningen beschikbaar te stellen en optimaal te configureren voor ondersteuning van de voorgaande doelen (bijv. indexering, inhoudelijke analyse, metadata verrijking, migratieservice). De Belastingdienst draagt bij aan een financieel gezond Nederland. Dat doen we door eerlijk en zorgvuldig belasting te heffen en te innen. Met deze missie zorgen we ervoor dat er in Nederland geld is voor onder meer zorg, onderwijs en openbaar vervoer. Onze visie helpt ons om onze taken uit te voeren in een steeds veranderende samenleving. De IV- organisatie van de Belastingdienst is verantwoordelijk voor en verzorgt de ICT- voorzieningen. Dit gebeurt deels door gebruik te maken van de expertise die intern aanwezig is, maar ook door het aantrekken van (kant-en-klaar) oplossingen en expertise uit de markt.
+Uiteraard staat deze vacature open voor iedereen die zich hierin herkent.
+solliciteer via Randstad Professional
+contact
+Pippa Goudsmit
+pippa.goudsmit@randstaddigital.nl
++31623772761
+Het sollicitatieproces
+Zo verloopt het solliciteren via Randstad Professional. Ontdek hoe we jou kunnen helpen om een baan te vinden.
+1 van 5
+Onze consultant Pippa Goudsmit bekijkt je profiel
+We kijken altijd verder met oog op jouw talent en ervaring
+2 van 5
+We geven je snel duidelijkheid
+Binnen 2 werkdagen weet je precies waar je staat en wat de vervolgstappen zijn
+3 van 5
+Persoonlijk advies
+Bij een match duiken we samen in jouw ambities, expertise en carrièremogelijkheden
+4 van 5
+Voorstellen bij topopdrachtgevers
+We stellen je voor bij de klant en begeleiden je naar de perfecte uitdaging
+5 van 5
+Een aanbod op maat
+Samen sluiten we de deal met een aantrekkelijk contract voor een interim-opdracht of vaste functie
+print verstuur via e-mail
