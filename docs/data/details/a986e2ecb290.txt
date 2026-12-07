@@ -1,0 +1,107 @@
+parsionate
+Management Consulting
+200 werknemers
+Azure Windows Engineer
+Baan
+•
+Amsterdam, NL
+Geplaatst 6 dec. 2026
+Vacature delen
+Werkervaring
+5 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Deadline
+1 december 2027
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Azure Windows Engineer — Infra Transformation Team Lead/Consultant | Mid-Level | Full time | Amsterdam
+About Team Infrastructure & Cloud Operations. Team Infrastructure & Cloud Operations delivers mission critical infrastructure services for customers running Private Cloud, Public Cloud (Azure) and on-premise environments. We support platforms where availability, continuity and reliability are business critical — downtime is not an option. Our team consists of highly skilled engineers with a strong sense of ownership. We design, build and operate complex Windows based and cloud environments, using modern automation (Infrastructure as Code) with a “Design for failure” mindset.
+Your Role
+As a Senior Azure devops engineer within Team Infrastructure & Cloud Operations, you are responsible for the reliability, availability and continuity of customer environments. You combine hands-on infrastructure engineering with automation and infrastructure as code with SRE principles. You don’t just keep systems running — you continuously improve them through monitoring, automation, incident learning and proactive risk reduction.
+What You Will Do
+Engineering, Automation & Cloud Foundations
+Engineer and operate Windows based infrastructure (e.g. Windows Server, Active Directory, SQL)
+Support and optimize Azure IaaS and hybrid cloud platforms
+Work with Landing Zones and Infrastructure as Code to build scalable, compliant cloud foundations
+Automate operational and provisioning tasks using Ansible, AWX, PowerShell and related tooling
+Contribute to and improve CI/CD pipelines used for infrastructure and platform changes
+Drive standardization and automation to reduce manual effort and risk
+Reliability, Security & Operations
+Ensure high availability and reliability of customer platforms in Private Cloud, Azure and hybrid environments
+Monitor, analyze and improve system performance, security and stability using observability tools such as Zabbix, Azure Monitoring, Azure Advisor.
+Securing cloud environments with MDE & MDC, driving Azure Secure Score improvements, and leveraging Defender XDR for advanced threat detection and response.
+Continuity & Recovery
+Take end to end ownership of continuity and recoverability for customer environments
+Design, implement and test backup, restore and disaster recovery solutions
+Collaboration & Ownership
+Act as a trusted technical partner for customers
+Work closely with fellow Team Infrastructure & Cloud Operations engineers
+Share knowledge, mentor colleagues and contribute to team maturity
+Participate in on call rotations and act as an escalation point for complex incidents
+Lead or contribute to post incident reviews and implement structural improvements
+Take ownership beyond tickets — you build it, run it and improve it
+Qualification
+What You Bring
+Technical Skills
+Strong experience with Windows Server environments and core infrastructure services
+Strong Experience with Azure Public Cloud
+Experience with Infrastructure as Code, Landing Zones and automated deployments
+Understanding of CI/CD pipelines for infrastructure or platform changes
+Scripting experience, preferably PowerShell, Bicep & Python
+Familiarity with configuration management and automation tools such as Ansible & AWX
+Experience with monitoring and observability tools, e.g. Zabbix, Azure Monitor, etc.
+Solid knowledge of high availability, backup and disaster recovery concepts
+Familiarity with SRE concepts such as reliability metrics, incident learning and continuous improvement
+Professional Skills
+Strong sense of ownership and responsibility
+Comfortable working in high impact environments
+Customer focused, proactive and communicative
+Team player who enjoys sharing knowledge and improving together
+What We Offer
+Work on high impact, mission critical environments
+A team of experienced, highly skilled colleagues
+Plenty of room for technical depth, automation and cloud engineering
+A culture of ownership, trust and continuous improvement
+Room for further development on technical and personal level
+Ready to Join Team Infrastructure & Cloud Operations?
+If you enjoy building reliable platforms, automating infrastructure, and taking ownership of continuity and availability — we’d love to meet you.
+Volledige vacaturetekst bekijken
+parsionate
+Connecten
+Digital transformation changes markets, consumer needs and the way value is created. parsionate helps its customers to successfully meet these challenges: Providing consultancy and support in implementing omnichannel strategies is part of our DNA.
+Dit profiel is automatisch gegenereerd. Bekijk de vacaturesectie of de website van parsionate voor meer informatie.
+Management Consulting
+Hoofddorp
+200 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Azure Windows Engineer
+Accenture
+Amsterdam, NL
+Windows Engineer
+Schuberg Philis
+Schiphol-Rijk, NL
+Beheerder Windows DataCenters
+Ministerie van Defensie
+Den Helder, NL
+Windows Systeembeheerder
+Simac
+Veldhoven, NL
+Windows Systeembeheerder
+Simac IDS
+Veldhoven, NL
+System Engineer Windows
+Coolblue
+Rotterdam, NL
+DevOps engineer Windows en Linux 1
+Belastingdienst
+Apeldoorn, NL

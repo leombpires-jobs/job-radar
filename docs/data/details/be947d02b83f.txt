@@ -1,0 +1,113 @@
+Nebius
+ICT
+1.782 werknemers
+Senior Software Engineer (Agentic Search) - Web Access Engineer
+Baan
+•
+Amsterdam, NL
+Geplaatst 23 okt. 2026
+Vacature delen
+Werkervaring
+5 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+About Nebius:
+Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.
+Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.
+Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&D.
+The Product
+In a rapidly evolving world, trust in AI depends on AI agents being grounded in fresh, verified real-world data. Search is the foundation that makes this possible.
+We are building an agent-native search platform designed specifically for AI systems rather than human users. Our product provides programmatic, low-latency, and observable search APIs that AI agents use to retrieve, filter, and reason over real-world information at scale.
+The Role
+We are looking for a Senior Software Engineer (Agentic Search) - Web Access Engineer to build the web access infrastructure behind a novel search engine designed for agentic AI.
+Amsterdam, Netherlands; Israel; London, United Kingdom
+In this role, you will investigate how modern websites communicate with browsers and translate that understanding into production systems operating at internet scale. You will build browser infrastructure and tooling that enables reliable, efficient access to web content across a rapidly changing web.
+Your responsibilities will include:
+Research and analyse how modern websites communicate with browsers across the complete request lifecycle
+Investigate browser fingerprinting, client verification mechanisms, and modern web technologies to enable reliable web access
+Build tooling for browser instrumentation, debugging, observability, and large-scale experimentation
+Translate technical research into production systems operating at internet scale
+Requirements
+You have 5+ years of experience as a software engineer working on production backend or infrastructure systems, and are an expert in several of the following areas:
+Browser Technologies
+Chromium architecture and browser internals
+Browser lifecycle and navigation
+Chrome DevTools Protocol (CDP)
+Playwright, Puppeteer, Selenium, or similar browser automation frameworks
+Browser instrumentation and debugging
+Web Platform
+HTTP/1.1, HTTP/2, HTTP/3 — TLS, DNS, and browser networking
+Cookies, browser storage, caching, redirects, and session management
+JavaScript execution and modern client-side rendering
+Resource loading, page lifecycle, and browser networking
+Browser fingerprinting concepts and browser characteristics
+Nice to Have
+Experience working on browser engines or browser infrastructure
+Experience reverse engineering browser or web application behaviour
+Experience building internet-scale distributed systems
+Go, C++, Rust, or Python
+Kubernetes and cloud infrastructure
+Benefits & Perks:
+Competitive compensation
+Career growth and learning opportunities
+Flexibility and ownership
+Collaborative and innovative culture
+Opportunity to work on impactful AI projects
+International environment and talented teams
+What's it like to work at Nebius:
+Applicants must be authorized to work in the country in which they apply and will be required to provide proof of employment eligibility as a condition of hire.
+Volledige vacaturetekst bekijken
+Nebius
+Connecten
+Nebius provides AI cloud infrastructure, offering a full-stack cloud platform for AI developers, enterprises, and research institutes to build and deploy generative AI applications and train and run machine learning models in a secure, high-performance, and cost-optimized environment.
+ICT
+Amsterdam
+1.782 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior Software Engineer (Agentic Search) - Web Access Engineer
+Nebius
+Amsterdam, NL
+Senior Software Engineer
+Allseas
+Delft, NL
+Senior Software Engineer
+Klimaatroute
+Amsterdam, NL
+Senior software engineer
+Demcon
+Groningen, NL
+Senior Software Engineer
+ML6
+Eindhoven, NL
+Senior Software Engineer RiskShield
+de Volksbank
+Utrecht, NL
+Senior Software Engineer
+Atlassian
+Amsterdam, NL
+Senior Software Engineer
+CBYTE Digital
+'s-Hertogenbosch, NL
+Senior Software Engineer
+Takeaway.com
+Amsterdam, NL
+Agentic SDLC Engineer
+Capgemini
+Utrecht, NL
+Senior Software Engineer- Governance
+Mendix
+Rotterdam, NL
+Software engineer
+Enexis Groep B.V.
+'s-Hertogenbosch, NL

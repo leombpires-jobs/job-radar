@@ -1,0 +1,125 @@
+Alle foto’s bekijken
+Builders
+Venture capital & Private equity
+15 werknemers
+AI Engineer at Superpower Hub
+Baan
+•
+Amsterdam, NL
+Geplaatst 6 dec. 2026
+Vacature delen
+Werkervaring
+2 tot 5 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+We're building Superpower Hub, a free mobile platform that helps young people in South Africa start their own business. Pick an idea, get a business plan in about ten minutes, get coached step by step, and go live on a marketplace where local customers can find you. No registration fees, no monthly costs, no laptop or bank account needed.
+The Cape Town Edition is live. Now we want to grow it into something that works for every township, every school and every country on the map. That's where you come in.
+We're looking for an AI Engineer at Superpower Hub who wants to build something that changes lives. Not a generalist who also does AI, but someone who lives in this stuff, ships fast, and wants ownership over what we build next.
+On-site
+Amsterdam, Zuid-Holland, Netherlands
+What Superpower Hub actually does
+Matches you with a business: choose from 50 Zero Rand business ideas, bring your own, or take a quiz that helps you find one
+Plans it with you: a free business plan in about ten minutes, broken down into a concrete 3-step action plan
+Coaches you at every step through Kasi Coach, our AI coach that knows the local context
+Launches you: a public profile with a WhatsApp booking link, listed on the Superpower marketplace straight away
+Keeps you going with weekly nudges, a community of fellow young entrepreneurs, and a Learn section that builds skills and confidence
+Onboarding is a phone number and a one-time code. No email, no bank account, no laptop. Built for cheap phones and expensive data.
+The role
+You'll be one of the first engineers and own large parts of the product and the AI stack. Concretely, you'll be working on things like:
+Kasi Coach, the AI agent behind every plan and every coaching moment: splitting plan building from ongoing coaching, upgrading the infra underneath, and making it truly hyperlocal
+Multilingual, low-bandwidth AI that works in the languages young people actually speak, on the phones and data bundles they actually have
+Marketplace and profiles: auto-generated public profiles, discovery, WhatsApp bookings and local services
+School and partner tooling: an admin panel and a dashboard where principals and partners manage student profiles, business ideas and listings per school
+Safety and privacy by design: many of our users are under 18. POPIA, safeguarding and moderation aren't a checklist, they shape the architecture
+Eval infrastructure so we know whether a plan actually gets someone to a first paying customer, not just whether the output reads well
+Scaling beyond Cape Town: new cities, new countries, new languages, without rebuilding each time
+You will ship to real users in week one. That's the standard.
+Our stack (high level)
+You don't need to match this exactly, the specific providers will keep moving. This is the shape of what's already running for real users.
+App: Next.js + React, mobile-first and built to load fast on all phones
+Data & login: Supabase, which handles database, login and file storage
+Agents: Vercel AI SDK, how we build and run our AI agents
+Hosting: Vercel, so we ship several times a week
+Channels: WhatsApp, where young entrepreneurs meet their first customers
+Analytics: PostHog, which shows us where users get stuck
+Languages: English, Afrikaans, isiXhosa and isiZulu, live in South Africa and Kenya
+Where we'd love your fingerprints: real eval infra around Kasi Coach, a cleaner agent architecture, multilingual quality, cost per user at scale, and the partner layer that lets schools and NGOs run their own cohorts.
+Job requirements
+You'll probably love this if you
+Have built and shipped real production AI systems: agents, RAG, chat, multimodal, doesn't matter, but it has to have actually run for real users
+Are AI-first: you live in modern LLM and agent tooling and pick up whatever language the job needs (today that's mostly TypeScript)
+Care about evals as much as you care about the model itself
+Love building for users whose lives look nothing like yours, and go out of your way to understand them
+Move fast, kill your darlings fast, and don't need a roadmap to know what to do tomorrow
+Want to see your impact in people's lives, not only in a dashboard
+Bonus points
+You've built mobile-first products for emerging markets or low-bandwidth environments
+You've worked on edtech, marketplaces or products for young users
+You've built on the WhatsApp Business API or other chat-first channels
+You've worked with multilingual or low-resource language models
+You know South Africa, or speak one of its languages
+What we offer
+Competitive base, depending on experience
+One of the first engineering seats, with real ownership over product and architecture
+Direct work with operator-founders who've done this before, no management layers
+A live product with real users, no "we'll get there"
+Work that matters: every improvement you ship can mean a young person's first income
+Amsterdam-based role. We work in person, this isn't a remote position.
+Volledige vacaturetekst bekijken
+Builders
+Connecten
+Builders is a Rotterdam based startup studio. Together with ambitious co-founders, we turn validated business ideas into impactful technology companies. Our studio brings together bold ideas, seasoned co-founders, operational support and investment capital.
+Venture capital & Private equity
+Rotterdam
+Actief in 1 land
+15 medewerkers
+60% mannen - 40% vrouwen
+Gemiddeld 28 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+AI Engineer
+Fellowmind
+Zwolle, NL
+AI Engineer Zoetermeer
+Heeyoo
+Zoetermeer, NL
+AI Engineer
+SuitSupply
+Amsterdam, NL
+AI Engineer
+Sogeti
+Heerlen, NL
+AI Engineer
+Capgemini
+Utrecht, NL
+AI Engineer
+Huracan Technical Advisory
+Amsterdam, NL
+AI Engineer
+ilionx
+'s-Hertogenbosch, NL
+AI Engineer
+Allianz Partners
+Amsterdam, NL
+AI Engineer
+SLTN Inter Access
+Hilversum, NL
+AI Engineer
+Follo
+Groningen, NL
+AI Engineer
+HelloPrint
+Rotterdam, NL
+AI Engineer
+Hot ITem
+Amsterdam, NL

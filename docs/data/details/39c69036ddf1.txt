@@ -1,0 +1,83 @@
+parsionate
+Management Consulting
+200 werknemers
+Senior Linux Hosting Engineer
+Baan
+•
+Amsterdam, NL
+Geplaatst 6 dec. 2026
+Vacature delen
+Werkervaring
+10 tot 12 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Deadline
+26 november 2027
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Senior Linux Hosting Engineer — Amsterdam | Senior Level | Full time
+Job Description
+About the Team
+Team Infrastructure & Cloud Operations delivers mission-critical hosting and infrastructure services for customers running mainly in Private Cloud, with a growing footprint in Public Cloud. With our roots in banking and finance, we support platforms where availability, continuity and security are business critical — downtime is not an option. Our team consists of highly skilled engineers with a strong sense of ownership. We design, build and operate complex Linux-based hosting environments, using modern automation (Infrastructure as Code), a “Design for failure” mindset and a curious eye for how AI can make our operations smarter.
+Your Role
+As a Senior Linux Hosting Engineer within Team Infrastructure & Cloud Operations, you are responsible for the reliability, availability, security and continuity of customer environments. You combine deep, hands-on Linux and web hosting expertise with automation, Infrastructure as Code and SRE principles, while keeping a broad, public cloud-minded perspective. You don’t just keep systems running — you continuously improve them through monitoring, automation, incident learning, proactive risk reduction and the smart use of AI.
+What You Will Do
+Linux Hosting & Web Platforms
+Engineer, operate and troubleshoot Linux-based hosting environments (e.g. Red Hat Enterprise Linux, Rocky Linux/AlmaLinux, Oracle Linux, Ubuntu, Debian), including web, application and middleware services
+Design, configure and maintain NGINX, Apache and HAProxy for reverse proxying, load balancing, SSL/TLS termination and caching
+Perform performance tuning and in-depth troubleshooting of web and application stacks — from the web server down to the OS, network and kernel level
+Install, configure, tune and maintain MySQL/MariaDB databases, including replication, high availability (e.g. Galera Cluster), performance tuning, upgrades and backups
+Engineering, Automation & Cloud Foundations
+Support and optimize public cloud platforms (e.g. AWS, Azure) with a cloud-agnostic mindset, alongside our Private Cloud environments
+Work with Infrastructure as Code (Ansible, Puppet, Terraform) to build scalable, secure and compliant hosting foundations
+Automate configuration management, operational and provisioning tasks using Ansible (playbooks, roles, collections), AWX, Bash and Python
+Contribute to and improve CI/CD pipelines used for infrastructure and platform changes
+Drive standardization and automation to reduce manual effort and risk
+Security by Design
+Reliability, Security & Operations
+Ensure high availability and reliability of customer platforms in Private Cloud, AWS and hybrid environments
+Monitor, analyze and improve system performance, security and stability using observability tools such as Zabbix, Elastic, Amazon CloudWatch, AWS Trusted Advisor, Prometheus and Grafana.
+Securing Linux and cloud environments through OS hardening (CIS benchmarks), patch and vulnerability management.
+Continuity & Recovery
+Take end to end ownership of continuity and recoverability for customer environment
+Design, implement and test backup, restore and disaster recovery solutions for Linux, AWS and MySQL/MariaDB workloads
+Collaboration & Ownership
+Act as a trusted technical partner for customers
+Work closely with fellow Team Infrastructure & Cloud Operations engineers
+Share knowledge, mentor colleagues and contribute to team maturity
+Participate in on call rotations and act as an escalation point for complex incidents
+Lead or contribute to post incident reviews and implement structural improvements
+Take ownership beyond tickets — you build it, run it and improve it
+Volledige vacaturetekst bekijken
+parsionate
+Connecten
+Digital transformation changes markets, consumer needs and the way value is created. parsionate helps its customers to successfully meet these challenges: Providing consultancy and support in implementing omnichannel strategies is part of our DNA.
+Dit profiel is automatisch gegenereerd. Bekijk de vacaturesectie of de website van parsionate voor meer informatie.
+Management Consulting
+Hoofddorp
+200 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior Linux Hosting Engineer
+Accenture
+Amsterdam, NL
+Beheerder Linux DataCenters
+Ministerie van Defensie
+Huis Ter Heide, NL
+Linux Engineer
+Interconnect Services B.V.
+'s-Hertogenbosch, NL
+Linux System Engineer
+Hutchison Ports ECT Rotterdam
+Maasvlakte Rotterdam, NL
+Linux Systeembeheerder
+Stedin
+Delft, NL

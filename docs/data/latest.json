@@ -1,2322 +1,891 @@
 {
- "run_at": "2026-12-06T22:27:13+00:00",
- "duration_s": 0,
+ "run_at": "2026-12-07T05:25:22+00:00",
+ "duration_s": 2531,
  "counts": {
-  "active": 6999,
-  "new": 90,
-  "gone": 5,
-  "back": 2,
+  "active": 6996,
+  "new": 23,
+  "gone": 31,
+  "back": 5,
   "baseline": 0
  },
  "problems": [
+  "Manpower (50 km): drop - only 140 jobs, usually ~299 - not marking anything gone",
   "Picnic (NL jobs): drop - only 33 jobs, usually ~93 - not marking anything gone"
  ],
  "new": [
   {
-   "id": "41b26fe546f0",
-   "source": "magnet-traineeships",
-   "title": "Data Engineering",
-   "url": "https://magnet.me/nl-NL/vacature/1122765/data-engineering",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Xccelerated\nICT\n•\n30 medewerkers\nData Engineering\nAmsterdam\nTraineeship\n3 - 5 jaar ervaring\nHBO of WO\nLiken\nSolliciteren",
+   "id": "ba43f2b2a5f1",
+   "source": "magnet-it-traineeships",
+   "title": "Young Professional Program Data & Analytics",
+   "url": "https://magnet.me/nl-NL/vacature/1123219/young-professional-program-data---analytics",
+   "first_seen": "2026-12-07T05:25:22+00:00",
+   "card": "Young Professional Program Data & Analytics\nNaarden\nTraineeship\n0 - 2 jaar ervaring\nHBO of WO master\nStart 1 apr.\nLiken\nSolliciteren",
    "hints": {
-    "english_ok": true,
-    "posting_lang": "en",
+    "posting_lang": "nl",
+    "track": "dev",
+    "heavy": true,
+    "edu": [
+     "hbo",
+     "master",
+     "wo"
+    ],
+    "exp_years": 2
+   },
+   "detail_excerpt": "Alle foto’s bekijken Emixa ICT 530 werknemers\nOpleidingsniveau\nHBO of WO master\nTaalvereisten\nEngels (Vloeiend)\nNederlands (Vloeiend)\nWerkvorm: Hybride\nIn onze open werkcultuur krijg je de kans om Data Engineering en Data Science te combineren met de zachtere skills die bij consultancy passen. Als echte data-fanaat kun jij de brug vormen tussen bedrijfsprocessen en data\nIn deze functie doe je mee aan het Young Professional Programma van Emixa. Afhankelijk van je startmoment sluit je aan bij een introductieweek (soms volg je deze halverwege het programma) met alle andere young profession\nJe hebt een afgeronde masteropleiding (bij voorkeur een bètarichting);\nHet liefst heb je ervaring met 1 of meerdere programmeertalen als Python, R, SQL etc;\nJe beheerst de Nederlandse en Engelse taal in woord en geschrift.\nLevendige cultuur: Een levendige cultuur met maandelijkse leuke en sportieve evenementen\nMet een team van 530 professionals streven we ernaar om de maakindustrie naar nieuwe hoogten te tillen. We bieden een holistische benadering aan onze klanten om hun organisatie te versterken. Van gestandaardiseerde imple"
+  },
+  {
+   "id": "308e28c99f12",
+   "source": "rijksoverheid-ict",
+   "title": "Domeinarchitect",
+   "url": "https://www.werkenvoornederland.nl/vacatures/domeinarchitect-ACM-2026-3236",
+   "first_seen": "2026-12-07T05:25:22+00:00",
+   "card": "Domeinarchitect\nACM (Autoriteit Consument & Markt)\nDen Haag\n36 uur\nSchaal 12\n€4.818 - €7.094 (bruto)\nWo, Hbo\nSolliciteer voor 4 januari 2027\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 7 december 2026\nWil jij met jouw architectuurkennis bijdragen aan een organisatie met maatschappelijke impact? Bij de ACM krijg je de ruimte om richting te geven aan de digitale toekomst en business en ICT met elkaar te verbinden. Je vertaalt complexe vraagstukken naar...\nBekijk vacature\nBewaar vacature: Domeinarchitect",
+   "hints": {
+    "pay_min": 4818.0,
+    "pay_max": 7094.0,
+    "pay_unit": "month",
+    "pay_month_min": 4818,
+    "pay_month_max": 7094,
+    "hours": 36,
+    "posting_lang": "nl",
     "track": "dev",
     "edu": [
      "bachelor",
      "hbo",
      "master",
      "wo"
+    ]
+   },
+   "detail_excerpt": "Naar overzicht Domeinarchitect ACM (Autoriteit Consument & Markt) Den Haag\nUniversitair oude stijl, Universitair Master, Wo bachelor\nSchaal 12 / €4.818 - €7.094 (bruto)\nWil jij met jouw architectuurkennis bijdragen aan een organisatie met maatschappelijke impact? Bij de ACM krijg je de ruimte om richting te geven aan de digitale toekomst en business en ICT met elkaar te verbinden. Je ve\nAls Domeinarchitect ben jij de verbindende schakel tussen de business en ICT. Je zorgt ervoor dat de bedrijfsapplicaties, informatievoorziening en ICT-oplossingen van de ACM aansluiten op de organisatiedoelen én klaar zi\nHet ontwikkelen van architectuurkaders per IV-domein, passend bij de missie, visie en strategie van de ACM.\nHet vertalen van businessdoelen en informatiebehoeften naar concrete en uitvoerbare architectuurkeuzes.\nHet opstellen van heldere architectuurdocumentatie, zoals PSA’s, roadmaps, principes en beslisnotities.\nHet verder ontwikkelen en versterken van de architectuurfunctie binnen de ACM.\nJe krijgt veel zelfstandigheid en ruimte om je functie in te vullen daarin verwachten we dat je nauw samen werkt met onder andere de Enterprise Architect, solution architecten, businessanalisten, product owners, informat\n€4.818 - €7.094 (bruto)"
+  },
+  {
+   "id": "4a95abab76dc",
+   "source": "rijksoverheid-ict",
+   "title": "Product owner",
+   "url": "https://www.werkenvoornederland.nl/vacatures/product-owner-BD-2026-4116",
+   "first_seen": "2026-12-07T05:25:22+00:00",
+   "card": "Product owner\nBelastingdienst\nApeldoorn\n32 - 36 uur\nSchaal 12\n€4.818 - €7.094 (bruto)\nWo\nSolliciteer voor 1 januari 2027\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 7 december 2026\nBij de belastingdienst zijn we voortdurend opzoek naar Product owners. Op dit moment zoeken wij twee PO’s voor de Directies Centrale Administratieve Processen (CAP) en Vernieuwing & Clusterondersteuning (V&C). Beide met standplaats Apeldoorn. De afdeling Vennootschaps- en dividendbelasting bij de...\nBekijk vacature\nBewaar vacature: Product owner",
+   "hints": {
+    "pay_min": 4818.0,
+    "pay_max": 7094.0,
+    "pay_unit": "month",
+    "pay_month_min": 4818,
+    "pay_month_max": 7094,
+    "hours": 36,
+    "posting_lang": "nl",
+    "track": "?",
+    "shifts": true,
+    "edu": [
+     "hbo",
+     "wo"
+    ]
+   },
+   "detail_excerpt": "Naar overzicht Product owner Belastingdienst Apeldoorn\nSchaal 12 / €4.818 - €7.094 (bruto)\nBelastingdienst\nBij de belastingdienst zijn we voortdurend opzoek naar Product owners. Op dit moment zoeken wij twee PO’s voor de Directies Centrale Administratieve Processen (CAP) en Vernieuwing & Clusterondersteuning (V&C). Beide met \nDe afdeling Vennootschaps- en dividendbelasting bij de directie CAP van de Belastingdienst werkt Agile volgens het SAFe-framework, binnen de Belastingdienst bekend als SABel. Wil jij bijdragen aan digitale vernieuwing en\nBij de directie V&C ga je aan de slag in het subdomein Besturing, Verantwoording en Beleid, onderdeel van de keten Bedrijfsvoering. In deze rol lever je een directe bijdrage aan het optimaliseren van de bedrijfsvoeringsp\nDit doe je bij de Belastingdienst\nAls Product Owner Management Informatie (MI) zorg je ervoor dat de informatievoorziening voor de bedrijfsvoering van de Belastingdienst aansluit op de behoeften van de organisatie. Binnen de Agile Release Train (ART) Bed\nJe maakt deel uit van de afdeling Informatiemanagement & Advies van de directie Vernieuwing & Clusterondersteuning (V&C). Deze afdeling ondersteunt veranderinitiatieven binnen het cluster Financiën, Control & Inkoop (FC&"
+  },
+  {
+   "id": "63dc7509a674",
+   "source": "rijksoverheid-ict",
+   "title": "Gegevensmodelleur",
+   "url": "https://www.werkenvoornederland.nl/vacatures/gegevensmodelleur-BD-2026-5929",
+   "first_seen": "2026-12-07T05:25:22+00:00",
+   "card": "Gegevensmodelleur\nBelastingdienst\nApeldoorn\n32 - 36 uur\nSchaal 12\n€4.818 - €7.094 (bruto)\nWo\nSolliciteer voor 5 januari 2027\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 7 december 2026\nWil jij de drijvende kracht zijn achter de fundamenten van onze datahuishouding? Als Expert Gegevensmodellering ontwikkel en bewaak je het raamwerk waarmee de organisatie gegevens eenduidig en toekomstbestendig modelleert. Je verbindt metadata, semantiek en kennis tot werkbare standaarden, adviseert op...\nBekijk vacature\nBewaar vacature: Gegevensmodelleur",
+   "hints": {
+    "pay_min": 4818.0,
+    "pay_max": 7094.0,
+    "pay_unit": "month",
+    "pay_month_min": 4818,
+    "pay_month_max": 7094,
+    "hours": 36,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "hbo",
+     "wo"
+    ]
+   },
+   "detail_excerpt": "Naar overzicht Gegevensmodelleur Belastingdienst Apeldoorn\nSchaal 12 / €4.818 - €7.094 (bruto)\nBelastingdienst\nDit doe je bij de Belastingdienst\n€4.818 - €7.094 (bruto)\nInschaling vindt plaats in de bij de functie behorende salarisschaal. Elke salarisschaal kent 11 salarisnummers met bijbehorende maandbedragen; deze staan vermeld in de salaristabel op de website CAO Rijk. De inschaling \nAls voorbeeld: met 3 jaar relevante werkervaring word je ingeschaald in nummer 3 van de betreffende salarisschaal.\nNaast salaris ontvang je ook een individueel keuzebudget (IKB). Jouw IKB bestaat uit geld (IKB-budget) en tijd (IKB-uren). Het IKB geeft je de mogelijkheid om naar eigen keuze een deel van je IKB-budget te laten uitbetal\nWij verwachten van onze werknemers dat ze integer zijn en we vragen aan nieuwe medewerkers een Verklaring Omtrent Gedrag (VOG). Als deze niet kan worden overlegd voor de indiensttreding, volgt geen arbeidsovereenkomst.\nje hebt aantoonbaar wo werk- en denkniveau;\nje hebt minimaal 3 jaar relevante werkervaring in een soortgelijke strategische of seniorrol, bij voorkeur in een grote organisatie of binnen de Rijksoverheid;"
+  },
+  {
+   "id": "b9ce469d6bed",
+   "source": "rijksoverheid-ict",
+   "title": "Gegevensmodelleur",
+   "url": "https://www.werkenvoornederland.nl/vacatures/gegevensmodelleur-BD-2026-8319",
+   "first_seen": "2026-12-07T05:25:22+00:00",
+   "card": "Gegevensmodelleur\nBelastingdienst\nApeldoorn\n32 - 36 uur\nSchaal 11\n€4.132 - €6.275 (bruto)\nHbo\nSolliciteer voor 5 januari 2027\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 7 december 2026\nWil jij de drijvende kracht zijn achter de fundamenten van onze datahuishouding? Als Expert Gegevensmodellering ontwikkel en bewaak je het raamwerk waarmee de organisatie gegevens eenduidig en toekomstbestendig modelleert. Je verbindt metadata, semantiek en kennis tot werkbare standaarden, adviseert op...\nBekijk vacature\nBewaar vacature: Gegevensmodelleur",
+   "hints": {
+    "pay_min": 4132.0,
+    "pay_max": 6275.0,
+    "pay_unit": "month",
+    "pay_month_min": 4132,
+    "pay_month_max": 6275,
+    "hours": 36,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "hbo",
+     "wo"
+    ]
+   },
+   "detail_excerpt": "Naar overzicht Gegevensmodelleur Belastingdienst Apeldoorn\nSchaal 11 / €4.132 - €6.275 (bruto)\nBelastingdienst\nDit doe je bij de Belastingdienst\n€4.132 - €6.275 (bruto)\nInschaling vindt plaats in de bij de functie behorende salarisschaal. Elke salarisschaal kent 11 salarisnummers met bijbehorende maandbedragen; deze staan vermeld in de salaristabel op de website CAO Rijk. De inschaling \nAls voorbeeld: met 3 jaar relevante werkervaring word je ingeschaald in nummer 3 van de betreffende salarisschaal.\nNaast salaris ontvang je ook een individueel keuzebudget (IKB). Jouw IKB bestaat uit geld (IKB-budget) en tijd (IKB-uren). Het IKB geeft je de mogelijkheid om naar eigen keuze een deel van je IKB-budget te laten uitbetal\nWij verwachten van onze werknemers dat ze integer zijn en we vragen aan nieuwe medewerkers een Verklaring Omtrent Gedrag (VOG). Als deze niet kan worden overlegd voor de indiensttreding, volgt geen arbeidsovereenkomst.\nje hebt aantoonbaar hbo werk- en denkniveau;\nje hebt minimaal 3 jaar relevante werkervaring in een soortgelijke expert of seniorrol, bij voorkeur in een grote organisatie of binnen de Rijksoverheid;\nje hebt ervaring met het conceptueel en logisch modelleren, zoals ontologieën, taxonomieën en informatie- en gegevenmodellen;"
+  },
+  {
+   "id": "7a6a9bbee743",
+   "source": "rijksoverheid-ict",
+   "title": "IT Product Owner Opsporing",
+   "url": "https://www.werkenvoornederland.nl/vacatures/it-product-owner-opsporing-NVWA-2026-5639",
+   "first_seen": "2026-12-07T05:25:22+00:00",
+   "card": "IT Product Owner Opsporing\nNederlandse Voedsel- en Warenautoriteit (NVWA)\nUtrecht\n32 - 36 uur\nSchaal 12\n€4.818 - €7.094 (bruto)\nWo\nSolliciteer voor 4 januari 2027\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 7 december 2026\nIT Product Owner Opsporing bij het Digicluster van de NVWA-IOD Heb jij affiniteit met innovatieve data-projecten en zie jij snel kansen? Ben jij enthousiast om bij te dragen aan de bestrijding van structurele, internationale of grootschalige fraude? Dan is deze...\nBekijk vacature\nBewaar vacature: IT Product Owner Opsporing",
+   "hints": {
+    "pay_min": 4818.0,
+    "pay_max": 7094.0,
+    "pay_unit": "month",
+    "pay_month_min": 4818,
+    "pay_month_max": 7094,
+    "hours": 36,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "wo"
     ],
     "exp_years": 5
    },
-   "agent": {
-    "level": "trainee",
-    "english": "required",
-    "diploma": "hbo",
-    "contract": "traineeship",
-    "experience_years": 3,
-    "skills": [
-     "Spark",
-     "Kafka",
-     "Airflow",
-     "Kubernetes",
-     "Azure/GCP/AWS"
-    ],
-    "place": "Amsterdam",
-    "diploma_field": "technical (e.g. Computer Science, Informatics)",
-    "summary": "Two-week data engineering bootcamp, then 12 months embedded at a partner organization, leading to a permanent role.",
-    "at": "2026-12-06T22:24:45"
-   },
-   "detail_excerpt": "Alle foto’s bekijken Xccelerated ICT 30 werknemers\nOpleidingsniveau\nEngels (Vloeiend)\nEvery Data Engineer starts with a focused two-week engineering alignment phase. This intensive period sharpens production-ready Python, containerization, large-scale data processing with Apache Spark and Kafka, and core \nAs a Data Engineer at Xccelerated, you work alongside experienced engineers on complex, high-impact projects for leading organizations. You contribute directly to modern data platforms and help industrialize machine lear\nA technical bachelor’s or master’s degree (e.g. Computer Science, Informatics, Artificial Intelligence, Software Engineering)\n3–5 years of experience as a Data Engineer or Software Engineer\nHands-on experience with technologies such as Spark, Kafka, Airflow and Kubernetes\nExperience with at least one major cloud platform (Azure, GCP or AWS)"
+   "detail_excerpt": "Naar overzicht IT Product Owner Opsporing Nederlandse Voedsel- en Warenautoriteit (NVWA) Utrecht\nSchaal 12 / €4.818 - €7.094 (bruto)\nNederlandse Voedsel- en Warenautoriteit (NVWA)\nBen jij op zoek naar een betekenisvolle uitdaging in de opsporing? Bij de Inlichtingen- en Opsporingsdienst (IOD) van de NVWA werken we aan grote maatschappelijke vraagstukken: van voedselfraude en illegale dierenhandel \nJe vertaalt operationele behoeften – zoals data-analyse, interceptie en digitaal forensisch onderzoek – naar veilige, wettelijk sluitende en direct bruikbare ICT-oplossingen.\n€4.818 - €7.094 (bruto)\nHet salaris is gebaseerd op een werkweek van 36 uur.\nNaast een inwerkprogramma dat past bij jouw functie en ruime opleidings- en/of coaching mogelijkheden voor jouw verdere professionele ontwikkeling, bieden we ook de onderstaande secundaire arbeidsvoorwaarden:\nJe krijgt een Individueel Keuzebudget (IKB) van 16,50% van je bruto jaarsalaris. Je kunt je IKB bijvoorbeeld laten uitbetalen, bijvoorbeeld per maand of per jaar, maar je kunt ook extra verlofuren kopen. Daarnaast kun je\nPer jaar heb je recht op 144 vakantie-uren en 64 IKB-verlofuren, wanneer je 36 uur per week werkt. Werk je meer of minder? Dan worden deze uren naar verhouding berekend. En heb je wat minder behoefte aan vakantie? Dan ku"
   },
   {
-   "id": "512b131453d0",
-   "source": "magnet-traineeships",
-   "title": "Machine Learning Engineering",
-   "url": "https://magnet.me/nl-NL/vacature/1122758/machine-learning-engineering",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Xccelerated\nICT\n•\n30 medewerkers\nMachine Learning Engineering\nAmsterdam\nTraineeship\n1 - 4 jaar ervaring\nHBO of WO\nLiken\nSolliciteren",
+   "id": "b72e2c527a17",
+   "source": "rijksoverheid-ict",
+   "title": "Scrum Master",
+   "url": "https://www.werkenvoornederland.nl/vacatures/scrum-master-BD-2026-3373",
+   "first_seen": "2026-12-07T05:25:22+00:00",
+   "card": "Scrum Master\nBelastingdienst\nUtrecht\n32 - 36 uur\nSchaal 11\n€4.132 - €6.275 (bruto)\nHbo\nSolliciteer voor 3 januari 2027\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 7 december 2026\nDatafundamenten en Analytics (DF&A) zoekt meerdere Scrum Masters voor de Agile Release Train (ART) Managementinformatie (MI). Binnen deze ART werken multidisciplinaire teams aan oplossingen die de Belastingdienst in staat stellen beter en sneller datagedreven beslissingen te nemen. Als Scrum Master...\nBekijk vacature\nBewaar vacature: Scrum Master",
    "hints": {
-    "english_ok": true,
-    "dutch_required": true,
-    "posting_lang": "en",
+    "pay_min": 4132.0,
+    "pay_max": 6275.0,
+    "pay_unit": "month",
+    "pay_month_min": 4132,
+    "pay_month_max": 6275,
+    "hours": 36,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "hbo",
+     "master",
+     "wo"
+    ]
+   },
+   "detail_excerpt": "Naar overzicht Scrum Master Belastingdienst Utrecht\nSchaal 11 / €4.132 - €6.275 (bruto)\nBewaar vacature: Scrum Master\nBelastingdienst\nBewaar vacature: Scrum Master\nDatafundamenten en Analytics (DF&A) zoekt meerdere Scrum Masters voor de Agile Release Train (ART) Managementinformatie (MI). Binnen deze ART werken multidisciplinaire teams aan oplossingen die de Belastingdienst in staa\nDit doe je bij de Belastingdienst\nAls Scrum Master coach en begeleid je teams en individuele teamleden in het werken volgens het Scaled Agile Belastingdienst-framework (SABel). Je stimuleert zelforganisatie, versterkt de samenwerking binnen en buiten het\nAls Scrum Master begeleid je twee tot drie bouwteams van ieder zeven tot acht medewerkers. Dit zorgt voor een uitdagende en dynamische werkomgeving. Je werkt intensief samen met de (interne) Product Owners om teamdoelste\nje als Scrum Master een sleutelrol speelt in de verdere ontwikkeling van Agile en SABel werken binnen de Belastingdienst. Je werkt daarbij intensief samen met Product Owners, Product Managers, de Release Train Engineer, \nje werkt in een dynamische omgeving waarin continu verbeteren centraal staat. Hybride werken, kennisdeling, innovatie en ruimte voor eigen initiatief zijn daarbij vanzelfsprekend."
+  },
+  {
+   "id": "abd1244a8503",
+   "source": "rijksoverheid-ict",
+   "title": "Back-end Developer Business Intelligence",
+   "url": "https://www.werkenvoornederland.nl/vacatures/back-end-developer-business-intelligence-RVB-2026-1958",
+   "first_seen": "2026-12-07T05:25:22+00:00",
+   "card": "Back-end Developer Business Intelligence\nRijksvastgoedbedrijf (Ministerie van BZK)\nDen Haag\n32 - 36 uur\nSchaal 10\n€3.496 - €5.535 (bruto)\nHbo\nSolliciteer voor 16 januari 2027\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 7 december 2026\nAls Back-end Developer bij het Rijksvastgoedbedrijf ben je verantwoordelijk voor het ontwerpen, ontwikkelen en onderhouden van robuuste en schaalbare back-end software. Je werkt nauw samen met andere ontwikkelaars, databasebeheerders en stakeholders. Je werkt primair met het product Oracle Data Integrator....\nB",
+   "hints": {
+    "pay_min": 3496.0,
+    "pay_max": 5535.0,
+    "pay_unit": "month",
+    "pay_month_min": 3496,
+    "pay_month_max": 5535,
+    "hours": 36,
+    "posting_lang": "nl",
+    "track": "dev",
+    "edu": [
+     "hbo"
+    ]
+   },
+   "detail_excerpt": "Naar overzicht Back-end Developer Business Intelligence Rijksvastgoedbedrijf (Ministerie van BZK) Den Haag\nSchaal 10 / €3.496 - €5.535 (bruto)\nDe sectie Data Services is georganiseerd in scrumteams en maakt een professionalisering door in het implementeren van Agile werken. Jouw kennis en ervaring is daarin zeer welkom. De leeftijdsopbouw is breed, kennisdelen \n€3.496 - €5.535 (bruto)\nVaste dienst voorafgegaan door een jaarcontract\nHet salaris is gebaseerd op een werkweek van 36 uur.\nExtra budget en tijd. Je krijgt een Individueel Keuzebudget (IKB): 16,5% van je salaris en jaarlijks 64 IKB-uren bij een werkweek van 36 uur. De vakantie-uitkering van 8% zit in het IKB-budget. Je kunt het laten uitbetal\nVakantie en Verlof. Bij een werkweek van 36 uur krijg je jaarlijks 144 vakantie-uren. Daarnaast zijn er verschillende verlofregelingen. Zo kun je betaald ouderschapsverlof opnemen met 75% tot 100% doorbetaling en onbetaa\nReizen en Thuiswerken. Je woon-werkverkeer met het openbaar vervoer wordt volledig vergoed. Reis je met eigen vervoer, dan kun je afhankelijk van je situatie een kilometervergoeding krijgen. Voor thuiswerken zijn er een "
+  },
+  {
+   "id": "a0f6da0e5877",
+   "source": "rijksoverheid-ict",
+   "title": "Functioneel applicatiebeheerder Data warehouse Oracle BI",
+   "url": "https://www.werkenvoornederland.nl/vacatures/functioneel-applicatiebeheerder-data-warehouse-oracle-bi-RVB-2026-3796",
+   "first_seen": "2026-12-07T05:25:22+00:00",
+   "card": "Functioneel applicatiebeheerder Data warehouse Oracle BI\nRijksvastgoedbedrijf (Ministerie van BZK)\nDen Haag\n32 - 36 uur\nSchaal 10\n€3.496 - €5.535 (bruto)\nHbo\nSolliciteer voor 16 januari 2027\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 7 december 2026\nHet Rijksvastgoedbedrijf beheert de grootste vastgoedportefeuille van Nederland. Van ministeries tot rechtbanken, van kazernes tot monumenten en van pachtgronden tot bodemmaterialen. De data achter dit vastgoed? Die verdienen jouw zorg. Als functioneel applicatiebeheerder in Den Haag houd jij de",
+   "hints": {
+    "pay_min": 3496.0,
+    "pay_max": 5535.0,
+    "pay_unit": "month",
+    "pay_month_min": 3496,
+    "pay_month_max": 5535,
+    "hours": 36,
+    "posting_lang": "nl",
     "track": "both",
     "shifts": true,
     "edu": [
+     "hbo"
+    ]
+   },
+   "detail_excerpt": "Naar overzicht Functioneel applicatiebeheerder Data warehouse Oracle BI Rijksvastgoedbedrijf (Ministerie van BZK) Den Haag\nSchaal 10 / €3.496 - €5.535 (bruto)\nJouw werk is vooral preventief. Je spit de performance uit, controleert de groei van databases en houdt autorisaties scherp bij. Wie gisteren in dienst trad, heeft vandaag toegang nodig. Wie vertrekt, verliest die direct\n€3.496 - €5.535 (bruto)\nVaste dienst voorafgegaan door een jaarcontract\nHet salaris is gebaseerd op een werkweek van 36 uur.\nExtra budget en tijd. Je krijgt een Individueel Keuzebudget (IKB): 16,5% van je salaris en jaarlijks 64 IKB-uren bij een werkweek van 36 uur. De vakantie-uitkering van 8% zit in het IKB-budget. Je kunt het laten uitbetal\nVakantie en Verlof. Bij een werkweek van 36 uur krijg je jaarlijks 144 vakantie-uren. Daarnaast zijn er verschillende verlofregelingen. Zo kun je betaald ouderschapsverlof opnemen met 75% tot 100% doorbetaling en onbetaa\nReizen en Thuiswerken. Je woon-werkverkeer met het openbaar vervoer wordt volledig vergoed. Reis je met eigen vervoer, dan kun je afhankelijk van je situatie een kilometervergoeding krijgen. Voor thuiswerken zijn er een "
+  },
+  {
+   "id": "97b9ac5547de",
+   "source": "gamesjobsdirect-nl",
+   "title": "AI Solution Architect, BytePlus",
+   "url": "https://www.gamesjobsdirect.com/job/bytedance/ai-solution-architect-byteplus/368806",
+   "first_seen": "2026-12-07T05:25:22+00:00",
+   "card": "AI Solution Architect, BytePlus\nNew\nAMSTERDAMBYTEDANCESALES\nJoin the Innovative BytePlus Team This is a once in a lifetime opportunity to join the world's fastest growing startup as well as the biggest unicorn by valuation. With ByteDance's vision to build global platforms of creation and interactio...\nPosted - 07 Dec 2026\nVIEW & APPLY\nSHORTLIST",
+   "hints": {
+    "track": "?",
+    "senior": true
+   }
+  },
+  {
+   "id": "d72fef504813",
+   "source": "magnet-ict",
+   "title": "SAP SD Consultant",
+   "url": "https://magnet.me/nl-NL/vacature/1123224/sap-sd-consultant",
+   "first_seen": "2026-12-07T05:25:22+00:00",
+   "card": "Emixa\nICT\n•\n530 medewerkers\nSAP SD Consultant\n's-Hertogenbosch\n2 - 10 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
+   "hints": {
+    "posting_lang": "nl",
+    "track": "dev",
+    "heavy": true,
+    "edu": [
      "bachelor",
+     "hbo",
+     "wo"
+    ],
+    "exp_years": 3
+   },
+   "detail_excerpt": "Alle foto’s bekijken Emixa ICT 530 werknemers\nOpleidingsniveau\nHBO of WO bachelor\nTaalvereisten\nEngels (Vloeiend)\nNederlands (Vloeiend)\nHeb jij meerdere jaren ervaring als SD Consultant en krijg je er energie van om samen met je team te werken aan de optimalisatie van logistieke processen van de klant? Dan zijn wij op zoek naar jou! We zoeken zowel medio\nJe hebt meerdere jaren ervaring als SD consultant: vanaf 3 jaar ervaring;\nJe hebt kennis van diverse SAP-modules: Sales/SD (C2C - Contract to Cash);\nJe beheerst de Nederlandse en Engelse taal zowel in woord als geschrift;\nJe bent in het bezit van rijbewijs B.\nLevendige cultuur: Een levendige cultuur met maandelijkse leuke en sportieve evenementen\nOntdek het domein van digitale transformatie met Emixa, een bedrijf dat ervaren is in het stimuleren van innovatie en vooruitgang. Met een team van 530 professionals streven we ernaar om de maakindustrie naar nieuwe hoog\nMet een team van 530 professionals streven we ernaar om de maakindustrie naar nieuwe hoogten te tillen. We bieden een holistische benadering aan onze klanten om hun organisatie te versterken. Van gestandaardiseerde imple"
+  },
+  {
+   "id": "8911b4ccdb5e",
+   "source": "magnet-ict",
+   "title": "SAP Cloud Solution Architect",
+   "url": "https://magnet.me/nl-NL/vacature/1123223/sap-cloud-solution-architect",
+   "first_seen": "2026-12-07T05:25:22+00:00",
+   "card": "Emixa\nICT\n•\n530 medewerkers\nSAP Cloud Solution Architect\n's-Hertogenbosch\n5 - 25 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
+   "hints": {
+    "posting_lang": "nl",
+    "track": "dev",
+    "heavy": true,
+    "edu": [
+     "bachelor",
+     "hbo",
+     "wo"
+    ],
+    "senior": true,
+    "exp_years": 8
+   },
+   "detail_excerpt": "Alle foto’s bekijken Emixa ICT 530 werknemers\nOpleidingsniveau\nHBO of WO bachelor\nNederlands (Vloeiend)\nStatus werken op afstand: Hybride\nAls SAP Cloud Solution Architect bij Emixa werk je aan architectuurkeuzes die directe impact hebben op de business van onze klanten. Je helpt organisaties versnellen door future-proof cloud architecturen te ontwerpen en \nCloud & Architectuur\nActieve rol in kennissessies en architectuurbijeenkomsten binnen onze groeiende architectuurgroep.\n5–8+ jaar ervaring in SAP-implementaties als architect of senior consultant.\nErvaring met solution design, migratieprojecten en aansturing van technische teams.\nLevendige cultuur: Een levendige cultuur met maandelijkse leuke en sportieve evenementen\nOntdek het domein van digitale transformatie met Emixa, een bedrijf dat ervaren is in het stimuleren van innovatie en vooruitgang. Met een team van 530 professionals streven we ernaar om de maakindustrie naar nieuwe hoog\nMet een team van 530 professionals streven we ernaar om de maakindustrie naar nieuwe hoogten te tillen. We bieden een holistische benadering aan onze klanten om hun organisatie te versterken. Van gestandaardiseerde imple"
+  },
+  {
+   "id": "97b4b29dd907",
+   "source": "magnet-ict",
+   "title": "SAP Finance Consultant",
+   "url": "https://magnet.me/nl-NL/vacature/1123221/sap-finance-consultant",
+   "first_seen": "2026-12-07T05:25:22+00:00",
+   "card": "Emixa\nICT\n•\n530 medewerkers\nSAP Finance Consultant\n's-Hertogenbosch\n3 - 5 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
+   "hints": {
+    "posting_lang": "nl",
+    "track": "dev",
+    "heavy": true,
+    "shifts": true,
+    "edu": [
+     "bachelor",
+     "hbo",
+     "wo"
+    ],
+    "exp_years": 5
+   },
+   "detail_excerpt": "Alle foto’s bekijken Emixa ICT 530 werknemers\nOpleidingsniveau\nHBO of WO bachelor\nTaalvereisten\nEngels (Vloeiend)\nNederlands (Vloeiend)\nStatus werken op afstand: Hybride\nAls SAP FICO Consultant ben je verantwoordelijk voor het ontwerpen en implementeren van SAP-gebaseerde ERP-oplossingen met een focus op de SAP FI CO modules. Je analyseert bedrijfsprocessen, voert grondige gap-analyses u\nJe hebt minimaal 3 tot 5 jaar ervaring met SAP FICO, met een volledige betrokkenheid bij projecttrajecten;\nJe hebt uitgebreide kennis van SAP FI CO en ervaring met de integratie met andere SAP-modules, zoals PS, SD, MM, HR en PM;\nJe hebt ervaring met S/4HANA, bij voorkeur ook met S/4HANA Cloud;\nJe beheerst de Nederlandse en Engelse taal in woord en geschrift.\nLevendige cultuur: Een levendige cultuur met maandelijkse leuke en sportieve evenementen\nOntdek het domein van digitale transformatie met Emixa, een bedrijf dat ervaren is in het stimuleren van innovatie en vooruitgang. Met een team van 530 professionals streven we ernaar om de maakindustrie naar nieuwe hoog"
+  },
+  {
+   "id": "ccadb2549369",
+   "source": "magnet-ict",
+   "title": "SAP Procurement Consultant",
+   "url": "https://magnet.me/nl-NL/vacature/1123218/sap-procurement-consultant",
+   "first_seen": "2026-12-07T05:25:22+00:00",
+   "card": "Emixa\nICT\n•\n530 medewerkers\nSAP Procurement Consultant\n's-Hertogenbosch\n2 - 10 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
+   "hints": {
+    "posting_lang": "nl",
+    "track": "dev",
+    "heavy": true,
+    "edu": [
+     "bachelor",
+     "hbo",
+     "wo"
+    ],
+    "exp_years": 3
+   },
+   "detail_excerpt": "Alle foto’s bekijken Emixa ICT 530 werknemers\nOpleidingsniveau\nHBO of WO bachelor\nTaalvereisten\nEngels (Vloeiend)\nNederlands (Vloeiend)\nHeb jij meerdere jaren ervaring als SAP Procurement Consultant en krijg je er energie van om samen met je team te werken aan de optimalisatie van inkoop en logistieke processen van de klant? Dan zijn wij op zoek naar jou\nStatus werken op afstand: Hybride\nJe hebt meerdere jaren ervaring als SAP Procurement consultant: vanaf 3 jaar ervaring;\nJe hebt kennis van diverse SAP-modules: Procurement (S2C = Source to Contract, P2P = Purchase to Pay);\nJe beheerst de Nederlandse en Engelse taal zowel in woord als geschrift;\nJe bent in het bezit van rijbewijs B.\nLevendige cultuur: Een levendige cultuur met maandelijkse leuke en sportieve evenementen\nMet een team van 530 professionals streven we ernaar om de maakindustrie naar nieuwe hoogten te tillen. We bieden een holistische benadering aan onze klanten om hun organisatie te versterken. Van gestandaardiseerde imple"
+  },
+  {
+   "id": "0e757f190146",
+   "source": "magnet-ict",
+   "title": "Junior / Medior Data Consultant",
+   "url": "https://magnet.me/nl-NL/vacature/1123217/junior---medior-data-consultant",
+   "first_seen": "2026-12-07T05:25:22+00:00",
+   "card": "Emixa\nICT\n•\n530 medewerkers\nJunior / Medior Data Consultant\nNaarden\n2 - 5 jaar ervaring\nHBO of WO master\nStart 1 feb.\nLiken\nSolliciteren",
+   "hints": {
+    "posting_lang": "nl",
+    "track": "dev",
+    "heavy": true,
+    "shifts": true,
+    "edu": [
      "hbo",
      "master",
      "wo"
     ],
-    "exp_years": 4
+    "exp_years": 5
    },
-   "agent": {
-    "level": "trainee",
-    "dutch": "required",
-    "english": "required",
-    "diploma": "hbo",
-    "contract": "traineeship",
-    "remote": "hybrid",
-    "experience_years": 1,
-    "skills": [
-     "Spark",
-     "Kafka",
-     "Airflow",
-     "Kubernetes"
-    ],
-    "place": "Amsterdam",
-    "diploma_field": "technical (computer science, informatics, AI, software engin",
-    "summary": "One-year MLOps traineeship: two-week bootcamp, then four days a week on-site at a partner company and one day a week at the Amsterdam office.",
-    "at": "2026-12-06T22:24:45"
-   },
-   "detail_excerpt": "Alle foto’s bekijken Xccelerated ICT 30 werknemers\nOpleidingsniveau\nNederlands (Vloeiend)\nThe Xccelerated Machine Learning Engineering (MLOps) program is for experienced ML Engineers or data scientists who want to learn everything about developing scalable, production-ready data science applications. Develop \nA technical bachelor’s or master’s degree (e.g. computer science, informatics, artificial intelligence, software engineering)\n1-4 years of work experience as a ML Engineer or Data scientist\nStatistical knowledge, but are mainly experienced with end to end systems and able to run, deploy and monitor them.\nPreferably experience with the entire data pipeline (from data storage to model development)\nGood communication skills (English) and able to speak Dutch on a professional level"
+   "detail_excerpt": "Alle foto’s bekijken Emixa ICT 530 werknemers\nOpleidingsniveau\nHBO of WO master\nTaalvereisten\nEngels (Vloeiend)\nNederlands (Vloeiend)\nWerkregeling: Hybride\nIn onze open werkcultuur krijg je de kans om Data Engineering en Data Science te combineren met de zachtere skills die bij consultancy passen. Als echte data-fanaat kun jij de brug vormen tussen bedrijfsprocessen en data\nJe hebt een afgeronde masteropleiding (bij voorkeur een bètarichting);\nHet liefst heb je ervaring met 1 of meerdere programmeertalen als Python, R, SQL etc;\nJe beheerst de Nederlandse en Engelse taal in woord en geschrift.\nLevendige cultuur: Een levendige cultuur met maandelijkse leuke en sportieve evenementen\nOntdek het domein van digitale transformatie met Emixa, een bedrijf dat ervaren is in het stimuleren van innovatie en vooruitgang. Met een team van 530 professionals streven we ernaar om de maakindustrie naar nieuwe hoog\nMet een team van 530 professionals streven we ernaar om de maakindustrie naar nieuwe hoogten te tillen. We bieden een holistische benadering aan onze klanten om hun organisatie te versterken. Van gestandaardiseerde imple"
   },
   {
-   "id": "15597bab6f8a",
-   "source": "magnet-it-traineeships",
-   "title": "Data Engineering training program - Xccelerated Cloud Infra",
-   "url": "https://magnet.me/nl-NL/vacature/1122764/data-engineering-training-program---xccelerated-cloud-infra",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Data Engineering training program - Xccelerated Cloud Infra\nAmsterdam\nTraineeship\n2 - 5 jaar ervaring\nHBO of WO\nLiken\nSolliciteren",
+   "id": "881bd0774bcc",
+   "source": "magnet-ict",
+   "title": "Senior Platform Engineer - GenAI",
+   "url": "https://magnet.me/nl-NL/vacature/1123214/senior-platform-engineer---genai",
+   "first_seen": "2026-12-07T05:25:22+00:00",
+   "card": "Adyen\nFinancieel & Banken\n•\n1.700 medewerkers\nSenior Platform Engineer - GenAI\nAmsterdam\n4 - 25 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
+   "hints": {
+    "posting_lang": "en",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "bachelor",
+     "hbo",
+     "wo"
+    ],
+    "senior": true
+   },
+   "detail_excerpt": "Alle foto’s bekijken Adyen Financieel & Banken 1.700 werknemers\nOpleidingsniveau\nHBO of WO bachelor\nEngels (Vloeiend)\nThe team focuses on making it easier for engineers to build reliable GenAI systems in production, with strong foundations around developer experience, infrastructure, observability, security, and scalability. You will wo\nDevelop tooling and infrastructure that improves the developer experience for building, testing, deploying, and operating GenAI systems.\n4+ years of professional experience in Platform Engineering, DevOps, Data Platform Engineering, MLOps, Backend Engineering, ML Engineering, or a similar role.\nYou have hands-on experience on Linux system administration, both in cloud and on-premises environments.\nYou have hands-on experience building or operating LLM-powered applications, agents, or GenAI platforms in production.\nStrong platform engineering experience with Kubernetes, Helm, Argo CD, and GitOps practices.\nExperience with observability tools such as Prometheus, Grafana, Kibana, or similar.\nYou have experience on DevEx and paving the SDLC for users setting up applications on top of your platform.\nYou have experience working with MCPs."
+  },
+  {
+   "id": "7a3c3c357406",
+   "source": "magnet-ict",
+   "title": "Senior Data Engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1123199/senior-data-engineer",
+   "first_seen": "2026-12-07T05:25:22+00:00",
+   "card": "Adyen\nFinancieel & Banken\n•\n1.700 medewerkers\nSenior Data Engineer\nAmsterdam\n7 - 25 jaar ervaring\nHBO of WO master\nLiken\nSolliciteren",
+   "hints": {
+    "posting_lang": "en",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "hbo",
+     "master",
+     "wo"
+    ],
+    "senior": true,
+    "exp_years": 7
+   },
+   "detail_excerpt": "Alle foto’s bekijken Adyen Financieel & Banken 1.700 werknemers\nOpleidingsniveau\nHBO of WO master\nEngels (Vloeiend)\nExperienced in Big Data: Over 7 years of experience working as a Data Engineer or in a similar role.\nTechnical Super Star: Highly proficient in tools and languages such as: Python, PySpark, Airflow, Hadoop, Spark, Kafka, SQL, Git.\nSelf-starter: Capable of independently recognizing opportunities, devising solutions, leading, prioritizing and owning projects.\nData Culture Champion: Experienced in fostering a data-centric culture within large, technical organizations and setting standards for excellence and continuous improvement.\nThis role is based out of our Amsterdam office. We are an office-first company and value in-person collaboration; we do not offer remote-only roles.\nWe took an unobvious approach to starting a payments company, building a platform from scratch. Today, we're the payments platform of choice for the world's brightest companies. Our unobvious approach is a product of our"
+  },
+  {
+   "id": "e08701ccc45a",
+   "source": "magnet-ict",
+   "title": "Technical Support Engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1123195/technical-support-engineer",
+   "first_seen": "2026-12-07T05:25:22+00:00",
+   "card": "Adyen\nFinancieel & Banken\n•\n1.700 medewerkers\nTechnical Support Engineer\nAmsterdam\n2 - 5 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
    "hints": {
     "english_ok": true,
     "posting_lang": "en",
-    "track": "dev",
+    "track": "?",
     "shifts": true,
     "edu": [
      "bachelor",
      "hbo",
-     "master",
      "wo"
     ],
     "exp_years": 5
    },
-   "agent": {
-    "level": "trainee",
-    "english": "required",
-    "diploma": "hbo",
-    "contract": "traineeship",
-    "remote": "hybrid",
-    "experience_years": 2,
-    "skills": [
-     "Spark",
-     "Kafka",
-     "Airflow",
-     "Kubernetes",
-     "Python"
-    ],
-    "place": "Amsterdam",
-    "diploma_field": "technical (computer science, informatics, AI, software engin",
-    "summary": "Full-time one-year data engineering traineeship: two-week bootcamp, then placement at a partner company with one office day a week in Amsterdam.",
-    "at": "2026-12-06T22:24:45"
-   },
-   "detail_excerpt": "Alle foto’s bekijken Xccelerated ICT 30 werknemers\nOpleidingsniveau\nEngels (Vloeiend)\nA technical bachelor’s or master’s degree (e.g. computer science, informatics, artificial intelligence, software engineering)\n2-5 years of work experience as a data engineer or software engineer\nPreferably experience in one of the major cloud environments (Azure, GCP, AWS)"
+   "detail_excerpt": "Alle foto’s bekijken Adyen Financieel & Banken 1.700 werknemers\nOpleidingsniveau\nHBO of WO bachelor\nEngels (Vloeiend)\nTo support our merchants who process payments 24/7, this role occasionally requires participation in a planned, rotating schedule for weekend and holiday coverage. These hours will be compensated with time off as well as\nYou recognise that each interaction with a merchant is a customer service experience. As such you aspire to deliver a seamless merchant support experience across the globe that transcends global boundaries and time. You \nThis role is full time and based out of our Amsterdam office. We are an office-first company and value in-person collaboration (3 days a week in the office); we do not offer remote-only roles.\nWe took an unobvious approach to starting a payments company, building a platform from scratch. Today, we're the payments platform of choice for the world's brightest companies. Our unobvious approach is a product of our"
   },
   {
-   "id": "18f7d89c767c",
+   "id": "0d1da1b4e2a5",
    "source": "magnet-ict",
-   "title": "Lead Java Ontwikkelaar",
-   "url": "https://magnet.me/nl-NL/vacature/1123101/lead-java-ontwikkelaar",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Capgemini\nICT\n•\n6.000 medewerkers\nLead Java Ontwikkelaar\nUtrecht\n10 - 25 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
+   "title": "Security engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1123162/security-engineer",
+   "first_seen": "2026-12-07T05:25:22+00:00",
+   "card": "AFAS\nICT\n•\n700 medewerkers\nSecurity engineer\nLeusden\n2 - 5 jaar ervaring\nHBO of WO\nLiken\nSolliciteren",
    "hints": {
-    "pay_min": 8000.0,
-    "pay_max": 8000.0,
-    "pay_unit": "month",
-    "pay_month_min": 8000,
-    "pay_month_max": 8000,
-    "dutch_required": true,
     "posting_lang": "nl",
     "track": "dev",
     "edu": [
-     "bachelor",
      "hbo",
      "wo"
-    ]
-   },
-   "agent": {
-    "level": "senior",
-    "dutch": "required",
-    "english": "required",
-    "diploma": "hbo",
-    "contract": "permanent",
-    "pay_per": "month",
-    "hours_min": 32,
-    "hours_max": 40,
-    "pay_max": 8000,
-    "experience_years": 10,
-    "skills": [
-     "Java",
-     "cloud",
-     "CI/CD",
-     "microservices",
-     "architecture",
-     "clean code"
     ],
-    "place": "Utrecht",
-    "summary": "Lead Java developer at Sogeti (Capgemini) in Utrecht, combining hands-on development, architecture decisions and coaching developers.",
-    "at": "2026-12-06T22:24:45"
+    "exp_years": 5
    },
-   "detail_excerpt": "Alle foto’s bekijken Capgemini ICT 6.000 werknemers\nOpleidingsniveau\nHBO of WO bachelor\nNederlands (Vloeiend)\nExperienced Professionals\nBij Sogeti krijg je de ruimte om verder te groeien dan alleen code schrijven. Als Lead Java Developer werk je aan complexe, schaalbare oplossingen en bepaal je actief de technische richting binnen projecten. Je combineer\nOf je nu wilt doorgroeien richting architectuur of je verder wilt ontwikkelen als technisch leider: hier krijg je de ruimte, het vertrouwen en de inhoud om het maximale uit jezelf te halen.\nAls Lead Java Developer bij Sogeti ben jij degene die techniek naar een hoger niveau tilt. Je vertaalt complexe vraagstukken naar schaalbare, toekomstbestendige oplossingen en maakt onderbouwde keuzes op het gebied van a\nJe neemt het voortouw binnen je team: je coacht developers, stimuleert kennisdeling en zorgt dat iedereen werkt volgens moderne engineeringprincipes zoals clean code, secure coding en CI/CD. Door jouw ervaring en visie b\nDe ruimte om jouw technische visie door te vertalen naar architectuur, design patterns en best practices;\nOnbeperkt opleidingsbudget en toegang tot certificeringen, conferenties en meet-ups;"
+   "detail_excerpt": "Alle foto’s bekijken AFAS ICT 700 werknemers\nOpleidingsniveau\nNederlands (Vloeiend)\nHbo- of wo-denkniveau\nBij AFAS ICT zorgen we dat alles wat met IT te maken heeft werkt. We regelen de juiste software en hardware, zodat collega’s en klanten hun werk goed kunnen doen. Als security engineer werk je aan de beveiliging van onze\nOver de unieke AFAS-cultuur\nJe hebt enkele jaren ervaring in een vergelijkbare securityrol.\nJe spreekt en schrijft goed Nederlands.\nJe hebt hbo- of wo-denk- en werkniveau.\nEen mooi salaris, ruime winstdeling, vakantiegeld én een 13e maand.\nVolop mogelijkheden om jezelf te blijven ontwikkelen met interne en externe opleidingen.\nHeb je al eens gehoord over de unieke cultuur van AFAS? Het familiebedrijf uit Leusden dat door Great Place To Work is bekroond als beste werkgever in Europa. Ons geheim? Enthousiasme, transparantie en vier sterke kernwa"
   },
   {
-   "id": "5f0582749367",
+   "id": "2effd48ea3b4",
    "source": "magnet-ict",
-   "title": "DevOps Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1123100/devops-engineer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Capgemini\nICT\n•\n6.000 medewerkers\nDevOps Engineer\nUtrecht\n5 - 25 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
+   "title": "Functioneel Beheerder Burgerzaken",
+   "url": "https://magnet.me/nl-NL/vacature/1123154/functioneel-beheerder-burgerzaken",
+   "first_seen": "2026-12-07T05:25:22+00:00",
+   "card": "Gemeente Den Haag\nOverheid\n•\n8.000 medewerkers\nFunctioneel Beheerder Burgerzaken\nDen Haag\n2 - 5 jaar ervaring\nHBO of WO\n€ 3.824 - € 5.624 per maand\nLiken\nSolliciteren",
    "hints": {
-    "pay_min": 6500.0,
-    "pay_max": 6500.0,
+    "pay_min": 3824.0,
+    "pay_max": 5624.0,
     "pay_unit": "month",
-    "pay_month_min": 6500,
-    "pay_month_max": 6500,
-    "dutch_required": true,
+    "pay_month_min": 3824,
+    "pay_month_max": 5624,
+    "posting_lang": "nl",
+    "track": "?",
+    "edu": [
+     "hbo",
+     "mbo",
+     "wo"
+    ],
+    "exp_years": 5
+   },
+   "detail_excerpt": "Alle foto’s bekijken Gemeente Den Haag Overheid 8.000 werknemers\n€ 3.824 - € 5.624 per maand\nOpleidingsniveau\nNederlands (Vloeiend)\nZorg als Functioneel Beheerder Burgerzaken voor betrouwbare applicaties en moderne dienstverlening aan inwoners van Den Haag.\nAls Functioneel Beheerder binnen MDT (Multidisciplinair Team) Burgerzaken ben je de schakel tussen gebruikers, leveranciers en informatievoorziening. Je zorgt ervoor dat de applicaties, hardwarevoorzieningen en werkpleko\nDe rol van functioneel beheer verandert. Waar beheer vroeger vooral gericht was op techniek en applicaties, ligt de nadruk nu steeds meer op SaaS-dienstverlening, regievoering, impactanalyses en het begeleiden van verand\nmet het voeren van regie op SaaS-dienstverleners, externe leveranciers en de kwaliteit van hun dienstverlening;\nJe werkt aan applicaties en voorzieningen die essentieel zijn voor de dienstverlening aan inwoners, bijvoorbeeld rond geboorte, verhuizing, huwelijk, overlijden, reisdocumenten en de Basisregistratie Personen (BRP).\neen 32 tot 36-urige werkweek met een salaris van minimaal €3.824,- en maximaal €5.624,- per maand (schaal 10) op basis van een volledige (36-urige) werkweek;"
+  },
+  {
+   "id": "5332dc9a257c",
+   "source": "magnet-traineeships",
+   "title": "IT Management Trainee",
+   "url": "https://magnet.me/nl-NL/vacature/1123180/it-management-trainee",
+   "first_seen": "2026-12-07T05:25:22+00:00",
+   "card": "IT Management Trainee\nZeist\nTraineeship\nPart-time\n0 - 2 jaar ervaring\nHBO of WO\nStart 1 mrt.\n€ 3.323 per maand\nLiken\nSolliciteren",
+   "hints": {
+    "pay_min": 3323.0,
+    "pay_max": 3323.0,
+    "pay_unit": "month",
+    "pay_month_min": 3323,
+    "pay_month_max": 3323,
+    "hours": 34,
     "posting_lang": "nl",
     "track": "dev",
     "shifts": true,
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ]
-   },
-   "agent": {
-    "level": "senior",
-    "dutch": "required",
-    "english": "required",
-    "diploma": "hbo",
-    "contract": "permanent",
-    "pay_per": "month",
-    "hours_min": 32,
-    "hours_max": 40,
-    "pay_max": 6500,
-    "experience_years": 5,
-    "skills": [
-     "Cloud (Azure and/or AWS)",
-     "CI/CD pipelines",
-     "Docker",
-     "Kubernetes",
-     "Infrastructure as Code",
-     "Bash/Python scripting"
-    ],
-    "place": "Utrecht",
-    "summary": "DevOps Engineer at Capgemini/Sogeti in Utrecht: design CI/CD pipelines, automate infrastructure and run cloud platforms.",
-    "at": "2026-12-06T22:24:45"
-   },
-   "detail_excerpt": "Alle foto’s bekijken Capgemini ICT 6.000 werknemers\nOpleidingsniveau\nHBO of WO bachelor\nNederlands (Vloeiend)\nAls DevOps Engineer bij Sogeti werk je op het snijvlak van development en operations. Je automatiseert processen, bouwt betrouwbare omgevingen en zorgt dat software sneller en stabieler live gaat. In deze rol ligt de foc\nExperienced Professionals\nJij zorgt ervoor dat development en operations naadloos op elkaar aansluiten. Met jouw kennis van automation, cloud en monitoring help je teams om sneller en betrouwbaarder te leveren. Je brengt structuur in complexe omg\nHet automatiseren van infrastructuur met Infrastructure as Code;\nEen vast contract van 32, 36 of 40 uur met een beloningsbudget tot maximaal € 6.500,- per maand incl. vakantiegeld en mobiliteitsvergoeding;\nEen volledig ingerichte thuiswerkplek, alles wat je nodig hebt om optimaal te werken;\nEen persoonlijk budget waarmee je kunt investeren in jouw ontwikkeling, werkplezier en welzijn, van opleidingen en gadgets tot vitaliteits- of mindfulnessworkshops;\nEen sterk inhouse L&D-programma, een onbeperkt opleidingsbudget en actieve vakinhoudelijke communities waar kennisdeling en groei centraal staan;"
-  },
-  {
-   "id": "357d63f1c76f",
-   "source": "magnet-ict",
-   "title": "Java Developer",
-   "url": "https://magnet.me/nl-NL/vacature/1123099/java-developer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Capgemini\nICT\n•\n6.000 medewerkers\nJava Developer\nUtrecht\n3 - 25 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 5500.0,
-    "pay_max": 5500.0,
-    "pay_unit": "month",
-    "pay_month_min": 5500,
-    "pay_month_max": 5500,
-    "dutch_required": true,
-    "posting_lang": "nl",
-    "track": "dev",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ]
-   },
-   "agent": {
-    "level": "medior",
-    "dutch": "required",
-    "english": "required",
-    "diploma": "hbo",
-    "contract": "permanent",
-    "remote": "hybrid",
-    "pay_per": "month",
-    "hours_min": 32,
-    "hours_max": 40,
-    "pay_max": 5500,
-    "experience_years": 3,
-    "skills": [
-     "Java",
-     "Spring Boot",
-     "CI/CD",
-     "DevOps",
-     "Cloud",
-     "Relational databases"
-    ],
-    "place": "Utrecht",
-    "summary": "Java developer building scalable software for large Dutch organisations at Sogeti (Capgemini) in Utrecht.",
-    "at": "2026-12-06T22:24:45"
-   },
-   "detail_excerpt": "Alle foto’s bekijken Capgemini ICT 6.000 werknemers\nOpleidingsniveau\nHBO of WO bachelor\nNederlands (Vloeiend)\nExperienced Professionals\nFlexibele werkopties: parttime of hybride werken, afgestemd op jouw situatie.\nEen sterk in-house L&D programma en een onbeperkt opleidingsbudget;\nFlexibele werkopties: parttime of hybride werken, afgestemd op jouw situatie.\nEen vast contract van 32, 36 of 40 uur met een beloningsbudget tot max € 5.500,- per maand incl. vakantiegeld en mobiliteitsvergoeding;\nEen volledig ingerichte thuiswerkplek, alles wat je nodig hebt om optimaal te werken;\nEen persoonlijk budget waarmee je kunt investeren in jouw ontwikkeling, werkplezier en welzijn, van opleidingen en gadgets tot vitaliteits- of mindfulnessworkshops;\nEen sterk inhouse L&D-programma, een onbeperkt opleidingsbudget en actieve vakinhoudelijke communities waar kennisdeling en groei centraal staan;\nRuimte om bij te dragen aan een duurzamere toekomst via een duurzaamheidsbudget en flexregelingen;\nJouw talenten en ervaring\nMinimaal drie jaar professionele werkervaring als Java Developer;\nKennis en ervaring met Java, Springboot, CI/CD, DevOps en cloud;\nJe hebt ervaring met het werken met relationele databases;"
-  },
-  {
-   "id": "98c8ead2f8d0",
-   "source": "magnet-ict",
-   "title": "Java Architect",
-   "url": "https://magnet.me/nl-NL/vacature/1123096/java-architect",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Capgemini\nICT\n•\n6.000 medewerkers\nJava Architect\nUtrecht\n15 - 25 jaar ervaring\nHBO of WO bachelor\n€ 9.000 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 9000.0,
-    "pay_max": 9000.0,
-    "pay_unit": "month",
-    "pay_month_min": 9000,
-    "pay_month_max": 9000,
-    "dutch_required": true,
-    "posting_lang": "nl",
-    "track": "dev",
-    "shifts": true,
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ],
-    "senior": true
-   },
-   "agent": {
-    "level": "senior",
-    "dutch": "required",
-    "english": "preferred",
-    "diploma": "hbo",
-    "contract": "permanent",
-    "remote": "hybrid",
-    "pay_per": "month",
-    "hours_min": 32,
-    "hours_max": 40,
-    "pay_max": 9000,
-    "experience_years": 15,
-    "skills": [
-     "Java",
-     "Spring Boot",
-     "Kubernetes",
-     "Kafka",
-     "CI/CD",
-     "cloud architecture"
-    ],
-    "place": "Utrecht",
-    "summary": "Senior Java architect designing scalable Java and cloud architectures and modernising legacy applications for large Dutch organisations via Sogeti (Capgemini).",
-    "at": "2026-12-06T22:24:45"
-   },
-   "detail_excerpt": "Alle foto’s bekijken Capgemini ICT 6.000 werknemers\n€ 9.000 per maand\nOpleidingsniveau\nHBO of WO bachelor\nNederlands (Vloeiend)\nExperienced Professionals\nEen vast contract van 32, 36 of 40 uur met een beloningsbudget tot max € 9.000,- per maand incl. vakantiegeld en mobiliteitsvergoeding\nMet Java 21+, Spring Boot of Quarkus, Kubernetes/AKS, Kafka en moderne databases zoals PostgreSQL en MongoDB bouw je aan architecturen die niet alleen vandaag werken, maar ook klaar zijn voor morgen. Je kijkt kritisch na\nEen sterk in-house L&D programma en een onbeperkt opleidingsbudget;\nFlexibele werkopties: parttime of hybride werken, afgestemd op jouw situatie.\nDat kan betekenen dat je een bestaande applicatie helpt moderniseren, een microservices-architectuur ontwerpt of keuzes maakt rondom Java, Spring Boot, Kubernetes, Kafka, cloud en databases. Je bent daarbij niet alleen d\nEen volledig ingerichte thuiswerkplek, alles wat je nodig hebt om optimaal te werken;\nEen persoonlijk budget waarmee je kunt investeren in jouw ontwikkeling, werkplezier en welzijn, van opleidingen en gadgets tot vitaliteits- of mindfulnessworkshops;"
-  },
-  {
-   "id": "af30b751042b",
-   "source": "magnet-ict",
-   "title": "Solution Architect",
-   "url": "https://magnet.me/nl-NL/vacature/1123095/solution-architect",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Capgemini\nICT\n•\n6.000 medewerkers\nSolution Architect\nUtrecht\n2 - 10 jaar ervaring\nHBO of WO master\nLiken\nSolliciteren",
-   "hints": {
-    "posting_lang": "en",
-    "track": "dev",
-    "shifts": true,
-    "edu": [
-     "hbo",
-     "master",
-     "wo"
-    ],
-    "senior": true,
-    "exp_years": 10
-   },
-   "agent": {
-    "level": "medior",
-    "dutch": "required",
-    "diploma": "hbo",
-    "contract": "permanent",
-    "experience_years": 2,
-    "place": "Utrecht",
-    "summary": "Solution Architect at Capgemini in Utrecht, designing the technical and solution architecture for client projects.",
-    "at": "2026-12-06T22:24:45"
-   },
-   "detail_excerpt": "Alle foto’s bekijken Capgemini ICT 6.000 werknemers\nOpleidingsniveau\nHBO of WO master\nNederlands (Vloeiend)\nSolution Architects assess a project’s technical feasibility, as well as implementation risks. They are responsible for the design and implementation of the overall technical and solution architecture. They define the st\nExperienced Professionals\nAssist in and support the delivery of solutions for a project or a significant part of a project. Gain experience, knowledge and practice the techniques to manage requirements, integrate part project solutions, understan\nCapgemini is marktleider op het gebied van technology, outsourcing en consultancy. Onze overtuiging is dat duurzame resultaten alleen haalbaar zijn door intensieve en innovatieve vormen van samenwerking met toonaangevend"
-  },
-  {
-   "id": "563cba947b8d",
-   "source": "magnet-ict",
-   "title": "Salesforce Senior Administrator",
-   "url": "https://magnet.me/nl-NL/vacature/1123094/salesforce-senior-administrator",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Capgemini\nICT\n•\n6.000 medewerkers\nSalesforce Senior Administrator\nUtrecht\n5 - 10 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
-   "hints": {
-    "posting_lang": "en",
-    "track": "dev",
-    "shifts": true,
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ],
-    "senior": true,
-    "exp_years": 10
-   },
-   "agent": {
-    "level": "senior",
-    "english": "required",
-    "diploma": "hbo",
-    "contract": "permanent",
-    "experience_years": 5,
-    "skills": [
-     "Salesforce administration",
-     "Salesforce Flows",
-     "Financial Services Cloud",
-     "Agentforce",
-     "Salesforce security model and permission",
-     "reporting and dashboards"
-    ],
-    "place": "Utrecht",
-    "summary": "Senior Salesforce administrator at Capgemini in Utrecht, configuring and optimizing Salesforce with a focus on Financial Services Cloud and Agentforce.",
-    "at": "2026-12-06T22:24:45"
-   },
-   "detail_excerpt": "Alle foto’s bekijken Capgemini ICT 6.000 werknemers\nOpleidingsniveau\nHBO of WO bachelor\nEngels (Vloeiend)\nWe are seeking a Salesforce Senior Administrator with strong experience in Financial Services Cloud (FSC) to manage, configure, and optimize Salesforce solutions. The ideal candidate will have expertise in Salesforce adm\nExperienced Professionals\nStrong Salesforce Administration experience with Sales Cloud, Service Cloud, and Financial Services Cloud.\nHands-on experience with Salesforce Flows, security model, profiles, permission sets, and sharing rules.\nExperience managing reports, dashboards, data quality, and governance processes.\nHands-on experience with Salesforce Agentforce for AI-powered workflows and automation.\nExperience with DevOps tools such as Copado, Gearset, or CI/CD processes.\nCapgemini is marktleider op het gebied van technology, outsourcing en consultancy. Onze overtuiging is dat duurzame resultaten alleen haalbaar zijn door intensieve en innovatieve vormen van samenwerking met toonaangevend"
-  },
-  {
-   "id": "c0449f495d08",
-   "source": "magnet-ict",
-   "title": "Lead SAP Employee Central Payroll",
-   "url": "https://magnet.me/nl-NL/vacature/1123093/lead-sap-employee-central-payroll",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Capgemini\nICT\n•\n6.000 medewerkers\nLead SAP Employee Central Payroll\nUtrecht\n8 - 25 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
-   "hints": {
-    "posting_lang": "nl",
-    "track": "dev",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 8
-   },
-   "agent": {
-    "level": "senior",
-    "dutch": "required",
-    "diploma": "hbo",
-    "contract": "permanent",
-    "experience_years": 8,
-    "skills": [
-     "SAP Payroll",
-     "SAP SuccessFactors Employee Central Payr",
-     "SAP HCM",
-     "Payroll Control Center",
-     "SAP CPI",
-     "FI/GL postings"
-    ],
-    "place": "Utrecht",
-    "summary": "Leads the Employee Central Payroll workstream in a large SAP SuccessFactors HR transformation for Dutch public-sector clients.",
-    "at": "2026-12-06T22:24:45"
-   },
-   "detail_excerpt": "Alle foto’s bekijken Capgemini ICT 6.000 werknemers\nOpleidingsniveau\nHBO of WO bachelor\nNederlands (Vloeiend)\nAls Lead SAP Employee Central Payroll wil jij (publieke) organisaties helpen bij complexe HR- en payrolltransformaties en daarbij inhoudelijk richting geven aan de oplossing? Als Employee Central Payroll Lead werk je aan\nAls Lead SAP ECP werk je aan een van de meest omvangrijke HCM-transformaties binnen de Nederlandse publieke sector. Bij onze klant wordt een groot deel van het HR-landschap vernieuwd op basis van SAP SuccessFactors. ECP \nMinimaal circa 8 jaar ervaring met SAP Payroll, SAP HCM en/of SAP SuccessFactors;\nRuime hands-on ervaring met SAP SuccessFactors Employee Central Payroll (ECP), inclusief diepgaande kennis van ECP-configuratie;\nErvaring met meerdere end-to-end payrollimplementaties, bij voorkeur in een leidende rol;\nErvaring met payrollschema's, wage types, inhoudingen, belastingen en wettelijke payrollvereisten;\nErvaring met Payroll Control Center (PCC), year-end processing en statutory compliance;\nErvaring met integraties tussen Employee Central en Payroll en bij voorkeur met SAP CPI en FI/GL-postings;\nDirect een vast contract en concurrend salaris;"
-  },
-  {
-   "id": "2b2c295e26e2",
-   "source": "magnet-ict",
-   "title": "Young Professional Business Analist AI",
-   "url": "https://magnet.me/nl-NL/vacature/1123091/young-professional-business-analist-ai",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Young Professional Business Analist AI\nGroningen\n0 - 2 jaar ervaring\nHBO of WO\nStart 1 feb.\n€ 3.730 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 3730.0,
-    "pay_max": 3730.0,
-    "pay_unit": "month",
-    "pay_month_min": 3730,
-    "pay_month_max": 3730,
-    "dutch_required": true,
-    "posting_lang": "nl",
-    "track": "dev",
     "edu": [
      "hbo",
      "wo"
     ],
     "exp_years": 2
    },
-   "agent": {
-    "level": "junior",
-    "dutch": "required",
-    "diploma": "hbo",
-    "contract": "permanent",
-    "pay_per": "month",
-    "pay_min": 3730,
-    "pay_max": 3730,
-    "experience_years": 0,
-    "skills": [
-     "Business analysis",
-     "Requirements engineering",
-     "Agile/Scrum",
-     "BPM",
-     "Databases and APIs",
-     "Interest in AI/Generative AI"
-    ],
-    "place": "Groningen",
-    "diploma_field": "IT-related (e.g. Bedrijfskundige Informatica, Informatica)",
-    "summary": "Young professional business analyst role at Sogeti (Capgemini) in Groningen, combining business, IT and AI with a development programme.",
-    "at": "2026-12-06T22:24:45"
-   },
-   "detail_excerpt": "Alle foto’s bekijken Capgemini ICT 6.000 werknemers\n€ 3.730 per maand\nOpleidingsniveau\nNederlands (Vloeiend)\nWil jij starten als Business Analist in Groningen en werken op het snijvlak van business, IT en Artificial Intelligence? Zoek je een startersfunctie waarin je leert om bedrijfsprocessen en IT-vraagstukken te vertalen naa\nJouw start als Business Analist bij Sogeti Groningen\nAls Business Analist bij Sogeti vorm je de verbinding tussen business en IT. Je analyseert bedrijfsprocessen en vraagstukken en vertaalt deze naar requirements, user stories en concrete IT-oplossingen.\nToegang tot de Capgemini Academy en een onbeperkt opleidingsbudget;\nStartsalaris van € 3.730 (incl. mobiliteitsvergoeding van €750 en vakantiegeld);\nIedere zes maanden kans op salarisverhoging in de eerste anderhalf jaar;\nDirect een vast contract;\n26 vakantiedagen, goede pensioenregeling en thuiswerkvergoeding;\nEen afgeronde HBO- of WO-opleiding met een duidelijke IT-component, bijvoorbeeld Bedrijfskundige Informatica, Business IT & Management, Informatica, Information Management of een vergelijkbare opleiding;\nRelevante stage- en/of werkervaring, bij voorkeur binnen een IT-omgeving;\nGoede beheersing van de Nederlandse taal op minimaal B2-niveau."
+   "detail_excerpt": "Alle foto’s bekijken Achmea Verzekeringen 13.000 werknemers\n€ 3.323 per maand\nOpleidingsniveau\nNederlands (Vloeiend)\nAls grootste verzekeraar van Nederland zijn we continu in beweging. Niet alleen voor onze klanten, maar ook voor jou. In ons IT Management Traineeship krijg je de ruimte om jezelf te ontwikkelen, je talent te ontdekken e\nAls scrummaster begeleid je agile teams en stimuleer je de samenwerking tussen de business en IT of tussen verschillende IT-onderdelen.\nJe verdiept je in een IT-technologie of strategisch vraagstuk en vertaalt jouw inzichten naar nieuw beleid of nieuwe werkwijzen.\nJe doet managementervaring op als operationeel manager van een van onze IT-teams.\n“De variatie is het mooie aan het Traineeship. Je leert in 2 jaar meerdere bedrijfsonderdelen, leert veel mensen kennen en ziet veel van Achmea. Hierdoor doe je ook snel veel werkervaring op. Je werkt aan je vakmanschap \nWil jij verzekerd zijn van een plekje in het IT Management Traineeship per maart 2027? We beseffen ons dat de startdatum nog wat maanden op zich laat wachten. Dit maakt dat we een ‘overbruggingsopdracht' mogelijk maken t\nWe zoeken talent met een wo werk- en denkniveau die zich herkent in het volgende:"
   },
   {
-   "id": "f9880c65f553",
-   "source": "magnet-ict",
-   "title": "Java Developer",
-   "url": "https://magnet.me/nl-NL/vacature/1123088/java-developer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Capgemini\nICT\n•\n6.000 medewerkers\nJava Developer\nUtrecht\n3 - 25 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
+   "id": "23091e0111ae",
+   "source": "magnet-traineeships",
+   "title": "IT Management Trainee",
+   "url": "https://magnet.me/nl-NL/vacature/1123179/it-management-trainee",
+   "first_seen": "2026-12-07T05:25:22+00:00",
+   "card": "IT Management Trainee\nApeldoorn\nTraineeship\nPart-time\n0 - 2 jaar ervaring\nHBO of WO\nStart 1 mrt.\n€ 3.323 per maand\nLiken\nSolliciteren",
    "hints": {
-    "pay_min": 5500.0,
-    "pay_max": 5500.0,
+    "pay_min": 3323.0,
+    "pay_max": 3323.0,
     "pay_unit": "month",
-    "pay_month_min": 5500,
-    "pay_month_max": 5500,
-    "dutch_required": true,
-    "posting_lang": "nl",
-    "track": "dev",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ]
-   },
-   "agent": {
-    "level": "medior",
-    "dutch": "required",
-    "english": "required",
-    "diploma": "hbo",
-    "contract": "permanent",
-    "remote": "hybrid",
-    "pay_per": "month",
-    "hours_min": 32,
-    "hours_max": 40,
-    "pay_max": 5500,
-    "experience_years": 3,
-    "schedule": [
-     "flexible"
-    ],
-    "skills": [
-     "Java",
-     "Spring Boot",
-     "CI/CD",
-     "DevOps",
-     "cloud platforms",
-     "relational databases"
-    ],
-    "place": "Utrecht",
-    "summary": "Java developer building scalable enterprise software for large Dutch organisations at Sogeti (Capgemini) in Utrecht.",
-    "at": "2026-12-06T22:24:45"
-   },
-   "detail_excerpt": "Alle foto’s bekijken Capgemini ICT 6.000 werknemers\nOpleidingsniveau\nHBO of WO bachelor\nNederlands (Vloeiend)\nSenioriteitsniveau: Experienced Professionals\nPermanent; een vast contract van 32, 36 of 40 uur\nEen beloningsbudget tot max € 5.500,- per maand incl. vakantiegeld en mobiliteitsvergoeding\nEen sterk in-house L&D programma en een onbeperkt opleidingsbudget;\nFlexibele werkopties: parttime of hybride werken, afgestemd op jouw situatie.\nEen volledig ingerichte thuiswerkplek, alles wat je nodig hebt om optimaal te werken;\nEen persoonlijk budget waarmee je kunt investeren in jouw ontwikkeling, werkplezier en welzijn, van opleidingen en gadgets tot vitaliteits- of mindfulnessworkshops;\nEen sterk inhouse L&D-programma, een onbeperkt opleidingsbudget en actieve vakinhoudelijke communities waar kennisdeling en groei centraal staan;\nRuimte om bij te dragen aan een duurzamere toekomst via een duurzaamheidsbudget en flexregelingen;\nJouw talenten en ervaring\nMinimaal drie jaar professionele werkervaring als Java Developer;\nKennis en ervaring met Java, Springboot, CI/CD, DevOps en cloud;\nJe hebt ervaring met het werken met relationele databases;"
-  },
-  {
-   "id": "8eb9593de017",
-   "source": "magnet-ict",
-   "title": "Junior Embedded Software Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1123085/junior-embedded-software-engineer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Capgemini\nICT\n•\n6.000 medewerkers\nJunior Embedded Software Engineer\nEindhoven\n0 - 3 jaar ervaring\nHBO of WO\n€ 3.720 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 3720.0,
-    "pay_max": 3720.0,
-    "pay_unit": "month",
-    "pay_month_min": 3720,
-    "pay_month_max": 3720,
-    "posting_lang": "nl",
-    "track": "dev",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 3
-   },
-   "agent": {
-    "level": "junior",
-    "dutch": "required",
-    "english": "required",
-    "diploma": "hbo",
-    "contract": "permanent",
-    "remote": "hybrid",
-    "pay_per": "month",
-    "hours_min": 40,
-    "hours_max": 40,
-    "pay_min": 3720,
-    "pay_max": 3720,
-    "experience_years": 0,
-    "schedule": [
-     "flexible"
-    ],
-    "skills": [
-     "C",
-     "C++",
-     "Python",
-     "Linux/Unix",
-     "Real Time Operating Systems",
-     "Agile/Scrum"
-    ],
-    "place": "Eindhoven",
-    "diploma_field": "Embedded Systems, Computer Science, ICT or similar technical",
-    "summary": "Junior embedded software engineer writing C, C++ and Python for high-tech clients at Capgemini Engineering.",
-    "car": true,
-    "at": "2026-12-06T22:24:45"
-   },
-   "detail_excerpt": "Alle foto’s bekijken Capgemini ICT 6.000 werknemers\n€ 3.720 per maand\nOpleidingsniveau\nTaalvereisten\nEngels (Vloeiend)\nNederlands (Vloeiend)\nErvaring: Junior\nAls grootste Engineering-werkgever van Nederland biedt Capgemini Engineering jou een sterke start van je carrière. Als Junior Embedded Software Engineer werk je vanaf dag één mee aan innovatieve embedded software-oplossi\nEen bachelor- of masteropleiding in Embedded Systems, Computer Science, ICT Technology of een vergelijkbare technische studie.\nKennis van objectgeoriënteerd programmeren en ervaring met C, C++ en Python.\nAantoonbare kennis van en ervaring met het toepassen van AI binnen je vakgebied.\nErvaring met of interesse in softwareontwikkeling voor Linux/Unix en Real Time Operating Systems.\nEen goede beheersing van de Nederlandse en Engelse taal (minimaal B2-niveau), rijbewijs B en de bereidheid om jezelf continu te ontwikkelen, inclusief het leren toepassen van nieuwe technologieën zoals AI.\nDirect een vast contract.\nEen salaris van € 3.720,- bruto per maand, inclusief mobiliteitsvergoeding van €750,- en 8% vakantiegeld (op basis van 40 uur).\nBij goed functioneren kan je na 11, 19 en 25 maanden een salarisstap maken. Hier kunnen geen rechten aan worden ontleend."
-  },
-  {
-   "id": "691bd5512eed",
-   "source": "magnet-ict",
-   "title": "Junior Embedded Software Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1123084/junior-embedded-software-engineer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Capgemini\nICT\n•\n6.000 medewerkers\nJunior Embedded Software Engineer\nUtrecht\n0 - 3 jaar ervaring\nHBO of WO\n€ 3.720 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 3720.0,
-    "pay_max": 3720.0,
-    "pay_unit": "month",
-    "pay_month_min": 3720,
-    "pay_month_max": 3720,
-    "posting_lang": "nl",
-    "track": "dev",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 3
-   },
-   "agent": {
-    "level": "junior",
-    "dutch": "required",
-    "english": "required",
-    "diploma": "hbo",
-    "contract": "permanent",
-    "remote": "hybrid",
-    "pay_per": "month",
-    "hours_min": 40,
-    "hours_max": 40,
-    "pay_min": 3720,
-    "pay_max": 3720,
-    "experience_years": 0,
-    "schedule": [
-     "flexible"
-    ],
-    "skills": [
-     "C",
-     "C++",
-     "Python",
-     "Linux/Unix",
-     "Agile/Scrum",
-     "object-oriented programming"
-    ],
-    "place": "Utrecht",
-    "diploma_field": "Embedded Systems, Computer Science, ICT or similar technical",
-    "summary": "Entry-level embedded software engineer building C, C++ and Python software for high-tech clients at Capgemini Engineering.",
-    "car": true,
-    "at": "2026-12-06T22:24:45"
-   },
-   "detail_excerpt": "Alle foto’s bekijken Capgemini ICT 6.000 werknemers\n€ 3.720 per maand\nOpleidingsniveau\nTaalvereisten\nEngels (Vloeiend)\nNederlands (Vloeiend)\nErvaring: Junior\nAls grootste Engineering-werkgever van Nederland biedt Capgemini Engineering jou een sterke start van je carrière. Als Junior Embedded Software Engineer werk je vanaf dag één mee aan innovatieve embedded software-oplossi\nEen bachelor- of masteropleiding in Embedded Systems, Computer Science, ICT Technology of een vergelijkbare technische studie.\nKennis van objectgeoriënteerd programmeren en ervaring met C, C++ en Python.\nAantoonbare kennis van en ervaring met het toepassen van AI binnen je vakgebied.\nErvaring met of interesse in softwareontwikkeling voor Linux/Unix en Real Time Operating Systems.\nEen goede beheersing van de Nederlandse en Engelse taal (minimaal B2-niveau), rijbewijs B en de bereidheid om jezelf continu te ontwikkelen, inclusief het leren toepassen van nieuwe technologieën zoals AI.\nDirect een vast contract.\nEen salaris van € 3.720,- bruto per maand, inclusief mobiliteitsvergoeding van €750,- en 8% vakantiegeld (op basis van 40 uur).\nBij goed functioneren kan je na 11, 19 en 25 maanden een salarisstap maken. Hier kunnen geen rechten aan worden ontleend."
-  },
-  {
-   "id": "0c5159a37a12",
-   "source": "magnet-ict",
-   "title": "Senior Databricks Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1123082/senior-databricks-engineer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Capgemini\nICT\n•\n6.000 medewerkers\nSenior Databricks Engineer\nUtrecht\n5 - 25 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 8200.0,
-    "pay_max": 8200.0,
-    "pay_unit": "month",
-    "pay_month_min": 8200,
-    "pay_month_max": 8200,
-    "posting_lang": "nl",
-    "track": "dev",
-    "shifts": true,
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ],
-    "senior": true,
-    "exp_years": 5
-   },
-   "agent": {
-    "level": "senior",
-    "dutch": "required",
-    "diploma": "hbo",
-    "contract": "permanent",
-    "remote": "hybrid",
-    "pay_per": "month",
-    "hours_min": 32,
-    "hours_max": 40,
-    "pay_max": 8200,
-    "experience_years": 5,
-    "skills": [
-     "Databricks",
-     "Apache Spark",
-     "Delta Lake",
-     "Python",
-     "SQL",
-     "MLflow"
-    ],
-    "place": "Utrecht",
-    "summary": "Senior Databricks engineer building scalable Lakehouse data pipelines and platforms for Sogeti (Capgemini Group) clients, with coaching of junior and medior colleagues.",
-    "at": "2026-12-06T22:24:45"
-   },
-   "detail_excerpt": "Alle foto’s bekijken Capgemini ICT 6.000 werknemers\nOpleidingsniveau\nHBO of WO bachelor\nNederlands (Vloeiend)\nSenior Databricks Engineer — Bouw Lakehouse-platformen bij toonaangevende organisaties door heel Nederland, met een beloningsbudget tot € 8.200 bruto per maand, onbeperkte opleidingsmogelijkheden en ruimte voor jouw rol \nAls Senior Databricks Engineer bij Sogeti zet je complexe datastromen om in schaalbare, veilige en betrouwbare oplossingen waar BI, analytics en AI direct mee verder kunnen. Je werkt bij klanten in onder meer energie, fi\nSalaris: een vast contract van 32, 36 of 40 uur met een beloningsbudget van [ondergrens senior] tot € 8.200 bruto per maand, afhankelijk van ervaring en certificeringen, inclusief vakantiegeld en mobiliteitsvergoeding\nGroei en certificeringen: een sterk inhouse L&D-programma en onbeperkte opleidingsmogelijkheden\nFlexibiliteit: hybride werken of parttime, afgestemd op jouw situatie\nGezondheid en duurzaamheid\nInitiatieven voor mentale en fysieke gezondheid, zoals OpenUp (laagdrempelig en vertrouwelijk toegang tot een psycholoog via chat, telefoon of video, plus webinars en trainingen om je mentale welzijn op peil te houden.),\nEen duurzaamheidsbudget en flexregelingen\nJouw talenten en ervaring"
-  },
-  {
-   "id": "f92042d1d1a3",
-   "source": "magnet-ict",
-   "title": "Agentic Cloud Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1123081/agentic-cloud-engineer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Capgemini\nICT\n•\n6.000 medewerkers\nAgentic Cloud Engineer\nUtrecht\n2 - 5 jaar ervaring\nHBO of WO\nLiken\nSolliciteren",
-   "hints": {
-    "hours": 40,
+    "pay_month_min": 3323,
+    "pay_month_max": 3323,
+    "hours": 34,
     "posting_lang": "nl",
     "track": "dev",
     "shifts": true,
     "edu": [
      "hbo",
      "wo"
-    ],
-    "exp_years": 5
-   },
-   "agent": {
-    "level": "medior",
-    "dutch": "required",
-    "diploma": "hbo",
-    "contract": "permanent",
-    "remote": "hybrid",
-    "hours_min": 40,
-    "hours_max": 40,
-    "experience_years": 2,
-    "skills": [
-     "Microsoft Azure",
-     "Terraform",
-     "Bicep",
-     "CI/CD pipelines",
-     "Kubernetes (AKS)",
-     "Python"
-    ],
-    "place": "Utrecht",
-    "summary": "Cloud engineer building secure Azure environments where AI agents assist with infrastructure design, code generation and deployment validation, at Capgemini (Sogeti) in Utrecht.",
-    "at": "2026-12-06T22:24:45"
-   },
-   "detail_excerpt": "Alle foto’s bekijken Capgemini ICT 6.000 werknemers\nOpleidingsniveau\nNederlands (Vloeiend)\nBen jij een innovatieve Cloud Engineer die verder kijkt dan traditionele automatisering? Bij Sogeti werk je aan de volgende generatie cloudplatformen, waarin AI-agents helpen bij het ontwerpen, implementeren en beheren v\nExperienced Professionals\nJe werkt aan Azure Landing Zones, Infrastructure as Code (Terraform/Bicep), CI/CD-pipelines en Kubernetes (AKS). Daarnaast ontwikkel je oplossingen waarbij AI-agents cloudarchitecturen helpen ontwerpen, infrastructuurcod\nJe hebt HBO/WO werk- en denkniveau en ervaring met Microsoft Azure.\nJe hebt ervaring met Infrastructure as Code, bijvoorbeeld Terraform of Bicep, en het automatiseren van infrastructuur via CI/CD-pipelines.\nJe hebt ervaring met scripting en development, bijvoorbeeld Python, PowerShell of TypeScript.\nJe hebt ervaring met of een sterke interesse in Generative AI, Large Language Models (LLMs) en Agentic AI.\nCertificeringen zoals AZ-104, AZ-305 of AZ-500 zijn een sterke pré. Praktische ervaring met Cloud en AI, bijvoorbeeld via eigen projecten of GitHub-repositories, waarderen we minstens zo veel.\nEen dienstverband van 40 uur per week, met flexibele mogelijkheden om parttime te werken."
-  },
-  {
-   "id": "229aeef764d0",
-   "source": "magnet-ict",
-   "title": "Technisch Applicatiebeheerder Infor LN",
-   "url": "https://magnet.me/nl-NL/vacature/1123060/technisch-applicatiebeheerder-infor-ln",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "VDL Groep\nIndustrie\n•\n14.000 medewerkers\nTechnisch Applicatiebeheerder Infor LN\nAlmelo\n5 - 25 jaar ervaring\nHBO\n€ 5.000 - € 6.500 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 5000.0,
-    "pay_max": 6500.0,
-    "pay_unit": "month",
-    "pay_month_min": 5000,
-    "pay_month_max": 6500,
-    "posting_lang": "nl",
-    "track": "dev",
-    "shifts": true,
-    "edu": [
-     "hbo"
-    ],
-    "exp_years": 5
-   },
-   "agent": {
-    "level": "senior",
-    "dutch": "required",
-    "english": "required",
-    "diploma": "hbo",
-    "contract": "permanent",
-    "remote": "onsite",
-    "pay_per": "month",
-    "hours_min": 40,
-    "hours_max": 40,
-    "pay_min": 5000,
-    "pay_max": 6500,
-    "experience_years": 5,
-    "skills": [
-     "Infor LN",
-     "ERP systems",
-     "technical application management",
-     "integrations",
-     "data migrations"
-    ],
-    "place": "Almelo",
-    "summary": "Technical application manager for the Infor LN ERP landscape at VDL ETG, covering cloud operations, integrations and projects, based at Eindhoven HQ with travel to Almelo.",
-    "at": "2026-12-06T22:24:45"
-   },
-   "detail_excerpt": "Alle foto’s bekijken VDL Groep Industrie 14.000 werknemers\n€ 5.000 - € 6.500 per maand\nOpleidingsniveau\nTaalvereisten\nEngels (Vloeiend)\nNederlands (Vloeiend)\nHbo-werk- en denkniveau met minimaal 5 jaar ervaring in technisch applicatiebeheer.\nErvaring met ERP-systemen; kennis van Infor LN, ION en Report Designer is een pré.\nGoede beheersing van de Nederlandse en Engelse taal.\nEen salaris tussen € 5.000,- en € 6.500,- bruto per maand op basis van een fulltime dienstverband.\nSamen werken we aan oplossingen voor de werelden Hightech, Mobility, Energy, Infratech en Foodtech. Onze missie: met technologie de toekomst beter, slimmer én duurzamer maken. Werk jij met ons mee?"
-  },
-  {
-   "id": "2ae30d52f5b2",
-   "source": "magnet-ict",
-   "title": "Technisch Applicatiebeheerder Infor LN",
-   "url": "https://magnet.me/nl-NL/vacature/1123059/technisch-applicatiebeheerder-infor-ln",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "VDL Groep\nIndustrie\n•\n14.000 medewerkers\nTechnisch Applicatiebeheerder Infor LN\nEindhoven\n5 - 25 jaar ervaring\nHBO\n€ 5.000 - € 6.500 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 5000.0,
-    "pay_max": 6500.0,
-    "pay_unit": "month",
-    "pay_month_min": 5000,
-    "pay_month_max": 6500,
-    "posting_lang": "nl",
-    "track": "dev",
-    "shifts": true,
-    "edu": [
-     "hbo"
-    ],
-    "exp_years": 5
-   },
-   "agent": {
-    "level": "senior",
-    "dutch": "required",
-    "english": "required",
-    "diploma": "hbo",
-    "contract": "permanent",
-    "remote": "onsite",
-    "pay_per": "month",
-    "hours_min": 40,
-    "hours_max": 40,
-    "pay_min": 5000,
-    "pay_max": 6500,
-    "experience_years": 5,
-    "skills": [
-     "Infor LN",
-     "technical application management",
-     "ERP systems"
-    ],
-    "place": "Eindhoven",
-    "summary": "Technical application manager for Infor LN ERP at VDL ETG in Eindhoven, covering system management, integrations and migrations.",
-    "at": "2026-12-06T22:24:45"
-   },
-   "detail_excerpt": "Alle foto’s bekijken VDL Groep Industrie 14.000 werknemers\n€ 5.000 - € 6.500 per maand\nOpleidingsniveau\nTaalvereisten\nEngels (Vloeiend)\nNederlands (Vloeiend)\nHbo-werk- en denkniveau met minimaal 5 jaar ervaring in technisch applicatiebeheer.\nErvaring met ERP-systemen; kennis van Infor LN, ION en Report Designer is een pré.\nGoede beheersing van de Nederlandse en Engelse taal.\nEen salaris tussen € 5.000,- en € 6.500,- bruto per maand op basis van een fulltime dienstverband.\nSamen werken we aan oplossingen voor de werelden Hightech, Mobility, Energy, Infratech en Foodtech. Onze missie: met technologie de toekomst beter, slimmer én duurzamer maken. Werk jij met ons mee?"
-  },
-  {
-   "id": "b1473430dd24",
-   "source": "magnet-ict",
-   "title": "Applicatiebeheerder",
-   "url": "https://magnet.me/nl-NL/vacature/1123054/applicatiebeheerder",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "VDL Groep\nIndustrie\n•\n14.000 medewerkers\nApplicatiebeheerder\nDirksland\n0 - 2 jaar ervaring\nHBO\n€ 3.489 - € 4.130 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 3489.0,
-    "pay_max": 4130.0,
-    "pay_unit": "month",
-    "pay_month_min": 3489,
-    "pay_month_max": 4130,
-    "posting_lang": "nl",
-    "track": "?",
-    "shifts": true,
-    "edu": [
-     "bachelor",
-     "hbo"
     ],
     "exp_years": 2
    },
-   "agent": {
-    "level": "junior",
-    "dutch": "required",
-    "english": "required",
-    "diploma": "hbo",
-    "contract": "permanent",
-    "pay_per": "month",
-    "hours_min": 40,
-    "hours_max": 40,
-    "pay_min": 3489,
-    "pay_max": 4130,
-    "experience_years": 0,
-    "skills": [
-     "ERP or MES basic knowledge",
-     "SQL",
-     "scripting",
-     "PowerShell",
-     "production IT interest"
-    ],
-    "place": "Dirksland",
-    "summary": "Application administrator supporting ERP and MES systems at VDL TBP Electronics in Dirksland, for HBO starters welcome.",
-    "at": "2026-12-06T22:24:45"
-   },
-   "detail_excerpt": "Alle foto’s bekijken VDL Groep Industrie 14.000 werknemers\n€ 3.489 - € 4.130 per maand\nOpleidingsniveau\nTaalvereisten\nEngels (Vloeiend)\nNederlands (Vloeiend)\nBachelor (HBO)\nJe combineert jouw technische kennis met inzicht in onze productieprocessen. Je werkt aan changes en projecten, ondersteunt bij implementaties en vertaalt gebruikersbehoeften naar concrete verbeteringen in onze applicati\nHBO werk- en denkniveau (HBO-starters zijn welkom)\nGoede beheersing van Nederlands en Engels\nSalaris tussen de €3489 en €4130\nSamen werken we aan oplossingen voor de werelden Hightech, Mobility, Energy, Infratech en Foodtech. Onze missie: met technologie de toekomst beter, slimmer én duurzamer maken. Werk jij met ons mee?"
+   "detail_excerpt": "Alle foto’s bekijken Achmea Verzekeringen 13.000 werknemers\n€ 3.323 per maand\nOpleidingsniveau\nNederlands (Vloeiend)\nAls grootste verzekeraar van Nederland zijn we continu in beweging. Niet alleen voor onze klanten, maar ook voor jou. In ons IT Management Traineeship krijg je de ruimte om jezelf te ontwikkelen, je talent te ontdekken e\nAls scrummaster begeleid je agile teams en stimuleer je de samenwerking tussen de business en IT of tussen verschillende IT-onderdelen.\nJe verdiept je in een IT-technologie of strategisch vraagstuk en vertaalt jouw inzichten naar nieuw beleid of nieuwe werkwijzen.\nJe doet managementervaring op als operationeel manager van een van onze IT-teams.\n“De variatie is het mooie aan het Traineeship. Je leert in 2 jaar meerdere bedrijfsonderdelen, leert veel mensen kennen en ziet veel van Achmea. Hierdoor doe je ook snel veel werkervaring op. Je werkt aan je vakmanschap \nWil jij verzekerd zijn van een plekje in het IT Management Traineeship per maart 2027? We beseffen ons dat de startdatum nog wat maanden op zich laat wachten. Dit maakt dat we een ‘overbruggingsopdracht' mogelijk maken t\nWe zoeken talent met een wo werk- en denkniveau die zich herkent in het volgende:"
   },
   {
-   "id": "5b323188b58c",
-   "source": "magnet-ict",
-   "title": "Financieel Consultant Infor LN",
-   "url": "https://magnet.me/nl-NL/vacature/1123041/financieel-consultant-infor-ln",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "VDL Groep\nIndustrie\n•\n14.000 medewerkers\nFinancieel Consultant Infor LN\nAlmelo\n5 - 10 jaar ervaring\nHBO of WO\n€ 5.000 - € 7.000 per maand\nLiken\nSolliciteren",
+   "id": "e22e09d84b51",
+   "source": "magnet-traineeships",
+   "title": "IT Management Trainee",
+   "url": "https://magnet.me/nl-NL/vacature/1123178/it-management-trainee",
+   "first_seen": "2026-12-07T05:25:22+00:00",
+   "card": "IT Management Trainee\nTilburg\nTraineeship\nPart-time\n0 - 2 jaar ervaring\nHBO of WO\nStart 1 mrt.\n€ 3.323 per maand\nLiken\nSolliciteren",
    "hints": {
-    "pay_min": 5000.0,
-    "pay_max": 7000.0,
+    "pay_min": 3323.0,
+    "pay_max": 3323.0,
     "pay_unit": "month",
-    "pay_month_min": 5000,
-    "pay_month_max": 7000,
-    "track": "?",
-    "edu": [
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 10
-   }
-  },
-  {
-   "id": "c6334a0e364c",
-   "source": "magnet-ict",
-   "title": "Financieel Consultant Infor LN",
-   "url": "https://magnet.me/nl-NL/vacature/1123040/financieel-consultant-infor-ln",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "VDL Groep\nIndustrie\n•\n14.000 medewerkers\nFinancieel Consultant Infor LN\nEindhoven\n5 - 10 jaar ervaring\nHBO of WO\n€ 5.000 - € 7.000 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 5000.0,
-    "pay_max": 7000.0,
-    "pay_unit": "month",
-    "pay_month_min": 5000,
-    "pay_month_max": 7000,
-    "track": "?",
-    "edu": [
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 10
-   }
-  },
-  {
-   "id": "e340e3eb3abf",
-   "source": "magnet-ict",
-   "title": "Network Security Specialist",
-   "url": "https://magnet.me/nl-NL/vacature/1122982/network-security-specialist",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Liberty Global\nTelecom\n•\n20.000 medewerkers\nNetwork Security Specialist\nAmsterdam\n5 - 10 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
-   "hints": {
-    "track": "?",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 10
-   }
-  },
-  {
-   "id": "4b1bbdfdb28a",
-   "source": "magnet-ict",
-   "title": "Informatiemanager",
-   "url": "https://magnet.me/nl-NL/vacature/1122980/informatiemanager",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "ZonMw\nZorg & Welzijn\n•\n916 medewerkers\nInformatiemanager\nDen Haag\n5 - 25 jaar ervaring\nWO master\n€ 5.354 - € 7.957 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 5354.0,
-    "pay_max": 7957.0,
-    "pay_unit": "month",
-    "pay_month_min": 5354,
-    "pay_month_max": 7957,
-    "track": "?",
-    "edu": [
-     "master",
-     "wo"
-    ]
-   }
-  },
-  {
-   "id": "e2aaaa10bdc6",
-   "source": "magnet-ict",
-   "title": "Senior Frontend Engineer (Full Stack)",
-   "url": "https://magnet.me/nl-NL/vacature/1122979/senior-frontend-engineer--full-stack-",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Senior Frontend Engineer (Full Stack)\nAlmere\n5 - 25 jaar ervaring\nHBO of WO bachelor\n€ 5.300 - € 6.300 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 5300.0,
-    "pay_max": 6300.0,
-    "pay_unit": "month",
-    "pay_month_min": 5300,
-    "pay_month_max": 6300,
-    "track": "dev",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ],
-    "senior": true
-   }
-  },
-  {
-   "id": "fe4441c1e8ac",
-   "source": "magnet-ict",
-   "title": "Pricing Data Analist",
-   "url": "https://magnet.me/nl-NL/vacature/1122977/pricing-data-analist",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Eneco\nEnergie\n•\n3.000 medewerkers\nPricing Data Analist\nRotterdam\n2 - 10 jaar ervaring\nHBO of WO bachelor\n€ 71.000 - € 100.000 per jaar\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 71000.0,
-    "pay_max": 100000.0,
-    "pay_unit": "year",
-    "pay_month_min": 5478,
-    "pay_month_max": 7716,
-    "track": "dev",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 10
-   }
-  },
-  {
-   "id": "ce56647dbe43",
-   "source": "magnet-ict",
-   "title": "Senior Engineer Infrastructure Platforms",
-   "url": "https://magnet.me/nl-NL/vacature/1122976/senior-engineer-infrastructure-platforms",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Senior Engineer Infrastructure Platforms\nRotterdam\n5 - 25 jaar ervaring\nWO master\n€ 75.000 - € 93.000 per jaar\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 75000.0,
-    "pay_max": 93000.0,
-    "pay_unit": "year",
-    "pay_month_min": 5787,
-    "pay_month_max": 7176,
-    "track": "?",
-    "edu": [
-     "master",
-     "wo"
-    ],
-    "senior": true
-   }
-  },
-  {
-   "id": "ffd488fa2c29",
-   "source": "magnet-ict",
-   "title": "Data Analyst B2B",
-   "url": "https://magnet.me/nl-NL/vacature/1122974/data-analyst-b2b",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Eneco\nEnergie\n•\n3.000 medewerkers\nData Analyst B2B\nRotterdam\n3 - 25 jaar ervaring\nHBO of WO\n€ 83.000 - € 117.000 per jaar\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 83000.0,
-    "pay_max": 117000.0,
-    "pay_unit": "year",
-    "pay_month_min": 6404,
-    "pay_month_max": 9028,
-    "track": "dev",
-    "edu": [
-     "hbo",
-     "wo"
-    ]
-   }
-  },
-  {
-   "id": "4cb722a063c8",
-   "source": "magnet-ict",
-   "title": "SAP EAM Consultant",
-   "url": "https://magnet.me/nl-NL/vacature/1122973/sap-eam-consultant",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Eneco\nEnergie\n•\n3.000 medewerkers\nSAP EAM Consultant\nRotterdam\n5 - 25 jaar ervaring\nHBO of WO bachelor\n€ 60.000 - € 81.000 per jaar\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 60000.0,
-    "pay_max": 81000.0,
-    "pay_unit": "year",
-    "pay_month_min": 4630,
-    "pay_month_max": 6250,
-    "track": "?",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ]
-   }
-  },
-  {
-   "id": "dceea12991fe",
-   "source": "magnet-ict",
-   "title": "Tech Security Operations Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1122937/tech-security-operations-engineer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Coolblue\nRetail\n•\n6.000 medewerkers\nTech Security Operations Engineer\nRotterdam\n1 - 2 jaar ervaring\nHBO\nLiken\nSolliciteren",
-   "hints": {
-    "track": "?",
-    "edu": [
-     "hbo"
-    ],
-    "exp_years": 2
-   }
-  },
-  {
-   "id": "acfb7da747df",
-   "source": "magnet-ict",
-   "title": "TISO",
-   "url": "https://magnet.me/nl-NL/vacature/1122920/tiso",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Ormer ICT\nICT\n•\n250 medewerkers\nTISO\nAlphen aan den Rijn\n2 - 5 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
-   "hints": {
-    "track": "?",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 5
-   }
-  },
-  {
-   "id": "11933ed0165a",
-   "source": "magnet-ict",
-   "title": "Datawarehouse BI-Specialist",
-   "url": "https://magnet.me/nl-NL/vacature/1122919/datawarehouse-bi-specialist",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Ormer ICT\nICT\n•\n250 medewerkers\nDatawarehouse BI-Specialist\nSchiedam\n2 - 25 jaar ervaring\nHBO of WO\n€ 3.800 - € 5.500 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 3800.0,
-    "pay_max": 5500.0,
-    "pay_unit": "month",
-    "pay_month_min": 3800,
-    "pay_month_max": 5500,
-    "track": "?",
-    "edu": [
-     "hbo",
-     "wo"
-    ]
-   }
-  },
-  {
-   "id": "e1728bc0baa6",
-   "source": "magnet-ict",
-   "title": "Lead Datacenter & Workplace Engineer OT omgeving",
-   "url": "https://magnet.me/nl-NL/vacature/1122917/lead-datacenter---workplace-engineer-ot-omgeving",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Lead Datacenter & Workplace Engineer OT omgeving\nDeadline binnen 1 dag\nSchiedam\n5 - 25 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
-   "hints": {
-    "track": "?",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ]
-   }
-  },
-  {
-   "id": "200a79790a27",
-   "source": "magnet-ict",
-   "title": "RedHat Linux Beheerder",
-   "url": "https://magnet.me/nl-NL/vacature/1122916/redhat-linux-beheerder",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "RedHat Linux Beheerder\nDeadline binnen 1 dag\nDen Haag\n3 - 25 jaar ervaring\nHBO of WO bachelor\nStart 4 jan.\nLiken\nSolliciteren",
-   "hints": {
-    "track": "?",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ]
-   }
-  },
-  {
-   "id": "4a492437b50e",
-   "source": "magnet-ict",
-   "title": "Security Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1122914/security-engineer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Ormer ICT\nICT\n•\n250 medewerkers\nSecurity Engineer\nDeadline binnen 1 dag\nZwolle\n2 - 10 jaar ervaring\nHBO\nStart 21 dec.\nLiken\nSolliciteren",
-   "hints": {
-    "track": "?",
-    "edu": [
-     "hbo"
-    ],
-    "exp_years": 10
-   }
-  },
-  {
-   "id": "1f903a5bc50d",
-   "source": "magnet-ict",
-   "title": "Functioneel Beheerder Security",
-   "url": "https://magnet.me/nl-NL/vacature/1122913/functioneel-beheerder-security",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Ormer ICT\nICT\n•\n250 medewerkers\nFunctioneel Beheerder Security\nSchiedam\n2 - 5 jaar ervaring\nHBO\nStart 1 feb.\nLiken\nSolliciteren",
-   "hints": {
-    "track": "?",
-    "edu": [
-     "hbo"
-    ],
-    "exp_years": 5
-   }
-  },
-  {
-   "id": "554ac782b64f",
-   "source": "magnet-ict",
-   "title": "Senior Developer",
-   "url": "https://magnet.me/nl-NL/vacature/1122912/senior-developer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Ormer ICT\nICT\n•\n250 medewerkers\nSenior Developer\nWoerden\n5 - 25 jaar ervaring\nHBO\nLiken\nSolliciteren",
-   "hints": {
-    "track": "dev",
-    "edu": [
-     "hbo"
-    ],
-    "senior": true
-   }
-  },
-  {
-   "id": "51fde88cdaf3",
-   "source": "magnet-ict",
-   "title": "Informatiemanager (hybride)",
-   "url": "https://magnet.me/nl-NL/vacature/1122826/informatiemanager--hybride-",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Mobilee\nManagement Consulting\n•\n50 medewerkers\nInformatiemanager (hybride)\nUtrecht\n2 - 5 jaar ervaring\nHBO of WO\n€ 4.500 - € 6.500 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 4500.0,
-    "pay_max": 6500.0,
-    "pay_unit": "month",
-    "pay_month_min": 4500,
-    "pay_month_max": 6500,
-    "track": "?",
-    "edu": [
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 5
-   }
-  },
-  {
-   "id": "cfb04724ee6d",
-   "source": "magnet-ict",
-   "title": "Data Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1122817/data-engineer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "HVEG Fashion Group\nOverig\n•\n200 medewerkers\nData Engineer\nLeusden\n0 - 4 jaar ervaring\nHBO of WO bachelor\n€ 3.600 - € 4.400 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 3600.0,
-    "pay_max": 4400.0,
-    "pay_unit": "month",
-    "pay_month_min": 3600,
-    "pay_month_max": 4400,
-    "track": "dev",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 4
-   }
-  },
-  {
-   "id": "0cbe517eb50f",
-   "source": "magnet-ict",
-   "title": "Technical Business Analyst - Salesforce",
-   "url": "https://magnet.me/nl-NL/vacature/1122792/technical-business-analyst---salesforce",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Technical Business Analyst - Salesforce\nLeiden\n2 - 5 jaar ervaring\nHBO of WO bachelor\n€ 4.166 - € 4.800 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 4166.0,
-    "pay_max": 4800.0,
-    "pay_unit": "month",
-    "pay_month_min": 4166,
-    "pay_month_max": 4800,
-    "track": "?",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 5
-   }
-  },
-  {
-   "id": "cb69d73af6be",
-   "source": "magnet-ict",
-   "title": "Technical Business Analyst - Salesforce",
-   "url": "https://magnet.me/nl-NL/vacature/1122791/technical-business-analyst---salesforce",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Technical Business Analyst - Salesforce\nLeiden\n2 - 5 jaar ervaring\nHBO of WO bachelor\n€ 4.166 - € 4.800 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 4166.0,
-    "pay_max": 4800.0,
-    "pay_unit": "month",
-    "pay_month_min": 4166,
-    "pay_month_max": 4800,
-    "track": "?",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 5
-   }
-  },
-  {
-   "id": "253c8fcf0816",
-   "source": "magnet-ict",
-   "title": "Testautomation Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1122790/testautomation-engineer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Heeyoo\nICT\n•\n150 medewerkers\nTestautomation Engineer\nVeldhoven\n2 - 10 jaar ervaring\nHBO of WO\n€ 4.000 - € 6.000 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 4000.0,
-    "pay_max": 6000.0,
-    "pay_unit": "month",
-    "pay_month_min": 4000,
-    "pay_month_max": 6000,
-    "track": "dev",
-    "edu": [
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 10
-   }
-  },
-  {
-   "id": "b031c63247b2",
-   "source": "magnet-ict",
-   "title": "Testautomation Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1122789/testautomation-engineer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Heeyoo\nICT\n•\n150 medewerkers\nTestautomation Engineer\nAssen\n3 - 25 jaar ervaring\nHBO of WO\n€ 4.000 - € 6.000 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 4000.0,
-    "pay_max": 6000.0,
-    "pay_unit": "month",
-    "pay_month_min": 4000,
-    "pay_month_max": 6000,
-    "track": "dev",
-    "edu": [
-     "hbo",
-     "wo"
-    ]
-   }
-  },
-  {
-   "id": "6e625b22f021",
-   "source": "magnet-ict",
-   "title": "Testautomation Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1122788/testautomation-engineer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Heeyoo\nICT\n•\n150 medewerkers\nTestautomation Engineer\nHoogeveen\n3 - 25 jaar ervaring\nHBO of WO\n€ 4.000 - € 6.000 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 4000.0,
-    "pay_max": 6000.0,
-    "pay_unit": "month",
-    "pay_month_min": 4000,
-    "pay_month_max": 6000,
-    "track": "dev",
-    "edu": [
-     "hbo",
-     "wo"
-    ]
-   }
-  },
-  {
-   "id": "0bf73e8b761e",
-   "source": "magnet-ict",
-   "title": "Testautomation Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1122787/testautomation-engineer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Heeyoo\nICT\n•\n150 medewerkers\nTestautomation Engineer\nNL\n3 - 25 jaar ervaring\nHBO of WO\n€ 4.000 - € 6.000 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 4000.0,
-    "pay_max": 6000.0,
-    "pay_unit": "month",
-    "pay_month_min": 4000,
-    "pay_month_max": 6000,
-    "track": "dev",
-    "edu": [
-     "hbo",
-     "wo"
-    ]
-   }
-  },
-  {
-   "id": "42bfb584bf8e",
-   "source": "magnet-ict",
-   "title": "Testautomation Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1122786/testautomation-engineer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Heeyoo\nICT\n•\n150 medewerkers\nTestautomation Engineer\nLeeuwarden\n3 - 25 jaar ervaring\nHBO of WO\n€ 4.000 - € 6.000 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 4000.0,
-    "pay_max": 6000.0,
-    "pay_unit": "month",
-    "pay_month_min": 4000,
-    "pay_month_max": 6000,
-    "track": "dev",
-    "edu": [
-     "hbo",
-     "wo"
-    ]
-   }
-  },
-  {
-   "id": "690aa03b10f3",
-   "source": "magnet-ict",
-   "title": "Testautomation Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1122785/testautomation-engineer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Heeyoo\nICT\n•\n150 medewerkers\nTestautomation Engineer\nGroningen\n3 - 25 jaar ervaring\nHBO of WO\n€ 4.000 - € 6.000 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 4000.0,
-    "pay_max": 6000.0,
-    "pay_unit": "month",
-    "pay_month_min": 4000,
-    "pay_month_max": 6000,
-    "track": "dev",
-    "edu": [
-     "hbo",
-     "wo"
-    ]
-   }
-  },
-  {
-   "id": "ab31cefb0de4",
-   "source": "magnet-ict",
-   "title": "Testautomation Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1122784/testautomation-engineer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Heeyoo\nICT\n•\n150 medewerkers\nTestautomation Engineer\nHilversum\n3 - 25 jaar ervaring\nHBO of WO\n€ 4.000 - € 6.000 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 4000.0,
-    "pay_max": 6000.0,
-    "pay_unit": "month",
-    "pay_month_min": 4000,
-    "pay_month_max": 6000,
-    "track": "dev",
-    "edu": [
-     "hbo",
-     "wo"
-    ]
-   }
-  },
-  {
-   "id": "a73f1f3c5eb2",
-   "source": "magnet-ict",
-   "title": "Testautomation Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1122783/testautomation-engineer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Heeyoo\nICT\n•\n150 medewerkers\nTestautomation Engineer\nUtrecht\n3 - 25 jaar ervaring\nHBO of WO\n€ 4.000 - € 6.000 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 4000.0,
-    "pay_max": 6000.0,
-    "pay_unit": "month",
-    "pay_month_min": 4000,
-    "pay_month_max": 6000,
-    "track": "dev",
-    "edu": [
-     "hbo",
-     "wo"
-    ]
-   }
-  },
-  {
-   "id": "500978f7cf23",
-   "source": "magnet-ict",
-   "title": "Testautomation Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1122782/testautomation-engineer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Heeyoo\nICT\n•\n150 medewerkers\nTestautomation Engineer\nAmersfoort\n3 - 25 jaar ervaring\nHBO of WO\n€ 4.000 - € 6.000 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 4000.0,
-    "pay_max": 6000.0,
-    "pay_unit": "month",
-    "pay_month_min": 4000,
-    "pay_month_max": 6000,
+    "pay_month_min": 3323,
+    "pay_month_max": 3323,
+    "hours": 34,
+    "posting_lang": "nl",
     "track": "dev",
     "shifts": true,
     "edu": [
      "hbo",
      "wo"
-    ]
-   }
-  },
-  {
-   "id": "be6497a70cfe",
-   "source": "magnet-ict",
-   "title": "Testautomation Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1122781/testautomation-engineer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Heeyoo\nICT\n•\n150 medewerkers\nTestautomation Engineer\nZoetermeer\n3 - 25 jaar ervaring\nHBO of WO\n€ 4.000 - € 6.000 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 4000.0,
-    "pay_max": 6000.0,
-    "pay_unit": "month",
-    "pay_month_min": 4000,
-    "pay_month_max": 6000,
-    "track": "dev",
-    "edu": [
-     "hbo",
-     "wo"
-    ]
-   }
-  },
-  {
-   "id": "3907db625c95",
-   "source": "magnet-ict",
-   "title": "Functioneel Beheer SAP SD/MM",
-   "url": "https://magnet.me/nl-NL/vacature/1122770/functioneel-beheer-sap-sd-mm",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Aiden\nICT\n•\n340 medewerkers\nFunctioneel Beheer SAP SD/MM\nUtrecht\n2 - 5 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
-   "hints": {
-    "track": "?",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
     ],
-    "exp_years": 5
-   }
-  },
-  {
-   "id": "e24581cc543d",
-   "source": "magnet-ict",
-   "title": "MLOPS/Data engineer at ASML",
-   "url": "https://magnet.me/nl-NL/vacature/1122767/mlops-data-engineer-at-asml",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Xccelerated\nICT\n•\n30 medewerkers\nMLOPS/Data engineer at ASML\nVeldhoven\n2 - 5 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
-   "hints": {
-    "track": "dev",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 5
-   }
-  },
-  {
-   "id": "9105e1f18667",
-   "source": "magnet-ict",
-   "title": "Analytics engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1122766/analytics-engineer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Xccelerated\nICT\n•\n30 medewerkers\nAnalytics engineer\nAmsterdam\n3 - 5 jaar ervaring\nHBO of WO\nLiken\nSolliciteren",
-   "hints": {
-    "track": "?",
-    "edu": [
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 5
-   }
-  },
-  {
-   "id": "372780c04496",
-   "source": "magnet-ict",
-   "title": "Data (Platform) Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1122763/data--platform--engineer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Xccelerated\nICT\n•\n30 medewerkers\nData (Platform) Engineer\nAmsterdam\n1 - 4 jaar ervaring\nHBO of WO\nLiken\nSolliciteren",
-   "hints": {
-    "track": "?",
-    "edu": [
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 4
-   }
-  },
-  {
-   "id": "3413a353d552",
-   "source": "magnet-ict",
-   "title": "Data Engineering open position",
-   "url": "https://magnet.me/nl-NL/vacature/1122762/data-engineering-open-position",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Xccelerated\nICT\n•\n30 medewerkers\nData Engineering open position\nAmsterdam\n2 - 5 jaar ervaring\nHBO of WO\nLiken\nSolliciteren",
-   "hints": {
-    "track": "dev",
-    "edu": [
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 5
-   }
-  },
-  {
-   "id": "133293f5276b",
-   "source": "magnet-ict",
-   "title": "Cloud Development open position",
-   "url": "https://magnet.me/nl-NL/vacature/1122761/cloud-development-open-position",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Xccelerated\nICT\n•\n30 medewerkers\nCloud Development open position\nAmsterdam\n2 - 5 jaar ervaring\nHBO of WO\nLiken\nSolliciteren",
-   "hints": {
-    "track": "dev",
-    "edu": [
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 5
-   }
-  },
-  {
-   "id": "3840425e7048",
-   "source": "magnet-ict",
-   "title": "AWS Cloud Engineering",
-   "url": "https://magnet.me/nl-NL/vacature/1122759/aws-cloud-engineering",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Xccelerated\nICT\n•\n30 medewerkers\nAWS Cloud Engineering\nAmsterdam\n3 - 5 jaar ervaring\nHBO of WO\nLiken\nSolliciteren",
-   "hints": {
-    "track": "dev",
-    "edu": [
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 5
-   }
-  },
-  {
-   "id": "2ce8f85069f7",
-   "source": "magnet-ict",
-   "title": "AI Engineer at Superpower Hub",
-   "url": "https://magnet.me/nl-NL/vacature/1122744/ai-engineer-at-superpower-hub",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Builders\nVenture capital & Private equity\n•\n15 medewerkers\nAI Engineer at Superpower Hub\nAmsterdam\n2 - 5 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
-   "hints": {
-    "track": "?",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 5
-   }
-  },
-  {
-   "id": "0bc22816c428",
-   "source": "magnet-ict",
-   "title": "IT Architect",
-   "url": "https://magnet.me/nl-NL/vacature/1122726/it-architect",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Kruitbosch\nOverig\n•\n230 medewerkers\nIT Architect\nZwolle\n2 - 5 jaar ervaring\nHBO of WO bachelor\n€ 4.664 - € 6.556 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 4664.0,
-    "pay_max": 6556.0,
-    "pay_unit": "month",
-    "pay_month_min": 4664,
-    "pay_month_max": 6556,
-    "track": "?",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ],
-    "senior": true,
-    "exp_years": 5
-   }
-  },
-  {
-   "id": "e6bb129f0a61",
-   "source": "magnet-ict",
-   "title": "Developer",
-   "url": "https://magnet.me/nl-NL/vacature/1122724/developer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "GO Company\nManagement Consulting\n•\n20 medewerkers\nDeveloper\nWoerden\n2 - 5 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
-   "hints": {
-    "track": "dev",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 5
-   }
-  },
-  {
-   "id": "1bea973016ee",
-   "source": "magnet-ict",
-   "title": "Frontend Developer Intelligent Systems",
-   "url": "https://magnet.me/nl-NL/vacature/1122710/frontend-developer-intelligent-systems",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Knowledge Values\nICT\n•\n18 medewerkers\nFrontend Developer Intelligent Systems\nAmsterdam\n3 - 25 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
-   "hints": {
-    "track": "dev",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ]
-   }
-  },
-  {
-   "id": "fd7a943a8a7b",
-   "source": "magnet-ict",
-   "title": "Cloud System Administrator",
-   "url": "https://magnet.me/nl-NL/vacature/1122707/cloud-system-administrator",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Knowledge Values\nICT\n•\n18 medewerkers\nCloud System Administrator\nAmsterdam\n3 - 25 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
-   "hints": {
-    "track": "dev",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ]
-   }
-  },
-  {
-   "id": "6fdcc9d7918e",
-   "source": "magnet-ict",
-   "title": "Java Developer",
-   "url": "https://magnet.me/nl-NL/vacature/1122705/java-developer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Knowledge Values\nICT\n•\n18 medewerkers\nJava Developer\nAmsterdam\n3 - 25 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
-   "hints": {
-    "track": "dev",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ]
-   }
-  },
-  {
-   "id": "badf5a225125",
-   "source": "magnet-ict",
-   "title": "Frontend Engineer / UI Designer",
-   "url": "https://magnet.me/nl-NL/vacature/1122703/frontend-engineer---ui-designer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "TwoPine media\nICT\n•\n7 medewerkers\nFrontend Engineer / UI Designer\nRijswijk\n2 - 25 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
-   "hints": {
-    "track": "dev",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ]
-   }
-  },
-  {
-   "id": "5f887800d573",
-   "source": "magnet-ict",
-   "title": "Senior Site Reliability Engineer (SRE & AI Platform Operations)",
-   "url": "https://magnet.me/nl-NL/vacature/1122694/senior-site-reliability-engineer--sre---ai-platform-operations-",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Senior Site Reliability Engineer (SRE & AI Platform Operations)\nRotterdam\n5 - 10 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
-   "hints": {
-    "track": "?",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ],
-    "senior": true,
-    "exp_years": 10
-   }
-  },
-  {
-   "id": "a454a86123be",
-   "source": "magnet-ict",
-   "title": "Solution Architect Networking | HPE Aruba",
-   "url": "https://magnet.me/nl-NL/vacature/1122627/solution-architect-networking---hpe-aruba",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Solution Architect Networking | HPE Aruba\nCapelle aan den IJssel\n4 - 25 jaar ervaring\nHBO\n€ 4.000 - € 7.200 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 4000.0,
-    "pay_max": 7200.0,
-    "pay_unit": "month",
-    "pay_month_min": 4000,
-    "pay_month_max": 7200,
-    "track": "?",
-    "edu": [
-     "hbo"
-    ],
-    "senior": true
-   }
-  },
-  {
-   "id": "2132d22d8934",
-   "source": "magnet-ict",
-   "title": "Azure Consultant",
-   "url": "https://magnet.me/nl-NL/vacature/1122626/azure-consultant",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Axians\nICT\n•\n15.000 medewerkers\nAzure Consultant\nGroningen\n2 - 5 jaar ervaring\nHBO\nLiken\nSolliciteren",
-   "hints": {
-    "track": "?",
-    "edu": [
-     "hbo"
-    ],
-    "exp_years": 5
-   }
-  },
-  {
-   "id": "64aa869cbcb0",
-   "source": "magnet-ict",
-   "title": "Senior Network Engineer | HPE Aruba",
-   "url": "https://magnet.me/nl-NL/vacature/1122625/senior-network-engineer---hpe-aruba",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Senior Network Engineer | HPE Aruba\nCapelle aan den IJssel\n5 - 25 jaar ervaring\nHBO\n€ 4.000 - € 5.500 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 4000.0,
-    "pay_max": 5500.0,
-    "pay_unit": "month",
-    "pay_month_min": 4000,
-    "pay_month_max": 5500,
-    "track": "?",
-    "edu": [
-     "hbo"
-    ],
-    "senior": true
-   }
-  },
-  {
-   "id": "b0bd5f3c5d3e",
-   "source": "magnet-ict",
-   "title": "Servicenow Developer",
-   "url": "https://magnet.me/nl-NL/vacature/1122624/servicenow-developer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Axians\nICT\n•\n15.000 medewerkers\nServicenow Developer\nCapelle aan den IJssel\n3 - 25 jaar ervaring\nHBO\n€ 3.350 - € 5.000 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 3350.0,
-    "pay_max": 5000.0,
-    "pay_unit": "month",
-    "pay_month_min": 3350,
-    "pay_month_max": 5000,
-    "track": "dev",
-    "edu": [
-     "hbo"
-    ]
-   }
-  },
-  {
-   "id": "5419763eb3b9",
-   "source": "magnet-ict",
-   "title": "Solution Architect Networking - Cisco",
-   "url": "https://magnet.me/nl-NL/vacature/1122623/solution-architect-networking---cisco",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Solution Architect Networking - Cisco\nCapelle aan den IJssel\n5 - 25 jaar ervaring\nHBO\n€ 4.000 - € 6.200 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 4000.0,
-    "pay_max": 6200.0,
-    "pay_unit": "month",
-    "pay_month_min": 4000,
-    "pay_month_max": 6200,
-    "track": "?",
-    "edu": [
-     "hbo"
-    ],
-    "senior": true
-   }
-  },
-  {
-   "id": "03ccccdaa0d4",
-   "source": "magnet-ict",
-   "title": "Data & AI Consultant",
-   "url": "https://magnet.me/nl-NL/vacature/1122620/data---ai-consultant",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Axians\nICT\n•\n15.000 medewerkers\nData & AI Consultant\nEindhoven\n2 - 5 jaar ervaring\nHBO\n€ 3.500 - € 6.000 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 3500.0,
-    "pay_max": 6000.0,
-    "pay_unit": "month",
-    "pay_month_min": 3500,
-    "pay_month_max": 6000,
-    "track": "?",
-    "edu": [
-     "hbo"
-    ],
-    "exp_years": 5
-   }
-  },
-  {
-   "id": "34ff8dec085a",
-   "source": "magnet-ict",
-   "title": "Data & AI Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1122619/data---ai-engineer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Axians\nICT\n•\n15.000 medewerkers\nData & AI Engineer\nZaltbommel\n2 - 5 jaar ervaring\nHBO\nLiken\nSolliciteren",
-   "hints": {
-    "track": "?",
-    "edu": [
-     "hbo"
-    ],
-    "exp_years": 5
-   }
-  },
-  {
-   "id": "74b7afa2ad8f",
-   "source": "magnet-ict",
-   "title": "Software Consultant",
-   "url": "https://magnet.me/nl-NL/vacature/1122616/software-consultant",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Axians\nICT\n•\n15.000 medewerkers\nSoftware Consultant\nZoetermeer\n5 - 25 jaar ervaring\nHBO\n€ 5.250 - € 6.500 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 5250.0,
-    "pay_max": 6500.0,
-    "pay_unit": "month",
-    "pay_month_min": 5250,
-    "pay_month_max": 6500,
-    "track": "dev",
-    "edu": [
-     "hbo"
-    ]
-   }
-  },
-  {
-   "id": "8ae6a465bf4b",
-   "source": "magnet-ict",
-   "title": "Senior IT Business Analyst",
-   "url": "https://magnet.me/nl-NL/vacature/1122605/senior-it-business-analyst",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Eekels Pompen\nEngineering\n•\n60 medewerkers\nSenior IT Business Analyst\nSittard\n5 - 25 jaar ervaring\nHBO of WO\n€ 4.466 - € 6.379 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 4466.0,
-    "pay_max": 6379.0,
-    "pay_unit": "month",
-    "pay_month_min": 4466,
-    "pay_month_max": 6379,
-    "track": "?",
-    "edu": [
-     "hbo",
-     "wo"
-    ],
-    "senior": true
-   }
-  },
-  {
-   "id": "a11db781dbba",
-   "source": "magnet-ict",
-   "title": "Data Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1122601/data-engineer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "SINCERIUS\nManagement Consulting\n•\n50 medewerkers\nData Engineer\nRotterdam\n1 - 3 jaar ervaring\nHBO of WO\nLiken\nSolliciteren",
-   "hints": {
-    "track": "dev",
-    "edu": [
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 3
-   }
-  },
-  {
-   "id": "0c5ad54d7376",
-   "source": "magnet-ict",
-   "title": "Data Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1122600/data-engineer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "SINCERIUS\nManagement Consulting\n•\n50 medewerkers\nData Engineer\nAmsterdam\n1 - 3 jaar ervaring\nHBO of WO\nLiken\nSolliciteren",
-   "hints": {
-    "track": "dev",
-    "edu": [
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 3
-   }
-  },
-  {
-   "id": "32a7f70ad0f7",
-   "source": "magnet-ict",
-   "title": "Data Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1122599/data-engineer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "SINCERIUS\nManagement Consulting\n•\n50 medewerkers\nData Engineer\nUtrecht\n1 - 3 jaar ervaring\nHBO of WO\nLiken\nSolliciteren",
-   "hints": {
-    "track": "dev",
-    "edu": [
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 3
-   }
-  },
-  {
-   "id": "a533f07a4ec4",
-   "source": "magnet-ict",
-   "title": "QC Application Specialist",
-   "url": "https://magnet.me/nl-NL/vacature/1122594/qc-application-specialist",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Tiofarma\nFarmaceutisch\n•\n443 medewerkers\nQC Application Specialist\nOud-Beijerland\n5 - 25 jaar ervaring\nHBO\n€ 3.557 - € 5.305 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 3557.0,
-    "pay_max": 5305.0,
-    "pay_unit": "month",
-    "pay_month_min": 3557,
-    "pay_month_max": 5305,
-    "track": "?",
-    "edu": [
-     "hbo"
-    ]
-   }
-  },
-  {
-   "id": "7c6c806f41cf",
-   "source": "magnet-ict",
-   "title": "Data Scientist",
-   "url": "https://magnet.me/nl-NL/vacature/1122577/data-scientist",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Pararius\nVastgoed\n•\n33 medewerkers\nData Scientist\nAmsterdam\n2 - 5 jaar ervaring\nHBO of WO\nLiken\nSolliciteren",
-   "hints": {
-    "track": "dev",
-    "edu": [
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 5
-   }
-  },
-  {
-   "id": "a8c3eb83360f",
-   "source": "magnet-ict",
-   "title": "AI Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1122575/ai-engineer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Pararius\nVastgoed\n•\n33 medewerkers\nAI Engineer\nRotterdam\n5 - 25 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
-   "hints": {
-    "track": "?",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ]
-   }
-  },
-  {
-   "id": "d57d082ce433",
-   "source": "magnet-ict",
-   "title": "Senior Cloud Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1122574/senior-cloud-engineer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "parsionate\nManagement Consulting\n•\n200 medewerkers\nSenior Cloud Engineer\nAmsterdam\n4 - 5 jaar ervaring\nHBO\nLiken\nSolliciteren",
-   "hints": {
-    "track": "dev",
-    "edu": [
-     "hbo"
-    ],
-    "senior": true,
-    "exp_years": 5
-   }
-  },
-  {
-   "id": "39c69036ddf1",
-   "source": "magnet-ict",
-   "title": "Senior Linux Hosting Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1122569/senior-linux-hosting-engineer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "parsionate\nManagement Consulting\n•\n200 medewerkers\nSenior Linux Hosting Engineer\nAmsterdam\n10 - 12 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
-   "hints": {
-    "track": "?",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ],
-    "senior": true,
-    "exp_years": 12
-   }
-  },
-  {
-   "id": "a986e2ecb290",
-   "source": "magnet-ict",
-   "title": "Azure Windows Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1122568/azure-windows-engineer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "parsionate\nManagement Consulting\n•\n200 medewerkers\nAzure Windows Engineer\nAmsterdam\n5 - 10 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
-   "hints": {
-    "track": "?",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 10
-   }
-  },
-  {
-   "id": "bcfc70629649",
-   "source": "magnet-ict",
-   "title": "(Senior) Data Architect",
-   "url": "https://magnet.me/nl-NL/vacature/1122566/-senior--data-architect",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "parsionate\nManagement Consulting\n•\n200 medewerkers\n(Senior) Data Architect\nAmsterdam\n3 - 4 jaar ervaring\nHBO of WO\nLiken\nSolliciteren",
-   "hints": {
-    "track": "?",
-    "edu": [
-     "hbo",
-     "wo"
-    ],
-    "senior": true,
-    "exp_years": 4
-   }
-  },
-  {
-   "id": "a73990b311ec",
-   "source": "magnet-ict",
-   "title": "Azure Cloud Engineer/Architect",
-   "url": "https://magnet.me/nl-NL/vacature/1122565/azure-cloud-engineer-architect",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "parsionate\nManagement Consulting\n•\n200 medewerkers\nAzure Cloud Engineer/Architect\nAmsterdam\n2 - 10 jaar ervaring\nHBO of WO\nLiken\nSolliciteren",
-   "hints": {
-    "track": "dev",
-    "edu": [
-     "hbo",
-     "wo"
-    ],
-    "senior": true,
-    "exp_years": 10
-   }
-  },
-  {
-   "id": "25dd94e96a68",
-   "source": "magnet-ict",
-   "title": "AI infrastructure transformation Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1122564/ai-infrastructure-transformation-engineer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "parsionate\nManagement Consulting\n•\n200 medewerkers\nAI infrastructure transformation Engineer\nAmsterdam\n5 - 10 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
-   "hints": {
-    "track": "?",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ],
-    "exp_years": 10
-   }
-  },
-  {
-   "id": "70880f325252",
-   "source": "magnet-ict",
-   "title": "IAM Architect",
-   "url": "https://magnet.me/nl-NL/vacature/1122558/iam-architect",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "parsionate\nManagement Consulting\n•\n200 medewerkers\nIAM Architect\nAmsterdam\n5 - 25 jaar ervaring\nHBO of WO\nLiken\nSolliciteren",
-   "hints": {
-    "track": "?",
-    "edu": [
-     "hbo",
-     "wo"
-    ],
-    "senior": true
-   }
-  },
-  {
-   "id": "9c38bebeb1eb",
-   "source": "magnet-ict",
-   "title": "Observability Solution Architect",
-   "url": "https://magnet.me/nl-NL/vacature/1122557/observability-solution-architect",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "parsionate\nManagement Consulting\n•\n200 medewerkers\nObservability Solution Architect\nAmsterdam\n10 - 25 jaar ervaring\nHBO of WO\nLiken\nSolliciteren",
-   "hints": {
-    "track": "?",
-    "edu": [
-     "hbo",
-     "wo"
-    ],
-    "senior": true
-   }
-  },
-  {
-   "id": "1e69f74e47ce",
-   "source": "magnet-ict",
-   "title": "ServiceNow AI Developer",
-   "url": "https://magnet.me/nl-NL/vacature/1122548/servicenow-ai-developer",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "BDO Nederland\nAccountancy\n•\n2.500 medewerkers\nServiceNow AI Developer\nEindhoven\n2 - 25 jaar ervaring\nHBO\n€ 3.749 - € 6.574 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 3749.0,
-    "pay_max": 6574.0,
-    "pay_unit": "month",
-    "pay_month_min": 3749,
-    "pay_month_max": 6574,
-    "track": "dev",
-    "edu": [
-     "hbo"
-    ]
-   }
-  },
-  {
-   "id": "be05b19a6a0a",
-   "source": "remotegamejobs",
-   "title": "Unity VFX Artist",
-   "url": "https://remotegamejobs.com/jobs/midow-studios-unity-vfx-artist-remote-job-d8742eed-846b-4ca6-a0f2-fd1564e67ed0",
-   "first_seen": "2026-12-06T22:27:13+00:00",
-   "card": "Unity VFX Artist\nNEW\nMidow Studios\nCEST +- 3hrs\nArt and Animation\nContract\nMid-Level\n€20,000 – €30,000",
-   "hints": {
-    "pay_min": 20000.0,
-    "pay_max": 30000.0,
-    "pay_unit": "year",
-    "pay_month_min": 1543,
-    "pay_month_max": 2315,
-    "posting_lang": "en",
-    "track": "dev",
-    "shifts": true
+    "exp_years": 2
    },
-   "agent": {
-    "level": "medior",
-    "english": "required",
-    "remote": "remote",
-    "pay_min": 20000,
-    "pay_max": 30000,
-    "experience_years": 2,
-    "skills": [
-     "Unity",
-     "VFX Graph",
-     "ShaderGraph",
-     "Shuriken Particle System"
-    ],
-    "summary": "Unity VFX artist creating stylized real-time spell and environmental effects for a VR multiplayer RPG.",
-    "pay_per": "month",
-    "at": "2026-12-06T22:24:45"
-   },
-   "detail_excerpt": "All jobs / Art and Animation NEW\nPosted about 11 hours ago · Listing ends in 45 days\nContract · Mid-Level\n€20,000-€30,000\n2+ years of professional experience in game development or real-time VFX production.\nFluent in English.\nExperience with HLSL.\nExperience creating stylized hand-painted textures for VFX.\nExperience with procedural VFX workflows.\nExperience with Blender or other 3D software for creating custom VFX meshes.\nExperience with lighting and atmosphere setup in Unity.\nExperience with animation and motion design.\nExperience working on VR titles, especially standalone/mobile VR.\nApplications go directly to the studio. Mention Remote Game Jobs when you apply — it keeps the board free for candidates.\nAn indie game studio with a mission to create unique XR experiences that immerse and inspire. Currently working on Discovery Of Magic, a free-to-play VR multiplayer RPG, where you enroll in a wizarding school, weave spel\nRelated remote jobs\nSalary not listed\nSalary not listed\nRemote Europe\nSalary not listed\nRemote - Can start day latest at CET 08:00\nSalary not listed\nSalary not listed\nNew remote jobs in your inbox. Daily or weekly, only the categories you pick, and no email on days with nothing new."
+   "detail_excerpt": "Alle foto’s bekijken Achmea Verzekeringen 13.000 werknemers\n€ 3.323 per maand\nOpleidingsniveau\nNederlands (Vloeiend)\nAls grootste verzekeraar van Nederland zijn we continu in beweging. Niet alleen voor onze klanten, maar ook voor jou. In ons IT Management Traineeship krijg je de ruimte om jezelf te ontwikkelen, je talent te ontdekken e\nAls scrummaster begeleid je agile teams en stimuleer je de samenwerking tussen de business en IT of tussen verschillende IT-onderdelen.\nJe verdiept je in een IT-technologie of strategisch vraagstuk en vertaalt jouw inzichten naar nieuw beleid of nieuwe werkwijzen.\nJe doet managementervaring op als operationeel manager van een van onze IT-teams.\n“De variatie is het mooie aan het Traineeship. Je leert in 2 jaar meerdere bedrijfsonderdelen, leert veel mensen kennen en ziet veel van Achmea. Hierdoor doe je ook snel veel werkervaring op. Je werkt aan je vakmanschap \nWil jij verzekerd zijn van een plekje in het IT Management Traineeship per maart 2027? We beseffen ons dat de startdatum nog wat maanden op zich laat wachten. Dit maakt dat we een ‘overbruggingsopdracht' mogelijk maken t\nWe zoeken talent met een wo werk- en denkniveau die zich herkent in het volgende:"
   }
  ],
  "back": [
   {
-   "id": "4ff47e8c600d",
+   "id": "ae55edf3cfa8",
    "source": "rijksoverheid-ict",
-   "title": "Enterprise Architect",
-   "url": "https://www.werkenvoornederland.nl/vacatures/enterprise-architect-DEF-2026-7808",
-   "first_seen": "2026-12-03T10:24:46+00:00",
-   "card": "Enterprise Architect\nMinisterie van Defensie\nUtrecht\n38 uur\nSchaal 12\n€6.244 - €8.067 (bruto)\nWo\nSolliciteer voor 31 januari 2027\nTijdelijke aanstelling met uitzicht op vaste aanstelling\nVacature\nPlaatsingsdatum: 3 december 2026\nAls je kiest voor een baan bij Defensie, dan kies je voor maatschappelijk relevant werk. Je draagt echt iets bij aan een veilig Nederland. Naast ongeveer 53 duizend beroepsmilitairen en reservisten werken er ook nog ruim 27 duizend burgers bij...\nBekijk vacature\nBewaar vacature: Enterprise Architect",
+   "title": "Senior adviseur informatiebeveiliging (ISO)",
+   "url": "https://www.werkenvoornederland.nl/vacatures/senior-adviseur-informatiebeveiliging-iso-IM-2026-8317",
+   "first_seen": "2026-12-03T06:41:02+00:00",
+   "card": "Senior adviseur informatiebeveiliging (ISO)\nMinisterie van Infrastructuur en Waterstaat\nDen Haag (Rijnstraat)\n32 - 36 uur\nSchaal 12\n€4.818 - €7.094 (bruto)\nWo\nSolliciteer voor 19 december 2026 Nog 12 dagen\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 3 december 2026\nHoe zorgen we ervoor dat de digitale informatievoorziening van een ministerie met circa 3.500 medewerkers veilig en betrouwbaar blijft? Als senior information security officer (ISO) bij het ministerie van Infrastructuur en Waterstaat (IenW) adviseer je over complexe beveiligingsvr",
    "hints": {
-    "pay_min": 6244.0,
-    "pay_max": 8067.0,
+    "pay_min": 4818.0,
+    "pay_max": 7094.0,
     "pay_unit": "month",
-    "pay_month_min": 6244,
-    "pay_month_max": 8067,
+    "pay_month_min": 4818,
+    "pay_month_max": 7094,
+    "hours": 36,
     "posting_lang": "nl",
     "track": "?",
-    "shifts": true,
     "edu": [
-     "hbo",
-     "master",
      "wo"
     ],
     "senior": true
    },
    "agent": {
-    "diploma": "hbo",
+    "level": "senior",
+    "diploma": "wo",
     "contract": "temporary",
     "remote": "hybrid",
-    "pay_per": "month",
-    "hours_min": 38,
-    "hours_max": 38,
-    "pay_min": 6244,
-    "pay_max": 8067,
-    "skills": [
-     "Enterprise architecture",
-     "Business and IT architecture",
-     "Application architecture",
-     "Data architecture",
-     "Cloud architecture",
-     "Security architecture"
-    ],
-    "place": "Utrecht",
-    "summary": "Enterprise Architect at the Dutch Ministry of Defence (Commando Materieel en IT) designing the IT, data and process architecture, on a temporary contract with prospect of permanent employment.",
-    "at": "2026-12-03T10:20:59"
-   },
-   "detail_excerpt": "Naar overzicht Enterprise Architect Ministerie van Defensie Utrecht\nUniversitair Master\nSchaal 12 / €6.244 - €8.067 (bruto)\nAls Enterprise Architect Defensie vertaal je strategische doelen van Defensie naar concrete en toekomst bestendige inrichting van Processen, Data en IT.\nJe gaat als Enterprise Architect meehelpen om voor Defensie de beste IT te realiseren. Zodat we als Defensie kunnen beschermen wat ons dierbaar is. De Enterprise Architectuur vormt de blauwdruk voor de toekomstige inrich\nJe ontwikkelt, beheert en coördineert als Enterprise Architect de algehele architectuur van de Defensie, van IT-systemen tot processen, data en structuren. Je zorgt voor het vertalen van de strategische doelstellingen in\nNaast het ontwikkelen van de architectuurproducten is het van belang dat de architectuur ook praktisch wordt toegepast. Daarvoor geef je adviezen en zoek je actief samenwerking met de verschillende stakeholders. Zo geef \n€6.244 - €8.067 (bruto)\nHet genoemde salaris is gebaseerd op een volledige werkweek van 38 uur. Je inschaling wordt gebaseerd op je werkervaring en opleidingsachtergrond."
-  },
-  {
-   "id": "81cc1a0e391a",
-   "source": "rijksoverheid-ict",
-   "title": "Communicatiemedewerker bij de IT-organisatie van Defensie",
-   "url": "https://www.werkenvoornederland.nl/vacatures/communicatiemedewerker-bij-de-it-organisatie-van-defensie-DEF-2026-8971",
-   "first_seen": "2026-12-03T06:41:02+00:00",
-   "card": "Communicatiemedewerker bij de IT-organisatie van Defensie\nMinisterie van Defensie\nUtrecht\n38 uur\nSchaal 8\n€3.736 - €5.015 (bruto)\nHbo\nSolliciteer voor 24 december 2026\nTijdelijke aanstelling met uitzicht op vaste aanstelling\nVacature\nPlaatsingsdatum: 3 december 2026\nAls je kiest voor een baan bij Defensie, dan kies je voor maatschappelijk relevant werk. Je draagt echt iets bij aan een veilig Nederland. Naast ongeveer 54 duizend beroepsmilitairen en reservisten werken er ook nog ruim 27 duizend burgers bij...\nBekijk vacature\nBewaar vacature: Communicatiemedewerker bij de IT-organisatie van Defe",
-   "hints": {
-    "pay_min": 3736.0,
-    "pay_max": 5015.0,
-    "pay_unit": "month",
-    "pay_month_min": 3736,
-    "pay_month_max": 5015,
-    "hours": 36,
-    "posting_lang": "nl",
-    "track": "?",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ]
-   },
-   "agent": {
-    "level": "medior",
-    "dutch": "required",
-    "english": "required",
-    "diploma": "hbo",
-    "contract": "temporary",
-    "remote": "hybrid",
-    "hours_min": 36,
-    "hours_max": 40,
-    "pay_min": 3736,
-    "pay_max": 5015,
-    "schedule": [
-     "flexible"
-    ],
-    "skills": [
-     "writing and editing",
-     "digital communication channels",
-     "content creation",
-     "video and photo production support",
-     "intranet and communication channel manag",
-     "interest in IT and technology"
-    ],
-    "place": "Utrecht",
-    "diploma_field": "communication, media, marketing or journalism",
-    "summary": "Communications officer for the Dutch Ministry of Defence's IT organisation (JIVC), writing and publishing content and managing communication channels.",
+    "hours_min": 32,
+    "hours_max": 36,
+    "pay_min": 4818,
+    "pay_max": 7094,
+    "experience_years": 5,
+    "place": "Den Haag",
+    "summary": "Senior information security advisor at the Ministry of Infrastructure and Water Management, advising on cybersecurity risks and policy.",
     "pay_per": "month",
     "at": "2026-12-03T10:20:59"
    },
-   "detail_excerpt": "Naar overzicht Communicatiemedewerker bij de IT-organisatie van Defensie Ministerie van Defensie Utrecht\nSchaal 8 / €3.736 - €5.015 (bruto)\n€3.736 - €5.015 (bruto)\nHet genoemde salaris is gebaseerd op een volledige werkweek van 38 uur. Je inschaling wordt gebaseerd op je werkervaring en opleidingsachtergrond.\nBij indiensttreding kan je ervoor kiezen om je arbeidsduur te verlengen naar 40 uur, of te verkorten naar 36 uur per week, waarbij 4 keer 9 uur in de week werken mogelijk is.\nBij Defensie bouw je in plaats van vakantietoeslag of een eindejaarsuitkering elke maand een Individueel Keuzebudget op. Dit is 16,33% van het bruto jaarsalaris. Je kunt het gebruiken voor het kopen van extra verlofuren \nWij vinden het ook belangrijk dat je het jouw werk goed met jouw privéleven kunt combineren. Diverse verlofregelingen, zoals 75% betaald ouderschapsverlof, en flexibele werktijden dragen bij aan een goede balans.\nVerder kan je bij Defensie thuiswerken en krijg je voor de thuiswerkdagen een vergoeding. Je kan de aangeschafte thuiswerkmiddelen vergoed krijgen om je thuiswerkplek in te richten.\nJe hebt een afgeronde hbo-opleiding in de richting van communicatie, media, marketing, journalistiek of een vergelijkbare opleiding."
-  }
- ],
- "gone": [
-  {
-   "id": "8732560b992d",
-   "source": "gamejobs-co-nl",
-   "title": "Senior Gameplay Engineer",
-   "url": "https://gamejobs.co/Senior-Gameplay-Engineer-at-Stellar-Entertainment",
-   "first_seen": "2026-12-04T00:59:09+00:00"
+   "detail_excerpt": "Naar overzicht Senior adviseur informatiebeveiliging (ISO) Ministerie van Infrastructuur en Waterstaat Den Haag (Rijnstraat)\nSchaal 12 / €4.818 - €7.094 (bruto)\nMinisterie van Infrastructuur en Waterstaat\nHoe zorgen we ervoor dat de digitale informatievoorziening van een ministerie met circa 3.500 medewerkers veilig en betrouwbaar blijft? Als senior information security officer (ISO) bij het ministerie van Infrastructuur \nDe bestuurskern van het ministerie van Infrastructuur en Waterstaat bestaat uit circa 3.500 medewerkers, verspreid over 5 directoraten-generaal en 35 directies. Binnen deze omvangrijke en veelzijdige organisatie is betro\nAls senior information security officer adviseer je op tactisch en operationeel niveau over informatiebeveiliging en cybersecurity. Je analyseert risico’s en kwetsbaarheden, vertaalt deze naar concrete adviezen en helpt \nJe schakelt gemakkelijk tussen verschillende niveaus binnen de organisatie en werkt nauw samen met het CISO-office, privacyadviseurs, technische specialisten, management en externe leveranciers. Daarbij houd je rekening \nJe adviseert management en collega’s binnen de bestuurskern over informatiebeveiliging, cybersecurity, risico’s en passende beveiligingsmaatregelen."
   },
   {
    "id": "a46423d911c1",
    "source": "rijksoverheid-ict",
    "title": "Product Owner Portalen - Digipoort",
    "url": "https://www.werkenvoornederland.nl/vacatures/product-owner-portalen-digipoort-LOG-2026-1351",
-   "first_seen": "2026-12-03T22:28:15+00:00"
+   "first_seen": "2026-12-03T22:28:15+00:00",
+   "card": "Product Owner Portalen - Digipoort\nLogius (Ministerie van BZK)\nDen Haag\n36 uur\nSchaal 12\n€4.818 - €7.094 (bruto)\nWo, Hbo\nSolliciteer voor 19 december 2026 Nog 12 dagen\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 3 december 2026\nZorg jij als Product Owner ervoor dat Digipoort, waar miljoenen berichten doorheen gaan, zich blijft doorontwikkelen? Hoe houd je de voorzieningen van de overheid digitaal bereikbaar en veilig? Daar neem jij als Product Owner bij Logius de verantwoordelijkheid voor. Je...\nBekijk vacature\nBewaar vacature: Product Owner",
+   "hints": {
+    "pay_min": 4818.0,
+    "pay_max": 7094.0,
+    "pay_unit": "month",
+    "pay_month_min": 4818,
+    "pay_month_max": 7094,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "bachelor",
+     "hbo",
+     "master",
+     "wo"
+    ]
+   },
+   "agent": {
+    "level": "medior",
+    "dutch": "required",
+    "english": "preferred",
+    "diploma": "wo",
+    "contract": "temporary",
+    "remote": "hybrid",
+    "hours_min": 36,
+    "hours_max": 36,
+    "pay_min": 4818,
+    "pay_max": 7094,
+    "experience_years": 3,
+    "skills": [
+     "Product Owner experience (3+ years)",
+     "Agile/SAFe IT environment (3+ years)",
+     "CSPO, PSPO or SAFe POPM certification (o",
+     "Knowledge of Digipoort and its interface",
+     "Planning and financial management of tea",
+     "Backlog management"
+    ],
+    "place": "Den Haag",
+    "summary": "Product Owner for the Portalen teams in the Digipoort Agile Release Train at Logius (Ministry of BZK), based in The Hague.",
+    "pay_per": "month",
+    "at": "2026-12-03T22:23:55"
+   },
+   "detail_excerpt": "Naar overzicht Product Owner Portalen - Digipoort Logius (Ministerie van BZK) Den Haag\nWo, Wo bachelor, Hbo\nSchaal 12 / €4.818 - €7.094 (bruto)\nHoe houd je de voorzieningen van de overheid digitaal bereikbaar en veilig? Daar neem jij als Product Owner bij Logius de verantwoordelijkheid voor. Je werkt voor de Agile Release Train (ART) Berichtenverkeer (BV), die D\nBinnen ART BV zijn er twee Portalen-teams, en voor allebei ga jij in de rol als Product Owner aan de slag. Ze werken nu onder andere aan de herbouw van de Gebruikersportalen, het Intrekkingsportaal en het Beheerportaal. \nHet Productiehuis van Logius is een matrixorganisatie. Hiërarchisch val je onder het HR-team met de Product Owners. Je inzet en functionele aansturing liggen bij ART BV. In het primaire proces werken we agile volgens SAF\nAls Product Owner beheer je natuurlijk de backlog en creëer je waarde voor onze afnemers. Daarbij zorg je ervoor dat de voorzieningen continu beschikbaar zijn, dat het beheer geborgd is en dat ze zich kunnen doorontwikke\n€4.818 - €7.094 (bruto)\nVaste dienst voorafgegaan door een jaarcontract\nHet salaris is gebaseerd op een werkweek van 36 uur."
   },
   {
-   "id": "ae55edf3cfa8",
+   "id": "e39176caed0e",
    "source": "rijksoverheid-ict",
-   "title": "Senior adviseur informatiebeveiliging (ISO)",
-   "url": "https://www.werkenvoornederland.nl/vacatures/senior-adviseur-informatiebeveiliging-iso-IM-2026-8317",
-   "first_seen": "2026-12-03T06:41:02+00:00"
+   "title": "IV-Coördinator",
+   "url": "https://www.werkenvoornederland.nl/vacatures/iv-coordinator-CBP-2026-8253",
+   "first_seen": "2026-11-30T02:10:32+00:00",
+   "card": "IV-Coördinator\nAutoriteit Persoonsgegevens\nDen Haag\n32 - 36 uur\nSchaal 13\n€5.353 - €7.956 (bruto)\nHbo\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 23 november 2026\nWil jij als verbindende IV-Coördinator hét tactische vliegwiel zijn achter de digitale slagkracht van de waakhond van onze privacy? Bij de Autoriteit Persoonsgegevens (AP) voer je de integrale regie over het IV-portfolio, zorg je voor voorspelbare oplevering van producten en...\nBekijk vacature\nBewaar vacature: IV-Coördinator",
+   "hints": {
+    "pay_min": 5353.0,
+    "pay_max": 7956.0,
+    "pay_unit": "month",
+    "pay_month_min": 5353,
+    "pay_month_max": 7956,
+    "hours": 36,
+    "posting_lang": "nl",
+    "track": "stepup",
+    "edu": [
+     "hbo"
+    ]
+   }
   },
   {
-   "id": "c20ccfe0d967",
+   "id": "89fe375e47f1",
+   "source": "rijksoverheid-ict",
+   "title": "Netwerkbeheerder - Anti-DDoS",
+   "url": "https://www.werkenvoornederland.nl/vacatures/netwerkbeheerder-anti-ddos-LOG-2026-2038",
+   "first_seen": "2026-11-30T02:10:32+00:00",
+   "card": "Netwerkbeheerder - Anti-DDoS\nLogius (Ministerie van BZK)\nDen Haag\n36 uur\nSchaal 11\n€4.132 - €6.275 (bruto)\nHbo, Wo\nSolliciteer voor 14 december 2026 Nog 7 dagen\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 23 november 2026\nZorg jij er als Netwerkbeheerder - Anti-DDoS voor dat belangrijke digitale overheidsdiensten bereikbaar blijven, ook wanneer ze onder druk staan? DigiD, MijnOverheid en andere digitale overheidsvoorzieningen moeten dag en nacht beschikbaar zijn. Maar hoe zorg je ervoor dat deze diensten...\nBekijk vacature\nBewaar vacature: N",
+   "hints": {
+    "pay_min": 4132.0,
+    "pay_max": 6275.0,
+    "pay_unit": "month",
+    "pay_month_min": 4132,
+    "pay_month_max": 6275,
+    "track": "?",
+    "edu": [
+     "hbo",
+     "wo"
+    ]
+   }
+  },
+  {
+   "id": "98e26032d49d",
+   "source": "rijksoverheid-ict",
+   "title": "Beheerder Linux DataCenters",
+   "url": "https://www.werkenvoornederland.nl/vacatures/beheerder-linux-datacenters-DEF2536-2074-6779",
+   "first_seen": "2026-11-30T02:10:32+00:00",
+   "card": "Beheerder Linux DataCenters\nMinisterie van Defensie\nUtrecht\n38 uur\nSchaal 9\n€4.087 - €5.878 (bruto)\nMbo\nSolliciteer voor 9 december 2026 Nog 2 dagen\nTijdelijke aanstelling met uitzicht op vaste aanstelling\nVacature\nPlaatsingsdatum: 16 november 2026\nWil je graag werken binnen de Linux DataCenter omgeving van Defensie? En daarbij bijdrage aan een veilige, beschikbare en betrouwbare ICT Infrastructuur. Bekijk dan deze vacature. Deze functie is uit te voeren vanuit Maasland, Den Helder of Camp New Amsterdam...\nBekijk vacature\nBewaar vacature: Beheerder Linux DataCenters",
+   "hints": {
+    "pay_min": 4087.0,
+    "pay_max": 5878.0,
+    "pay_unit": "month",
+    "pay_month_min": 4087,
+    "pay_month_max": 5878,
+    "track": "?",
+    "edu": [
+     "mbo"
+    ]
+   }
+  }
+ ],
+ "gone": [
+  {
+   "id": "0869b4901eb7",
    "source": "magnet-ict",
-   "title": "Senior Software Architect",
-   "url": "https://magnet.me/nl-NL/vacature/1108761/senior-software-architect",
+   "title": "Business Analyst Level 1",
+   "url": "https://magnet.me/nl-NL/vacature/1122145/business-analyst-level-1",
+   "first_seen": "2026-12-06T05:12:19+00:00"
+  },
+  {
+   "id": "31a93fd6cfa5",
+   "source": "magnet-ict",
+   "title": "Senior IT Auditor (EDP)",
+   "url": "https://magnet.me/nl-NL/vacature/1120236/senior-it-auditor--edp-",
+   "first_seen": "2026-12-02T10:26:29+00:00"
+  },
+  {
+   "id": "a88bc20fc545",
+   "source": "randstad",
+   "title": "Product Owner, Ministerie van Financiën",
+   "url": "https://www.randstad.nl/vacatures/9219500/product-owner",
+   "first_seen": "2026-12-01T22:21:36+00:00"
+  },
+  {
+   "id": "72969e20dda7",
+   "source": "randstad",
+   "title": "Systeemspecialist (Linux / IBM Business Automation Workflow / WebSphere), Ministerie van Financiën",
+   "url": "https://www.randstad.nl/vacatures/9219508/systeemspecialist-%28linux---ibm-business-automation-workflow---websphere%29",
+   "first_seen": "2026-11-30T21:16:29+00:00"
+  },
+  {
+   "id": "f875ce0a7f5c",
+   "source": "rijksoverheid-ict",
+   "title": "Incident Manager",
+   "url": "https://www.werkenvoornederland.nl/vacatures/incident-manager-IND-2026-7290",
+   "first_seen": "2026-11-30T21:16:29+00:00"
+  },
+  {
+   "id": "bdd480f347df",
+   "source": "rijksoverheid-ict",
+   "title": "IT-specialist Cyber- en Fysieke Weerbaarheid",
+   "url": "https://www.werkenvoornederland.nl/vacatures/it-specialist-cyber-en-fysieke-weerbaarheid-NVWA-2026-4401",
    "first_seen": "2026-11-30T02:10:32+00:00"
   },
   {
-   "id": "b41aaa735cd7",
-   "source": "randstad",
-   "title": "Medewerker warehouse (Wajong, banenafspraak, doelgroepregistratie), Alliander",
-   "url": "https://www.randstad.nl/vacatures/759933/medewerker-warehouse-%28wajong%2C-banenafspraak%2C-doelgroepregistratie%29",
-   "first_seen": "2026-11-28T12:02:55+00:00"
+   "id": "140ad7e06c66",
+   "source": "rijksoverheid-ict",
+   "title": "Senior Java ontwikkelaar Douane",
+   "url": "https://www.werkenvoornederland.nl/vacatures/senior-java-ontwikkelaar-douane-BD-2026-3520",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "bad77a0e80fa",
+   "source": "rijksoverheid-ict",
+   "title": "Business Intelligence Specialist",
+   "url": "https://www.werkenvoornederland.nl/vacatures/business-intelligence-specialist-DUO-2026-5394",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "5f498fd61a41",
+   "source": "rijksoverheid-ict",
+   "title": "Privacy Officer Bestuursdepartement",
+   "url": "https://www.werkenvoornederland.nl/vacatures/privacy-officer-bestuursdepartement-OCW-2026-7992",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "83cbca419705",
+   "source": "rijksoverheid-ict",
+   "title": "Senior adviseur integraal informatiebeheer",
+   "url": "https://www.werkenvoornederland.nl/vacatures/senior-adviseur-integraal-informatiebeheer-TOE-2026-9345",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "1ba7cc6ad784",
+   "source": "rijksoverheid-ict",
+   "title": "Senior adviseur informatiehuishouding",
+   "url": "https://www.werkenvoornederland.nl/vacatures/senior-adviseur-informatiehuishouding-TOE-2026-4208",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "f4e2938e6594",
+   "source": "rijksoverheid-ict",
+   "title": "Kwaliteits- en risicomanager",
+   "url": "https://www.werkenvoornederland.nl/vacatures/kwaliteits-en-risicomanager-RIVM-2026-1013",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "25d148cd5ccf",
+   "source": "rijksoverheid-ict",
+   "title": "Product Owner",
+   "url": "https://www.werkenvoornederland.nl/vacatures/product-owner-CVZ-2026-5986",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "abef6d7756a2",
+   "source": "rijksoverheid-ict",
+   "title": "Medewerker Gebruikersondersteuning Servicebalie",
+   "url": "https://www.werkenvoornederland.nl/vacatures/medewerker-gebruikersondersteuning-servicebalie-SSCI-2026-8044",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "5b58f7f5a972",
+   "source": "rijksoverheid-ict",
+   "title": "Sr Instructeur Cyber",
+   "url": "https://www.werkenvoornederland.nl/vacatures/sr-instructeur-cyber-KM-2026-9057",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "78e2c2b37985",
+   "source": "rijksoverheid-ict",
+   "title": "Senior Medewerker Bedrijfsbureau",
+   "url": "https://www.werkenvoornederland.nl/vacatures/senior-medewerker-bedrijfsbureau-DEF-2026-2422",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "1024a693b45a",
+   "source": "rijksoverheid-ict",
+   "title": "DevOps Engineer - Team CPT",
+   "url": "https://www.werkenvoornederland.nl/vacatures/devops-engineer-team-cpt-LOG-2026-4772",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "f950923e7295",
+   "source": "rijksoverheid-ict",
+   "title": "Technisch Applicatie beheerder",
+   "url": "https://www.werkenvoornederland.nl/vacatures/technisch-applicatie-beheerder-NFI-2026-2267",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "3b330d1b3cd6",
+   "source": "rijksoverheid-ict",
+   "title": "Senior Beleidsadviseur Cyber",
+   "url": "https://www.werkenvoornederland.nl/vacatures/senior-beleidsadviseur-cyber-MIVD2658-2050-7403",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "6b6315886e6f",
+   "source": "rijksoverheid-ict",
+   "title": "Endpoint administrator",
+   "url": "https://www.werkenvoornederland.nl/vacatures/endpoint-administrator-RO-2026-1363",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "3c055dce99f3",
+   "source": "rijksoverheid-ict",
+   "title": "Junior Adviseur Defensie Trust Services",
+   "url": "https://www.werkenvoornederland.nl/vacatures/junior-adviseur-defensie-trust-services-DEF-2026-6477",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "e31e77142996",
+   "source": "rijksoverheid-ict",
+   "title": "Platform Engineer - Logging",
+   "url": "https://www.werkenvoornederland.nl/vacatures/platform-engineer-logging-LOG-2026-9121",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "a207031330ba",
+   "source": "magnet-ict",
+   "title": "Security Officer OT",
+   "url": "https://magnet.me/nl-NL/vacature/1115089/security-officer-ot",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "b7d20994cd17",
+   "source": "magnet-ict",
+   "title": "Java DevOps developer",
+   "url": "https://magnet.me/nl-NL/vacature/1115011/java-devops-developer",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "d99a9e5d0926",
+   "source": "magnet-ict",
+   "title": "platform engineer - API Gateway",
+   "url": "https://magnet.me/nl-NL/vacature/1115010/platform-engineer---api-gateway",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "5797c1f1e2b7",
+   "source": "magnet-ict",
+   "title": "informatieanalist - Algemene Opsporing",
+   "url": "https://magnet.me/nl-NL/vacature/1115009/informatieanalist---algemene-opsporing",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "3a7f611b2ed5",
+   "source": "magnet-ict",
+   "title": "Fullstack Developer & DevOps Engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1114861/fullstack-developer---devops-engineer",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "c2a3c19a14d1",
+   "source": "magnet-ict",
+   "title": "Medior Sonar Software & System Engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1114610/medior-sonar-software---system-engineer",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "e4161adabc07",
+   "source": "magnet-ict",
+   "title": "Information Security Officer (ISO)",
+   "url": "https://magnet.me/nl-NL/vacature/1114413/information-security-officer--iso-",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "e69bbbe25e21",
+   "source": "magnet-ict",
+   "title": "BI-specialist",
+   "url": "https://magnet.me/nl-NL/vacature/1113339/bi-specialist",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "f34315395d87",
+   "source": "magnet-ict",
+   "title": "cloud platform engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1112064/cloud-platform-engineer",
+   "first_seen": "2026-11-30T02:10:32+00:00"
   }
  ]
 }

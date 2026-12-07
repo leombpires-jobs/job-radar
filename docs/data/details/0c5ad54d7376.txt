@@ -1,0 +1,114 @@
+Alle foto’s bekijken
+SINCERIUS
+Management Consulting
+50 werknemers
+Data Engineer
+Baan
+•
+Amsterdam, NL
+Geplaatst 6 dec. 2026
+Vacature delen
+Werkervaring
+1 tot 3 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO
+Taalvereiste
+Nederlands (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Bouw jij graag aan de datastromen waar onze deals op draaien? Als Data Engineer bij SINCERIUS werk je mee aan het dataplatform achter onze financial due diligence. Samen met consultants en datacollega's zorg je dat de financiële data van elke deal snel en betrouwbaar klaarstaat voor analyse.
+Dit is SINCERIUS
+Wij zijn SINCERIUS, frontrunner in data-driven due diligence. We bieden next level Transaction Services en ondersteunen onze klanten bij overnames in de mid-market, in alle fasen van hun investeringscyclus. We halen het maximale uit data en vertalen dat naar een helder en compact advies. Due diligence wordt steeds meer data-driven, en daar kunnen we jouw hulp goed bij gebruiken!
+Jouw functie
+Bij elke deal krijgen we financiële data van de overnamekandidaat binnen: grootboeken, saldibalansen, debiteurenlijsten en exports uit allerlei ERP-systemen. Jij zorgt dat die data via pipelines in Azure Data Factory en Microsoft Fabric wordt ingeladen, opgeschoond en gestandaardiseerd volgens onze medallion-architectuur (bronze, silver, gold). Zo staan omzet, EBITDA, werkkapitaal en netto schuld snel klaar voor de analyses van onze FDD-teams.
+Je bouwt datakwaliteitschecks in, zodat consultants op de cijfers kunnen vertrouwen. Je werkt volgens DevOps-principes met Git en CI/CD, en waar nodig draai je workloads op Kubernetes. Daarnaast denk je mee over hoe we ons dataplatform verder automatiseren en klaarmaken voor AI.
+Geen deal is hetzelfde: elke opdracht betekent een ander bedrijf, een andere sector en een ander systeem. Uitdaging genoeg dus!
+SINCERIUS DNA
+Ondernemend
+SINCERIUS is ontstaan vanuit de ambitie om zelf te ondernemen. Ondernemerschap is zichtbaar in ons hele team. Waar anderen stoppen, gaan wij verder. Wij zijn continu gericht op innovatie en ontwikkeling.
+Betrokken
+We zijn toegewijd en toegankelijk. We hechten waarde aan kwaliteit en werken daarom nauw samen met onze klanten tijdens due diligence trajecten. Ook na closing blijven we vaak betrokken en ondersteunen we bij het uitwerken van buy-and-build strategieën. Zo werken wij als trusted advisor.
+Doeltreffend
+We zijn resultaatgericht en pragmatisch. Onze ervaring in verschillende sectoren zorgt ervoor dat wij snel de kern inzichtelijk maken. Tegelijkertijd houden wij oog voor andere factoren die van invloed zijn op besluitvorming.
+Wie ben jij?
+Je hebt een afgeronde hbo- of wo-opleiding in bijvoorbeeld Informatica, Data Science, Econometrie of een vergelijkbare richting;
+Je hebt 1 tot 3 jaar ervaring met data engineering, opgedaan in je eerste baan of tijdens een stage of afstudeeropdracht;
+Je hebt ervaring met Microsoft Azure (bij voorkeur Azure Data Factory en/of Microsoft Fabric) en met het opzetten van ETL/ELT-processen volgens de medallion-structuur;
+Je kunt goed overweg met SQL en Python en bent bekend met DevOps-werkwijzen zoals Git en CI/CD;
+Je bent enthousiast over data en nieuwsgierig naar finance: je wilt begrijpen hoe een bedrijf geld verdient en hoe dat in de cijfers terugkomt;
+Ervaring met Kubernetes, infrastructure-as-code of boekhoudkundige basisbegrippen is een pré.
+Voldoe je niet aan alle punten? Solliciteer toch! Herken je jezelf in het grootste deel en heb je de drive om de rest snel op te pikken, dan gaan we graag met je in gesprek.
+Algemeen:
+Je bent nauwkeurig en een echte doorzetter: een falende pipeline of een balans die niet sluit, laat je niet los tot het klopt;
+Je neemt initiatief, zoekt naar innovatieve oplossingen en legt technische onderwerpen helder uit aan collega's met een financiële achtergrond;
+Je bent fulltime beschikbaar en bereid op kantoor te werken in Amsterdam, Utrecht of Rotterdam. Na het inwerken kun je hybride werken, met 3 à 4 dagen per week op kantoor;
+Je reistijd van huis naar kantoor bedraagt maximaal een uur met het ov, zo houden we een gezonde werk-privébalans;
+Je hebt een zeer goede beheersing van de Nederlandse taal;
+Je bent een gezellige en vooral betrouwbare collega.
+Wie zijn wij?
+Bij SINCERIUS werken we met een jong, ambitieus team en groeien we snel. Onze cultuur draait om oprechtheid, toegankelijkheid, innovatie, een hands-on mentaliteit en plezier. Onze kwaliteitsstandaard ligt hoog en we zeggen waar het op staat, naar klanten én naar elkaar. We nemen initiatief, denken mee en helpen elkaar. Met het hele team ondernemen we regelmatig activiteiten, wat zorgt voor een open en ontspannen sfeer op kantoor.
+Door technologie te combineren met onze financiële kennis maken we due diligence sneller, scherper en beter onderbouwd. Als Data Engineer werk je nauw samen met onze FDD-consultants, en jouw pipelines en datakwaliteitschecks vormen de basis voor hun analyses. Zo sta je midden in de vernieuwing van ons vak.
+Wat bieden wij?
+Afwisselend werk waarin elke deal nieuwe data en nieuwe vraagstukken oplevert. De taken zijn breed en flexibel en je deelt zelf je dagen in;
+Veel vrijheid in hoe je jouw projecten aanpakt. Benut vooral je creativiteit en wees niet bang om out-of-the-box te denken. Wie weet draait jouw oplossing binnen de kortste keren bij een lopende deal!;
+Een steile leercurve met veel ontwikkelmogelijkheden, uiteraard training-on-the-job en ruimte voor Azure-certificeringen;
+Ervaren collega's bij wie je terechtkunt met al je vragen, over data én over finance;
+Een goed bereikbare werkplek in de levendige Plantagebuurt in Amsterdam;
+Marktconforme arbeidsvoorwaarden;
+Bij een fulltime dienstverband 30 vakantiedagen;
+Een hecht team met een goede sfeer: we gaan regelmatig samen op pad, eten met elkaar en varen bij mooi weer met onze boot door de grachten. We hebben plezier met elkaar en in ons werk.
+Volledige vacaturetekst bekijken
+SINCERIUS
+Connecten
+Wij zijn SINCERIUS, frontrunner in data-driven due diligence. We halen het maximale uit data en vertalen dit naar een helder en compact advies. We ondersteunen onze klanten in alle fasen van de investeringscyclus met Financial Due Diligence, Business Insight en Performance Improvement. Onze kwaliteitsstandaard ligt hoog en we werken hard. Onze mensen zijn net even anders. Net wat oprechter, toegankelijker, eigenwijzer en pragmatischer.
+Hands-on. Spot-on. Oprecht.
+Management Consulting
+Amsterdam
+Actief in 1 land
+50 medewerkers
+70% mannen - 30% vrouwen
+Gemiddeld 28 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Data Engineer
+ANWB
+Den Haag, NL
+Data Engineer
+SINCERIUS
+Utrecht, NL
+Data Engineer
+ON THAT ASS
+Rosmalen, NL
+Data Engineer
+CGI
+Rotterdam, NL
+Data Engineer
+DDi
+Veenendaal, NL
+Data Engineer
+Omgevingsdienst Brabant Noord
+'s-Hertogenbosch, NL
+Data Engineer
+STACH-food
+IJsselstein, NL
+Data Engineer
+i2i
+Amsterdam, NL
+Data Engineer
+Beter Bed
+Uden, NL
+Data Engineer
+EIFFEL
+Arnhem, NL
+Data Engineer
+HANOS Internationale Horecagroothandel
+Apeldoorn, NL
+Data engineer
+Traineeships Gemeente Amsterdam
+Amsterdam, NL
