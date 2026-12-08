@@ -1,0 +1,111 @@
+Nebius
+ICT
+1.782 werknemers
+Senior Software Engineer (Stream Processing)
+Baan
+•
+Amsterdam, NL
+Geplaatst 16 okt. 2026
+Vacature delen
+Werkervaring
+5 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+About Nebius:
+Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.
+Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.
+Amsterdam, Netherlands
+Berlin, Germany
+United Kingdom
+The role
+We are looking for a Senior Software Engineer (Stream Processing) to build the event-processing pipelines and services that turn Nebius product usage into revenue.
+You will work on systems that process a continuous stream of usage events, where correctness and failure recovery matter as much as throughput. The output is money: a silently dropped or double-counted event is a real financial error.Usage of every Nebius product arrives as a stream of events. Our pipelines and services ingest, validate, enrich and price it in near real time, and deliver the results to invoicing, reporting and customer-facing account management.
+In this role, you will:
+Build stateful streaming pipelines that compute billed consumption in near real time.
+Develop and operate Go services that ingest usage events, move data between our storage systems and deliver consumption data to users through usage APIs and billing data exports.
+Guarantee correctness under failures: idempotency, exactly-once processing and reconciliation.
+Operate transactional storage, persistent queues and change data capture under high throughput.
+Build reusable streaming infrastructure rather than solving each use case independently.
+Improve the reliability, scalability, latency and observability of the billing platform.
+Take end-to-end ownership of your systems: design, implementation, reliability and deployment.
+We expect you to have:
+Strong software engineering fundamentals.
+Professional experience building and operating backend, streaming or data-intensive systems.
+The ability to reason about consistency and data correctness under failures.
+Experience with databases, messaging systems or event-processing platforms.
+The ability to investigate unfamiliar systems and solve problems without an obvious predefined solution.
+The ability and willingness to learn the team's technology stack.
+It will be an added bonus if you have:
+Experience with a stateful stream-processing framework such as Apache Flink or Kafka Streams.
+Experience designing streaming pipelines.
+Go development experience.
+Experience operating services in Kubernetes.
+Technology stack
+Go, Python
+Apache Flink
+YDB
+YTsaurus
+Messaging and event-streaming systems
+Kubernetes
+Benefits & Perks:
+Competitive compensation
+Career growth and learning opportunities
+Flexibility and ownership
+Collaborative and innovative culture
+Opportunity to work on impactful AI projects
+International environment and talented teams
+Volledige vacaturetekst bekijken
+Nebius
+Connecten
+Nebius provides AI cloud infrastructure, offering a full-stack cloud platform for AI developers, enterprises, and research institutes to build and deploy generative AI applications and train and run machine learning models in a secure, high-performance, and cost-optimized environment.
+ICT
+Amsterdam
+1.782 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior software engineer
+Demcon
+Groningen, NL
+Senior Software Engineer RiskShield
+de Volksbank
+Utrecht, NL
+Senior Software Engineer (Serverless)
+Nebius
+Amsterdam, NL
+Senior Software Engineer
+CBYTE Digital
+'s-Hertogenbosch, NL
+Senior Software Engineer
+Essent
+Amsterdam, NL
+Senior Software Engineer
+Takeaway.com
+Amsterdam, NL
+Senior Software Engineer
+Atlassian
+Amsterdam, NL
+Senior Software Engineer
+Allseas
+Delft, NL
+Senior Software Engineer
+Klimaatroute
+Amsterdam, NL
+Senior Software Engineer
+ML6
+Eindhoven, NL
+Senior Software Engineer- Governance
+Mendix
+Rotterdam, NL
+Senior Software Engineer, Customs
+Flexport
+Amsterdam, NL

@@ -1,0 +1,114 @@
+Flexport
+Transport & Logistiek
+450 werknemers
+Senior Software Engineer: Platform
+Baan
+•
+Amsterdam, NL
+Geplaatst 15 okt. 2026
+Vacature delen
+Werkervaring
+5 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Senior Software Engineer: Platform
+Every engineer at Flexport ships code that moves real freight across 112 countries. The faster and safer they can do that, the faster the world's supply chains move. The PSI (Platform, Security & Infrastructure) team makes this possible: we build the paved path and tooling that hundreds of engineers around the world rely on every day to ship.
+This is not a role where you wait for tickets. You'll talk to engineers, dogfood our platform, and find the friction that's slowing us down, and then design and ship the tools to remove that.
+What You'll Do
+You'll own and evolve the developer platform that powers Flexport engineering. That means:
+Making the best paved paths and self-serve tooling possible that make the right thing the easy thing.
+Creating and supporting developers with CI/CD pipelines (Buildkit, Github Actions), build tooling (Gradle, Bazel, npm/pnpm/bun, Go and Cargo) and artifact repositories (Artifactory, ECR, github).
+Owning and improving the backend and frontend developer experience.
+Acting as the steward of our GraphQL and gRPC ecosystem and make sure our middleware, federation and schema sharing, CLIs, codegen and servers and clients work smooth as butter.
+Evolving and integrating our IAM solutions and primitives so that everything is easy and secure by default.
+Making sure engineers can easily use and understand our container orchestration (Kubernetes, ECS) and observability stack (Openmetrics, Datadog) that engineers rely on to run, understand and debug their services.
+You Should Have
+5+ years of software engineering experience, with time spent building developer platforms, or internal tooling that other engineers depend on.
+Deep full-stack instincts: you're equally comfortable in a backend service, a frontend build pipeline, a Kubernetes manifest, and a CI configuration.
+Strong product instincts applied to internal users: you treat engineers as customers, identify what's actually worth building, and measure whether it worked.
+Expertise and hands on experience with several of: a CI/CD system (Github Actions preferred), a container orchestrator (Kubernetes preferred), build tooling preferably for more than one language, backend-for-frontend (Graphql preferred), service-to-service communication (gRPC preferred), Metrics and artifact storage.
+You take pride in solving tech debt and fixing what’s broken: you’ll either fix it, or if a migration is needed you either execute them yourself or make them feel effortless.
+An independent mindset: you thrive in ambiguity, find the highest-leverage problems yourself, and don't wait to be told what to do.
+Excellent communication: you can run a developer interview, write a clear design doc, and make sure everyone understands what’s going on.
+A generally helpful attitude. Everyone should know you within no-time as the person who gets stuff unblocked, points them in the right direction and makes their work easier.
+A drive for impact: you are not satisfying until every engineer is productive and confident thanks to your team.
+Nice to Have
+Experience in data-driven DevX development using metrics such as DORA.
+Experience with AWS.
+Experience in Identity and Access Management (IAM) at scale such as JWTs, OIDC and fine-grained authorization.
+Experience with Terraform.
+How We Work
+We come to the office 3 times a week to hang out, whiteboard, and ship together.
+We have the latest hardware and software, including frontier AI models on day one.
+We're agile, but not dogmatic. Teams decide how they work best.
+Why This Role Is Special
+Massive leverage: every improvement you ship is multiplied across hundreds of engineers and thousands of deploys a day.
+Full ownership: from developer research to production rollout to measuring impact, it's yours.
+You shape the paved path: the conventions you set and decisions you make become how Flexport engineering builds for years to come.
+What's in it for you
+An opportunity to contribute to one of the fastest-growing companies, where you’ll have the chance to create a global impact while being a part of a thriving multinational environment.
+Daily catered lunches incl. vegetarian options, breakfast, snacks and soft drinks available in our office on daily basis.
+Commute expenses: Flexport will cover home-office commuting costs for employees living outside of Amsterdam.
+25 working days as vacation days based on full time employment.
+Health insurance: Flexport offers a collective health insurance plan including a basic package and any available additional packages. Your monthly premium is fully paid by Flexport.
+A defined pension contribution scheme.
+Equity program: every team member becomes a shareholder, aligning our success with yours. As a private company in a multi-trillion dollar industry, you have a direct stake in our collective growth and success.
+Employee Assistance Program through Aetna Resources for Living: Flexport provides an employer-sponsored program at no cost to you and your household members.
+Parental leave benefit: Flexport is here to support you and your families in one of the most important times in life – the birth of a child! Our parental leave program allows both mothers and partners to take time off from work for pregnancy, childbirth, and to bond with your new child.
+Volledige vacaturetekst bekijken
+Flexport
+Connecten
+Flexport's mission is to fix the user experience in global trade and bring the world free trade through technology. All of us at Flexport share a vision for a world where any two businesses can trade with each other without regard for geographic distance, logistical complexity, or regulatory challenges.
+We are a licensed customs brokerage and freight forwarder built around an…
+Meer lezen
+Transport & Logistiek
+Amsterdam
+450 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior Software Engineer
+CBYTE Digital
+'s-Hertogenbosch, NL
+Senior Software Engineer
+Takeaway.com
+Amsterdam, NL
+Senior Software Engineer (C++)
+Nebius
+Amsterdam, NL
+Senior Software Engineer
+Atlassian
+Amsterdam, NL
+Senior Software Engineer
+Klimaatroute
+Amsterdam, NL
+Senior Software Engineer
+ML6
+Eindhoven, NL
+Senior Software Engineer
+Allseas
+Delft, NL
+Senior software engineer
+Demcon
+Groningen, NL
+Senior Software Engineer
+Essent
+Amsterdam, NL
+Senior Software Engineer RiskShield
+de Volksbank
+Utrecht, NL
+Senior Software Engineer, Insurance Platform
+Insify
+Amsterdam, NL
+Senior Software Engineer- Governance
+Mendix
+Rotterdam, NL

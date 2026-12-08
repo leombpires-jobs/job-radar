@@ -1,0 +1,109 @@
+Nebius
+ICT
+1.782 werknemers
+Senior Software Engineer (Agentic Search) – Web Rendering Engineer
+Baan
+•
+Op afstand
+Geplaatst 16 okt. 2026
+Vacature delen
+Werkervaring
+5 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+About Nebius:
+Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.
+Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.
+Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&D.
+Israel; Netherlands; Remote - Europe; United Kingdom
+The Product
+In a rapidly evolving world, trust in AI depends on AI agents being grounded in fresh, verified real-world data. Search is the foundation that makes this possible. We are building an agent-native search platform designed specifically for AI systems rather than human users. Our product provides programmatic, low-latency, and observable search APIs that AI agents use to retrieve, filter, and reason over real-world information at scale.
+The Role
+We are looking for a Senior Software Engineer (Agentic Search) – Web Rendering Engineer to build the rendering infrastructure behind a novel search engine designed for agentic AI. In this role, you will design systems that transform modern web applications into high quality structured content for search and AI. You will work on browser rendering, JavaScript execution, and large-scale rendering infrastructure capable of processing billions of pages efficiently. Modern websites increasingly rely on client-side rendering, dynamic data loading, and complex application frameworks. Your work will ensure we can reliably render, understand, and extract valuable information while minimising cost and latency.
+In this position, your responsibility will be to:
+Design and build large-scale rendering systems for modern web applications
+Develop browser-based rendering infrastructure capable of executing complex JavaScript applications reliably
+Research how modern frontend frameworks render and deliver content
+Improve rendering quality, completeness, and performance across diverse websites
+Optimise rendering cost, latency, resource utilisation, and throughput at internet scale
+Translate rendering research into reliable production systems
+You may be a good fit if you:
+Have 5+ years of experience as a software engineer working on production backend or infrastructure systems and are an expert in several of the following areas:
+Browser Rendering
+Chromium rendering pipeline — DOM, Layout, Paint, and Compositing
+JavaScript execution inside browsers and rendering lifecycle and page readiness
+Headless browser execution and browser instrumentation
+Chrome DevTools Protocol (CDP)
+Playwright, Puppeteer, Selenium, or similar frameworks Modern Web Applications
+React, Vue, Angular, Svelte, and modern frontend architectures
+Server-side rendering (SSR), client-side rendering (CSR), and streaming rendering
+Single-page applications (SPA) and Progressive Web Apps (PWA)
+Resource loading, lazy loading, and modern JavaScript bundles
+Strong candidates may also have experience with:
+Building and operating high-throughput content processing pipelines at internet scale
+Distributed systems design and performance optimisation
+Open-source contributions or active involvement in the engineering community
+Conference talks or technical publications
+Benefits & Perks:
+Competitive compensation
+Career growth and learning opportunities
+Flexibility and ownership
+Collaborative and innovative culture
+Opportunity to work on impactful AI projects
+International environment and talented teams
+Applicants must be authorized to work in the country in which they apply and will be required to provide proof of employment eligibility as a condition of hire.
+Volledige vacaturetekst bekijken
+Nebius
+Connecten
+Nebius provides AI cloud infrastructure, offering a full-stack cloud platform for AI developers, enterprises, and research institutes to build and deploy generative AI applications and train and run machine learning models in a secure, high-performance, and cost-optimized environment.
+ICT
+Amsterdam
+1.782 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior Software Engineer (Agentic Search) – Web Rendering (Chromium)
+Nebius
+Amsterdam, NL
+Senior Software Engineer
+Klimaatroute
+Amsterdam, NL
+Senior Software Engineer
+Takeaway.com
+Amsterdam, NL
+Senior Software Engineer
+Atlassian
+Amsterdam, NL
+Senior Software Engineer RiskShield
+de Volksbank
+Utrecht, NL
+Senior Software Engineer
+CBYTE Digital
+'s-Hertogenbosch, NL
+Senior Software Engineer
+ML6
+Eindhoven, NL
+Senior software engineer
+Demcon
+Groningen, NL
+Senior Software Engineer
+Essent
+Amsterdam, NL
+Senior Software Engineer
+Allseas
+Delft, NL
+Agentic SDLC Engineer
+Capgemini
+Utrecht, NL
+Senior Software Engineer- Governance
+Mendix
+Rotterdam, NL

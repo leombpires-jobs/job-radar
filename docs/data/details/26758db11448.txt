@@ -1,0 +1,98 @@
+Nebius
+ICT
+1.782 werknemers
+Senior System Engineer (Virtual Private Cloud Team)
+Baan
+•
+Op afstand
+Geplaatst 16 okt. 2026
+Vacature delen
+Werkervaring
+5 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+About Nebius:
+Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.
+Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.
+Amsterdam, Netherlands; Remote - Europe
+Senior System Engineer (Virtual Private Cloud Team)
+The role
+The VPC (Virtual Private Cloud) team builds and operates the core networking layer of our cloud platform. We enable virtual machines to communicate reliably by abstracting them from the underlying physical network, providing seamless IP-based connectivity even as workloads move across the datacenter.
+Our team designs secure, isolated private networks for customers, connects them to the public internet, and delivers essential networking services such as load balancers, firewalls, and security groups. Because nearly every cloud application depends on networking, VPC is a foundational service for the entire platform.
+Stability and resilience are our top priorities—we engineer systems to remain reliable and operational even when parts of the cloud experience failures.
+Our team both develops the control-plane, written in Golang, and supports open-source based dataplane, written mostly in C. This makes us quite unique in that we both have high-level control plane tasks and low-level system research tasks, with different team members focusing more on one part or the other.
+What we do:
+Increase service scalability and reliability
+Develop the control & data plane for Nebius Cloud network services
+Develop service functionality (e.g. IPv6 support, service endpoints, VPC peering, L7 load balancers and other networking services)
+Improve the internal architecture, optimizing interaction with related services
+Debug datapath and kernel issues, including performance related issues
+Perform load testing for services
+We expect you to have:
+Capable of writing reliable, high-performance concurrent code
+Proficient in Go and able to read C/C++, or be ready to learn both
+Familiar with routing network traffic
+It would be an added bonus if you:
+Worked with OVS, VPP, DPDK, Linux kernel network subsystem or other network dataplanes
+Well-versed in virtual networks and overlays, SDN, NFV, DPI, network protocols, routing and tunneling, BGP, and MPL
+Benefits & Perks:
+Competitive compensation
+Career growth and learning opportunities
+Flexibility and ownership
+Collaborative and innovative culture
+Opportunity to work on impactful AI projects
+International environment and talented teams
+Volledige vacaturetekst bekijken
+Nebius
+Connecten
+Nebius provides AI cloud infrastructure, offering a full-stack cloud platform for AI developers, enterprises, and research institutes to build and deploy generative AI applications and train and run machine learning models in a secure, high-performance, and cost-optimized environment.
+ICT
+Amsterdam
+1.782 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior System Engineer (CloudGate)
+Nebius
+Amsterdam, NL
+Senior System Engineer (DaaS)
+SLTN Inter Access
+Hilversum, NL
+Private Cloud Engineer
+PinkRoccade Healthcare
+Apeldoorn, NL
+Senior System Engineer
+Futureproof Group
+Den Haag, NL
+System engineer
+AFAS
+Leusden, NL
+System engineer DataPower
+Belastingdienst
+Apeldoorn, NL
+System Engineer
+A-ware Food Group
+IT System Engineer
+Allseas
+Delft, NL
+IT System Engineer
+Brabant Water N.V
+'s-Hertogenbosch, NL
+software system engineer
+Demcon
+Eindhoven, NL
+System Engineer
+Strukton
+Utrecht, NL
+Linux System Engineer
+Hutchison Ports ECT Rotterdam
+Maasvlakte Rotterdam, NL

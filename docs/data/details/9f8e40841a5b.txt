@@ -1,0 +1,102 @@
+Nebius
+ICT
+1.782 werknemers
+Senior System Engineer (CloudGate)
+Baan
+•
+Amsterdam, NL
+Geplaatst 16 okt. 2026
+Vacature delen
+Werkervaring
+5 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+About Nebius:
+Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.
+Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.
+Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&D.
+Senior System Engineer (CloudGate)
+Amsterdam, Netherlands
+Remote - Europe
+The role
+Our CloudGate team is responsible for the software side of external network connectivity in our Cloud. We're building a traffic delivery system for a variety of scenarios: IPv4 connectivity, Cloud Interconnect, Egress NAT, and a network load balancer. They serve tens of millions of packets per second.
+We have a control plane microservice architecture with gRPC transport and our own Database as our data warehouse.
+What we do:
+Increase service scalability
+Developing service functionality with support for service endpoints and expansion of health check types
+Improve the internal architecture, optimizing interaction with related services
+In this position, your responsibility will be to:
+Developing a data plane for Nebius Cloud network services
+Improve service performance and reliability
+Automate complex cross-service interaction scenarios
+Perform load testing for services
+We expect you to have:
+Capable of writing reliable, high-performance code
+Proficient in C and ready to learn Go/C++
+Familiar with routing network traffic
+It would be an added bonus if you had:
+Worked with VPP, DPDK, and the Linux kernel network subsystem
+Well-versed in virtual networks and overlays, SDN, NFV, DPI, network protocols, routing and tunneling, BGP, and MPL
+Benefits & Perks:
+Competitive compensation
+Career growth and learning opportunities
+Flexibility and ownership
+Collaborative and innovative culture
+Opportunity to work on impactful AI projects
+International environment and talented teams
+Applicants must be authorized to work in the country in which they apply and will be required to provide proof of employment eligibility as a condition of hire.
+Volledige vacaturetekst bekijken
+Nebius
+Connecten
+Nebius provides AI cloud infrastructure, offering a full-stack cloud platform for AI developers, enterprises, and research institutes to build and deploy generative AI applications and train and run machine learning models in a secure, high-performance, and cost-optimized environment.
+ICT
+Amsterdam
+1.782 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior System Engineer (DaaS)
+SLTN Inter Access
+Hilversum, NL
+Senior System Engineer (CloudGate)
+Nebius
+Amsterdam, NL
+Senior System Engineer
+Futureproof Group
+Den Haag, NL
+System Engineer
+A-ware Food Group
+Houten, NL
+System engineer DataPower
+Belastingdienst
+Apeldoorn, NL
+System engineer
+AFAS
+Leusden, NL
+IT System Engineer
+Allseas
+Delft, NL
+IT System Engineer
+Brabant Water N.V
+'s-Hertogenbosch, NL
+software system engineer
+Demcon
+Eindhoven, NL
+System Engineer
+Strukton
+Utrecht, NL
+Linux System Engineer
+Hutchison Ports ECT Rotterdam
+Maasvlakte Rotterdam, NL
+Senior ML System Engineer
+Atlassian
+Amsterdam, NL
