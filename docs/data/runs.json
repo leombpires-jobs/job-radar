@@ -415,5 +415,19 @@
   "gone": 101,
   "back": 12,
   "baseline": 0
+ },
+ {
+  "run_at": "2026-12-08T22:27:16+00:00",
+  "duration_s": 1,
+  "problems": [
+   "Start People (50 km): partial - from your computer 2026-12-08 22:24: fail Page.navigate: no answer",
+   "Topicus (werkenbijtopicus.nl): fail - from your computer 2026-12-08 22:24: net::ERR_CONNECTION_TIMED_OUT on https://www.werkenbijtopicus.nl/vacatures",
+   "Picnic (NL jobs): drop - only 32 jobs, usually ~93 - not marking anything gone"
+  ],
+  "active": 6953,
+  "new": 112,
+  "gone": 61,
+  "back": 132,
+  "baseline": 0
  }
 ]
