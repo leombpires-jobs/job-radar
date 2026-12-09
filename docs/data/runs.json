@@ -446,5 +446,18 @@
   "gone": 47,
   "back": 2,
   "baseline": 0
+ },
+ {
+  "run_at": "2026-12-09T23:17:42+00:00",
+  "duration_s": 1,
+  "problems": [
+   "Manpower (50 km): drop - only 80 jobs, usually ~299 - not marking anything gone",
+   "Picnic (NL jobs): drop - only 32 jobs, usually ~93 - not marking anything gone"
+  ],
+  "active": 6114,
+  "new": 355,
+  "gone": 1174,
+  "back": 13,
+  "baseline": 0
  }
 ]
