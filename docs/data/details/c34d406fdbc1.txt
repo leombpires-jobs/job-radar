@@ -1,0 +1,146 @@
+XITE
+Media
+70 werknemers
+Product Services Lead
+Baan
+•
+Amsterdam, NL
+Geplaatst 8 dec. 2026
+Vacature delen
+Werkervaring
+8 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Job description
+About XITE
+It’s our mission to share our passion for music videos with the world and invite people to experience music beyond listening: to see your music. XITE is dedicated to building the best music video experience in the world. Based in Amsterdam, XITE now reaches 100 million households across North America and Europe.
+XITE delivers premium music video experiences across four core products:
+Global & International (Europe & North America)
+FAST (Free Ad-Supported Streaming TV): This rapidly growing global market offers themed music channels directly on smart TVs. Across Europe and North America, XITE is available with 26 different genre- and decade-based channels.
+Interactive TV App: Available on smart TVs in various countries throughout Europe and North America, this app features over 200 curated playlists for a personalized viewing experience.
+The Netherlands
+Linear Television: This is where the brand began in 2008. It is available specifically in the Netherlands through all major Dutch cable and fiber providers.
+XITE Music: A comprehensive collection of 51 non-stop audio channels, available exclusively for viewers in the Netherlands.
+About the role and the team
+Product Services Lead — You'll lead our backend, data and machine learning engineers. You'll own the team's day-to-day people leadership and operations: how the team works, what it delivers, and how it grows. You'll report directly to the Director of Engineering, who sets the long-term architecture and technical direction of the backend platform, and you'll work closely with them on it. This is a hands-on leadership role: around 60–70% of your time goes to engineering work, such as designing, building and reviewing code, and the rest to leading the team.
+Hybrid
+Amsterdam, Noord-Holland, Netherlands
+Working from our office 3 days per week.
+Technology
+Responsibilities
+People leadership
+Lead, coach and develop a team of backend, data and ML engineers through regular 1:1s, feedback, and individual goals and development plans.
+Run performance reviews, aligned with the Director of Engineering.
+Onboard new team members, and take part in hiring by interviewing candidates and giving input on hiring decisions.
+Handle day-to-day team administration: timesheets, office days, and leave and sick leave registration.
+Build a team culture of ownership, pragmatism and continuous improvement.
+Delivery
+Own backend, data and ML delivery planning and execution. Plan together with the Frontend Development Lead and Product Management, so product initiatives are delivered as one engineering effort.
+Make delivery predictable. Set clear priorities, scope work realistically and communicate progress and risks early.
+Define and own the API contracts between backend and frontend together with the Frontend Development Lead.
+Shift backend capacity flexibly to the highest-priority work across product areas.
+Technology and operations
+Evolve our services, APIs and data pipelines within the architecture direction set by the Director of Engineering. Propose architecture and infrastructure changes and bring major ones to the Director for approval.
+Own the reliability of what the team runs. Our engineers own their services in production, so that includes on-call, incident response and postmortems, observability, and SLOs for critical services.
+Ensure quality, performance, security and data privacy (GDPR) together with QA & Release Management and Platform Infrastructure.
+Experiment with AI-assisted testing and code review to raise quality without slowing delivery.
+Spend most of your time hands-on: design, build and ship backend services and data pipelines yourself, and lead design and code reviews.
+Data, ML and AI
+Work with the Director of Engineering on the data, ML and AI roadmap. The Director sets the direction; you bring the team's input, shape it into concrete work and lead the delivery. Examples are recommendations and personalisation, content understanding, and LLM-powered features and tooling.
+Give the data and ML engineers clear direction and remove their blockers. You don't need to be an ML expert, but you need to understand the work well enough to prioritise it and judge its impact.
+Drive the adoption of AI-assisted development practices in the team.
+Decision-making
+You decide: team priorities and sprint planning, ways of working, technical design within agreed architecture, team goals and development plans.
+You decide together with Platform Infrastructure: infrastructure, deployment and cost decisions.
+The Director of Engineering approves, based on your proposals: major architecture and infrastructure changes, major technology choices, headcount and team structure.
+The Director of Engineering decides, with your input: new hires, compensation, promotions and bonuses, and formal HR processes such as sick leave and performance processes.
+What success looks like after one year
+You run the backend, data and ML team day to day. The team has clear goals, regular 1:1s and growth plans for every engineer.
+Delivery is predictable and planned jointly with frontend in one planning cycle.
+The team tracks and improves its DORA metrics: deployment frequency, lead time for changes, change failure rate and time to restore service. Critical services have SLOs and the team runs a working incident and postmortem process.
+The team's use of AI tooling keeps growing without hurting quality or reliability metrics, and at least one ML or AI initiative is delivering measurable product impact.
+Tech stack
+Core
+Architecture: domain-oriented microservices in a Bazel monorepo with trunk-based development. Services communicate over gRPC/Protobuf for synchronous calls and Kafka events for async work, behind an API gateway that serves REST and GraphQL. The platform runs in two independent regions (EU and US).
+Core services: Scala 3 with functional programming on the Typelevel stack (cats, cats-effect, fs2, http4s).
+Content ingestion and distribution platform: Java with Spring Boot.
+Data stores: Kafka, Redis, MongoDB, PostgreSQL, Elasticsearch, and ClickHouse as the central data warehouse.
+Infrastructure: Google Cloud, Kubernetes, ArgoCD (GitOps), Fastly (CDN), Vault, CircleCI and GitHub Actions.
+Observability: Prometheus, Grafana, OpenTelemetry, Elasticsearch/Kibana, Superset.
+Data, ML and AI
+Scala and Python as the main languages for data, ML and AI work, with Airflow and ClickHouse. Much of this work is still in Python for now, and we're gradually moving it to Scala.
+Recommender systems and contextual bandits.
+LLM APIs from Anthropic (Claude), OpenAI and Google (Gemini), MCP, and an in-house AI agent platform integrated with Slack, GitHub and Jira.
+Requirements
+A strong hands-on engineer who wants to keep writing production code most of the time.
+8+ years of backend engineering experience, with 2+ years leading an engineering team, including senior engineers.
+Strong JVM backend experience. Functional Scala (Typelevel) is a strong plus. If you don't have it yet, you're willing to go deep on it.
+Solid grounding in distributed systems: service and API design, event-driven architecture (Kafka or similar), and running services in production on Kubernetes.
+Data engineering experience, and enough affinity with ML and AI to lead and prioritise that work.
+A pragmatic, delivery-focused approach and a coaching leadership style.
+Excellent communication in English. You're comfortable working with product, design and other leads, and you can be a real sparring partner to the Director of Engineering on architecture.
+Based in or willing to relocate to Amsterdam, and working from our office 3 days per week.
+Nice to have
+Experience with recommender systems, personalisation or experimentation (A/B testing, bandits).
+Experience with ClickHouse or other analytical databases at scale.
+Experience in media, streaming or ad-tech.
+Experience introducing AI-assisted development practices in a team.
+Working at XITE
+Here at XITE we make sure you’re taken care of by providing you the opportunity to develop your career in a young, fast growing and international company. We provide a challenging work environment where you have a lot of autonomy, flexible working hours and no day will be the same for sure. All XITE’ers are different and authentic in their own way, but we all have kindness in common. Like professionalism and a flexible and an optimistic attitude. And let’s not forget; We have a passion for music and good food. That’s why we have chef prepared lunches, drinks, and rooftop BBQ's!
+Does this sound like you?
+Volledige vacaturetekst bekijken
+XITE
+Connecten
+Founded in the Netherlands, XITE now reaches 80 million households across Europe and North America through linear networks, interactive TV, and on-demand streaming services. The company revolutionised the way audiences experience music videos by allowing viewers to search, like, and skip through its vast catalogue; enjoy channels curated by its team of music experts; and create personalised channels based on…
+Meer lezen
+Media
+Amsterdam
+70 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Lead Buyer General Services
+SHV
+Utrecht, NL
+Teamleider Gastvrijheid & Services
+Universitair Medisch Centrum Groningen
+Groningen, NL
+Lead Technology Product manager
+Wolters Kluwer
+Alphen aan den Rijn, NL
+Product Lead
+Orderchamp
+Amsterdam, NL
+Product Lead
+LevelUp Group
+Amsterdam, NL
+Manager Assetmanagement Delfluent Services B.V.
+Evides Waterbedrijf
+Den Hoorn, NL
+EUS Services Manager
+Pon
+Amsterdam, NL
+(Services) Security Director
+Backbase
+Amsterdam, NL
+Consultant Payroll Services
+Baker Tilly
+Breda, NL
+Manager services Amsterdam en Joure
+Facilicom Group
+Amsterdam, NL
+Product Marketing Lead
+ChannelEngine
+Leiden, NL
+Lead Product Engineer
+Demcon
+Leiden, NL

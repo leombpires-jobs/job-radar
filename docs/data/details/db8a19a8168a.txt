@@ -1,0 +1,112 @@
+Alle foto’s bekijken
+ACC ICT
+ICT
+35 werknemers
+DevOps Engineer
+Baan
+•
+Nieuwegein, NL
+Geplaatst 9 dec. 2026
+Vacature delen
+Werkervaring
+5 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Nederlands (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+ACC ICT groeit hard. Sinds 1977 houden wij de bedrijfskritische software van onze klanten draaiende, van softwareontwikkelaars tot gemeenten. Complexe cloud- en DevOps-omgevingen waar downtime geen optie is en beheer echt vakwerk vraagt. Dat doen we volledig onafhankelijk, met een hecht team en langdurige klantrelaties. Hierdoor zijn wij een FD Gazelle, staan we in de Emerce100 én zijn we een Great Place to Work.
+Voor ons cloud- en DevOps-team zoeken wij een Senior DevOps Engineer die overzicht houdt en eerst nadenkt voordat hij bouwt. Iemand voor wie ‘een stapje verder’ geen wervende tekst is, maar een manier van werken: jij zorgt dat de belofte die wij onze klanten doen, ook wordt waargemaakt en zelfs wordt overtroffen.
+32-40 uur
+Jouw rol
+Als DevOps Engineer zorg jij ervoor dat de applicaties van onze klanten altijd beschikbaar zijn. Dit doe je vanuit het perspectief van de eindgebruiker. Een applicatie die technisch draait is niet altijd hetzelfde als een applicatie die werkt. Daarom monitor jij niet alleen of de infrastructuur beschikbaar is, maar de volledige keten van componenten die nodig zijn om de applicatie te laten functioneren. Zo kan de klant zich richten op diens primaire proces en ontzorgen wij in beschikbaarheid.
+Je werkt in onze eigen Mission Critical Cloud: een hoogwaardige private cloudomgeving op Nederlands grondgebied. Daarnaast werk je met cloudomgevingen zoals Azure, AWS en/of Google Cloud. Kubernetes vind je interessant en je wilt je er graag verder in verdiepen. Je hebt liever dat je de onderliggende concepten goed snapt dan dat je elke tool tot in detail kent. Wij geloven namelijk dat als je begrijpt waarom iets zo werkt, de juiste taal of tool vanzelf komt.
+Concreet: jij bent de schakel tussen infrastructuur en applicatie. Je ondersteunt bij de bouw van deployment pipelines, onderhoudt ze en weet waar je moet zoeken als er iets misgaat. Je begrijpt hoe applicaties werken en gebouwd worden, en bent een volwaardig gesprekspartner voor klanten en hun ontwikkelaars als het gaat om de beste weg naar productie. Je communiceert makkelijk, denkt planmatig en houdt het overzicht, ook op het moment dat een deployment niet in één keer goed gaat. Cloud- en DevOps Engineer bij ACC ICT is een afwisselende dienstverlenende functie voor klanten met bedrijfskritische software, die met name actief zijn in de logistiek, zorg en overheid.
+Je belangrijkste verantwoordelijkheden
+Jij…
+ondersteunt bij de bouw van CI/CD-pipelines voor klantomgevingen, onderhoudt en debugt ze
+denkt als sparringpartner mee over applicatiearchitectuur en deployment vanuit best practices, denk hierbij aan beschikbaarheid, security en schaalbaarheid
+signaleert zelfstandig problemen in klantomgevingen vanuit het perspectief van de eindgebruiker en volgt monitoringmeldingen op
+schakelt makkelijk met collega-engineers en met klanten en hun ontwikkelteams
+houdt de omgevingen up-to-date door het uitvoeren van onderhoud en upgrades
+gebruikt en beheert versiebeheer- en CI-tools zoals GitLab, GitHub of Jenkins
+werkt met onze private cloud, maar ook met cloudplatformen zoals Azure, AWS en/of Google Cloud
+Je werkweek
+Afwisselend, met leuke mensen (al zeggen we het zelf). De ene keer ben je bezig met het debuggen van een pipeline die vastloopt, de andere keer denk je met een klant mee over hoe hun applicatie beter te schalen is. Je schakelt tussen technisch werk en gesprekken met klanten en ontwikkelpartijen. Daarbij bewaak je steeds het overzicht: eerst luisteren, ontwerpen, afstemmen en dan bouwen. Dit doe je vanuit je standplaats Nieuwegein, vanuit huis, bij de klant of bij je collega’s gevestigd in Eindhoven.
+Samen met het team
+Je maakt deel uit van een team van cloud- en DevOps-engineers en rapporteert aan je teamlead. Binnen ACC ICT werk je breed samen met collega’s uit andere teams en vestigingen. Wij zijn gevestigd in Nieuwegein en in Eindhoven. Daarnaast werk je nauw samen met klanten en met hun ontwikkelpartijen, digitaal of bij hen op locatie. De voertaal is Nederlands, met Engels richting internationale klanten.
+Dit neem je mee
+Jij…
+hebt aantoonbare ervaring met CI/CD: het opzetten, onderhouden en debuggen van deployment pipelines
+werkt planmatig, behoudt overzicht en denkt eerst na voordat je bouwt
+bent bekend met applicatieontwikkeling en -deployment en de bijbehorende best practices
+blijft leergierig en leert graag on the job
+hebt ervaring met Git-gebaseerd versiebeheer, in combinatie met GitLab, GitHub of Jenkins
+hebt ervaring met een private cloud en minimaal één van de grote cloudplatformen: Azure, AWS of Google Cloud
+werkt zelfstandig en goed in teamverband, waarbij je graag net dat stapje extra zet voor de klant en diens eindgebruiker
+bent nieuwsgierig naar Kubernetes; basiskennis van Linux en Kubernetes is een pré
+Wat mag je van ons verwachten?
+Een hecht team van cloud- en DevOps-engineers, met veel ruimte voor eigen inbreng
+Veel verantwoordelijkheid met goede begeleiding door je teamlead
+Ruimte voor persoonlijke en professionele groei (werkcoach, opleidingsbudget, trainingen en pizzasessies voor en door collega’s)
+Een competitief salaris, en uiteraard vakantiegeld, internet- en telefoonvergoeding en bonusregeling
+Goede pensioenregeling, mobiliteitsbudget en winstdeling
+Een unieke kans om te participeren in ons bedrijf met onze participatieregeling
+Dagelijks verzorgde lunch, borrels, etentjes en leuke bedrijfsuitjes, allemaal volledig verzorgd door ACC ICT
+Thuiswerkmogelijkheden
+27,5 vakantiedagen (fulltime)
+Volledige vacaturetekst bekijken
+ACC ICT
+Connecten
+We zijn een IT-bedrijf dat cloud-oplossingen biedt voor softwareontwikkelaars en bedrijven met een eigen applicatie. Er heerst bij ons een informele sfeer waarbij we betrokken en behulpzaam naar elkaar zijn. We lopen voorop met nieuwe technieken en zijn de laatste jaren hard gegroeid. Momenteel zijn we met 35+ medewerkers en we hebben de ambitie om binnen vijf jaar door te groeien naar 50 medewerkers.
+ICT
+Nieuwegein
+Actief in 1 land
+35 medewerkers
+80% mannen - 20% vrouwen
+Gemiddeld 36 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+DevOps Engineer
+ChipSoft
+Amsterdam, NL
+DevOps Engineer
+Capgemini
+Utrecht, NL
+DevOps engineer - Endpoints
+Politie Nederland
+Odijk, NL
+DevOps Engineer
+Sogeti
+Utrecht, NL
+DevOps Engineer
+Deployteq
+Zeist, NL
+Siebel DevOps Engineer
+ANWB
+Den Haag, NL
+DevOps Engineer
+Sterksen
+Den Haag, NL
+DevOps Engineer
+Nedap
+Groenlo, NL
+DevOps Engineer
+SkinVision
+Amsterdam, NL
+DevOps Engineer
+Pararius
+Rotterdam, NL
+DevOps Engineer
+CGI
+Rotterdam, NL
+DevOps Engineer
+Conclusion
+Driebergen-Rijsenburg, NL

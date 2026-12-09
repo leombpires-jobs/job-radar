@@ -1,0 +1,133 @@
+XITE
+Media
+70 werknemers
+Frontend Development Lead
+Baan
+•
+Amsterdam, NL
+Geplaatst 8 dec. 2026
+Vacature delen
+Werkervaring
+8 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Job description
+About XITE
+It’s our mission to share our passion for music videos with the world and invite people to experience music beyond listening: to see your music. XITE is dedicated to building the best music video experience in the world. Based in Amsterdam, XITE now reaches 100 million households across North America and Europe.
+XITE delivers premium music video experiences across four core products:
+Global & International (Europe & North America)
+FAST (Free Ad-Supported Streaming TV): This rapidly growing global market offers themed music channels directly on smart TVs. Across Europe and North America, XITE is available with 26 different genre- and decade-based channels.
+Interactive TV App: Available on smart TVs in various countries throughout Europe and North America, this app features over 200 curated playlists for a personalized viewing experience.
+The Netherlands
+Linear Television: It is available specifically in the Netherlands through all major Dutch cable and fiber providers.
+XITE Music: A comprehensive collection of 51 non-stop audio channels, available exclusively for viewers in the Netherlands.
+About the role and the team
+As Frontend Development Lead, you'll lead our frontend team in Amsterdam. You'll own the team's day-to-day people leadership and operations: how the team works, what it delivers and how it grows across all our client platforms. Your biggest technical challenge will be unifying our frontend code bases. Today we run React Native, Lightning and Roku apps. You'll turn that into a roadmap and deliver it, so we share more code and spend less effort on maintenance.
+You'll report directly to the VP of Engineering, and partner closely with the Product Platform Lead and Product Design. This is a hands-on leadership role: around 60–70% of your time goes to engineering work, such as architecture, building features and reviewing code, and the rest to leading the team.
+Your team: a React Tech Lead and senior frontend engineers.
+Key peers: Product Platform Lead, Product Management, Head of Product Design, Head of Content Operations, Head of QA & Release Management, Platform Infrastructure Lead.
+Responsibilities
+People leadership
+Lead, coach and develop a senior team, including a Tech Lead, through regular 1:1s, feedback and individual goals and development plans.
+Run performance reviews, aligned with the VP of Engineering.
+Onboard new team members, and take part in hiring by interviewing candidates and giving input on hiring decisions.
+Handle day-to-day team administration: timesheets, office days, and leave and sick leave registration.
+The VP of Engineering makes the final call on new hires, compensation, promotions and bonuses and handles formal HR processes such as sick leave and performance processes, with your input.
+Build a strong, visible engineering presence in our Amsterdam office.
+Delivery
+Own frontend delivery planning and execution across all platforms. Plan together with the Product Platform Lead and Product Management, so product initiatives are delivered as one engineering effort.
+Define and own the API contracts between frontend and backend together with the Product Platform Lead.
+Manage releases across app stores and partner and operator platforms, including their certification processes, together with QA & Release Management.
+Quality and standards
+Work closely with Product Design to implement our product design consistently across platforms including a shared component library or design system.
+Set the bar for quality: testing strategy, performance on low-powered TV devices, accessibility and frontend observability (crash and error tracking, playback and performance metrics).
+Experiment with AI-assisted quality checks, such as generated tests and automated visual checks across TV devices, together with QA & Release Management.
+Set frontend standards that also apply to frontend work in other teams, such as Content Operations.
+Drive the adoption of AI-assisted development practices in the team.
+Spend most of your time hands-on: build features and shared code yourself, and lead architecture and code reviews.
+What success looks like after one year
+The frontend team is a well-integrated part of engineering with a visible presence in our Amsterdam office, and every engineer has clear goals and a growth plan.
+Frontend and backend planning run as one cycle, and frontend delivery is predictable.
+A unification roadmap is defined and agreed with the VP of Engineering.
+A shared component library or design system is in use across platforms.
+Tech stack
+Platforms
+Mobile (iOS and Android), Fire TV and Android TV, Roku, Comcast, Vizio and Ziggo.
+Core
+React Native in TypeScript for mobile, Fire TV and Android TV.
+Lightning framework in TypeScript for Comcast, Vizio and Ziggo.
+Roku: BrightScript and SceneGraph, currently a separate code base.
+Shared TypeScript core for networking and state management, used by the React Native and Lightning apps.
+Backend integration through an API gateway that serves REST and GraphQL. Our backend services are in Scala and Java.
+Requirements
+8+ years of frontend engineering experience, with 2+ years leading an engineering team, ideally including senior engineers and tech leads.
+Experience leading teams that ship TV and living-room apps on low-powered devices, ideally across several platforms (Android TV/Fire TV, Roku, RDK/Lightning-based platforms such as Comcast).
+A strong hands-on engineer who wants to keep writing production code most of the time.
+Strong TypeScript skills and experience designing shared architecture across platforms.
+Experience consolidating or migrating code bases and building design systems.
+A strong collaborator with design and product, who can turn design intent into scalable frontend architecture.
+Excellent communication in English.
+Based in or willing to relocate to Amsterdam, and working from our office 3 days per week.
+Nice to have
+Hands-on React Native experience, including React Native for TV.
+Roku (BrightScript/SceneGraph) experience.
+Experience with operator and pay-TV partners (e.g. Comcast, Ziggo/Liberty Global), including their certification processes and release constraints.
+Experience with video playback (HLS/DASH, DRM, ad insertion) in streaming apps.
+Experience introducing AI-assisted development practices in a team.
+Working at XITE
+Here at XITE we make sure you’re taken care of by providing you the opportunity to develop your career in a young, fast growing and international company. We provide a challenging work environment where you have a lot of autonomy, flexible working hours and no day will be the same for sure. All XITE’ers are different and authentic in their own way, but we all have kindness in common. Like professionalism and a flexible and an optimistic attitude. And let’s not forget; We have a passion for music and good food. That’s why we have chef prepared lunches, drinks, and rooftop BBQ's!
+Hybrid
+Amsterdam, Noord-Holland, Netherlands
+Volledige vacaturetekst bekijken
+XITE
+Connecten
+Founded in the Netherlands, XITE now reaches 80 million households across Europe and North America through linear networks, interactive TV, and on-demand streaming services. The company revolutionised the way audiences experience music videos by allowing viewers to search, like, and skip through its vast catalogue; enjoy channels curated by its team of music experts; and create personalised channels based on…
+Meer lezen
+Media
+Amsterdam
+70 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Development Lead
+Nebius
+Amsterdam, NL
+Frontend Lead
+Visma | yuki
+Rotterdam, NL
+Product Development Lead (S)
+SBM Offshore
+Poeldijk, NL
+SOFTWARE DEVELOPMENT LEAD (C#/.NET)
+VMI Group BV
+Epe, NL
+Frontend Developer
+ANWB
+Den Haag, NL
+Frontend Developer
+Capgemini
+Utrecht, NL
+Frontend Developer
+Creative Clicks
+Amsterdam, NL
+Frontend Engineer
+Catawiki
+Amsterdam, NL
+Frontend Engineer
+Shiftbase
+Zoetermeer, NL
+Frontend Engineer
+Mendix
+Rotterdam, NL
+Junior Frontend Engineer
+Belsimpel
+Groningen, NL

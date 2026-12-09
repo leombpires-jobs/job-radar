@@ -429,5 +429,22 @@
   "gone": 61,
   "back": 132,
   "baseline": 0
+ },
+ {
+  "run_at": "2026-12-09T05:43:17+00:00",
+  "duration_s": 1582,
+  "problems": [
+   "Manpower (50 km): drop - only 60 jobs, usually ~299 - not marking anything gone",
+   "Topicus (werkenbijtopicus.nl): fail - TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.werkenbijtopicus.nl/vacatures\", waiting until \"domcontentloaded\"\n",
+   "Picnic (NL jobs): drop - only 32 jobs, usually ~93 - not marking anything gone",
+   "Magnet.me ICT jobs (NL-wide, every level): fail - Error: Page.goto: net::ERR_CONNECTION_REFUSED at https://magnet.me/nl-NL/banen/nederland/it?page=15\nCall log:\n  - navigating to \"https://magnet.me/nl-NL/banen/nederland/it?page=15\", waiting until \"domcontentloaded\"\n",
+   "House of Bèta traineeships (via Magnet.me): fail - Error: Page.goto: net::ERR_CONNECTION_REFUSED at https://magnet.me/nl-NL/bedrijf/house-of-beta/vacatures\nCall log:\n  - navigating to \"https://magnet.me/nl-NL/bedrijf/house-of-beta/vacatures\", waiting until \"domcontentloaded\"\n",
+   "Magnet.me traineeships, all fields (NL-wide; his fields only): fail - Error: Page.goto: net::ERR_CONNECTION_REFUSED at https://magnet.me/nl-NL/traineeships/nederland\nCall log:\n  - navigating to \"https://magnet.me/nl-NL/traineeships/nederland\", waiting until \"domcontentloaded\"\n"
+  ],
+  "active": 6920,
+  "new": 12,
+  "gone": 47,
+  "back": 2,
+  "baseline": 0
  }
 ]

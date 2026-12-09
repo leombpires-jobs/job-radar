@@ -1,0 +1,109 @@
+DSW Zorgverzekeraar
+Verzekeringen
+650 werknemers
+Data Engineer / ETL-specialist
+Baan
+•
+Schiedam, NL
+Geplaatst 8 dec. 2026
+Vacature delen
+Werkervaring
+0 tot 5 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 3.387 - € 5.833 per maand
+Opleidingsniveau
+WO master
+Taalvereiste
+Nederlands (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Houd jij ervan dat de technische details tot achter de komma kloppen, maar verlies je nooit de architectuur en het grote plaatje uit het oog? Wil jij ervoor zorgen dat onze datastromen vlekkeloos draaien, data traceerbaar is van bron tot dashboard en het datawarehouse staat als een huis? En wil je meebouwen aan vernieuwende projecten rondom semantiek en data governance die direct bijdragen aan maatschappelijke dossiers zoals zorgcontractering en fraudesignalering? Dan is DSW op zoek naar jou!
+Data Engineer / ETL-specialist
+Opleidingsniveau WO
+Afdeling ICT
+Carrièreniveau Starter / Professional
+Beschikbaar voor 32 tot 36 uur per week.
+Salaris conform CAO Zorgverzekeraars; de functie is ingedeeld in schaal 9 en 10. Het salaris bedraagt, afhankelijk van je werkervaring, minimaal €3.387,- en maximaal €5.833,- op basis van 34 uur;
+Een kantoor op loopafstand van station Schiedam Centrum;
+Faciliteiten om thuis te werken;
+Wat ga je doen?
+Bij DSW onderbouwen we onze keuzes met goede argumenten, bij voorkeur in de vorm van data. Als zorgverzekeraar hebben we aan die data geen gebrek. Om al deze data betrouwbaar, gestructureerd en geautomatiseerd beschikbaar te maken voor de hele organisatie, zoeken we versterking binnen het ETL-team op de afdeling Data & Analytics.
+In deze functie maak je het verschil door:
+Een robuust datawarehouse te bouwen en te onderhouden: Je ontsluit data uit diverse bronsystemen en bouwt mee aan de opzet en structuur van ons centrale datawarehouse. Je doorgrondt complexe databasestructuren en vertaalt deze naar een logisch, schaalbaar en performant datafundament. Hiervoor schakel je met collega’s van ICT/FIT over wijzigingen in de brondatabases, zodat ons datawarehouse altijd accuraat en actueel blijft.
+Datastromen end-to-end te automatiseren: Je ontwikkelt en beheert geautomatiseerde ETL/ELT-datastromen richting interactieve dashboards, beleidsrapportages en machine learning-modellen. Hierdoor beschikken collega’s altijd tijdig over betrouwbare en actuele gegevens.
+Data governance en data lineage te borgen: Jij zorgt voor volledige traceerbaarheid van onze data (data lineage): waar komt een gegeven vandaan, welke transformaties heeft het ondergaan en in welke rapportage of algoritme landt het? Daarnaast draag je actief bij aan data governance-richtlijnen, kwaliteitskaders en een verantwoorde omgang met gevoelige zorgdata.
+Samen met Data Analisten, Data Scientists en de business bouw je mee aan een centrale metadatalaag en business glossary die momenteel volop in opbouw zijn. Je legt begrippen en datamodellen eenduidig vast, zodat iedereen binnen DSW dezelfde data-taal spreekt.
+Te waken over datakwaliteit en continuïteit: Jij bent de bewaker van datakwaliteit en operationele betrouwbaarheid. Je lost knelpunten en incidenten (zoals fouten in de nachtbatch) snel en adequaat op en houdt wijzigingen in bronsystemen nauwlettend bij. Waar nodig ondersteun je ook bij wettelijke en externe data-aanleveringen aan instanties zoals Vektis en ZiNL.
+Kwaliteit en standaarden te bevorderen: Je schrijft onderhoudbare, gedocumenteerde code, voert code-reviews uit en helpt mee best practices neer te zetten voor het data-ontwikkelproces. Je trekt nauw op met analisten en data scientists, zodat zij op een solide en gestructureerd datafundament verder kunnen bouwen.
+Onze afdeling
+Data & Analytics is een gezellige en slagvaardige afdeling met zo’n 20 collega’s met academische achtergrond. De afdeling werkt gecentraliseerd en bedient alle afdelingen binnen DSW. Binnen de afdeling is samenwerking tussen de verschillende disciplines essentieel: als Data Engineer zorg jij voor de data-ontsluiting, data governance, lineage en een betrouwbaar datawarehouse. Hierdoor kunnen Data Analisten direct hoogwaardige dashboards bouwen en Data Scientists geavanceerde AI-modellen trainen en implementeren. Door deze continue kruisbestuiving en open overlegstructuren leren we dagelijks van elkaar en tillen we de datavolwassenheid van DSW samen naar het hoogste niveau.
+Wij zoeken iemand die:
+Je beschikt over een afgerond WO-masterdiploma met een bèta-profiel (bijvoorbeeld Informatica, Wiskunde, Data Science, Econometrie of een vergelijkbare kwantitatieve richting);
+Je hebt sterke affiniteit met wiskunde, logica, statistiek en complexe datastructuren;
+Oog voor detail én overzicht: Je houdt ervan dat de technische details en datakwaliteit tot achter de komma kloppen, maar bent tegelijkertijd in staat om het grote plaatje, de architectuur en de bedrijfsdoelen te overzien;
+Je hebt gedegen kennis van of sterke interesse in datawarehousing, dimensioneel modelleren en het doorgronden van relationele databases;
+Je hebt kennis van of grote interesse in data lineage, data governance en het vastleggen van semantiek en metadata;
+Je hebt ervaring met programmeren en databewerking (wij werken veel met SQL en het SAS-platform, maar ervaring met bijvoorbeeld Python, dbt of andere dataplatformen is zeer welkom);
+Je bent technisch nieuwsgierig en experimenteert graag met nieuwe technologieën; affiniteit met het programmeren van AI-toepassingen en het inzetten van agents is een pré.
+Je bent communicatief vaardig, kunt soepel schakelen met zowel software engineers als business-stakeholders, en bent een prettige sparringpartner;
+Wij bieden:
+Een professionele werkomgeving in een informele sfeer, leuke collega’s en ruimte voor jouw professionele en persoonlijke ontwikkeling;
+Uitstekende arbeidsvoorwaarden (dertiende maand, mogelijkheid tot bijkopen vakantiedagen en een aantrekkelijke sabbatical regeling met gedeeltelijke loondoorbetaling);
+Een flexibel mobiliteitsbeleid met aandacht voor vitaliteit en duurzaamheid. Denk hierbij aan een fietsvergoeding van €0,23 per kilometer, aanschaf vergoeding van €1000,- en een volledige OV vergoeding voor het woon-werk traject;
+Gratis fruit op het werk, een inpandige fitnessruimte met moderne apparatuur, groepslessen en personal trainers;
+Aandacht voor een gezonde balans tussen werk en privé door flexibele werktijden;
+Een actieve personeelsvereniging.
+Het screenen van openbare social media pagina's zoals Linkedin of Instagram behoort hierbij tot de mogelijkheden. Mocht deze screening vragen oproepen, dan zal dit tijdens een eventueel selectiegesprek bespreekbaar worden gemaakt
+Volledige vacaturetekst bekijken
+DSW Zorgverzekeraar
+Connecten
+DSW Zorgverzekeraar is een zorgverzekeraar met landelijk ruim 600.000 verzekerden.
+Bij DSW vinden we dat iedereen recht heeft op een gemakkelijk toegankelijke en betaalbare zorg van hoge kwaliteit. Zorg verzekeren is meer dan premie innen en nota’s uitbetalen.
+Deze bedrijfspagina is automatisch gegenereerd en bevat daarom nog weinig informatie. Je vindt meer informatie over DSW Zorgverzekeraar op hun website: https://www.dsw.nl/werkenbij/vacatures
+Verzekeringen
+Schiedam
+650 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior ETL specialist
+Gemeente Zoetermeer
+Zoetermeer, NL
+Data engineer
+Witteveen+Bos
+Deventer, NL
+Data Engineer
+De Nieuwe Zaak
+Zwolle, NL
+Data Engineer
+Allseas
+Delft, NL
+Data Engineer
+Sterksen
+Almere, NL
+Data Engineer
+Cegeka
+Zoetermeer, NL
+Data Engineer
+a.s.r.
+Utrecht, NL
+Data Engineer
+Follo
+Groningen, NL
+Data Engineer
+i-linked
+Haarlem, NL
+Data Engineer
+Zonneplan
+Zwolle, NL
+Data Engineer
+AAE Mechatronics
+Helmond, NL
+Data Engineer
+Studytube
+Amsterdam, NL

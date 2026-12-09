@@ -1,0 +1,106 @@
+Alle foto’s bekijken
+Monumental
+Bouw
+25 werknemers
+Software Engineer, Robotics
+Baan
+•
+Amsterdam, NL
+Geplaatst 20 sep. 2026
+Vacature delen
+Werkervaring
+1 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Monumental is automating on-site construction with robotics and software. Our mission is to make construction primarily software-defined and work towards a future where beautiful, bespoke buildings are built within a single day with minimal labour.
+We’re a growing team of about 80 engineers and technicians, with backgrounds from companies like Palantir, Qualcomm, Dyson, Shopify, Tesla, Meta, and 1X. It’s still the early days of building the company, and this is a unique opportunity to be an early employee in a high-growth, high-ambition startup environment. From Day 1, you’ll work with an experienced founding team backed by top-tier investors.
+Monumental is based near Artis zoo in the Plantage, in the city center of Amsterdam. We have a beautiful office with an in-house workshop and robot testing facility. We’re explicitly not a hybrid or remote-first company: we enjoy collaborating 5 days a week at the office.
+About you and this role
+We’re looking for software engineers with deep knowledge of building end-to-end robotics systems. You'll work across the stack to bring our robots to life and join our mission to bring automation to the construction industry to create affordable, beautiful, high-quality housing for everyone.
+At Monumental, we’re building an operating system to make on-site construction possible with robotics. Our software stack enables everything from 3D reconstruction (through photogrammetry) of a construction site, design of 3D structures to be built, supply chain, path planning, and inverse/forward kinematics of our robots.
+Some of the types of challenges you might be working on:
+Building robust interfaces between sensors/actuators and higher-level software
+Designing and optimizing new motions for a 4DOF XYZ-style crane or exploring adding a new degree of freedom to the system
+Designing and implementing the controls stack for tool changing, so our robots can perform new tasks autonomously
+Implementing production-level code at whatever level makes sense (embedded firmware in C++, or our application layer in Rust) necessary to bring your algorithms to life
+Help us bring our robots to life and join our mission to bring automation to the construction industry to create affordable, beautiful, high-quality housing for everyone.
+What you'll be responsible for
+Design and implementation of controls algorithms, both prototype quality for early experiments and production quality for real-world use. We expect you to write C, C++, Rust or Python code, not just simulations in Matlab.
+Design and implement localization algorithms (e.g., visual-inertial SLAM) and ensure we use the right sensors and logic to determine our position in world-space, using sensor fusion when required.
+Design and build tools that allow debugging, analysis, and performance evaluation of your algorithms.
+Bringing software engineering best practices to our team. You should be able to write production-level code that will stand on its own.
+Root cause analysis and general debugging skills whenever things fail.
+Taking full ownership of a project, going from idea to prototype to finished project.
+What we’re looking for
+Experience implementing algorithms for calibration, motion control, and path planning of complex robotic systems.
+Practical and theoretical knowledge in modelling, signal processing, motion planning, sensor fusion, collision avoidance, and SLAM.
+Industry experience building and deploying production systems in C, C++, Python, Rust, or comparable languages.
+Software engineering skills and best practices: you use git for version control, know how to do unit tests, and can automate deployment of your code.
+Basic familiarity with Linux systems and conventions. For example, you’re comfortable SSH’ing into other machines to troubleshoot issues.
+Experience in troubleshooting issues and conducting root cause analysis.
+Preferred experience in building prototypes in a zero-to-one environment and/or top student teams.
+B.Sc. in Electrical, Mechanical, Mechatronics, Controls System Engineering or equivalent.
+Why Monumental?
+Joining Monumental means being at the forefront of a movement aimed at making significant strides in the construction industry. Here, your work has the potential to impact not just the company but the future of how we build. If you're driven by innovation, eager to tackle complex challenges, and ready to make a tangible difference, we want to hear from you.
+For open applications (where you don’t see an exact role match), please reach out to us at: iwanttojoin@monumental.co – share with us the most interesting or challenging project you’ve worked on, why you want to join, and your CV or portfolio.
+If you don’t meet all the qualifications here but are excited about Monumental and feel you’d still be able to help us solve difficult problems, do get in touch. We are open to generalists with a demonstrated ability to focus on outcomes and get things done, and are comfortable with you learning things as you go along.
+Volledige vacaturetekst bekijken
+Monumental
+Connecten
+Monumentals mission is to make construction primarily software-defined and work towards a future where beautiful, bespoke buildings are built within a single day with minimal labor.
+Were automating construction with AI-driven robots capable of building walls autonomously.
+Our bricklaying robots are being deployed on construction sites all over the Netherlands.
+Our team spans a wide spectrum of expertise (mechanical, electrical, software, machine vision and machine shop).
+Bouw
+Amsterdam
+Actief in 1 land
+25 medewerkers
+80% mannen - 20% vrouwen
+Gemiddeld 28 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Software engineer
+AFAS
+Leusden, NL
+Software Engineer, Autonomy/Robotics
+Monumental
+Amsterdam, NL
+Haskell Software Engineer - Creatives Team
+Channable
+Utrecht, NL
+Software engineer
+Demcon
+Groningen, NL
+Software Engineer
+Atlassian
+Amsterdam, NL
+Software engineer
+jem-id
+Software Engineer
+CGI
+Rotterdam, NL
+Software Engineer
+Itility
+Eindhoven, NL
+Software Engineer
+Batenburg Techniek N.V.
+Schiedam, NL
+Software Engineer
+Croonwolter&dros
+Amsterdam, NL
+Software Engineer
+Info Support Nederland
+Veenendaal, NL
+software engineer
+TCPM Ingenieurs & Adviseurs
+Apeldoorn, NL
