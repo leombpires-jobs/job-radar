@@ -1,0 +1,109 @@
+Alle foto’s bekijken
+Autoriteit Financiële Markten
+Financieel & Banken
+700 werknemers
+Data Engineer financiële dienstverlening
+Baan
+•
+Amsterdam, NL
+Geplaatst 10 dec. 2026
+Vacature delen
+Werkervaring
+3 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 64.000 - € 106.000 per jaar
+Opleidingsniveau
+WO master
+Taalvereiste
+Nederlands (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Als Data engineer financiële dienstverlening lever jij direct een bijdrage aan effectief en datagedreven toezicht, waarmee we financieel welzijn voor iedereen bevorderen. Met jouw expertise ondersteun je toezichtteams bij het ontwikkelen en verbeteren van oplossingen. Je bouwt mee aan een modern dataplatform en speelt een actieve rol in kennisdeling, innovatie en standaardisatie. Vanuit je expertise help je onze datagedreven manier van werken naar een hoger niveau te tillen: schaalbaar, innovatief én in lijn met wet- en regelgeving. Als data Engineer speel je een belangrijke rol in het ontsluiten, structureren en beschikbaar maken van data binnen de AFM. Je werkt in een moderne Azure-cloudomgeving met grote hoeveelheden gestructureerde en ongestructureerde data die worden verwerkt binnen onder andere Databricks, SQL-databases en Azure Storage. Je bouwt mee aan een toekomstbestendig dataplatform en ontwikkelt oplossingen waarmee data betrouwbaar, veilig en toegankelijk wordt voor collega’s binnen de organisatie. Daarbij werk je nauw samen met data-analisten, datamanagement, toezichthouders en andere stakeholders. Je begrijpt hoe datamodellering, analyses, dashboards en geavanceerde toepassingen bijdragen aan datagedreven toezicht. Naast je technische werkzaamheden denk je mee over standaarden, innovatie, automatisering en kennisdeling binnen de AFM-brede data community. Je draagt actief bij aan het verbeteren van de kwaliteit, veiligheid en beheersbaarheid van onze data-oplossingen.
+Hybride
+Amsterdam, Noord-Holland, Nederland
+Over de functie
+Een greep uit je werkzaamheden:
+Data voorbereiden en structureren: Je ontwerpt en implementeert oplossingen voor het integreren en structureren van data in diverse opslagvormen, waaronder Databricks, SQL en Azure Storage.
+Automatiseren en CI/CD: Je ontwikkelt en beheert CI/CD pipelines (met Azure DevOps), zodat veranderingen op een geautomatiseerde en soepele wijze worden uitgerold.
+Innovatie: Je ondersteunt de adoptie van nieuwe databricks features zoals Declarative Automation Bundles, Unity Catalog en Genie.
+Technisch advies en kwaliteitsbewaking: Je fungeert als technisch consultant en draagt bij aan de verbetering van datakwaliteit en security binnen de organisatie.
+Samenwerking en kennisdeling: Je werkt nauw samen met collega’s binnen het platformteam en deelt actief je kennis en best practices over data-engineering en DevOps.
+Over het team en de afdeling:
+Je komt te werken binnen het BDO-cluster dat werkt voor 2 afdelingen: Markttoegang financieel dienstverleners Signalen en Oriëntatiepunt (MSO) en Accounttoezicht & Toetsingen (AT&T). In dit cluster werk je samen met analisten, data-engineers en datamanagers aan de verschillende projecten en leer je de AFM beter kennen. Dit is een cluster team, onderdeel van een Multidisciplinair team waarin ook collega’s met een andere achtergrond en expertise werken om, gezamenlijk met de collega’s van de afdeling, het toezicht te versterken. Denk aan juristen en risico-analisten. De afdeling MSO is de plek waar het toezicht op adviseurs en bemiddelaars samenkomt. Op deze afdeling houden de verschillende teams zich bezig met een grote variatie aan taken en projecten. Denk aan: vergunningverlening, registerwijzigingen, personentoetsingen, verwerken van meldingen over mogelijke misstanden, thema-onderzoeken, onderzoek & handhaving en het beantwoorden van eerstelijns vragen (AFM-breed). De afdeling is hands-on, met korte lijnen en directe impact. Mede vanwege de omvang van de sector beschikt de afdeling over een grote hoeveelheid data in verschillende fases van de toezichtrelatie: van markttoetreding, onboarding, thematische en jaarlijkse uitvragen tot en met vergunningintrekking. De afdeling AT&T bestaat uit twee teams die AFM-breed samenwerken. Team Accounttoezicht bestaat uit tien collega’s die, georganiseerd in tweetallen, verantwoordelijk zijn voor één grote bank en/of verzekeraar. In verbinding streven we ernaar dat deze grote partijen acceptabele Duty of Care risico’s hebben en hun klantbelang centraal ambities nakomen. AT houdt ook toezicht op BES-eilanden en onderhoudt contact met diverse brancheorganisaties. Team Toetsingen zorgt ervoor dat personen met een eindverantwoordelijkheid in andere delen van de financiële sector betrouwbaar en geschikt zijn voor hun rol. Dat doen we met scherpe oordelen, heldere processen en binnen wettelijke termijnen.
+Interesse?
+Dit vragen we:
+⭐ Een afgeronde WO-opleiding in Data Science, Econometrie, Wiskunde, Technische Bedrijfskunde of vergelijkbare bèta-richting.
+⭐ Minimaal 3 jaar ervaring met dataverwerking in MS Azure Cloud.
+⭐ Technische vaardigheden: Ervaring met CI/CD (Azure DevOps pipelines), Git, Visual Studio (Code), SQL-programmering, bij voorkeur ook Python en Powershell.
+⭐ Data & cloud expertise: Kennis van Databricks, Azure Data Factory en T-SQL, en basiskennis van identity en access management (Entra ID).
+⭐ Database modellering: Inzicht in modellering, normalisering (1/2/3NF) en modeleerprincipes zoals Inmon en Kimball.
+⭐ Werkwijze & mindset: Ervaring met Scrum, DevOps-mentaliteit gericht op automatisering, iteratie en eigenaarschap.
+⭐ Persoonlijke eigenschappen: Initiatiefrijk, resultaatgericht, zelfstandig werkend en een teamplayer.
+⭐ Certificeringen & ambitie: Kennis van of certificeringen zoals dp-300 en az-400 zijn een pré; ambitie om processen te verbeteren en kennis te delen.
+LET OP: de eerste sollicitatiegesprekken zullen plaatsvinden in januari 2027.
+Wat we bieden:
+📄 Je start met een jaarcontract met uitzicht op een vast dienstverband.
+💰 Inschaling in schaal G, afhankelijk van kennis en ervaring ontvang je een bruto jaarsalaris tussen €64.000 en €106.000 (36 uur, incl. 13e maand en vakantiegeld).
+⏰ 36-urige werkweek, werkdagen in overleg (bijv. 4x9).
+🌴 199,5 vakantie-uren per jaar bij een 36-urige werkweek (bovenop je standaard roostervrije dag).
+💻 Een laptop en een smartphone.
+📚 Uitgebreide trainings- en opleidingsmogelijkheden.
+🚆 Volledige vergoeding van OV-reiskosten (2e klas).
+🏡 Thuiswerkvergoeding voor thuiswerkdagen.
+💪 Bijdrage aan een sportschoolabonnement.
+🚲 Aantrekkelijke secundaire arbeidsvoorwaarden zoals een fiets- en deviceregeling en vergoeding voor je thuiswerkplek.
+Op het moment dat we je een aanbod doen, laten we een antecedentenonderzoek uitvoeren bij de Justitiële Informatiedienst. Daarnaast vindt een pre-employment screening plaats via DISA.
+Volledige vacaturetekst bekijken
+Autoriteit Financiële Markten
+Connecten
+Als onafhankelijke gedragstoezichthouder maakt de AFM zich sterk voor eerlijke en transparante financiële markten en draagt daarmee bij aan duurzaam financieel welzijn in Nederland. We houden onder meer toezicht op financiële dienstverleners zoals banken en verzekeraars, beurzen, tussenpersonen en accountantskantoren. De AFM is een zelfstandig bestuursorgaan en rapporteert rechtstreeks aan de minister van Financiën.
+Financieel & Banken
+Amsterdam
+Actief in 1 land
+700 medewerkers
+50% mannen - 50% vrouwen
+Gemiddeld 42 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+(Junior) data-analist financiële dienstverlening
+Autoriteit Financiële Markten
+Amsterdam, NL
+(Senior) Manager Financiële Dienstverlening
+Turner
+Leusden, NL
+Data Engineer
+i2i
+Amsterdam, NL
+Data Engineer
+CGI
+Rotterdam, NL
+Data Engineer
+Croonwolter&dros
+Rotterdam, NL
+Data Engineer
+RET
+Rotterdam, NL
+Data Engineer
+BeFrank
+Amsterdam, NL
+Data engineer
+PostNL
+Hoofddorp, NL
+Data Engineer
+ANWB
+Harderwijk, NL
+Data Engineer
+HANOS Internationale Horecagroothandel
+Apeldoorn, NL
+Data Engineer
+Beter Bed
+Uden, NL
+Data Engineer
+bQurius
+Schipluiden, NL

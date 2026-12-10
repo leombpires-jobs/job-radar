@@ -459,5 +459,18 @@
   "gone": 1174,
   "back": 13,
   "baseline": 0
+ },
+ {
+  "run_at": "2026-12-10T05:52:24+00:00",
+  "duration_s": 2585,
+  "problems": [
+   "Manpower (50 km): fail - RuntimeError: HTTP 500 on https://www.manpower.nl/nl/zoek-vacatures?page=2&latitude=52.5167747&longitude=6.083021899999999&place=Zwolle%2C+Netherlands&selectedDistance=50&ids=%7BselectedDistance%3A%5B0-50+km%5D%7D&sf=radius",
+   "Picnic (NL jobs): drop - only 32 jobs, usually ~93 - not marking anything gone"
+  ],
+  "active": 7104,
+  "new": 39,
+  "gone": 36,
+  "back": 987,
+  "baseline": 0
  }
 ]

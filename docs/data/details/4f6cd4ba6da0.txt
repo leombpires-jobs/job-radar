@@ -1,0 +1,157 @@
+Alle foto’s bekijken
+NS
+Transport & Logistiek
+21.000 werknemers
+Azure DevOps Platform Engineer
+Baan
+•
+Utrecht, NL
+Geplaatst 10 dec. 2026
+Vacature delen
+Werkervaring
+3 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 3.743 - € 5.535 per maand
+Opleidingsniveau
+HBO
+Taalvereiste
+Nederlands (Vloeiend)
+Deadline
+31 december 2026
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Daarom wil je als Azure DevOps Platform Engineer bij NS werken
+Als Azure DevOps Platform Engineer werk je aan platformen die essentieel zijn voor het valideren van vervoerbewijzen en de drempelloze passage van onze reizigers. Je zorgt dat onze Azure DevOps omgeving betrouwbaar, veilig en beschikbaar is voor ontwikkelteams.
+Je krijgt daarbij de ruimte om verder te kijken dan het dagelijks beheer. Zie je iets dat slimmer, veiliger of beter kan? Dan verwachten we juist dat je ermee aan de slag gaat.
+Je werk heeft direct impact op de reis van miljoenen reizigers. Je werkt aan IT platformen die bijdragen aan een soepele passage via de palen en poortjes van NS.
+Je combineert platformbeheer met engineering en automatisering. Je werkt onder andere met Azure DevOps, Microsoft Azure, Kubernetes, Helm, Terraform, Infrastructure as Code en CI/CD.
+Je krijgt ruimte om te verbeteren. Je bedenkt zelfstandig verbeteringen, stelt wijzigingen voor en voert deze uit, met aandacht voor security, betrouwbaarheid en beschikbaarheid.
+“Je houdt ons platform niet alleen draaiende. Je kijkt vooral hoe het morgen slimmer, veiliger en beter kan. Zo geef je software engineers de ruimte om betrouwbare oplossingen voor onze reizigers te bouwen.”
+Utrecht
+32 - 36 uur
+Hybride werken: combineer thuiswerken met samenwerken op kantoor.
+36 uur is bij NS fulltime.
+Dit ga je doen als Azure DevOps Platform Engineer
+Als Azure DevOps Platform Engineer binnen team Toegang & Reisrecht ben je verantwoordelijk voor het beheren, ondersteunen en continu verbeteren van het platform en de bijbehorende tooling.
+Je zorgt ervoor dat software engineers kunnen vertrouwen op een stabiele, veilige en toekomstbestendige ontwikkelomgeving. Daarbij combineer je operationeel beheer met engineering. Kan handmatig werk worden geautomatiseerd? Dan pak je dat aan. Kunnen processen slimmer, veiliger of robuuster? Dan help je ze verbeteren.
+Je werkzaamheden bestaan onder andere uit:
+Beheren, monitoren en verbeteren van het Azure DevOps platform en aanverwante services.
+Beheren en doorontwikkelen van het observabilityplatform, zodat problemen vroeg worden gesignaleerd.
+Uitvoeren en ondersteunen van deployments en wijzigingen.
+Beheren van Azure Pipelines voor de deployment van Helm charts en API definities.
+Ondersteunen van het Kubernetes cluster en de bijbehorende platformdiensten.
+Onderzoeken en oplossen van incidenten, verstoringen en serviceverzoeken.
+Beheren van toegangsrechten, certificaten, secrets en configuraties.
+Uitvoeren van lifecyclemanagement, waaronder upgrades, onderhoud en integraties.
+Automatiseren van platformbeheer en infrastructuur, bijvoorbeeld met Terraform en Infrastructure as Code.
+Ondersteunen en adviseren van ontwikkelteams bij het gebruik van Azure DevOps, pipelines en platformdiensten.
+Ondersteunen bij vraagstukken rond connectiviteit en rechten van services binnen het cluster, zoals proxy en firewallaanvragen.
+Verbeteren van CI/CD processen en automatisering.
+Bijdragen aan security, betrouwbaarheid, beschikbaarheid en monitoring.
+Documenteren en standaardiseren van platformprocessen.
+Je werkt zelfstandig aan verbeteringen van het platform. Je bedenkt en stelt wijzigingen voor en voert deze uit. Voordat een wijziging wordt doorgevoerd, beoordeelt en accordeert een andere engineer deze. Zo houden jullie samen de kwaliteit hoog.
+Ook word je betrokken bij wijzigingen van software engineers die impact hebben op het platform. Je kijkt daarbij niet alleen naar de technische oplossing van vandaag, maar ook naar wat er nodig is om het platform op langere termijn betrouwbaar en beheersbaar te houden.
+Hier ga je werken
+Je komt terecht in team Toegang & Reisrecht. Dit team werkt aan systemen en diensten rondom de palen en poortjes binnen de reizigersketen.
+Als Azure DevOps Platform Engineer heb je hierin een belangrijke faciliterende rol. Jij zorgt ervoor dat collega’s beschikken over een stabiel, veilig en toekomstbestendig ontwikkel en beheerplatform.
+Je werkt nauw samen met software engineers en andere experts. Daarbij kijk je verder dan alleen het oplossen van een technisch probleem. Je zoekt naar structurele oplossingen waarmee het team sneller, veiliger en betrouwbaarder kan werken.
+Dat betekent bijvoorbeeld dat je niet alleen een storing oplost, maar ook onderzoekt waardoor deze ontstond en wat je kunt automatiseren of aanpassen om herhaling te voorkomen.
+Dit zijn de functie-eisen
+Je neemt graag verantwoordelijkheid voor een platform en krijgt energie van zowel beheer als verbetering. Je vindt het interessant om technische problemen grondig uit te zoeken. Tegelijkertijd stel je jezelf daarna de vraag:
+Hoe zorgen we ervoor dat dit de volgende keer automatisch goed gaat?
+Je wacht niet af tot iemand anders een verbetering aandraagt. Je deelt ideeën, stelt vragen en durft collega’s aan te spreken om verandering in gang te zetten. Je hebt daarnaast de drive om de samenwerking tussen software en platform continu te verbeteren.
+Verder breng je mee:
+Ervaring met Azure DevOps in een professionele of enterpriseomgeving.
+Ervaring met Microsoft Azure en cloudomgevingen.
+Kennis van CI/CD en deployment pipelines.
+Ervaring met Infrastructure as Code, bij voorkeur Terraform.
+Ervaring met Azure Pipelines.
+Kennis van Kubernetes en Helm charts.
+Kennis van platformbeheer, monitoring en lifecyclemanagement.
+Kennis van identity en accessmanagement, certificaten en secrets.
+Ervaring met scripting en automatisering.
+Een duidelijke visie op security en betrouwbaarheid.
+Goede communicatieve vaardigheden.
+Hbo werk en denkniveau.
+Learning Agility
+Technologie verandert snel. Daarom kijken we niet alleen naar wat je vandaag al kunt, maar ook naar hoe je nieuwe kennis opdoet en toepast. Learning Agility is belangrijk in deze functie.
+Je bent nieuwsgierig naar nieuwe technologie en andere manieren van werken. Je leert van incidenten, feedback en ervaringen uit de praktijk. Nieuwe inzichten weet je vervolgens om te zetten in concrete verbeteringen voor het platform en het team.
+Je hoeft dus niet ieder onderdeel van onze omgeving al volledig te kennen. We vinden het belangrijk dat je nieuwe technologie snel eigen kunt maken, kritisch blijft kijken naar bestaande oplossingen en wat je leert ook daadwerkelijk toepast.
+Dit is mooi meegenomen
+Niet alles hieronder is noodzakelijk. Heb je ervaring met een of meer van deze onderwerpen? Dan is dat mooi meegenomen:
+Ervaring met Site Reliability Engineering (SRE) of Platform Engineering.
+Ervaring met complexe en bedrijfskritische IT omgevingen.
+Dit zijn de arbeidsvoorwaarden
+Werken bij NS betekent dat jij hét verschil kunt maken in de dynamische wereld van duurzame mobiliteit. Jij helpt mee om Nederland bereikbaar te houden, voor iedereen. Bij NS krijg je veel vrijheid. De mogelijkheden om je te ontwikkelen zijn groot. We beloven je dat geen dag hetzelfde is. En als één van de mooiste werkgevers van Nederland hebben we nog meer te bieden. Voor deze functie onder meer:
+Een salaris van €3.159 tot €5.757 bruto per maand, op basis van 36 uur.
+Salaris € 3.743,- en € 5.535,- bruto per maand (o.b.v. 36 uur -inschaling o.b.v. werkervaring).
+8% vakantiegeld.
+3% eindejaarsuitkering.
+Een uitstekende pensioenregeling.
+De mogelijkheid tot thuiswerken en flexibele werktijden (in overleg).
+Bij goed functioneren krijg je na een jaar een vast contract.
+Je treinreizen in de 2e klas zijn gratis; in de 1e klas reizen kan tegen een kleine eigen bijdrage.
+Je gezin reist gratis in de daluren.
+144 uur wettelijk verlof (o.b.v. een fulltime dienstverband) plus extra verlof afhankelijk van leeftijd (minimaal een week).
+De mogelijkheid om 3 christelijke feestdagen om te ruilen voor 3 niet-christelijke feestdagen.
+Korting op Europese treinreizen zodra je 1 jaar bij NS werkt.
+Een keuzeplan met o.a. fietsenplan, extra pensioenopbouw of extra vakantiedagen.
+Een achtergrondonderzoek, waaronder een VOG (Verklaring omtrent Gedrag), maakt onderdeel uit van de sollicitatieprocedure. Dit omvat ook het tekenen van een integriteitsverklaring en geheimhoudingsverklaring.
+De functie kan niet op interim basis worden vervuld.
+Volledige vacaturetekst bekijken
+Accepteer alle cookies om deze video af te spelen
+Open je cookievoorkeuren en kies ‘Alle cookies’.
+Cookievoorkeuren openen
+NS
+Connecten
+Bij NS zetten we vol in op duurzaamheid, innovatie én jong talent. Want een treinreis lijkt misschien simpel. Maar achter die reis zit een organisatie vol techniek, IT, data, commercie, operatie en nog veel meer. Frisse blikken zijn nodig om in te spelen op de vraagstukken van morgen. Daarom investeren we vanaf dag één in jouw ontwikkeling.
+Transport & Logistiek
+Utrecht
+Actief in 1 land
+21.000 medewerkers
+50% mannen - 50% vrouwen
+Gemiddeld 41 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Azure DevOps Engineer
+ilionx
+Maastricht Airport, NL
+Azure DevOps Engineer
+OGD ict-diensten
+Amsterdam, NL
+Medior Azure DevOps
+PGGM
+Zeist, NL
+Platform engineer
+IVO Rechtspraak
+Utrecht, NL
+Platform engineer
+De Rechtspraak
+Utrecht, NL
+Platform Engineer
+The Sharing Group
+Amsterdam, NL
+Platform Engineer
+Cegeka
+Veenendaal, NL
+Platform Engineer
+i-linked
+Rotterdam, NL
+Platform Engineer
+Nedap
+Groenlo, NL
+Platform Engineer
+Hot ITem
+Amsterdam, NL
+Platform Engineer
+Cimsolutions BV
+Vianen, NL
+Platform Engineer
+DLA Piper
+Amsterdam, NL

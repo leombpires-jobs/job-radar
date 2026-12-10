@@ -1,0 +1,107 @@
+Alle foto’s bekijken
+NN Group
+Verzekeringen
+16.000 werknemers
+MLOps Engineer / Data Scientist
+Baan
+•
+Den Haag, NL
+Geplaatst 9 dec. 2026
+Vacature delen
+Werkervaring
+2 tot 5 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 5.933 - € 7.910 per maand
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Build MLOps solutions that help model development teams turn models into reliable, reproducible and well-governed production solutions. You will help shape a standardized model lifecycle covering development, validation, deployment and monitoring, using technologies such as Databricks, MLflow, Python and Azure DevOps. You will combine hands-on engineering with close collaboration with model developers, validators and business stakeholders, giving you the opportunity to influence how models are developed and operated across NN Bank.
+Vacature: MLOps Engineer / Data Scientist
+Den Haag
+Onbepaalde tijd/Bepaalde tijd
+€ 5.933 - € 7.910
+40
+What you are going to do
+Develop and maintain our standardized MLOps framework for model development, validation, deployment and monitoring. You will build reusable components, configuration patterns and CI/CD pipelines using technologies such as Databricks, MLflow, Python, Git and Azure DevOps
+Help model development teams apply MLOps practices in real model implementations. You will work hands-on with teams, provide reusable examples and documentation, and use their feedback to continuously improve our tooling and ways of working
+Make the model lifecycle reproducible and traceable. You will help automate model and version registration and connect code, data, experiments, tests, approvals, releases and deployments so that the history of a model can be understood and reproduced
+Build automated lifecycle and deployment workflows covering development, independent model validation, staging and production, including versioning, testing, release controls and promotion between environments
+Enable reproducible model validation by creating standardized packages containing the code, configuration, data references, model versions and supporting evidence that validators need to independently assess a model
+Develop reusable model-monitoring capabilities together with model development teams, covering areas such as data quality, model performance, drift and operational health, and connect monitoring findings back to the model lifecycle
+What we offer you
+NN invests in an inclusive, inspiring work environment and in skills and competences for the future. We match this with employee benefits that are in line with what is needed today and in the future. This way, we offer our employees the opportunity to get the best out of themselves. We offer you:
+Salary between € 5,933 and € 7,910 (based on 40 hours) depending on your knowledge and experience
+13th month and holiday allowance are paid with your monthly salary
+27 vacation days for a 5-day working week and three Diversity Days
+A modern pension administered by BeFrank
+Plenty of training and learning opportunities
+NS Business Card 2nd class, which gives you unlimited travel, also privately.
+Do you prefer to travel with your own transport? Then you can declare the kilometers travelled
+Allowances for setting up your home office and for internet use
+Who you are
+You have hands-on experience in MLOps and you enjoy turning data-science workflows into reliable engineering solutions
+You are comfortable programming in Python and have experience with software-engineering practices such as Git, automated testing and CI/CD. Experience with Databricks, MLflow, Spark and Azure DevOps is an advantage
+You understand key MLOps concepts such as experiment tracking, model versioning, model registration, reproducibility, automated deployment and monitoring
+You can translate requirements around governance, reproducibility and traceability into practical technical solutions, rather than treating governance as a separate documentation exercise
+You enjoy working with data scientists, model developers, validators, Risk and technology colleagues and can explain technical choices to people with different backgrounds
+You take ownership of what you build and look beyond an individual use case. You naturally look for opportunities to create simple, reusable and maintainable solutions that other teams can use independently
+You have an affinity for or experience with (credit) risk modelling, such as AIRB or IFRS9 models, and can collaborate effectively with colleagues and engage in business discussions about model requirements and outcomes
+Who you will work with
+You will join the Model Factory Enablement & Innovation team within NN Bank, working closely with model developers, model validators, model users, the model development department and platform teams. Together, we develop and maintain shared lifecycle patterns, pipelines, recipes and enablement for model development, validation, release and monitoring. You will help development teams adopt the MLOps Recipe through actual model developments and work with validators on reproducible validation packages, while preserving the independence of model validation. We work from a shared backlog and collaborate through design reviews, pairing, demonstrations and practical documentation, supported by documented controls. Our focus is on standards that teams can adopt and operate themselves, with automated model registration, clear lifecycle handovers, linked evidence and monitoring findings that feed back into the lifecycle.
+Volledige vacaturetekst bekijken
+NN Group
+Connecten
+NN Group is an international financial services company, active in 10 countries, with a strong presence in a number of European countries and Japan. Our roots lie in the Netherlands, with a rich history that stretches back 175 years. With our 16,000 employees, NN provides retirement services, pensions, insurance, reinsurance and banking to approximately 18 million customers. NN Group includes Nationale-Nederlanden, ABN AMRO Insurance, Movir, AZL, BeFrank, OHRA and Woonnu.
+Verzekeringen
+Den Haag
+Actief in 10 landen
+16.000 medewerkers
+60% mannen - 40% vrouwen
+Gemiddeld 40 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+MLops engineer
+Enexis Groep B.V.
+'s-Hertogenbosch, NL
+AI Engineer / Data Scientist
+Sanitairwinkel
+Rosmalen, NL
+AI Engineer - Data Scientist
+Capgemini
+Utrecht, NL
+AI Engineer / Data Scientist
+Delta-N
+Den Haag, NL
+Data Scientist
+ilionx
+Groningen, NL
+Data Scientist
+Intergamma
+Leusden, NL
+Data Scientist
+Pararius
+Amsterdam, NL
+Data Scientist
+Itility
+Eindhoven, NL
+Data Scientist
+Sogeti
+Utrecht, NL
+Data Scientist
+Sterksen
+Utrecht, NL
+Data Scientist
+NN Group
+Den Haag, NL
+Data Scientist
+Zonneplan
+Zwolle, NL
