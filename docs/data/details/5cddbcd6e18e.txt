@@ -1,0 +1,134 @@
+Alle foto’s bekijken
+Valcon
+ICT
+350 werknemers
+Databricks Forward Deployed Engineer
+Baan
+•
+Utrecht, NL
+Geplaatst 11 dec. 2026
+Vacature delen
+Werkervaring
+7 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Nederlands (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Als Databricks Forward Deployed Engineer (FDE) combineer je diepgaande technische expertise met sterke consultancyvaardigheden. Je werkt direct met klanten aan complexe Data & AI-vraagstukken en bent verantwoordelijk voor het traject van probleemdefinitie en architectuur tot hands-on implementatie en productie.
+Netherlands
+Je bent nadrukkelijk geen architect die alleen adviseert: je ontwerpt én bouwt. Tegelijkertijd ben je meer dan een Data Engineer. Je kunt zelfstandig bij klanten opereren, technische workshops leiden, architectuurkeuzes verdedigen en complexe technische onderwerpen begrijpelijk maken voor zowel engineers als senior stakeholders.
+Databricks Apps & nieuwe ontwikkelingen
+We zoeken iemand die actief vooroploopt in de ontwikkeling van het Databricks-platform. Je volgt nieuwe Databricks-capabilities niet alleen, maar kunt beoordelen hoe deze concreet bij klanten kunnen worden toegepast.
+Daarbij vinden we Databricks Apps specifiek belangrijk. Je hebt hands-on ervaring met het bouwen van data- en/of AI-applicaties en begrijpt hoe je binnen Databricks:
+een applicatie van backend tot gebruikersinterface opbouwt;
+Databricks Apps integreert met data, SQL, Jobs, Unity Catalog en/of Model Serving;
+identity, autorisatie en veilige data-access inricht;
+applicaties test, deployt, monitort en beheert;
+Python-gebaseerde frameworks zoals Streamlit, Dash of Gradio, of moderne JavaScript/TypeScript-frameworks kunt toepassen.
+Full-stack developmentervaring is daarom een duidelijke pré. Je hoeft geen pure frontenddeveloper te zijn, maar je moet wel begrijpen hoe data engineering, software engineering en gebruikersgerichte Data & AI-applicaties samenkomen.
+Daarnaast verwachten we dat je actuele ontwikkelingen rond onder andere AI/GenAI, MLflow, Model Serving, AI/BI en agentic applications kunt volgen en waar relevant kunt vertalen naar praktische klantoplossingen.
+Forward Deployed betekent ook: sterk bij de klant
+Technische diepgang alleen is voor deze rol niet voldoende.
+Je:
+werkt gemakkelijk rechtstreeks met klantteams;
+leidt technische discovery-sessies en workshops;
+brengt een onduidelijke klantvraag terug tot een concrete technische oplossing;
+kunt architectuur whiteboarden en helder presenteren;
+communiceert overtuigend met engineers, architecten én senior stakeholders;
+neemt ownership over technische kwaliteit, risico’s en delivery;
+durft technische keuzes ter discussie te stellen en alternatieven voor te stellen;
+coacht engineers bij Valcon en bij de klant;
+verbindt technische beslissingen aan concrete business outcomes.
+Je voelt je comfortabel in een omgeving waarin niet alles vooraf is uitgedacht. Je kunt samen met de klant iteratief van probleem naar werkende oplossing gaan en blijft daarbij zelf technisch betrokken.
+Databricks DPP / FDE-ready
+Voor deze rol zoeken we bewust iemand die qua kennis, ervaring en senioriteit geschikt is om deel te nemen aan de Databricks Forward Deployed Engineer / Delivery Partner Program (DPP) selectie.
+Dat betekent dat je niet alleen theoretische Databricks-kennis hebt, maar tijdens een technische selectie diepgaand kunt uitleggen:
+welke Databricks-oplossingen je zelf hebt gebouwd;
+welke architectuurkeuzes je hebt gemaakt en waarom;
+hoe Spark daadwerkelijk werkt en hoe je performanceproblemen analyseert;
+hoe je een migratie naar Databricks hebt aangepakt;
+hoe je productie-workloads betrouwbaar en schaalbaar maakt;
+welke code je zelf hebt geschreven;
+hoe je technische problemen bij een klant hebt opgelost.
+Een Databricks Certified Data Engineer Professional certificering is daarbij gewenst en moet in ieder geval vóór een formele DPP-voordracht behaald kunnen worden.
+Wat bieden wij jou?
+Persoonlijke ontwikkeling: een groeipad op maat met trainingen, cursussen, certificering en mentoring door ervaren collega’s.
+Een innovatieve werkomgeving: samenwerken met een team vanexperts die grenzen verleggen op het gebied van data, technologie en consultancy.
+Directe impact en verantwoordelijkheid: je maakt vanaf dag één het verschil voor onze klanten en krijgt verantwoordelijkheden die je uitdagen om het beste uit jezelf te halen.
+Een inspirerende werkcultuur: een ondersteunende, flexibele en no-nonsense omgeving die jouw groei stimuleert en waarin je volledig jezelf kunt zijn.
+Daarnaast bieden wij:
+Concurrerende arbeidsvoorwaarden, waaronder bonussen en een onkostenvergoeding.
+Een leaseauto of mobiliteitsbudget.
+Een werkplek die jouw werk-privébalans respecteert en prioriteit geeft (bijvoorbeeld door de optie om een sabbatical te nemen of het aantal vakantiedagen per jaar uit te breiden).
+Een voordelig sportabonnement waarmee je kunt deelnemen aan 50 verschillende sporten bij meer dan 10.000 partners.
+De mogelijkheid om 10 dagen per jaar op afstand vanuit het buitenland te werken.
+Een bruisende community die zowel professionele als sociale evenementen organiseert.
+Experience
+Circa 7 jaar relevante ervaring in Data Engineering, Data Platforms, Software Engineering en/of Data & AI consultancy.
+Meerdere hands-on Databricks-implementaties naar productie gebracht.
+Diepgaande kennis van Apache Spark, waaronder execution model, partitions, shuffles, joins, data skew, query plans en performance tuning.
+Goede kennis van Unity Catalog, data governance, security, lineage en access control.
+Ervaring met CI/CD, Git en deployment automation voor Databricks-workloads.
+Goede kennis van minimaal één relevante cloudomgeving: Azure, AWS of GCP.
+Aantoonbare ervaring met performance- en cost-optimalisatie van Databricks-workloads.
+Ervaring met het ontwerpen en uitvoeren van migraties van bestaande data-platformen naar Databricks.
+Je kunt zelfstandig end-to-end Databricks-architecturen ontwerpen en de gemaakte technische keuzes onderbouwen.
+Volledige vacaturetekst bekijken
+Valcon
+Connecten
+Niet alleen code, maar ook mensen.
+VIQTOR DAVIS is een team met meer dan 350 data professionals die zich uitsluitend richten op bedrijfstransformatie door effectief gebruik van data.
+Wij zijn dé partner in data science, strategie, governance, management en analytics. Wij zijn actief in de Benelux, het Verenigd Koninkrijk en de VS.
+Ons team bestaat uit professionals met verschillende achtergronden die verschillende organisaties en vakgebieden begrijpen en innovatie mogelijk maken.
+ICT
+Utrecht
+Actief in 5 landen
+350 medewerkers
+60% mannen - 40% vrouwen
+Gemiddeld 30 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+AI Forward Deployed Engineer (m/f/d)
+Allianz Partners
+Rotterdam, NL
+ServiceNow Forward Deployed Engineer
+Accenture
+Amsterdam, NL
+Forward Deployed Engineer AI & Data
+KPMG
+Amstelveen, NL
+Forward Deployed Engineer, Physical AI Infrastructure
+Nebius
+Amsterdam, NL
+Forward Deployed Engineer - full Stack
+Databricks
+Amsterdam, NL
+Forward Deployed Engineer
+Sogeti
+Utrecht, NL
+Forward Deployed Engineer
+Capgemini
+Utrecht, NL
+Forward Deployed Engineer
+ML6
+Amsterdam, NL
+Forward Deployed Engineer
+Basic Fit
+Hoofddorp, NL
+Forward Deployed Engineer
+Victa
+Nieuw-Vennep, NL
+Forward Deployed AI Engineer
+PwC
+Amsterdam, NL
+Junior Forward Deployed Engineer – AI
+Yellowtail Conclusion
+Naarden, NL
