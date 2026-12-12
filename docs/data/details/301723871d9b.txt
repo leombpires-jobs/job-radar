@@ -1,0 +1,143 @@
+Alle foto’s bekijken
+Ministerie van Defensie
+Overheid
+69.000 werknemers
+Integratie Engineer
+Baan
+•
+Amersfoort, NL
+Geplaatst 11 dec. 2026
+Vacature delen
+Werkervaring
+5 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 5.184 - € 7.114 per maand
+Opleidingsniveau
+HBO of WO
+Taalvereisten
+Engels (Vloeiend)
+Nederlands (Vloeiend)
+Deadline
+1 januari 2027
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Ben jij een ervaren Integration Engineer met een passie voor complexe technische vraagstukken? Wil jij werken aan de ontwikkeling en integratie van geavanceerde systemen voor situation rooms, commandocentra en militaire voertuigen? Dan is dit jouw kans om met jouw technische expertise bij te dragen aan innovatieve oplossingen die er écht toe doen.
+Integratie Engineer
+Ministerie van Defensie
+Dit ga je doen
+Ontwerpen, implementeren en onderhouden van functionaliteit in de bovenstaande systemen (backend én, waar relevant, frontend).
+Schrijven en onderhouden van unit- en integratietests en het waarborgen van kwaliteit.
+Werken met en verbeteren van CI/CD-pipelines (Azure DevOps, GitLab) en Docker-gebaseerde build- en deploy-processen.
+Werken met virtualisatie-omgevingen (libvirt, Proxmox) en de bijbehorende API's.
+Implementeren en onderhouden van beveiligingsmechanismen: versleuteling, certificaten, secure boot en secret management.
+Systeem testen binnen zowel gevirtualiseerde omgevingen, als lab omgevingen en op fysieke voertuigen.
+Samenwerken met het team aan architectuurbeslissingen, code reviews en het oplossen van complexe bugs en performance-issues.
+Samenwerken in een Scrum omgeving binnen een SAFe ART: increment planning, stand ups, refinements en retrospectives.
+Communicatie met hardware- en embedded specialisten om de juiste interfaces te realiseren.
+Meedenken over verbeteringen in architectuur en automatisering.
+Dit krijg je
+Schaal 11
+€5.184 - €7.114 (bruto)
+Tijdelijke aanstelling met uitzicht op vaste aanstelling
+38 uur
+Het genoemde salaris is gebaseerd op een volledige werkweek van 38 uur. Je inschaling wordt gebaseerd op je werkervaring en opleidingsachtergrond.
+Dit bieden we nog meer
+Defensie hecht sterk aan persoonlijke groei en kent goede studiefaciliteiten, hierdoor sta je nooit stil. Je krijgt alle ruimte om jezelf te ontwikkelen en door te groeien.
+Bij Defensie bouw je elke maand 16,33% van het bruto salaris op in het Individueel Keuzebudget. Je kunt het gebruiken voor het kopen van extra verlofuren of voor fiscale doeleinden.
+Naast een pensioenregeling bij het ABP ontvang je maandelijks een tegemoetkoming voor woon-werkverkeer of kun je onder gunstige voorwaarden kiezen voor een OV-abonnement met onbeperkt reizen door heel Nederland.
+Dit vragen wij
+Je bent een technisch gedreven engineer die energie krijgt van complexe vraagstukken op het snijvlak van software, hardware en IT. Je combineert technische diepgang met een praktische instelling en vindt het leuk om nieuwe technologieën te verkennen en toe te passen.
+Daarnaast breng je het volgende mee:
+Opleiding en ervaring:
+Je hebt hbo- of wo-werk- en denkniveau, bij voorkeur met een technische achtergrond in elektrotechniek of vergelijkbare technische richting.
+Je hebt minimaal 5 jaar ervaring als Full Stack Engineer of in een vergelijkbare DevOps-rol.
+Je hebt ervaring met embedded systemen, elektrotechniek en de integratie van software en hardware.
+Je hebt ervaring met Agile/Scrum, bij voorkeur binnen een SAFe-werkomgeving.
+Je hebt ervaring met technische documentatie en het opstellen van testrapportages.
+Technische kennis:
+Je hebt gedegen kennis van Linux, Python, .NET Core, JavaScript/TypeScript en Docker.
+Je bent bekend met applicatiearchitectuur, softwaredesign, Git en GitFlow.
+Je hebt kennis van netwerktechnologie, virtualisatie en connectiviteit van externe hardware en randapparatuur.
+Je hebt bij voorkeur ervaring met Azure DevOps, GitLab, CI/CD-pipelines, Proxmox VE en generatieve AI (GenAI).
+Dit typeert jou:
+Je hebt een hands-on mentaliteit en affiniteit met zowel IT als elektrotechniek.
+Je bent analytisch, leergierig en breed inzetbaar.
+Je beheerst de Nederlandse en Engelse taal goed, zowel mondeling als schriftelijk.
+Je bent minimaal drie dagen per week aanwezig op de kazerne in verband met de werkzaamheden en beschikbare hardware.
+Hier kom je te werken
+Meer over Commando Materieel en IT
+Standplaats: Bernhardkazerne te Amersfoort
+Onder de vlag van JIVC, de IT organisatie van defensie, als onderdeel van het Commando Materieel en IT (COMMIT), ga je werken bij de afdeling Landgebonden IT/sectie Systeemontwikkeling en Integratie (SO&I).
+COMMIT zet zich in om collega’s in binnen- en buitenland het best mogelijke te bieden: het beste materieel, de beste voorraden en de beste ICT. Zo kunnen zij hun werk zo krachtig en effectief mogelijk doen.
+De afdeling Landgebonden IT draagt op basis van diepgaande kennis van operationele gebruikers- en instandhoudingsprocessen, bij aan de vertaling van eisen en wensen naar concrete specificaties, hetzij t.b.v. een eigen software-ontwikkeltraject dan wel t.b.v. een extern aan te besteden ontwikkelopdracht. Landgebonden IT voert daarnaast het systeemmanagement over alle in stand te houden systemen, trainers en simulatoren. Landgebonden IT levert tevens (ook on site) support op de door de afdeling geleverde systemen en levert technische assistentie bij de implementatie en vervanging van deze systemen.
+De sectie Systeemontwikkeling en Integratie is verantwoordelijk voor het integreren van extern verworven en/of intern ontwikkelde systemen en het zelf ontwikkelen en onderhouden van systemen.
+Binnen ons team bouwen en onderhouden we het ecosysteem rondom een hardened custom Linux Operating System, bestemd voor verschillende systemen in militaire voertuigen en omgevingen. Dit ecosysteem staat in het teken van het veilig en eenvoudig beheren, configureren en uitrollen van deze software binnen het militaire domein. We werken aan een moderne, hybride stack waarbij veiligheid, modulariteit en automatisering centraal staan. Ons team loopt binnen de organisatie voorop op het gebruik van moderne ontwikkelmethodes en technologien met de nadruk op agentic coding en workflows.
+Je werkt aan een portfolio van systemen dat onder andere bestaat uit:
+Een hardened Linux OS inclusief build- en deploy pipeline waarbij veiligheid en performance centraal staan. Met behulp van virtualisatie en modulaire software is dit OS breed inzetbaar binnen het militaire domein (zowel als headless en desktop omgeving).
+Een configuratie management platform voor het beheren en aanbieden van versleutelde softwarepakketten en configuratiesets. Een web frontend stelt gebruikers eenvoudig in staat om zelf software samen te stellen en uit te rollen.
+Een automatiserings platform voor het testen en ontwikkelen van software in een gevirtualiseerde omgeving. Binnen een Proxmox omgeving kunnen gebruikers via een eenvoudige frontend tests uitvoeren en op maat software ontwikkelen.
+Een configuratietool die in de operatie gebruikt wordt om militaire voertuigen te voorzien van onze software en deze te configureren en updaten.
+Bijzonderheden
+Deze vacature is zowel in- als extern opengesteld. Bij geschiktheid hebben interne kandidaten de voorkeur.
+Een veiligheidsonderzoek maakt deel uit van de selectieprocedure.
+Een referentiecheck en assessment kunnen onderdeel uitmaken van de selectieprocedure.
+Om in aanmerking te komen voor deze functie moet je afkomstig zijn uit een land uit de Europese Economische Ruimte. Mocht dit niet het geval zijn dan beschik je over een gecombineerde vergunning voor verblijf en arbeid (GVVA).
+Volledige vacaturetekst bekijken
+Accepteer alle cookies om deze video af te spelen
+Open je cookievoorkeuren en kies ‘Alle cookies’.
+Cookievoorkeuren openen
+Ministerie van Defensie
+Connecten
+Je vindt ze in elke generatie: mensen die verder gaan. Die alles uit het leven willen halen. Het is een generatie dwars door alle
+generaties heen. Een generatie die er altijd was, altijd is en altijd zal zijn. Niet verbonden door een jaartal, maar door een mindset. Bij Defensie werken betekent jezelf ontwikkelen. In rap tempo groei je op persoonlijk vlak…
+Meer lezen
+Overheid
+Den Haag
+Actief in 1 land
+69.000 medewerkers
+80% mannen - 20% vrouwen
+Gemiddeld 39 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Integratie Engineer
+ilionx
+Amersfoort, NL
+Afstudeerstage Integratie Engineer
+Capgemini
+Utrecht, NL
+Application & Integration Engineer
+CoreDux Netherlands B.V.
+Tilburg, NL
+Integration Engineer - Venlo
+Sterksen
+Venlo, NL
+Senior integratie engineer
+SBB Samenwerkingsorganisatie Beroepsonderwijs Bedrijfsleven
+Zoetermeer, NL
+Senior Vertical Integration Engineer
+SMART Photonics
+Eindhoven, NL
+System Integration Engineer
+DeltaQuad
+Duivendrecht, NL
+Integration Engineer
+Louwman Group
+Vianen, NL
+Medior Systems Integration Engineer
+Arcadis
+Amersfoort, NL
+Integration Engineer HVAC
+Damen Shipyards Group
+Vlissingen, NL
+Integration Engineer – Hospital & Device Connectivity
+Vitestro
+Utrecht, NL
+Data & Integration Engineer
+Houthoff
+Amsterdam, NL

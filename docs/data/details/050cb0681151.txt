@@ -1,0 +1,121 @@
+Naar overzicht
+Senior Platform Engineer - Logius Private Cloud (LPC)
+Logius (Ministerie van BZK)
+Den Haag
+- route
+Wo, Wo bachelor, Hbo
+36 uur
+Schaal 12 / €4.818 - €7.094 (bruto)
+Architectuur en infrastructuur
+Solliciteren
+Bewaar vacature: Senior Platform Engineer - Logius Private Cloud (LPC)
+Print
+Kenmerk: 6201, Plaatsingsdatum: 11 december 2026
+Solliciteer voor 26 december 2026
+Nog 14 dagen
+Senior Platform Engineer - Logius Private Cloud (LPC)
+Logius (Ministerie van BZK)
+Bewaar vacature: Senior Platform Engineer - Logius Private Cloud (LPC)
+Solliciteren
+voor 26 december 2026
+Op deze pagina:
+Dit ga je doen
+Dit krijg je
+Dit bieden we nog meer
+Dit vragen wij
+Hier kom je te werken
+Bijzonderheden
+Over de functiegroep
+Stel gerust je vraag
+Dit ga je doen
+Bouw jij als Senior Platform Engineer mee aan het fundament onder DigiD, MijnOverheid en Digipoort?
+Hoe zorg je ervoor dat voorzieningen waar miljoenen burgers en bedrijven dagelijks op rekenen, draaien op een platform dat veilig, stabiel en toekomstbestendig is? Logius bouwt daarvoor de Logius Private Cloud (LPC). Dat is een eigen platform (PaaS) op basis van Kubernetes, en het wordt de basis voor steeds meer overheidsvoorzieningen. Applicatieteams van onder andere DigiD Machtigen, MijnOverheid en Digipoort ontwikkelen en draaien hun diensten op dit platform.
+Elke voorziening die erbij komt, legt meer gewicht op het platform eronder. Dan wil je engineers die het platform door en door kennen, die problemen zien aankomen en die de applicatieteams verder helpen. Dat is waar jij als Senior Platform Engineer in beeld komt.
+Als Senior Platform Engineer werk je in een multidisciplinair platformteam binnen de Agile Release Train Platform & Connectiviteit (P&C). Het team werkt volgens SAFe in sprints van twee weken en is samen verantwoordelijk voor het bouwen, testen en beheren van het platform. Je werkt dagelijks samen met andere platform engineers, de Product Owner, architecten en de applicatieteams die het platform gebruiken. Daarbij werk je op de grens van het platform en de onderliggende private-cloudinfrastructuur: van clusters en netwerk tot monitoring, logging en policies.
+Het platform is volop in ontwikkeling. Er komen nieuwe platformtechnieken bij, terwijl er nu al belangrijke productie op draait. Je komt dus niet in een volledig gespreid bedje terecht. Juist daarom zoeken we iemand met ervaring, die niet wacht tot er een incident is maar structurele verbeteringen doorvoert. Denk aan monitoring die problemen vroeg zichtbaar maakt, automatisering die handwerk overbodig maakt en afspraken die het platform consistent houden. Het zwaartepunt ligt op beheer en op het ondersteunen van de teams die het platform gebruiken. Als senior breng je daarnaast richting en kwaliteit in het team. Waarom loopt een applicatieteam vast bij een deployment? Welke policy voorkomt dat een fout in productie belandt? Hoe houden we het platform beheersbaar als er steeds meer voorzieningen op draaien? Met dat soort vragen ga je dagelijks aan de slag.
+Burgers zien jouw werk niet direct, maar ze merken het meteen als het niet werkt. Met jouw werk als Senior Platform Engineer blijven inloggen, machtigen en het berichtenverkeer met de overheid betrouwbaar. Een waardevolle missie, toch?
+Je houdt je onder andere bezig met
+Platformbeheer: je beheert en configureert Kubernetes-clusters op basis van Rancher, met componenten zoals cert-manager, Gateway API, Keycloak en Elasticsearch;
+GitOps en automatisering: je rolt platformcomponenten geautomatiseerd uit en test ze met Flux en GitLab, en je voert configuratiemanagement en onderhoudsreleases uit. Waar nodig schrijf je tooling of middleware in Golang of Python;
+Monitoring en logging: je bewaakt het platform, zodat verstoringen vroeg zichtbaar worden;
+Incidenten en bereikbaarheid: je lost verstoringen op en draait met het hele team 24/7 bereikbaarheidsdiensten, ongeveer eens in de zes weken;
+Ondersteuning van applicatieteams: je bent voor de teams die het platform gebruiken de sparringpartner voor infrastructuur, security en deployment;
+Technische regie: je doet code reviews, maakt technische keuzes in lijn met de architectuur en neemt het initiatief voor guidelines en best practices;
+Kennisdeling en coaching: je begeleidt andere engineers en draagt bij aan een lerende teamcultuur, onder meer tijdens hackathons met collega's en klanten.
+Dit krijg je
+Schaal 12
+€4.818 - €7.094 (bruto)
+Arbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd
+Vaste dienst voorafgegaan door een jaarcontract
+36 uur
+Het salaris is gebaseerd op een werkweek van 36 uur.
+Dit bieden we nog meer
+Naast het salaris ontvang je een Individueel Keuzebudget (IKB). Het IKB bestaat uit geld (16,50% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorwaarden zelf samenstellen. Je kunt er bijvoorbeeld voor kiezen om een deel van je maandinkomen te laten uitbetalen wanneer jij dat wenst. Ook kun je dit budget omzetten in verlof en andersom of besteden aan fiscaal vriendelijke doelen. De Rijksoverheid hecht sterk aan persoonlijke groei en loopbaanontwikkeling en biedt daarvoor tal van mogelijkheden. Tot de secundaire arbeidsvoorwaarden behoren onder meer verschillende studiefaciliteiten, bedrijfsfitness, volledige vergoeding van je OV-reiskosten woon-werkverkeer en gedeeltelijk betaald ouderschapsverlof.
+Dit vragen wij
+Je bent een ervaren Platform Engineer met een brede basis en diepgang in Kubernetes. Je bent T-shaped, hands-on en proactief. Je voelt je thuis op de grens tussen platform en infrastructuur, en je vindt het belangrijk dat de teams die op jouw platform bouwen goed geholpen worden. Daarnaast beschik je over:
+Hbo/wo-werk- en denkniveau, bij voorkeur aangetoond middels een relevant diploma;
+Minimaal 5 jaar ervaring als Platform- of DevOps-engineer met Kubernetes in productie, bij voorkeur met Rancher, of een aantoonbaar vergelijkbaar kennis- en ervaringsniveau;
+Goede kennis van Linux, bij voorkeur op Red Hat-niveau of vergelijkbaar.
+Ervaring met GitOps (bij voorkeur Flux) en met monitoring en logging;
+Ervaring met netwerktechnologie en databases, met name PostgreSQL en MongoDB;
+Goede communicatieve vaardigheden in het Nederlands, in woord en geschrift;
+Het is mooi meegenomen als je ervaring hebt met het programmeren in Golang of Python.
+De Rijksoverheid streeft ernaar een werkgever te zijn waar iedere medewerker, ongeacht leeftijd, sekse, geaardheid, etnische afkomst en arbeidsbeperking voor wil werken. Werken aan maatschappelijke vraagstukken in divers samengestelde teams maakt ons effectiever en innovatiever. Bij Logius is daarom iedereen welkom!
+Hier kom je te werken
+Meer over Directie Productiehuis
+De directie Productiehuis zorgt voor het beheer en de doorontwikkeling van alle voorzieningen en de infrastructuur van Logius volgens de Scaled Agile Framework (SAFe)-methodiek. In het Productiehuis zijn zes agile release trains: Authenticatie en machtigen, Gegevens en berichten, Berichtenverkeer, Gegevensgebruik, Platform en connectiviteit en Toegangsvoorzieningen en wallet. Samen met de andere directies realiseren we het afgestemde portfolio. Samenwerking binnen Logius is daarom essentieel. Denk bijvoorbeeld aan samenwerking tussen architecten, tussen productmanagers en tussen inkoop en portfolio- en relatiemanagement. Zo creëren we samen een dienstverlening met maximale toegevoegde waarde.
+Dit team valt binnen de ART Platform en Connectiviteit (P&C). Het team bestaat uit een Solution Architect, Platform Architecten, Platform Engineers, een Product Owner, een Scrum Master, een Servicemanager en een Business Consultant. Er is vanuit het team een uitstekende band met afnemers van het platform opgebouwd wat zich ook uit in een hoge score op het gebied van de klanttevredenheid. Vooral het directe contact met het team wordt door onze afnemers zeer gewaardeerd.
+Het team draait ook stand-by-diensten (24/7). Alle Engineers draaien in deze cyclus mee wat betekent dat elke Engineer periodiek een week stand-by-dienst draait. De ervaring over de laatste drie jaar leert dat slechts sporadisch een calamiteit optreedt waarbij de dienstdoende stand-by’er wordt gebeld.
+De sfeer binnen het team is heel goed, ook omdat teamleden al langere tijd met elkaar samenwerken, elkaar goed kennen en op elkaar zijn ingespeeld. We werken hybride en hebben teamafspraken om samen op kantoor te zijn. Er is veel respect voor ieders privésituatie en werkuren zijn hierop aan te passen.
+Over Logius (Ministerie van BZK)
+Logius is misschien (nog) niet de naam die een belletje doet rinkelen, maar onze producten doen dat wel. DigiD en MijnOverheid zijn e-diensten die vrijwel iedereen in Nederland gebruikt. Ze worden door ons als dienst digitale overheid, onderdeel van het ministerie van Binnenlandse Zaken en Koninkrijksrelaties, ontwikkeld en beheerd. We ontwikkelen nog heel wat andere producten en diensten voor de digitale overheid en beheren complexe digitale overheidsstandaarden. We zijn actief betrokken bij belangrijke afsprakenstelsels, zoals eHerkenning. Meer weten over onze producten? Neem een kijkje op logius.nl!
+Logius werkt in het hart van de digitale overheid. En daar zijn we met zijn allen behoorlijk trots op. Iedere dag opnieuw zorgen we ervoor dat onze digitale dienstverlening partijen met elkaar in verbinding brengt; de overheid, burgers en bedrijven. We werken met ICT, maar alles draait uiteindelijk om mensen. We denken na over nieuwe kansen die het digitale tijdperk biedt. Dat doen we door in gesprek te blijven met opdrachtgevers, afnemers en ook met burgers en bedrijven. En vooral door als team Logius te leren van elkaar, kansen te zien en goede initiatieven een podium te geven. Waarom zijn we koploper in het ontwikkelen van digitale producten? Omdat Logius collega’s gedreven zijn en alle kans krijgen om te groeien. Omdat we samenwerken. Wij werken voor Nederland.
+Logius (Ministerie van BZK)
+Bijzonderheden
+Inschaling (schaal 12, €4.818 - €7.094) vindt plaats op basis van je opleiding, kennis en werkervaring;
+Een positief VOG is een vereiste voor deze vacature;
+Referenties kunnen worden opgevraagd als onderdeel van het sollicitatieproces, maar dit doen we altijd in overleg met jou;
+Logius is continu in ontwikkeling, ook nu. We verbeteren onze manier van samenwerken en richten onze organisatie toekomstbestendiger in. Voor de meeste functies heeft dit geen impact op het werk zelf, al kan de plek van teams in de organisatie veranderen. We vinden het belangrijk om hier eerlijk over te zijn. Je solliciteert bij een organisatie die continu professionaliseert én waar jouw expertise hard nodig blijft. Heb je vragen over de organisatieontwikkelingen binnen Logius? Wij beantwoorden deze graag tijdens het sollicitatiegesprek.
+Over de functiegroep Expert Iv
+Door het Functiegebouw Rijk worden medewerkers en leidinggevenden geholpen bij het maken van resultaat- en ontwikkelafspraken in functioneringsgesprekken en krijgt men inzicht in de loopbaanmogelijkheden binnen de Rijksoverheid.
+Meer informatie op Functiegebouw Rijksoverheid
+Stel gerust je vraag
+Meer informatie over deze vacature
+Kimberley van der Weijden
+kimberley.weijden@logius.nl
+0611915553
+Meer informatie over de sollicitatieprocedure
+Lorenzo Schenk
+lorenzo.schenk@logius.nl
++31 629184377
+Solliciteren
+Logius (Ministerie van BZK) nodigt je uit op hun site te solliciteren. Via onderstaande knop verlaat je deze site en ga je direct naar het sollicitatieformulier. Het Rijk hecht waarde aan een diverse en inclusieve organisatie. Werken in divers samengestelde teams maakt ons effectiever, innovatiever en het werk leuker. Eenieder wordt daarom uitgenodigd te solliciteren.
+Solliciteren op externe site
+Relevante vacatures
+Platform engineer - HashiCorp Vault
+Logius (Ministerie van BZK)
+Den Haag
+Gepromoveerd
+Wo
+36 uur
+Schaal 12
+€4.818 - €7.094 (bruto)
+Bekijk de vacature
+DevOps Engineer - Team Wallet
+Logius (Ministerie van BZK)
+Den Haag
+Hbo
+36 uur
+Schaal 11
+€4.132 - €6.275 (bruto)
+Bekijk de vacature
+IT Architect - BSNk (Toegangsvoorzieningen & Wallet)
+Logius (Ministerie van BZK)
+Den Haag
+Wo
+Hbo
+36 uur
+Schaal 12
+€4.818 - €7.094 (bruto)
+Bekijk de vacature
+Scroll naar de top van de pagina

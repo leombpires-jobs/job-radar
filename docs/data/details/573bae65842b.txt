@@ -1,0 +1,138 @@
+Naar overzicht
+Integratie Engineer
+Ministerie van Defensie
+Amersfoort
+- route
+Hbo bachelor, Wo bachelor
+38 uur
+Schaal 11 / €5.184 - €7.114 (bruto)
+ICT
+Solliciteren
+Bewaar vacature: Integratie Engineer
+Print
+Kenmerk: 84975, Plaatsingsdatum: 11 december 2026
+Solliciteer voor 1 januari 2027
+Integratie Engineer
+Ministerie van Defensie
+Bewaar vacature: Integratie Engineer
+Solliciteren
+voor 1 januari 2027
+Op deze pagina:
+Dit ga je doen
+Dit krijg je
+Dit bieden we nog meer
+Dit vragen wij
+Hier kom je te werken
+Bijzonderheden
+Stel gerust je vraag
+Dit ga je doen
+Ben jij een ervaren Integration Engineer met een passie voor complexe technische vraagstukken? Wil jij werken aan de ontwikkeling en integratie van geavanceerde systemen voor situation rooms, commandocentra en militaire voertuigen? Dan is dit jouw kans om met jouw technische expertise bij te dragen aan innovatieve oplossingen die er écht toe doen.
+Werken bij het ministerie Defensie, maar niet als militair?
+Word Software Engineer.
+Als je kiest voor een baan bij Defensie, dan kies je voor maatschappelijk relevant werk. Je draagt echt iets bij aan een veilig Nederland.
+Naast 48.000 beroepsmilitairen werken er ook nog zo’n 21.000 burgers bij Defensie.
+Ontwerpen, implementeren en onderhouden van functionaliteit in de bovenstaande systemen (backend én, waar relevant, frontend).
+Schrijven en onderhouden van unit- en integratietests en het waarborgen van kwaliteit.
+Werken met en verbeteren van CI/CD-pipelines (Azure DevOps, GitLab) en Docker-gebaseerde build- en deploy-processen.
+Werken met virtualisatie-omgevingen (libvirt, Proxmox) en de bijbehorende API's.
+Implementeren en onderhouden van beveiligingsmechanismen: versleuteling, certificaten, secure boot en secret management.
+Systeem testen binnen zowel gevirtualiseerde omgevingen, als lab omgevingen en op fysieke voertuigen.
+Samenwerken met het team aan architectuurbeslissingen, code reviews en het oplossen van complexe bugs en performance-issues.
+Samenwerken in een Scrum omgeving binnen een SAFe ART: increment planning, stand ups, refinements en retrospectives.
+Communicatie met hardware- en embedded specialisten om de juiste interfaces te realiseren.
+Meedenken over verbeteringen in architectuur en automatisering.
+Dit krijg je
+Schaal 11
+€5.184 - €7.114 (bruto)
+Tijdelijke aanstelling met uitzicht op vaste aanstelling
+Tijdelijke aanstelling met uitzicht op vast.
+38 uur
+Het genoemde salaris is gebaseerd op een volledige werkweek van 38 uur. Je inschaling wordt gebaseerd op je werkervaring en opleidingsachtergrond.
+Dit bieden we nog meer
+Defensie hecht sterk aan persoonlijke groei en kent goede studiefaciliteiten, hierdoor sta je nooit stil. Je krijgt alle ruimte om jezelf te ontwikkelen en door te groeien.
+Bij Defensie bouw je elke maand 16,33% van het bruto salaris op in het Individueel Keuzebudget. Je kunt het gebruiken voor het kopen van extra verlofuren of voor fiscale doeleinden.
+Naast een pensioenregeling bij het ABP ontvang je maandelijks een tegemoetkoming voor woon-werkverkeer of kun je onder gunstige voorwaarden kiezen voor een OV-abonnement met onbeperkt reizen door heel Nederland.
+Dit vragen wij
+Je bent een technisch gedreven engineer die energie krijgt van complexe vraagstukken op het snijvlak van software, hardware en IT. Je combineert technische diepgang met een praktische instelling en vindt het leuk om nieuwe technologieën te verkennen en toe te passen.
+Daarnaast breng je het volgende mee:
+Opleiding en ervaring:
+Je hebt hbo- of wo-werk- en denkniveau, bij voorkeur met een technische achtergrond in elektrotechniek of vergelijkbare technische richting.
+Je hebt minimaal 5 jaar ervaring als Full Stack Engineer of in een vergelijkbare DevOps-rol.
+Je hebt ervaring met embedded systemen, elektrotechniek en de integratie van software en hardware.
+Je hebt ervaring met Agile/Scrum, bij voorkeur binnen een SAFe-werkomgeving.
+Je hebt ervaring met technische documentatie en het opstellen van testrapportages.
+Technische kennis:
+Je hebt gedegen kennis van Linux, Python, .NET Core, JavaScript/TypeScript en Docker.
+Je bent bekend met applicatiearchitectuur, softwaredesign, Git en GitFlow.
+Je hebt kennis van netwerktechnologie, virtualisatie en connectiviteit van externe hardware en randapparatuur.
+Je hebt bij voorkeur ervaring met Azure DevOps, GitLab, CI/CD-pipelines, Proxmox VE en generatieve AI (GenAI).
+Dit typeert jou:
+Je hebt een hands-on mentaliteit en affiniteit met zowel IT als elektrotechniek.
+Je bent analytisch, leergierig en breed inzetbaar.
+Je beheerst de Nederlandse en Engelse taal goed, zowel mondeling als schriftelijk.
+Je bent minimaal drie dagen per week aanwezig op de kazerne in verband met de werkzaamheden en beschikbare hardware.
+Hier kom je te werken
+Meer over Commando Materieel en IT
+Standplaats: Bernhardkazerne te Amersfoort
+Onder de vlag van JIVC, de IT organisatie van defensie, als onderdeel van het Commando Materieel en IT (COMMIT), ga je werken bij de afdeling Landgebonden IT/sectie Systeemontwikkeling en Integratie (SO&I).
+COMMIT zet zich in om collega’s in binnen- en buitenland het best mogelijke te bieden: het beste materieel, de beste voorraden en de beste ICT. Zo kunnen zij hun werk zo krachtig en effectief mogelijk doen.
+De afdeling Landgebonden IT draagt op basis van diepgaande kennis van operationele gebruikers- en instandhoudingsprocessen, bij aan de vertaling van eisen en wensen naar concrete specificaties, hetzij t.b.v. een eigen software-ontwikkeltraject dan wel t.b.v. een extern aan te besteden ontwikkelopdracht. Landgebonden IT voert daarnaast het systeemmanagement over alle in stand te houden systemen, trainers en simulatoren. Landgebonden IT levert tevens (ook on site) support op de door de afdeling geleverde systemen en levert technische assistentie bij de implementatie en vervanging van deze systemen.
+De sectie Systeemontwikkeling en Integratie is verantwoordelijk voor het integreren van extern verworven en/of intern ontwikkelde systemen en het zelf ontwikkelen en onderhouden van systemen.
+Binnen ons team bouwen en onderhouden we het ecosysteem rondom een hardened custom Linux Operating System, bestemd voor verschillende systemen in militaire voertuigen en omgevingen. Dit ecosysteem staat in het teken van het veilig en eenvoudig beheren, configureren en uitrollen van deze software binnen het militaire domein. We werken aan een moderne, hybride stack waarbij veiligheid, modulariteit en automatisering centraal staan. Ons team loopt binnen de organisatie voorop op het gebruik van moderne ontwikkelmethodes en technologien met de nadruk op agentic coding en workflows.
+Je werkt aan een portfolio van systemen dat onder andere bestaat uit:
+Een hardened Linux OS inclusief build- en deploy pipeline waarbij veiligheid en performance centraal staan. Met behulp van virtualisatie en modulaire software is dit OS breed inzetbaar binnen het militaire domein (zowel als headless en desktop omgeving).
+Een configuratie management platform voor het beheren en aanbieden van versleutelde softwarepakketten en configuratiesets. Een web frontend stelt gebruikers eenvoudig in staat om zelf software samen te stellen en uit te rollen.
+Een automatiserings platform voor het testen en ontwikkelen van software in een gevirtualiseerde omgeving. Binnen een Proxmox omgeving kunnen gebruikers via een eenvoudige frontend tests uitvoeren en op maat software ontwikkelen.
+Een configuratietool die in de operatie gebruikt wordt om militaire voertuigen te voorzien van onze software en deze te configureren en updaten.
+Commando Materieel en IT
+Bijzonderheden
+Deze vacature is zowel in- als extern opengesteld. Bij geschiktheid hebben interne kandidaten de voorkeur.
+Een veiligheidsonderzoek maakt deel uit van de selectieprocedure.
+Een referentiecheck en assessment kunnen onderdeel uitmaken van de selectieprocedure.
+Om in aanmerking te komen voor deze functie moet je afkomstig zijn uit een land uit de Europese Economische Ruimte. Mocht dit niet het geval zijn dan beschik je over een gecombineerde vergunning voor verblijf en arbeid (GVVA).
+Acquisitie wordt niet op prijs gesteld. Wij verzoeken vriendelijk om geen ongevraagde aanbiedingen, telefoontjes of e-mails te sturen. Dank u voor uw begrip.
+#LI-RH2 #LI-Hybrid
+Visie
+Het Commando Materieel & IT (COMMIT) ondersteunt de transitie naar een informatie gestuurde en technologisch hoogwaardige krijgsmacht met het beste materieel en de beste IT. Ons COMMITment is groot om de cruciale rol te versterken als strategisch partner van de Commandant der Strijdkrachten, van de operationele onderdelen en van internationale partners. COMMIT vergroot de impact van de ondersteuning door een integrale en innovatieve aanpak van materieel- en IT-projecten, (wapen)systeemmanagement en ketenlogistiek.
+Wij investeren in de kwaliteit van onze mensen en de flexibiliteit en diversiteit van het personeelsbestand. De belangrijkste capaciteiten van COMMIT zijn de kennis en ervaring van ons personeel. Om de krijgsmacht sneller te voorzien van materieel en IT zetten wij naast technologische innovatie in op proces- en sociale innovatie op het gebied van projectvoering, inkoop en afstoting van defensiematerieel en personele en logistieke ondersteuning.
+Het uitvoeren van innovatieve projecten vraagt om meer samenwerking met het bedrijfsleven, kennisinstituten en andere overheidsorganisaties en maatschappelijke instanties. Onder de vlag van C-COMMIT als National Armaments Director (NAD) ontwikkelen en versterken wij ook de internationale samenwerking op het gebied van materieel en IT (NAVO, EU, multinationaal en bilateraal).
+Missie
+COMMIT levert de krijgsmacht het beste materieel en de beste IT.
+Extra
+COMMIT is van iedereen en voor iedereen, we zijn ervan overtuigd dat we met een diverse en inclusieve organisatie onze taak, verbinding maken tussen willen en kunnen, het beste kunnen uitvoeren wanneer ons personeel een afspiegeling is van de maatschappij. Wij nodigen je daarom graag uit om te solliciteren op deze functie!
+Stel gerust je vraag
+Meer informatie over deze vacature
+Arthur Vink, IT Manager
+ap.vink@mindef.nl
+Meer informatie over de sollicitatieprocedure
+Manon Strijland, Recruitment Adviseur
+M.Strijland@mindef.nl
+Solliciteren
+Ministerie van Defensie nodigt je uit op hun site te solliciteren. Via onderstaande knop verlaat je deze site en ga je direct naar het sollicitatieformulier. Het Rijk hecht waarde aan een diverse en inclusieve organisatie. Werken in divers samengestelde teams maakt ons effectiever, innovatiever en het werk leuker. Eenieder wordt daarom uitgenodigd te solliciteren.
+Solliciteren op externe site
+Relevante vacatures
+Senior Test Engineer Maritieme IT
+Ministerie van Defensie
+Den Helder
+Hbo
+38 uur
+Schaal 11
+€5.184 - €7.114 (bruto)
+Bekijk de vacature
+Test Engineer Maritieme IT
+Ministerie van Defensie
+Den Helder
+Hbo
+38 uur
+Schaal 10
+€3.913 - €6.244 (bruto)
+Bekijk de vacature
+Informatiemanager programma Foxtrot
+Ministerie van Defensie
+Amersfoort
+Hbo
+38 uur
+Schaal 11
+€5.184 - €7.114 (bruto)
+Bekijk de vacature
+Scroll naar de top van de pagina

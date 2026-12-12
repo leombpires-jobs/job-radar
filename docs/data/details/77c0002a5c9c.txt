@@ -1,0 +1,116 @@
+Alle foto’s bekijken
+Allseas
+Engineering
+1.100 werknemers
+Team Lead Software Development
+Baan
+•
+Delft, NL
+Geplaatst 11 dec. 2026
+Vacature delen
+Werkervaring
+8 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Team Lead Software Development — Allseas Engineering is looking for a technically skilled, full-stack, senior software engineer to lead a dynamic and innovative team. Our in house, custom-built applications support business-critical operations for both our global office departments and our fleet of vessels, operating thousands of kilometers offshore.
+Delft
+Applications operate across onshore data centers, public cloud environments, and the remote offshore fleet.
+Systems run on-prem, in the cloud, and at the edge under network-constrained conditions.
+To lead the development of new and innovative applications, as well as the maintenance and modernization of existing systems, we're looking for a software engineer who is passionate about technical leadership, innovation and solving real business challenges. Are you skilled in translating business challenges into well-designed and robust software? Are you able to lead a team of developers to constantly raise the bar in terms of quality and performance?
+Your role
+As the lead for the Software Development team, you are the driving force behind the design, development, and delivery of our custom-built, in house applications. These systems facilitate business-critical processes, operating seamlessly across our onshore data centers, public cloud environments, and our remote offshore fleet. You will take a hands-on, technical leadership approach. While actively contributing to the codebase, you will guide the team's architectural decisions, ensuring our distributed systems are highly resilient, particularly when running at the edge under network-constrained conditions.
+You will foster a culture of technical excellence by championing modern design patterns and ensuring our core technologies (such as NATS, gRPC, and PostgreSQL) are utilized to their full potential, with a strong focus on contract-driven development using data modeling and schema-driven APIs like Protobuf and OpenAPI. You'll apply industry best practices to ensure the highest quality software and a stellar developer experience. You champion initiatives like Documentation as Code and GitOps. Furthermore, you advocate for the grounded use of AI; preferring to leverage it thoughtfully as a productivity-enhancing tool rather than blindly "vibe coding" entire components. Beyond the code, you are a mentor and a bridge-builder. You will coach your team to elevate their skills, foster a culture of continuous learning, and collaborate closely with stakeholders to translate complex maritime engineering challenges into robust software solutions.
+Key responsibilities
+Lead, mentor, and grow a team of software engineers, conducting code reviews, facilitating knowledge sharing, and fostering a collaborative, high-performance culture.
+Design, build, and maintain custom software systems that run on-prem, in the cloud, and at the edge under network-constrained conditions.
+Ensure software quality and continuity by implementing static analysis tools, conducting code reviews, and maintaining extensive automated test suites.
+Instrument software for observability, leveraging this to create Service Level Objectives (SLOs) and related dashboards and alerts.
+Implement security as a first principle through encryption at rest and in transit, authentication and authorization, and audit trails.
+Work closely with product owners, project managers, end-users, and other IT teams to capture requirements, remove blockers, unlock data, and continuously improve cross-functional collaboration processes. Advise the business in making technical and architectural decisions and take a pragmatic approach, wherein critical deadlines may occasionally supersede best practices, managing the resulting technical debt in a controlled manner.
+What we expect from you
+The ideal candidate has a strong understanding of software engineering principles, including design patterns (SOLID, DDD), testing practices (TDD, BDD), communication protocols (HTTP, gRPC), databases (PostgreSQL, Redis), message brokers (NATS), security concepts (OpenID Connect, JWT, encryption) and change management concepts (CI/CD, GitOps). You approach software engineering without dogma, remaining open to incorporating new insights and evolving your perspective.
+You are motivated by automation and innovation, quick to learn new technologies, and comfortable with change. You take ownership of the complete change delivery process. From first lines of code to monitoring in production.
+You are equally comfortable with frontend-, backend-, release automation- and infrastructure development. You have extensive experience with our programming language stack, Go, Python and TypeScript, and container tools like Docker and Kubernetes.
+You have excellent communication skills, are proactive in your approach, and enjoy working closely with your team and other departments. You are constantly on the lookout for improvements, learning and teaching opportunities and you facilitate knowledge sharing and coaching.
+In addition, you have:
+A bachelor’s (HBO/BSc) or higher degree in Information Technology or a related field.
+A minimum of 8 years full-stack software engineering experience.
+Experience with Agile (Scrum) methodologies and tools such as Azure DevOps.
+Familiarity with ITSM tools like TopDesk.
+What we offer
+Working at Allseas allows you the chance to work in a dynamic, fast-paced, entrepreneurial environment, with creative thinking, collaboration and down-to-earth culture at its core.
+You can expect:
+Competitive industry benchmarked salary and pension.
+Performance based salary raises and bonuses.
+30 days of annual leave, flexible working hours.
+Extensive training and development program, study budgets and coaching.
+A company-sponsored fitness scheme.
+Internal clubs, committees, parties and (sportive) events
+An online personality questionnaire can be part of the selection procedure.
+Please note that an assessment and/or pre-employment screening may be part of the recruitment process, depending on the role.
+If you enjoy solving problems and taking responsibility, you will find plenty of opportunities here.
+Jaenet van Eijk, Logistics Engineer
+Volledige vacaturetekst bekijken
+Accepteer alle cookies om deze video af te spelen
+Open je cookievoorkeuren en kies ‘Alle cookies’.
+Cookievoorkeuren openen
+Allseas
+Connecten
+Allseas is a world-leading contractor in the offshore energy market.
+Experts in the design execution of large and complex offshore projects. We are pushing the boundaries of technology. Designed and optimised in-house, our versatile fleet of specialised vessels operate worldwide, equipped with the most advanced equipment and systems.
+Allseas specialises in 4 core activities: offshore pipeline installation, heavy lift
+deep-ocean polymetallic nodule collection, river waste collection.
+Engineering
+Delft
+Actief in 5 landen
+1.100 medewerkers
+70% mannen - 30% vrouwen
+Gemiddeld 42 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Teamlead Software Development ParnasSys
+Five Degrees
+Deventer, NL
+Adviseur Software Development en Automatisering
+Iv
+Sliedrecht, NL
+Team Lead (Software) Commissioning & Planning
+Marel
+Lichtenvoorde, NL
+Team Lead - NIKE MUIDEN
+Nike
+Muiden, NL
+Software Development Manager
+VWE Automotive
+Heerhugowaard, NL
+SOFTWARE DEVELOPMENT LEAD (C#/.NET)
+VMI Group BV
+Epe, NL
+Engineering Team Lead
+GKN Aerospace
+Papendrecht, NL
+Team Lead Ondernemersverzekeringen
+Yezzer
+Amsterdam, NL
+Team Lead
+Wolfpack IT
+Eindhoven, NL
+Afstudeerstage Software Development
+Viscon Group
+'s-Gravendeel, NL
+Client Account Lead – Software & Platforms
+Accenture
+Amsterdam, NL
+Technical Strategy Lead | AI-Driven Software Development
+Conclusion
+Amsterdam, NL
