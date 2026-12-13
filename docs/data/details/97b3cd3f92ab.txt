@@ -1,0 +1,122 @@
+Alle foto’s bekijken
+Samotics B.V.
+ICT
+109 werknemers
+AI & Automation Engineer
+Baan
+•
+Leiden, NL
+Geplaatst 13 dec. 2026
+Vacature delen
+Werkervaring
+2 tot 4 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+About Samotics 🏢
+Samotics monitors industrial equipment through Electrical Signature Analysis (ESA). Our SAM4 platform uses AI to analyse the electrical signal of motors, pumps and drives, and detects failures from inside the motor control cabinet with no sensors on the asset. Industrial companies in water, chemicals, mining and oil & gas use it to improve reliability, cut downtime and use less energy.
+As we scale globally, we are investing in AI and automation that change how our own teams work.
+The AI & Automation Engineer role supports Samotics' teams as it scales globally.
+Leiden, Netherlands
+Commercial
+The Role 👥
+You build the AI tools and automations that support the teams' workflows. You help teams become self-sufficient in using AI to automate their own workflows. When a workflow, tool or playbook is used regularly by several people or across teams and needs ongoing updates and maintenance, you turn it into production software that runs in our cloud environment and follows software engineering best practices.
+You work with sales, marketing, customer success, operations and our engineering team. You own a roadmap of automation work and decide what gets built first based on business value. You know what a tool is worth to the business before you build it.
+Two examples of what we have built so far: an automated, signal-based lead generation workflow that feeds our sales team with new leads, and a tender agent that finds every relevant ESA tender worldwide.
+Your Challenge 🎯
+Drive AI adoption. Train teams and write playbooks so they can build and own their own AI workflows, and improve tools based on how people actually use them.
+Prioritise on business value. Spend time with each team, map where work is slow, manual or inconsistent, and put a value on fixing it: hours saved, pipeline created, revenue protected. That value decides what gets built next. Come back with a proposal and a working prototype. You don't wait for a ticket.
+Build AI-powered workflows and agents. Design AI-powered workflows, assistants and agents that teams use every day, with structured context and evaluations so the output can be trusted.
+Automate processes end to end. Connect CRM, support, marketing and internal systems & tools through APIs, webhooks and orchestration so processes run without manual handoffs.
+Run it in production. Deploy tools and automations in our cloud environment following best practices for security, authorisation, monitoring and maintenance. You work within our software engineering standards: version control, code review, testing and documentation.
+Example Tools & Stack
+LLM APIs and generative AI platforms
+AI assistants and agent tooling such as Claude (skills, connectors, MCP)
+Python or TypeScript
+Our cloud environment and CI/CD
+REST APIs and webhooks
+HubSpot and other CRM, marketing and support tools
+Our data warehouse and databases
+The stack will evolve and you will help shape it.
+What You Bring ⭐
+A background in software engineering, through a degree in computer science or a related field, or equivalent work experience
+2 to 4 years of experience building software, including automating or scaling sales, operations or support processes
+Strong commercial sense: you prioritise by business value and can explain the business case for what you build to non-technical colleagues
+Experience deploying and maintaining applications in a cloud environment, with attention to security, authentication and access control
+Comfort working within an existing engineering setup: version control, code review, testing, documentation
+Hands-on experience building AI agents and LLM-powered workflows. Show us what you've built
+Experience with APIs, structured data and system integrations
+A good feel for how commercial, support and operations teams work and where they lose time
+A self-starting attitude: you spot opportunities and come with proposals
+The ability to balance requests from many stakeholders and say no to low-impact work
+Clear communication with technical and non-technical colleagues
+Experience training or coaching non-technical colleagues to use AI in their own work
+What Makes This Role Unique
+You sit across commercial, operational and support functions, with a direct line from a business problem to a tool in production. You help define how Samotics uses AI internally, with a lot of ownership and room to build.
+What We Offer 🚀
+Stock Appreciation Rights (SAR) scheme
+Competitive compensation
+A high-autonomy environment with real ownership
+Applied AI work in a fast-growing industrial tech company
+A product that solves real reliability and energy efficiency problems
+A culture built on freedom and responsibility
+About us
+Our mission is to make industrial companies more sustainable. Samotics provides unique AI-driven solutions which enable industrial companies to significantly reduce energy waste, water pollution events and unplanned downtime.
+Globally 300 million industrial electric motors account for 30% of all energy consumption. These motors face three critical challenges: unexpected failures, inefficient operations, and inadequate selection. By tackling these issues, our products lead industrial companies worldwide to become more efficient while reducing their environmental footprint.
+Volledige vacaturetekst bekijken
+Samotics B.V.
+Connecten
+Samotics is a leading provider of real-time actionable insights to optimize performance and energy efficiency of AC motors and rotating equipment. An expert team of data scientists, software developers and technical specialists has developed an AI-driven platform that supports global industrial companies in reducing energy waste and unplanned downtime. Our customer base includes sector-leading players such as Anglian Water, ArcelorMittal, Nobian, Schneider Electric and TotalEnergies.
+ICT
+Leiden
+Actief in 20 landen
+109 medewerkers
+70% mannen - 30% vrouwen
+Gemiddeld 31 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Workplace AI Automation Engineer
+Sogeti
+Utrecht, NL
+Senior AI Automation Engineer
+Basic Fit
+Tilburg, NL
+AI & Automation Specialist
+Fingerspitz
+Breda, NL
+AI Automation Consultant
+Tribers
+Amsterdam, NL
+AI & Automation solution specialist
+Heijmans
+Rosmalen, NL
+AI & Automation Lead
+JDE Peet's
+Utrecht, NL
+AI & Automation Lead
+Jacobs Douwe Egberts UK
+Utrecht, NL
+AI & Automation Stage
+Sprints & Sneakers
+Amsterdam, NL
+Stage AI automation
+Online Klik
+Eindhoven, NL
+Workplace AI Automation Consultant
+Capgemini
+Utrecht, NL
+Business Development & AI Automation
+AAE Mechatronics
+Helmond, NL
+Principal AI & Automation Lead
+The Sharing Group
+Almere, NL

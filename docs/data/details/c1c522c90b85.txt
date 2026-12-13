@@ -1,0 +1,122 @@
+Flexport
+Transport & Logistiek
+450 werknemers
+Senior Software Engineer, Identity
+Baan
+•
+Amsterdam, NL
+Geplaatst 10 dec. 2026
+Vacature delen
+Werkervaring
+5 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Senior Software Engineer, Identity: Every login, API call and permission check at Flexport runs through Identity, whether it comes from an employee, a customer, a partner, a service or an AI agent. The Identity team, part of PSI (Platform, Security & Infrastructure), builds and runs that system for the whole company. Almost every request depends on it, so it has to stay up, scale, and respond in milliseconds.
+This is a software engineering role first. We're looking for a senior engineer who has built and run critical production systems and wants to take up the challenge of owning the platform the whole company depends on.
+Amsterdam, Netherlands
+About Flexport
+At Flexport, we believe global trade can move the human race forward. That’s why it’s our mission to make global commerce so easy there will be more of it. We’re shaping the future of a $10T industry with solutions powered by innovative technology and exceptional people. Today, companies of all sizes—from emerging brands to Fortune 500s—use Flexport technology to move more than $19B of merchandise across 112 countries a year.
+The recent global supply chain crisis has put Flexport center stage as we continue to play a pivotal role in how goods move around the world. We are proud to have the support of the best investors in the game who believe in our mission, solutions and people. Ready to tackle global challenges that impact business, society, and the environment? Come join us.
+What you'll do
+You'll join the effort to design, build, and operate Flexport's company-wide identity platform, from the login screen down to the permission check. That means:
+Building highly available, distributed services that sit on the critical path of almost every request at Flexport.
+Running those services in production on AWS, on EKS. You'll design for zone failures, plan capacity, and tune caching and replication.
+Building authentication for employees, customers and partners: SSO with OIDC and SAML, OAuth 2.0, MFA and passkeys, and session management.
+Designing and evolving our authorization model. You'll shape it with the right mix of RBAC, ReBAC and policy-based rules, and make sure permission checks are fast and correct everywhere they happen.
+Treating services and AI agents as first-class identities: workload identity, scoped, short-lived credentials, and delegated, on-behalf-of access that stays attributable across the whole chain.
+Owning audit logging. You'll build a tamper-proof audit trail for every login, token and access decision, and make it easy to search when someone needs to know exactly who did what, and when.
+Giving other engineers simple, secure-by-default SDKs, APIs and docs.
+Owning reliability end to end: SLOs, dashboards and alerts, incident response and postmortems, and taking your turn on-call.
+You should have
+First and foremost, you're a strong software engineer:
+5+ years of professional software engineering experience, with a track record of designing, shipping and operating production-grade backend services that real users depend on.
+Strong coding skills in at least one backend language (Go, Java/Kotlin, Rust, TypeScript or similar), and good habits around testing, code review and safe rollouts (feature flags, canaries, fast rollbacks).
+Experience designing and running highly available, fault-tolerant distributed systems at scale. You understand replication, partitioning, caching and consistency models, and you design for low, predictable latency.
+Production ownership. You've been on-call, worked through incidents, written the postmortem, and gone back to fix the root cause.
+On the identity and security side:
+A deep understanding of security fundamentals: PKI and mTLS, JWT validation and JWKS rotation, OAuth 2.0/OIDC, SAML, and key management.
+Hands-on experience with one or more authorization models (RBAC, Zanzibar-style ReBAC, ABAC/PBAC)
+Experience building audit logging
+And as a teammate:
+Clear communication. You write design docs people actually read, and you can walk a product manager through a permission model as easily as an engineer through a token flow.
+You use AI tools in your daily work to move faster, while still owning the quality of what ships.
+How we work
+We come to the office 3 times a week to hang out, whiteboard, and ship together.
+We have the latest hardware and software, including frontier AI models on day one.
+We're agile, but not dogmatic. Teams decide how they work best.
+Nice to have
+Experience with Zanzibar-style authorization systems (e.g. SpiceDB) or policy engines (e.g. Cedar).
+Experience with identity providers (Okta, Auth0).
+Hands-on experience running services on AWS and Kubernetes.
+Experience with multi-region or active-active architectures.
+Why this role is special
+Massive leverage: every improvement you ship is multiplied across hundreds of engineers and thousands of deploys a day.
+Full ownership: from developer research to production rollout to measuring impact, it's yours.
+You shape the paved path: the conventions you set and decisions you make become how Flexport engineering builds for years to come.
+What's in it for you
+An opportunity to contribute to one of the fastest-growing companies, where you’ll have the chance to create a global impact while being a part of a thriving multinational environment.
+Daily catered lunches incl. vegetarian options, breakfast, snacks and soft drinks available in our office on daily basis.
+Commute expenses: Flexport will cover home-office commuting costs for employees living outside of Amsterdam.
+25 working days as vacation days based on full time employment.
+Health insurance: Flexport offers a collective health insurance plan including a basic package and any available additional packages. Your monthly premium is fully paid by Flexport.
+A defined pension contribution scheme.
+Equity program: every team member becomes a shareholder, aligning our success with yours. As a private company in a multi-trillion dollar industry, you have a direct stake in our collective growth and success.
+Employee Assistance Program through Aetna Resources for Living: Flexport provides an employer-sponsored program at no cost to you and your household members.
+Parental leave benefit: Flexport is here to support you and your families in one of the most important times in life – the birth of a child! Our parental leave program allows both mothers and partners to take time off from work for pregnancy, childbirth, and to bond with your new child.
+Volledige vacaturetekst bekijken
+Flexport
+Connecten
+Flexport's mission is to fix the user experience in global trade and bring the world free trade through technology. All of us at Flexport share a vision for a world where any two businesses can trade with each other without regard for geographic distance, logistical complexity, or regulatory challenges.
+We are a licensed customs brokerage and freight forwarder built around an…
+Meer lezen
+Transport & Logistiek
+Amsterdam
+450 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior Software Engineer (Serverless)
+Nebius
+Amsterdam, NL
+Senior Software Engineer
+Elsevier
+Amsterdam, NL
+Senior Software Engineer
+SuitSupply
+Amsterdam, NL
+Senior Software Engineer
+CBYTE Digital
+'s-Hertogenbosch, NL
+Senior Software Engineer
+Essent
+Amsterdam, NL
+Senior Software Engineer
+Klimaatroute
+Amsterdam, NL
+Senior Software Engineer
+Atlassian
+Amsterdam, NL
+Senior Software Engineer
+Allseas
+Delft, NL
+Senior software engineer
+Demcon
+Groningen, NL
+Senior Software Engineer RiskShield
+de Volksbank
+Utrecht, NL
+Senior Software Engineer- Governance
+Mendix
+Rotterdam, NL
+Senior Software Engineer, Customs
+Flexport
+Amsterdam, NL
