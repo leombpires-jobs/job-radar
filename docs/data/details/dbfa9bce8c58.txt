@@ -1,0 +1,122 @@
+Alle foto’s bekijken
+Nico.lab
+Zorg & Welzijn
+13 werknemers
+Implementation & Support Engineer (EMEA)
+Baan
+•
+Op afstand
+Geplaatst 13 dec. 2026
+Vacature delen
+Werkervaring
+2 tot 5 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 40.000 - € 60.000 per jaar
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Nicolab connects human and artificial intelligence to revolutionize emergency care, starting with stroke treatment. We are looking for a passionate Technical Implementation & Support Engineer to drive the integration, and ongoing support of our software across the EMEA region.
+Implementation & Support Engineer (EMEA)
+Amsterdam, France, Germany, Hungary, Italy, Spain
+Full or part-time
+Permanent employee
+40,000 - 60,000 € per year
+Choose part-time, full-time or freelance, and set hours that fit your life.
+At Nicolab, customer relationships are as critical as the technology itself. You will build trust with hospital IT teams and clinicians, ensuring our deployments are smooth and hospitals gain maximum clinical value from our application.
+The role will initially focus on deep technical support and incident management for our live hospital clients. As you become an expert in our systems, your responsibilities can expand to lead full-scale technical implementations for new hospital networks. You will work closely with our global technical teams to monitor system health, minimize the impact on hospital IT resources, and provide actionable feedback to help our clients optimize patient care.
+Key Responsibilities
+1. Technical Support & Incident Management
+Act as the primary technical liaison for our live hospital deployments, owning the investigation and resolution of complex post-go-live issues.
+Perform deep-dive troubleshooting on our SaaS platform, diagnosing root causes in Linux-based environments and network topologies.
+Troubleshoot and resolve critical infrastructure issues such as VPN connectivity problems, relay server outages and apply configuration changes.
+Escalate complex product-level issues to senior engineers or developers as needed, providing detailed logs and context.
+2. Systems Integration & Customer Onboarding
+Work directly with hospital IT teams to design and document VPN configuration, relay server setup, and Linux-based virtual machine installation.
+Provide guidance on network topology and firewall rules to meet strict hospital compliance and security requirements.
+Assist in the setup, configuration, and deployment of our software solutions (StrokeViewer) for new clients, ensuring integration with existing PACS/DICOM workflows.
+Ensure that the implementation process is smooth, timely, and meets client expectations, acting as the technical authority during kickoff calls.
+3. Customer Interaction & Documentation
+Maintain a high level of professionalism in all customer interactions, building strong relationships with hospital IT admins, PACS administrators, and clinical staff.
+Document support cases, network and system architectures, and resolutions in our ticketing system (Jira/Confluence).
+Create and update technical user manuals, runbooks, and internal FAQs.
+Collect and relay customer feedback to the product development team to help improve our offerings.
+Your profile
+Qualifications:
+Education & Core Skills
+Bachelor’s degree in Information Technology, a related field, or equivalent work experience in hospital IT.
+Basic understanding of software and backend services.
+Solid project and time management skills, with the ability to work independently and as part of a remote, global team.
+Excellent verbal and written communication skills in English. French and/or Arabic is a big plus.
+Residency in Europe, preferable: NL, DE, ES, IT, HU or FR.
+Technical Experience
+Systems & Architecture, Hands-on Linux administration (virtual machines, log analysis, service management) and a solid understanding of secure SaaS architectures.
+Networking experience with network configuration and troubleshooting, including VPN tunnels (IPsec or equivalent) and strict firewall rules.
+Technical Translation, the ability to translate complex cloud/SaaS requirements into clear, actionable instructions for external IT administrators.
+Tools experience using support ticketing and documentation systems (JIRA, Confluence, or similar) and centralized cloud logging dashboards (Grafana, Loki, Google Cloud Logging).
+Healthcare IT previous experience working with hospital IT environments, PACS/DICOM workflows, or other medical imaging systems is highly preferred
+Why us?
+What We Offer:
+Join a motivated team where your work directly improves patients' lives, and grow while you do it.
+Equipped from day one. You get a laptop plus home office and IT equipment so you can do your best work from anywhere.*
+Share in our success. Our Employee Stock Option Plan (ESOP) gives you a real stake in what we're building.*
+Grow without limits. Get in-house training and coaching, support for professional certifications, and access to 22,000+ LinkedIn Learning courses.
+Bring great people with you. Our Employee Referral Program rewards you for helping us grow the team.
+At Nicolab, you’ll be joining a passionate and driven team that thrives on pushing boundaries in the medtech industry. It’s a dynamic, fast-paced environment where your expertise can make a meaningful difference.
+You will work in an international, mission-driven team with close connections to leading clinical and academic institutions. You’ll be exposed to all aspects of a growing scale-up and have the opportunity to expand your scope and impact over time as Nicolab evolves.
+Volledige vacaturetekst bekijken
+Nico.lab
+Connecten
+Nico.lab’s groundbreaking technology enables fast and accurate image analysis that helps physicians in making well-informed decisions. Nico.lab developed StrokeViewer® to support the complex process of clinical decision-making in a world where every minute counts.
+Zorg & Welzijn
+Amsterdam
+Actief in 2 landen
+13 medewerkers
+70% mannen - 30% vrouwen
+Gemiddeld 26 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+L3 Support Engineer (SOPs and Runbooks)
+Nebius
+Amsterdam, NL
+Support Engineer
+Interconnect Services B.V.
+'s-Hertogenbosch, NL
+Support Engineer
+NS
+Berkel-Enschot, NL
+Intelligence Center X Engineer - EMEA
+Mendix
+Rotterdam, NL
+Systems Support Engineer
+Travix International
+Amsterdam, NL
+Sr. Designated Support Engineer, Apache Spark™
+Databricks
+Amsterdam, NL
+Integration Support Engineer
+Flexport
+San Francisco, US
+Production Support Engineer
+Novartis
+Baarle-Nassau, NL
+Senior End User Support Engineer
+Arcadis
+Amsterdam, NL
+IT Support Engineer
+Belsimpel
+Groningen, NL
+MSP Sales Engineer - EMEA
+NetApp
+Schiphol, NL
+Technical Support Engineer
+Nedap
+Groenlo, NL

@@ -1,0 +1,111 @@
+Fairphone
+Telecom
+200 werknemers
+Android and Linux Software Engineer
+Baan
+•
+Amsterdam, NL
+Geplaatst 13 dec. 2026
+Vacature delen
+Werkervaring
+5 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+About Fairphone
+Fairphone is more than just a company - we are a global leader in sustainable, modular electronics, on a mission to change the electronics industry from the inside out. Built on strong social and environmental values, we are a diverse and inclusive team from all walks of life creating market consumer electronics that make a real impact.
+At Fairphone, you will find a supportive and safe space where everyone can be themselves, collaborate openly, and have the freedom to learn and grow - because that’s how we innovate and drive change together!
+Location: Amsterdam-based position (Hybrid working model)
+Hours: 40 hours per week
+Start: ASAP
+Permanent employee
+Contract duration: The 1st 12-month employment contract with the possibility of extension for 2 additional years
+About your role
+The Fairphone Software Engineering team is seeking a Senior Software Engineer focused on AOSP, Android, and Linux Kernel to contribute directly to our deliverables within the SuperStack coalition. In this role, you will work within a grassroots coalition of European open-source communities, projects, and OEMs to gather forces and build a scalable, safe, and sovereign digital mobile stack for Europe. Your mission involves mastering system-level architecture, mainlining Linux kernel patches, and leading co-engineering initiatives with SuperStack partners. Join us in proving that high-performance, open-source technology can—and should—last.
+You will report directly to our OS Longevity team Tech Lead, under our Head of Software Engineering, who reports to our CTO. You will be working next to senior engineers who focus on Android AOSP and Linux kernel.
+Key Responsibilities & Objectives
+Your Key Responsibilities
+SuperStack & Open-Source Kernel Mainlining: upstreaming of Linux kernel patches and replacing proprietary vendor components to advance European digital sovereignty and open infrastructure.
+Linux Mobile Automated QA & Integration: Architect hardware-in-the-loop CI and continuous integration pipelines for long-term OS reliability on different Fairphone devices.
+F-Droid Ecosystem Integration: Develop and maintain the F-Droid Privileged Extension to ensure secure, seamless app distribution within the open-source software stack.
+First-Stage Bootloader Integration: Collaborate with SuperStack partner Nura to integrate Tauchgang as the secure, open-source first-stage bootloader on smartphones.
+TrustZone Security Architecture Research: Analyze userspace-to-TrustZone communications across hardware keystore, NFC secure element, and biometric sensors to produce technical roadmaps for open-source firmware security.
+Open Firmware Security Implementation: Engineer secure communication interfaces with TrustZone security elements, fingerprint sensors, NFC chips, and hardware-backed keystores.
+Secure Boot & U-Boot Integration: Implement UEFI Secure Boot combined with U-Boot/GBL on Qualcomm platforms in joint engineering efforts with coalition partners.
+Privacy-Hardened Driver Abstraction: Audit Hardware Abstraction Layers (HALs) on Fairphone devices to work on open-source alternatives and strengthen privacy.
+Your Key Objectives
+Drive open-source infrastructure integration and software sovereignty in active collaboration with European partners across the SuperStack coalition.
+Your Skills & Experience
+Experience with Android system development (HALs, Android framework, system services, etc.)
+Experience with Linux kernel development, preferably with experience in upstreaming Linux kernel patches. Being able to understand complex undocumented ‘vendor’ source code
+Optionally knowledge or experience with NFC including eSE, and/or fingerprint sensors, and/or hardware-backed keystore
+Preferably experience with performance profiling and optimizations
+Preferably experience with TrustZone basics, communication with Linux/user space
+Optionally experience with bootloaders (edk2/u-boot/GBL)
+What Fairphone can offer you?
+The opportunity to create an impact on the electronics industry around the world.
+A diverse work environment full of international, passionate, warm-hearted team members.
+25 paid holidays per year (based on a full-time contract) next to the other public holidays in the Netherlands. You’ll also get a day off on your birthday! Additionally, the longer you stay, the more holidays you get!
+Daily, healthy lunch, organic FairChain coffee, and many more tasty things.
+You will join Fairphone’s collective pension scheme, and we will contribute to building your pension.
+You will receive a laptop, Fairbuds, and a Fairphone as working devices.
+Hybrid working model: We are remote-friendly and also contribute up to €250 toward your home office set-up.
+Public transport allowance – we fully cover your 2nd-class commute from your home to the office
+Bike allowance – We support you with a bike purchase of up to €300, and you’ll also have a yearly repair budget of up to €100! We also cover 23 cents per km for your biking distance from home to the office (or train station) and back!
+Grow with us! We encourage you to develop at Fairphone. In addition to €500 for L&D, we’ll support your career goals with coaching (Inuka), workshops, or courses that you can join with your development budget. You will get access to Udemy with unlimited courses and trainings.
+Kitchen with beautiful views to the IJ waterfront.
+There’s a gym in the building where you can build healthy habits, stay active and have fun with your colleagues, as well as a subscription to our mental & physical well-being services (Inuka & Urban Sports)
+Volledige vacaturetekst bekijken
+Fairphone
+Connecten
+Fairphone is a social enterprise that is building a movement for fairer electronics. By making a phone, we’re opening up the supply chain and creating new relationships between people and their products.
+We’re making a positive impact across the value chain in mining, design, manufacturing and life cycle, while expanding the market for products that put ethical values first.
+Telecom
+Amsterdam
+200 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Software Engineer
+Croonwolter&dros
+Dordrecht, NL
+Software Engineer
+Info Support Nederland
+Veenendaal, NL
+Software engineer
+Demcon
+Groningen, NL
+Software Engineer
+Atlassian
+Amsterdam, NL
+Software Engineer
+CGI
+Rotterdam, NL
+Software engineer
+jem-id
+software engineer
+TCPM Ingenieurs & Adviseurs
+Hengelo, NL
+Software Engineer
+Allseas
+Eindhoven, NL
+Software Engineer
+Teero
+Amsterdam, NL
+Software Engineer
+Itility
+Eindhoven, NL
+Software Engineer
+Batenburg Techniek N.V.
+Schiedam, NL
+Software Engineer C++ (SMU team)
+Thales
+Hengelo, NL

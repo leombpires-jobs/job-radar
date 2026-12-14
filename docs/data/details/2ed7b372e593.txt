@@ -1,0 +1,147 @@
+Epson Europe B.V.
+ICT
+250 werknemers
+Hybrid Systems Engineer
+Baan
+•
+Amsterdam, NL
+Geplaatst 10 dec. 2026
+Vacature delen
+Werkervaring
+2 tot 5 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+This is a fixed-term position for one year.
+Are you a technical wizard with cloud and on prem?
+Here at Epson we are looking for a Hybrid Systems Engineer to join our Amsterdam based team (2 days in the office per week / 3 days WFH).
+Job Location: Amsterdam, Netherlands
+Workplace: Hybrid
+Job Function: Information Technology
+The Hybrid Systems Engineer operates and supports the organization’s cloud and on‑premises infrastructure, combining Azure cloud operations with server administration, identity management, configuration management, monitoring and backup oversight.
+The role maintains on‑premises Active Directory and VMware/Hyper‑V environments, ensures compliance with security baselines and resolves operational issues through ITSM (Jira/Ivanti) and ITIL processes. The engineer provides On-Call support, works proactively to improve service reliability and collaborates with internal teams and vendors to deliver stable, secure and efficient hybrid IT services.
+Your mission:
+What you will do:
+Cloud Operations
+Manage Azure workloads, virtual machines, storage and platform services
+Operate identity and access management through Entra ID with a Zero Trust mindset
+Ensure compliance with Azure security baselines and secure configurations
+Administer Windows 365 cloud PCs and maintain stable operations
+Administer Azure Active Directory (Entra ID), Conditional Access policies, and hybrid identity integrations with on-premises Active Directory.
+Optimize Azure resource consumption using Azure Cost Management, Reserved Instances, and right-sizing recommendations.
+Implement Azure Monitor, Log Analytics, and Azure Sentinel / Defender for Cloud for unified observability and security posture management.
+Server & On Prem Infrastructure Operations
+Administer and support VMware and Hyper V environments
+Implement and maintain Azure Arc to extend Azure management and governance to on-premises and multi-cloud resources
+Manage configuration management, patching, lifecycle updates and capacity planning
+Maintain on premises Active Directory including Group Policies for secure configuration and access control
+Oversee server monitoring, performance analysis, backups, recovery testing and system health
+Deploy, configure, and lifecycle-manage Dell EMC VxRail hyper-converged infrastructure clusters including node expansion and firmware updates.
+Administer VMware vSphere / vCenter integrated within the VxRail environment including ESXi host management, vMotion, DRS, HA, and vSAN configuration.
+Architect, deploy, and manage Windows Server Hyper-V standalone hosts and Failover Clustering environments (WSFC).
+Configure and maintain Hyper-V Replica for VM-level replication between sites as part of DR strategy.
+Perform VM migrations between Hyper-V hosts (Live Migration, Quick Migration) and between platforms (VxRail ↔ Hyper-V) using tools such as MVMC or third-party converters.
+Implement unified monitoring, alerting, and ITSM integration across Azure and on-premises using System Center and Azure native tooling.
+Drive infrastructure automation using PowerShell, Azure CLI, and CI/CD pipelines (Azure DevOps / GitHub Actions) to reduce manual effort.
+Lead capacity planning, performance baseline, and trend analysis for both cloud and on-premises workloads.
+Participate in incident management, problem management, and root-cause analysis (RCA) for P1/P2 infrastructure issues.
+Endpoint & Device Management
+Manage Intune endpoint policies, compliance, software deployment and device configuration
+Support remote and hybrid workforce using remote support tools
+Enforce endpoint security baselines across Windows 11, Windows 365 and mobile devices
+Operational Support & Incident Resolution
+Resolve incidents, problems and service requests in ITSM
+Troubleshoot complex issues across cloud, server, identity, endpoint and hybrid environments
+Participate in on call rotations for rapid incident response and continuity
+Mitigate operational problems proactively and perform root cause analysis
+Configuration, Automation & Continuous Improvement
+Maintain configuration documentation and operational runbooks
+Support automation using scripting, GitHub workflows and AI or agent‑driven automation tools
+Use AI‑based insights for troubleshooting, monitoring and system optimization
+Operate System Center Operations Manager (SCOM) for infrastructure and application monitoring manages management packs, alerts, dashboards, and maintenance windows.
+Identify opportunities to reduce manual effort and increase reliability through proactive improvements
+Collaboration & Stakeholder Engagement
+Collaborate with internal teams (Cloud, Security, Delivery, Service Desk) and external vendors
+Communicate system changes, incidents and operational updates clearly
+Provide effective operational support to internal business users
+What we ask for:
+Experience with Intune endpoint management for policies, compliance, software deployment and device configuration
+Experience with Azure cloud operations, virtual machines, storage and monitoring
+Proven hands-on experience with Microsoft Azure IaaS/PaaS services, Azure networking, and hybrid connectivity patterns
+Administration of on‑premises Active Directory including Group Policies
+Hands‑on experience with VMware and Hyper‑V
+Strong proficiency with Microsoft Hyper-V, Failover Clustering, and Windows Server (2019/2022/2025)
+Experience operating Windows 365 cloud PCs
+Experience with configuration management, patching, lifecycle updates and baseline compliance
+Good understanding of Entra ID identity and access management
+Familiarity with remote support tools for hybrid workforce support
+Experience with Active Directory, DNS, DHCP, PKI, and hybrid identity (Azure AD Connect / Entra Connect)
+Knowledge of server and endpoint monitoring, logs, alerting and backup systems
+Familiarity with backup, DR, and BCP strategies across hybrid environments.
+Experience using AI‑assisted operational tools for troubleshooting, automation and proactive recommendations
+Ability to troubleshoot complex issues across cloud and on Prem environments
+Experience with Jira Service Management for incident, problem and request handling
+Understanding of hybrid infrastructure and cloud migration operations
+Experience with scripting or automation (GitHub, PowerShell, Python is a plus)
+Ability to work in On-Call rotations and maintain high operational reliability
+Certifications
+Microsoft Certified: Azure Administrator Associate (AZ‑104) preferred
+Microsoft 365 Administrator Associate or equivalent is useful
+ITIL 4 Foundation for ITSM processes
+Certifications in automation or AI‑assisted operations are a plus (Microsoft Applied Skills for automation or GitHub Foundations)
+We are keen to hear from you even if you don’t match all listed requirements, but you identify with our brand and passion for innovation.
+What we offer:
+Volledige vacaturetekst bekijken
+Epson Europe B.V.
+Connecten
+Epson is a global leader in imaging technologies. We make things that help people and businesses see the world a little differently.
+ICT
+Amsterdam
+250 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior Systems Engineer Optics | Delft / Hybrid
+TNO
+Delft, NL
+Systems engineer
+Iv
+Papendrecht, NL
+Systems Engineer
+ProcessMinded
+Gorinchem, NL
+Systems Engineer
+OCI Global
+Sittard, NL
+Systems engineer
+Witteveen+Bos
+Deventer, NL
+Marketing Systems Engineer
+Mixpanel
+New York City, US
+Sr. Elektrical Systems Engineer
+Orcatech
+Helmond, NL
+Systems Engineer NL
+Capgemini
+Utrecht, NL
+Senior Systems Engineer
+Lely
+Maassluis, NL
+Senior River Systems Engineer
+The Ocean Cleanup
+Rotterdam, NL
+Senior Mechatronic Systems Engineer
+Demcon
+Groningen, NL
+HPC Systems Engineer
+Marin
+Wageningen, NL

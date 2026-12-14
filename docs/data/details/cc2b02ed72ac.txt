@@ -1,0 +1,105 @@
+Surfly
+ICT
+50 werknemers
+Forward Deployed Engineer: Customer Experience & AI
+Baan
+•
+Amsterdam, NL
+Geplaatst 13 dec. 2026
+Vacature delen
+Werkervaring
+3 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Customer service is undergoing its biggest shift in decades. Enterprises are deploying Voice AI, Chat AI, and modern CCaaS platforms at speed, yet the moment an interaction hits a complex web portal, a legacy form, or a high-stakes transaction, the experience still often breaks down.
+Forward Deployed Engineer: Customer Experience & AI
+Hybrid
+Amsterdam, Noord-Holland, Netherlands
+The journey you're joining
+At Surfly, we spent the last decade building battle-tested real-time web session infrastructure trusted by global banks, insurers, and telcos. Now, we are evolving that engine into Webfuse, an augmented web proxy that lets organisations layer co-browsing, AI guided collaboration, video, and browser automation directly onto any live web application, with zero installs and without changing a line of the original source code.
+One of our biggest growth engines is embedding this capability directly inside the platforms that modern customer service teams run on, spanning major CCaaS ecosystems (NiCE, Genesys, Amazon, Salesforce, Cisco) and Voice/chat AI (11 labs, Vapi, Cognigy) platforms.
+Across our partner ecosystem, you get the best of both worlds: some of our partner channels already have established integrations, processes, and live enterprise deployments for you to build on and level up, while newer ecosystems are greenfield, waiting for you to architect the patterns and playbooks from scratch. You will own this technical surface end to end, with the whole company behind you.
+What this role actually is
+This is not a support desk, and you will not carry a sales quota or work on commercials. It is the true Forward Deployed hybrid.
+You are the technical owner of our partner integrations and the enterprise customers they bring us. In pre-sales, you team up directly with our partnerships team: they handle the commercials, while you own the technical value, scoping the solution, running live demos, and proving what Webfuse can unlock for the customer. From there, you architect the integration, write the scripts and adapters, manage deployments into production, and build the systems that keep customers thriving long after go-live.
+This is not a "set it and forget it" role; you are the person a partner's own solution architects pull onto a call when a deal or a go-live is on the line, and the person who turns field patterns into reusable templates so the next twenty deployments don't need you in the room.
+You should like the fact that a deal is on the line. The best version of this role is someone who would rather be handed a hard, ambiguous problem than a neat ticket, and who gets a kick out of shipping it.
+What you'll own
+The integration surface, end to end. Own every technical touchpoint between Webfuse and the CX, CCaaS, Voice AI, and Chat AI platforms we integrate with: agent desktop flows, orchestration and routing scripts, SSO and user provisioning, session-context passing, recording, and attachment handling. For mature partner channels, you evolve and sharpen existing integrations when partners ship changes underneath us; for new channels, you build the first integration and playbook from zero.
+Pre-sales technical value (with our partnerships team). Partner with our partnerships team on joint enterprise calls to lead discovery, scoping, live demos, rapid PoCs, and technical Q&A. You don't need to worry about contracts or commercials—your focus is proving technical value and bringing honesty to scoping conversations when a customer's architecture won't support what they're asking for.
+Project management & zero-to-production delivery. Run multiple enterprise deployments in parallel, manage timelines and dependencies, and defend go-live dates. You don't just launch and walk away—you build repeatable systems to track progress, keep stakeholders aligned, and turn customer-specific workarounds into templates and automation so field learning compounds across the whole ecosystem.
+Proactive channel health & customer learning. Put lightweight systems in place to monitor usage and technical health across our partner channels so you can prioritize who needs hands-on guidance before an account stalls. Just as importantly, study our most successful customers to capture what makes them win—pairing the numbers with the narrative for commercial leadership and feeding our product team the roadmap gaps that matter most.
+Escalation engineering. When a partner escalates a broken integration at 6pm their time, you own it: reproduce, diagnose across both platforms, call honestly whose side it is on, and drive it to closure with a clear RCA.
+Partner enablement. Train our partners' sales engineers, professional services teams, and SI partners to demo and deploy Webfuse independently. The role succeeds when the ecosystem can move at speed without you being a bottleneck.
+We offer:
+Competitive salary and benefits package.
+Opportunity to work with a team of highly skilled and experienced builders who are passionate about what they do.
+Chance to work on an innovative product that is an infinite source of knowledge and offers a challenging and exciting work environment.
+Supportive and collaborative work culture that encourages continuous learning and professional growth.
+Opportunities to attend conferences and training sessions to improve your skills and stay up-to-date with the latest technologies and industry trends.
+Chance to work in the heart of Amsterdam, one of the most vibrant and beautiful cities in Europe.
+Job requirements
+3+ years in a customer-facing technical role (Forward Deployed Engineer, Solutions Architect, Implementation/PS Engineer, Technical Account Manager, or similar) in B2B SaaS.
+Hands-on web engineering you can still do today: JavaScript or TypeScript, REST APIs, webhooks, HTML/CSS, and browser dev tools. You enjoy reading unfamiliar code and debugging inside someone else's platform, not just drawing architecture diagrams.
+Strong project management & systems thinking: You can juggle multiple active deployments without dropping threads, and you naturally build lightweight systems and cadences to prioritize which customers need guidance and to codify lessons from your best-performing accounts.
+Fast platform learnability (CX, CCaaS, or Conversational AI is a major plus): Fluency in at least one major CCaaS or customer service platform (such as NiCE CXone, Genesys Cloud, Five9, Amazon Connect, Twilio Flex, Verint, Cisco, or Microsoft Customer Service) or hands-on experience integrating Voice AI / Chat AI workflows, or clear proof you've gone from zero to expert on a comparably complex enterprise platform.
+Stage presence and backbone: You can run a technical call, handle tough objections from an engineering audience, and leave the room more convinced than when you started. You also have the composure to say "we don't know yet, here's when we'll have the answer" under escalation.
+Organisational radar: The social read to figure out who actually makes decisions inside a large customer or partner organisation (often not the person with the biggest title).
+Builder DNA: You build things because you can't help it: a tool, a side project, an open-source contribution, or an internal hack that outlived its project. Show us.
+Clear, crisp native-level English: Your documentation and playbooks will be read by engineers who have never met you.
+Global flexibility: Our joint customers have a heavy US footprint, so occasionally a call lands outside EU business hours and you're the right person to take it.
+Volledige vacaturetekst bekijken
+Surfly
+Connecten
+Surfly believes in helping people work together to understand problems and explain solutions in a personalised, easy and transparent way. We enable organisations to humanise digital experiences, build trustful relationships and nurture empathy through a visual engagement tool that is proven to improve sales, support and collaboration.
+ICT
+Amsterdam
+50 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+AI Forward Deployed Engineer (m/f/d)
+Allianz Partners
+Rotterdam, NL
+Forward Deployed Engineer AI & Data
+KPMG
+Amstelveen, NL
+ServiceNow Forward Deployed Engineer
+Accenture
+Amsterdam, NL
+Databricks Forward Deployed Engineer
+Valcon
+Utrecht, NL
+Forward Deployed Engineer, Physical AI Infrastructure
+Nebius
+Amsterdam, NL
+Forward Deployed AI Engineer
+PwC
+Amsterdam, NL
+Forward Deployed Engineer - full Stack
+Databricks
+Amsterdam, NL
+Frontier Fellow - Forward Deployed AI Engineer
+Fellowmind
+Amersfoort, NL
+Junior Forward Deployed Engineer – AI
+Yellowtail Conclusion
+Naarden, NL
+Forward Deployed Engineer
+Victa
+Nieuw-Vennep, NL
+Forward Deployed Engineer
+ML6
+Eindhoven, NL
+Forward Deployed Engineer
+Sogeti
+Utrecht, NL
