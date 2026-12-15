@@ -1,0 +1,61 @@
+In jouw rol als gegevensmodelleur geef je vorm aan datamodellen die de basis vormen voor belangrijke bronadministraties en gegevensuitwisselingen. Deze modellen ondersteunen processen waarin betrouwbare informatie nodig is voor het nemen van verantwoorde besluiten.
+Je werkt nauw samen met data engineers, regelanalisten, IT-specialisten en kennismodelleurs. Je vertaalt bestaande gegevensadministraties naar begrijpelijke logische gegevensmodellen die gekoppeld zijn aan de kennismodellen. Ook door met gebruikmaking van de kennismodellen, heldere specificaties op te stellen, zorg jij ervoor dat de technische realisatie aansluit op wet- en regelgeving en uitvoeringsbeleid. Je werkt nauwkeurig en gestructureerd, hebt oog voor detail en vindt het belangrijk om informatie zorgvuldig vast te leggen. Je draagt met jouw werk bij aan betrouwbare gegevensmodellen die aansluiten op wet- en regelgeving, architectuurprincipes en de strategische doelen van de organisatie. Dankzij jouw werk kunnen systemen beter samenwerken en wordt besluitvorming ondersteund met betrouwbare data.
+Om te voldoen aan wet- en regelgeving en toekomstbestendig gegevensbeheer mogelijk te maken, modelleert de Belastingdienst haar gegevens- en kennisdomeinen volgens de Referentiearchitectuur Gegevenshuishouding. Hiervoor worden administraties en kennisgebieden vertaald naar drie samenhangende modellen: SBM (Semantisch Begrippenmodel), CIM (Conceptueel Informatie Model) en LGA (Logisch Gegevensgebruik model). SBM legt de betekenis van begrippen vast, CIM zet die om in een logische gegevensstructuur, en LGA beschrijft hoe de gegevens in de praktijk worden gebruikt. Samen zorgen deze modellen voor eenduidig, gestructureerd en betrouwbaar gegevensgebruik binnen en tussen organisaties.
+Functie-eisen
+Harde Eisen:
+Excel-Je hebt gevorderde kennis van Microsoft Excel en bent in staat complexe gegevensanalyses uit te voeren.
+SQL-Je hebt kennis van SQL en kunt query's lezen, begrijpen en opstellen.
+Je hebt werkervaring in de informatiearchitectuur bij een (middel)groot bedrijf. -5jr
+Je hebt ervaring met modelleertalen, zoals Entity Relationship Diagram (ERD) of Unified Modeling Language (UML)) in tools zoals PowerDesigner.-3jr
+Kennis van metadatagedreven en modelgedreven ontwikkeling van dataverwerking.
+Je hebt affiniteit met gegevensmodellering.
+Je hebt een HBO/WO opleiding afgerond in de richting van informatiekunde, IT of een vergelijkbare relevante opleiding
+Wensen:
+e hebt kennis van en werkervaring met logisch datamodelleren.
+Je hebt bij voorkeur ervaring met administratiemodellering.
+Deze opdracht staat ook open voor doorleen (leveranciers). ZZP is niet toegestaan. Ben je zzp’er en sta je open voor een projectcontract? We gaan graag met je in gesprek!
+Competenties
+Analyseren
+Flexibiliteit
+Resultaatgerichtheid
+Plannen en organiseren
+Creativiteit
+Arbeidsvoorwaarden
+Doorleen:
+Deze opdracht staat open voor doorleenkandidaten. Wil je een kandidaat aanbieden? Neem contact op om toegang te krijgen tot ons leveranciersportaal.
+ZZP:
+ZZP is niet mogelijk voor deze uitvraag.
+Detachering:
+Via Randstad digital kun je aan de slag op detacheringsbasis bij het Ministerie van Financiën. Hier krijg je mooie voorwaarden als:
+Een uitstekend salaris;
+Een contract voor de duur van de opdracht, waarbij we graag toewerken naar een onbepaalde tijdscontract;
+Een dertiende maandsalaris of vergelijkbare bonusregeling;
+8% vakantiegeld;
+25 vakantiedagen per jaar o.b.v. 40 uur;
+Een aantrekkelijke Pensioen Plus regeling
+Bedrijfsinformatie
+Het programma Duurzaam in beheer heeft tot doel om de informatiehuishouding van de Belastingdienst op orde te brengen, door: bestaande (incl. fysieke) overheidsinformatie binnen kantoorautomatisering (zoals netwerkschijven, Connect People, Webex en iBabs duurzaam toegankelijk onder beheer te brengen. Voorwaardelijke IV-voorzieningen en middelen voor het bereiken van de voorgaande doelen invullen, zoals: een voorziening voor het toegankelijk maken, analyseren en verrijken van bestaande overheidsinformatie. Een voorziening voor het migreren van bestaande overheidsinformatie naar daarvoor bestemde informatiesystemen (GDA/Digidoc). Een risicogerichte aanpak voor het vernietigen van overheidsinformatie, die voldoende zekerheid biedt om de weerstand en uitstelgedrag weg te nemen. Voorzieningen beschikbaar te stellen en optimaal te configureren voor ondersteuning van de voorgaande doelen (bijv. indexering, inhoudelijke analyse, metadata verrijking, migratieservice). De Belastingdienst draagt bij aan een financieel gezond Nederland. Dat doen we door eerlijk en zorgvuldig belasting te heffen en te innen. Met deze missie zorgen we ervoor dat er in Nederland geld is voor onder meer zorg, onderwijs en openbaar vervoer. Onze visie helpt ons om onze taken uit te voeren in een steeds veranderende samenleving. De IV- organisatie van de Belastingdienst is verantwoordelijk voor en verzorgt de ICT- voorzieningen. Dit gebeurt deels door gebruik te maken van de expertise die intern aanwezig is, maar ook door het aantrekken van (kant-en-klaar) oplossingen en expertise uit de markt.
+Uiteraard staat deze vacature open voor iedereen die zich hierin herkent.
+solliciteer via Randstad Professional
+contact
+Rik Millenaar
+rik.millenaar@randstaddigital.nl
+06-82540829
+Het sollicitatieproces
+Zo verloopt het solliciteren via Randstad Professional. Ontdek hoe we jou kunnen helpen om een baan te vinden.
+1 van 5
+Onze consultant Rik Millenaar bekijkt je profiel
+We kijken altijd verder met oog op jouw talent en ervaring
+2 van 5
+We geven je snel duidelijkheid
+Binnen 2 werkdagen weet je precies waar je staat en wat de vervolgstappen zijn
+3 van 5
+Persoonlijk advies
+Bij een match duiken we samen in jouw ambities, expertise en carrièremogelijkheden
+4 van 5
+Voorstellen bij topopdrachtgevers
+We stellen je voor bij de klant en begeleiden je naar de perfecte uitdaging
+5 van 5
+Een aanbod op maat
+Samen sluiten we de deal met een aantrekkelijk contract voor een interim-opdracht of vaste functie
+print verstuur via e-mail

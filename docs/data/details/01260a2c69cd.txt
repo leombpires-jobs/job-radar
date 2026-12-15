@@ -1,0 +1,122 @@
+Naar overzicht
+Security Manager
+Ministerie van Justitie en Veiligheid, Justitiële ICT Organisatie (JIO)
+Gouda
+- route
+Hbo
+36 uur
+Schaal 12 / €4.818 - €7.094 (bruto)
+ICT
+Solliciteren
+Bewaar vacature: Security Manager
+Print
+Kenmerk: 332, Plaatsingsdatum: 14 december 2026
+Solliciteer voor 1 januari 2027
+Security Manager
+Ministerie van Justitie en Veiligheid, Justitiële ICT Organisatie (JIO)
+Bewaar vacature: Security Manager
+Solliciteren
+voor 1 januari 2027
+Op deze pagina:
+Dit ga je doen
+Dit krijg je
+Dit vragen wij
+Hier kom je te werken
+Bijzonderheden
+Over de functiegroep
+Stel gerust je vraag
+Dit ga je doen
+De Justitiële ICT Organisatie – een grote ICT-leverancier binnen de Overheid – is op zoek naar een Security Manager Red Hat Linux.
+Het team Platformen Ontwikkeling maakt onderdeel uit van de Directie Basisvoorzieningen (BVZ). Daarbinnen valt het team onder de afdeling Infrastructuur, Platformen en Werkplekken (IPW). Samen met je collega Linux-, OpenShift- en Databasebeheerders draag je zorg voor een vlekkeloze werking van de infrastructuur waar de klanten van JIO gebruik van maken. De infrastructuur is op enterprisegrootte, waarbij uiteraard gebruik gemaakt wordt van enterprisetools.
+In de afgelopen periode is veel tijd en energie gestoken in Security. De Security Manager houdt zich bezig met en / of is verantwoordelijk voor:
+CIS Hardening: Vaststellen baseline nieuwe releases. Geautomatiseerde uitrol dmv CICD straat. Rapportage op basis van Satellite compliance reports. Koppeling realiseren met SIEM omlossing. Finetuning en onderhoud.
+Hardening Linux. Denk aan hostbased firewalls en secuity best practices.
+Kwetsbaarhedenbeheer: De impact bepalen, acteren en het duiden van kwetsbaarheden richting verschillende communicatie kanalen.
+Logging, Monitoring en Detectie: correct aansluiten op een SIEM oplossing. Juiste use cases defineren en samen met het SOC implementeren. Implementatie van XDR agents met behulp van Ansible/AAP.
+Samenwerking met het SOC
+Samenwerking met de CISO en ISO’s
+Samenwerking met de PEN testers en het oplossen van PENtest bevindingen.
+Securitybeleid binnen het team.
+Technisch ondersteunen, duiden en uitdragen van security beslissingen.
+Deelnemen aan en coördineren van (security) audits binnen het team (DIGID/ISO27001/2/NORA/NIS2).
+Ansible configuration drift richting een SIEM oplossing.
+Wil jij een bijdrage leveren aan een veiliger en rechtvaardiger Nederland? Wil jij als ICT’er dagelijks het verschil maken om de kwaliteit van de informatievoorziening continu te verbeteren? Ben jij een Security Manager die graag met de nieuwste technieken uitdagingen op het technische vlak wil oplossen? Dan zoeken we jou!
+Ons hoofdkantoor is momenteel gevestigd in Gouda, maar medio 2027 verhuizen we naar Utrecht, direct achter Utrecht Centraal. Deze verhuizing biedt nieuwe kansen om onze samenwerking te versterken en innovatie te stimuleren. Bovendien komen we daarmee centraal in Nederland te liggen, wat onze bereikbaarheid voor zowel opdrachtgevers als collega’s verder vergroot.
+Dit krijg je
+Schaal 12
+€4.818 - €7.094 (bruto)
+Arbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd
+Vaste dienst voorafgegaan door een jaarcontract
+36 uur
+Het salaris is gebaseerd op een werkweek van 36 uur.
+Dit vragen wij
+Je hebt minimaal een afgeronde HBO opleiding, of werkt al minstens 5 jaar aantoonbaar op een vergelijkbaar niveau. Daarbij heb je minimaal 5 jaar aantoonbare relevante ervaring op het gebied van complexe technische infrastructuren en security.
+Je beschikt over de volgende competenties: klantgericht, analytisch, resultaatgericht, samenwerken, omgevingsbewust, teamspeler en communicatief vaardig.
+Je hebt een heldere aanpak voor ogen en kan een realistische inschatting maken van benodigde tijd, middelen en capaciteit.
+Je stemt tijdig af met collega’s over de voortgang en onderlinge samenhang van de op te leveren resultaten.
+Je houdt vakkennis bij, kan nieuwe onderwerpen je snel eigen maken en leert van eigen ervaring en van collega’s.
+Je kunt zelfstandig een technische, tactische en waar nodig strategische bijdrage leveren aan vraagstukken binnen projecten.
+Je bent bekend met het opstellen van platformstrategieën, waarbij de nadruk ligt op security.
+Overige technische-eisen
+Diepgaande kennis over verschillende virtualisatie platformen.
+Uitstekende kennis over verschillende databases (Oracle, PostgreSQL).
+Netwerk kennis op CCNA niveau.
+Ervaring met het inrichten van onderdelen van security infrastructuur zoals SIEM, XDR, IDS/IPS, FW, PAM
+Ervaring met programmeer talen om POC’s e.d. te ontwikkelen. Python, bash, JS, SQL, C e.d.
+Vergaande ervaring met complexe security audits.Overige arbeidsvoorwaarden
+Naast het salaris ontvang je een individueel keuzebudget (IKB). Het IKB bestaat uit geld (16,5% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorwaarden zelf samenstellen. Je kunt er bijvoorbeeld voor kiezen om een deel van je maandinkomen te laten uitbetalen wanneer jij dat wenst. Ook kun je dit budget omzetten in verlof en andersom of besteden aan fiscaalvriendelijke doelen. De Rijksoverheid hecht sterk aan persoonlijke groei en loopbaanontwikkeling en biedt daarvoor tal van mogelijkheden. Tot de secundaire arbeidsvoorwaarden behoren onder meer verschillende studiefaciliteiten, bedrijfsfitness, volledige vergoeding van je ov-reiskosten woon-werkverkeer en gedeeltelijk betaald ouderschapsverlof. Daarnaast is er binnen de Justitiële ICT Organisatie een activiteitencommissie en zijn er werkgroepen op het gebied van “Vitaliteit” en “Werkgeluk” actief. Deze organiseren diverse activiteiten voor haar medewerkers om actief en energiek te blijven en verbinding te houden.
+Hier kom je te werken
+Over Ministerie van Justitie en Veiligheid, Justitiële ICT Organisatie (JIO)
+Over de Justitiële ICT Organisatie
+Wij zijn de Justitiële ICT Organisatie: ICT’ers die het justitieveld door en door kennen. Door onze inspanningen kunnen vele rijkscollega’s hun werk makkelijk en efficiënt doen. Wij zorgen voor de juiste hard- en software op werkplekken, overal in Nederland, in de vorm van op maat gemaakte systemen en applicaties. Wij ontwikkelen veilige cloud-omgevingen, waardoor onze collega’s overal kunnen werken: op een werkplek, thuis en onderweg. En altijd veilig.
+Wij zijn ICT-dienstverlener voor het gehele ministerie van Justitie en Veiligheid. Wij werken onder meer voor de Dienst Justitiële Inrichtingen, de Raad voor de Kinderbescherming, de Immigratie- en Naturalisatiedienst, de Autoriteit Persoonsgegevens, de Dienst Terugkeer en Vertrek, Reclassering Nederland en de dienst Justis.
+Wij brengen technologie en onze kennis van het JenV-domein bij elkaar door deze te vertalen naar praktische en veilige ICT-oplossingen. Doordat wij de innovatieve en technische kant voor onze rekening nemen, kunnen onze opdrachtgevers zich volledig richten op hun primaire taak.
+Kortom: wij zorgen dat ICT werkt.
+Bijzonderheden
+Binnen de Rijksoverheid wordt er gebruik gemaakt KWIV-profielen.
+Meer informatie kun je vinden op Kwaliteitsraamwerk Informatievoorziening (KWIV) - Functiegebouw Rijk (functiegebouwrijksoverheid.nl)
+Een assessment kan onderdeel uitmaken van de selectieprocedure. Ben je in dienst van het Rijk en heb je een aanwijzing als VWNW- of (medisch) herplaatsingskandidaat? Voeg dan een voordracht van jouw leidinggevende of mobiliteitsadviseur én een kopie van de aanwijzingsbrief bij je sollicitatie.
+Bij het ministerie van Justitie en Veiligheid is er plek voor iedereen. Val je onder de doelgroep van de Wet banenafspraak en sta je in het doelgroepregister? Ook dan maken we graag kennis met je!
+Acquisitie naar aanleiding van deze vacature wordt niet op prijs gesteld
+Over de functiegroep Senior Adviseur Bedrijfsvoering
+Door het Functiegebouw Rijk worden medewerkers en leidinggevenden geholpen bij het maken van resultaat- en ontwikkelafspraken in functioneringsgesprekken en krijgt men inzicht in de loopbaanmogelijkheden binnen de Rijksoverheid.
+Meer informatie op Functiegebouw Rijksoverheid
+Stel gerust je vraag
+Meer informatie over deze vacature
+Fred Monster
+F.Monster@jio.nl
+06 10370688
+Meer informatie over de sollicitatieprocedure
+Naveen Gangapersad
+n.gangapersad@jio.nl
++31 612717591
+Solliciteren
+Ministerie van Justitie en Veiligheid, Justitiële ICT Organisatie (JIO) nodigt je uit op hun site te solliciteren. Via onderstaande knop verlaat je deze site en ga je direct naar het sollicitatieformulier. Het Rijk hecht waarde aan een diverse en inclusieve organisatie. Werken in divers samengestelde teams maakt ons effectiever, innovatiever en het werk leuker. Eenieder wordt daarom uitgenodigd te solliciteren.
+Solliciteren op externe site
+Relevante vacatures
+Security Analist - Level 3
+Ministerie van Justitie en Veiligheid, Justitiële ICT Organisatie (JIO)
+Soesterberg
+Wo
+36 uur
+Schaal 12
+€4.818 - €7.094 (bruto)
+Bekijk de vacature
+Technisch Beheerder RedHat Linux
+Ministerie van Justitie en Veiligheid, Justitiële ICT Organisatie (JIO)
+Gouda
+Hbo
+36 uur
+Schaal 10
+€3.496 - €5.535 (bruto)
+Bekijk de vacature
+Senior Technisch Beheerder Linux
+Ministerie van Justitie en Veiligheid, Justitiële ICT Organisatie (JIO)
+Veenhuizen
+Hbo
+Wo
+32 - 36 uur
+Schaal 11
+€4.132 - €6.275 (bruto)
+Bekijk de vacature
+Scroll naar de top van de pagina

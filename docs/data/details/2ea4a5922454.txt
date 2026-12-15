@@ -1,0 +1,55 @@
+De services THI en HOB zijn gecreëerd om het gegevenstransport van Heffen naar Innen te standaardiseren (poortfunctie). Deze services zijn in staat om op basis van een vastgelegde aanlevervorm (aansluitvoorwaarden) gegevens af te leveren aan elk gewenst systeem binnen Inning. Hiermee is een ontkoppeling gerealiseerd van het aanleverende systeem met het verwerkende systeem, waardoor wijzigingen in de procesketen weinig tot geen impact hebben.
+Je bent een senior java developer die de services verder kan uitbouwen. Het maken van technologie keuzes voor de applicatie doe je in nauw overleg met architecten, business en de andere Java-experts in je team. Als teamlid van een agile team wordt je gevraagd een maximale bijdrage leveren aan de teamprestatie. Naast een (pro-)actieve bijdrage leveren aan de verschillende agile-events, dien je samen met de andere teamleden er voor zorgen dat de gecommitteerde sprint doelen gehaald worden. De kern van de werkzaamheden bestaat uit het bouwen van nieuwe en bestaande ICT services. Daarnaast maakt THIHOB de transitie door naar containerisatie (Openshift platform). Je kennis en het meenemen van het team op dit terrein is essentieel.
+De Belastingdienst vernieuwt stap voor stap. We werken aan modernisering van de interactie met burgers en bedrijven, aan een soepele uitvoering, goed toezicht en een efficiënte inning. De Directie Informatievoorziening (IV)-organisatie verzorgt de ICT-voorzieningen die dat mogelijk maken. Het merendeel van de applicaties ontwikkelt, onderhoudt en beheert de IV-organisatie zelf. We werken continu aan de verbetering van ons IV-landschap, dus ook van Integratie Business Services Inning en Betalingsverkeer (IBS I&B).
+Als medewerker van het Agile/SCRUM-team van de services THI en HOB, met als specialiteit applicatieontwikkeling, ben je multi-disciplinair inzetbaar. Het team THIHOB is een klein team, dat voor de uitdaging staat een gegevensverwerkend en -transformerende service te leveren. Je hebt een brede kennis van fabrieksmatige en kantoormatige, zaaksgewijze verwerking. Ook wil je niet alleen met applicatieontwikkeling bezig te zijn, maar ook de andere teamleden in ontwerp en test ondersteunen.
+Functie-eisen
+Harde Eisen:
+Programmeren- Je beheerst diverse frameworks en tooling, zoals Openshift, Kafka, Kotlin, Quarkus, Tekton pipelines, ArgoCD, Vaadin, PostgreSQL, DB2, Dinq, Groovy
+Minimaal HBO+ werk en denk niveau
+Je hebt minimaal 5 jaar aantoonbare en relevante werkervaring in een soortgelijke functie; -5jr
+minimaal 5 jaar werkervaring met het ontwikkelen in Java EE. -5jr
+Deze opdracht staat ook open voor doorleen (leveranciers). ZZP is niet toegestaan. Ben je zzp’er en sta je open voor een projectcontract? We gaan graag met je in gesprek!
+Competenties
+Analytisch
+Productgerichtheid (kwalitatief)
+Samenwerkingsgericht
+Resultaatgericht
+Arbeidsvoorwaarden
+Doorleen:
+Deze opdracht staat open voor doorleenkandidaten. Wil je een kandidaat aanbieden? Neem contact op om toegang te krijgen tot ons leveranciersportaal.
+ZZP:
+Ben je zzp'er? Dan biedt Randstad Digital met prolance een aantrekkelijk alternatief voor je volgende opdracht, de vrijheid van het zzp-schap met de fiscale veiligheid van een arbeidsovereenkomst. We gaan graag met je in gesprek over de mogelijkheden voor jouw expertise.
+Detachering:
+Via Randstad digital kun je aan de slag op detacheringsbasis bij het Ministerie van Financiën. Hier krijg je mooie voorwaarden als:
+Een uitstekend salaris;
+Een contract voor de duur van de opdracht, waarbij we graag toewerken naar een onbepaalde tijdscontract;
+Een dertiende maandsalaris of vergelijkbare bonusregeling;
+8% vakantiegeld;
+25 vakantiedagen per jaar o.b.v. 40 uur;
+Een aantrekkelijke Pensioen Plus regeling
+Bedrijfsinformatie
+Het programma Duurzaam in beheer heeft tot doel om de informatiehuishouding van de Belastingdienst op orde te brengen, door: bestaande (incl. fysieke) overheidsinformatie binnen kantoorautomatisering (zoals netwerkschijven, Connect People, Webex en iBabs duurzaam toegankelijk onder beheer te brengen. Voorwaardelijke IV-voorzieningen en middelen voor het bereiken van de voorgaande doelen invullen, zoals: een voorziening voor het toegankelijk maken, analyseren en verrijken van bestaande overheidsinformatie. Een voorziening voor het migreren van bestaande overheidsinformatie naar daarvoor bestemde informatiesystemen (GDA/Digidoc). Een risicogerichte aanpak voor het vernietigen van overheidsinformatie, die voldoende zekerheid biedt om de weerstand en uitstelgedrag weg te nemen. Voorzieningen beschikbaar te stellen en optimaal te configureren voor ondersteuning van de voorgaande doelen (bijv. indexering, inhoudelijke analyse, metadata verrijking, migratieservice). De Belastingdienst draagt bij aan een financieel gezond Nederland. Dat doen we door eerlijk en zorgvuldig belasting te heffen en te innen. Met deze missie zorgen we ervoor dat er in Nederland geld is voor onder meer zorg, onderwijs en openbaar vervoer. Onze visie helpt ons om onze taken uit te voeren in een steeds veranderende samenleving. De IV- organisatie van de Belastingdienst is verantwoordelijk voor en verzorgt de ICT- voorzieningen. Dit gebeurt deels door gebruik te maken van de expertise die intern aanwezig is, maar ook door het aantrekken van (kant-en-klaar) oplossingen en expertise uit de markt.
+Uiteraard staat deze vacature open voor iedereen die zich hierin herkent.
+solliciteer via Randstad Professional
+contact
+Rik Millenaar
+rik.millenaar@randstaddigital.nl
+06-82540829
+Het sollicitatieproces
+Zo verloopt het solliciteren via Randstad Professional. Ontdek hoe we jou kunnen helpen om een baan te vinden.
+1 van 5
+Onze consultant Rik Millenaar bekijkt je profiel
+We kijken altijd verder met oog op jouw talent en ervaring
+2 van 5
+We geven je snel duidelijkheid
+Binnen 2 werkdagen weet je precies waar je staat en wat de vervolgstappen zijn
+3 van 5
+Persoonlijk advies
+Bij een match duiken we samen in jouw ambities, expertise en carrièremogelijkheden
+4 van 5
+Voorstellen bij topopdrachtgevers
+We stellen je voor bij de klant en begeleiden je naar de perfecte uitdaging
+5 van 5
+Een aanbod op maat
+Samen sluiten we de deal met een aantrekkelijk contract voor een interim-opdracht of vaste functie
+print verstuur via e-mail
