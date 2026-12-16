@@ -564,5 +564,17 @@
   "gone": 263,
   "back": 8,
   "baseline": 0
+ },
+ {
+  "run_at": "2026-12-16T04:51:17+00:00",
+  "duration_s": 2647,
+  "problems": [
+   "Start People (50 km): fail - TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.startpeople.nl/vacatures?page=1&location=Zwolle&radius=50000\", waiting until \"domcontentloaded\"\n"
+  ],
+  "active": 7216,
+  "new": 2,
+  "gone": 4,
+  "back": 61,
+  "baseline": 0
  }
 ]

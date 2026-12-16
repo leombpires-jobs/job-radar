@@ -1,0 +1,133 @@
+Alle foto’s bekijken
+NS
+Transport & Logistiek
+21.000 werknemers
+Medior Java Developer Bijsturing Applicatie Knoop
+Baan
+•
+Utrecht, NL
+Geplaatst 15 dec. 2026
+Vacature delen
+Werkervaring
+5 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 3.743 - € 6.491 per maand
+Opleidingsniveau
+HBO of WO
+Taalvereiste
+Nederlands (Vloeiend)
+Deadline
+31 december 2026
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Als Medior Java Developer Bijsturing Applicatie Knoop bij NS bouw je de back-end die collega’s helpt snel bij te sturen. Je ziet op locatie hoe zij jouw software gebruiken.
+Utrecht
+32 - 36 uur
+36 uur is bij NS fulltime.
+Hybride werken: combineer thuiswerken met samenwerken op kantoor.
+Daarom wil je als Java Developer bij NS werken
+Als de treindienst anders loopt dan gepland, moeten collega’s in de operatie snel kunnen bijsturen. Jij bouwt de Java-back-end die hen daarbij ondersteunt.
+Je werkt aan de hele softwarelevenscyclus: van ontwerp en ontwikkeling tot testen, uitrollen en beheren. Op locatie zie je hoe collega’s je software gebruiken en waar je hun werk makkelijker kunt maken.
+Je zet je tanden in complexe vraagstukken en bouwt software die snel en betrouwbaar moet zijn én 24/7 beschikbaar moet blijven.
+“Hoe zorg je dat materieel, personeel en onderhoud op elkaar blijven aansluiten als de planning verandert? Die puzzel maakt dit werk zo interessant.”
+Dit ga je doen als Java Developer
+Samen met je team ontwikkel en beheer je de Bijstuur Applicatie Knoop (BAK). Je bouwt nieuwe functionaliteit en verbetert bestaande oplossingen, met de Java-back-end en services als jouw focus.
+Dit pak je samen met je team op:
+Bouw en beheer Java-software. Je ontwikkelt testgedreven en met oog voor security. Als DevOps-team testen, deployen, monitoren en beheren jullie BAK zelf, inclusief de pipelines. Je gebruikt hulpmiddelen zoals Copilot en AI-agents bij het coderen en controleert en test de code die ze opleveren.
+Geef en ontvang codefeedback. Je bespreekt met collega’s of de code doet wat nodig is en geeft concrete feedback. Met de product owner stem je af wat binnen de scope past en technisch haalbaar is.
+Denk mee over het technisch ontwerp. Je ontwerpt nieuwe functionaliteit, denkt mee over de architectuur van BAK en weegt alternatieven af op gebruikerswaarde, betrouwbaarheid en impact op andere systemen.
+Houd overzicht over de voortgang. Tijdens refinements, planningen en stand-ups maak je je eigen voortgang en risico’s zichtbaar. Je kijkt een paar weken vooruit en helpt het team bij te sturen als het werk uit de pas loopt of de scope ongemerkt groeit.
+Zoek gebruikers op. Je gaat regelmatig mee naar operationele locaties om te zien hoe collega’s BAK gebruiken. Samen met developers, analisten en gebruikers vertaal je hun feedback naar concrete software-eisen en toets je of de oplossing aansluit op hun werk. Je kijkt daarbij ook naar wat op langere termijn waarde toevoegt.
+BAK moet dag en nacht beschikbaar zijn. Daarom draai je mee in het wachtdienstrooster. Tijdens je wachtdienst ben je ook buiten kantooruren bereikbaar en pak je incidenten op die je zelf kunt verhelpen.
+We verbeteren onze software, architectuur en manier van werken stap voor stap. We volgen ontwikkelingen in AI en agentic engineering en onderzoeken waar ze ons kunnen helpen. We toetsen aannames, staan open voor een beter alternatief en bespreken fouten zonder verwijten, zodat we ervan leren.
+Hier ga je werken
+Je gaat aan de slag in het BAK-team van het IT-cluster Integrale Bijsturing, binnen het resultaatgebied Treindienst. Dagelijks worden duizenden wijzigingen verwerkt: van verbeteringen in de planning tot verstoringen door bijvoorbeeld een defecte trein, personeelsuitval of een extern incident. Onze software geeft collega’s actuele, betrouwbare informatie om snel besluiten te nemen en deelt wijzigingen direct met de partijen die ervan afhankelijk zijn.
+Op de knopen komt veel samen: hier worden treinen opgesteld, gecombineerd of gesplitst en plannen collega’s onderhoud en schoonmaak in. Materieel, personeel en onderhoud grijpen op elkaar in. Daardoor werk je met veel andere systemen en teams en kijk je bij technische keuzes verder dan BAK alleen.
+Op maandag en donderdag werk je met het hele team op kantoor in Utrecht. Op de andere werkdagen zijn er ook teamgenoten op kantoor.
+Dit zijn de functie-eisen
+Je duikt graag in complexe vraagstukken. Je herkent patronen, legt helder uit wat je ziet en vraagt door tot duidelijk is welk probleem je moet oplossen. Je toetst je aannames bij collega’s en gebruikers, stelt je eigen voorstel bij als een alternatief beter werkt en maakt risico’s bespreekbaar.
+Dit breng je mee
+Java-back-end: minimaal vijf jaar ervaring met objectgeoriënteerd ontwerpen en ontwikkelen in Java, in teamverband en in een productieomgeving. Je hebt meerdere jaren ervaring met Spring Boot, REST, gegevensopslag en het uitwisselen van events via AMQP.
+Agile/Scrum en DevOps: je hebt samen met developers, de product owner, UX en andere teams keuzes gemaakt en software van idee tot productie en beheer gebracht. Je werkt met Git en deploymentpipelines en hebt ervaring met monitoring en incidentafhandeling. Ervaring met Azure heeft de voorkeur; AWS of Google Cloud is ook welkom.
+Softwarekwaliteit: je hebt meerdere jaren ervaring met het bewaken van kwaliteit in productie, onder meer met testen, codeanalyse en observability. Tools als Cucumber, Spotless, SonarQube en OpenTelemetry zijn bekend terrein.
+Security: je hebt meerdere jaren ervaring met OAuth 2.0, rolgebaseerde toegangscontrole (RBAC), configuratiebeheer en beveiliging in een landschap van samenwerkende services.
+Wachtdienst: je bent bereid mee te draaien in het wachtdienstrooster.
+Dit is mooi meegenomen
+Een hbo- of wo-opleiding in een bètarichting, zoals informatica, software engineering, wiskunde, econometrie of kunstmatige intelligentie.
+Ervaring met Azure-diensten zoals Azure Pipelines, AKS of Azure Database for PostgreSQL, of met Kubernetes, Terraform of vergelijkbare tooling.
+Ervaring met front-endontwikkeling, wiskundige optimalisatietechnieken of agentic engineering.
+Dit zijn de arbeidsvoorwaarden
+Werken bij NS betekent dat jij hét verschil kunt maken in de dynamische wereld van duurzame mobiliteit. Jij helpt mee om Nederland bereikbaar te houden, voor iedereen. Bij NS krijg je veel vrijheid. De mogelijkheden om je te ontwikkelen zijn groot. We beloven je dat geen dag hetzelfde is. En als één van de mooiste werkgevers van Nederland hebben we nog meer te bieden. Voor deze functie onder meer:
+Schaal 60 = € 3.743,- en € 6.491,- bruto per maand (schaal 60) (o.b.v. 36 uur -inschaling o.b.v. werkervaring)
+De mogelijkheid tot thuiswerken en flexibele werktijden (in overleg)
+Een 36-urige werkweek
+3% eindejaarsuitkering, 8% vakantietoeslag en een uitstekende pensioenregeling
+Bij goed functioneren krijg je na een jaar een vast contract
+Je treinreizen in de 2e klas zijn gratis; in de 1e klas reizen kan tegen een kleine eigen bijdrage
+Je gezin reist gratis in de daluren
+144 uur wettelijk verlof (o.b.v. een fulltime dienstverband) plus extra verlof afhankelijk van leeftijd (minimaal een week)
+De mogelijkheid om 3 christelijke feestdagen om te ruilen voor 3 niet-christelijke feestdagen
+Korting op Europese treinreizen zodra je 1 jaar bij NS werkt
+Een keuzeplan met o.a. fietsenplan, extra pensioenopbouw of extra vakantiedagen
+Goed om te weten:
+Een achtergrondonderzoek, waaronder een VOG (Verklaring omtrent Gedrag), maakt onderdeel uit van de sollicitatieprocedure. Dit omvat ook het tekenen van een integriteitsverklaring en geheimhoudingsverklaring.
+De functie kan niet op interim basis worden vervuld.
+Op NS kun je rekenen
+Werken bij NS betekent dat jij hét verschil kunt maken in de wereld van duurzame mobiliteit. Jij helpt mee om Nederland bereikbaar te houden, voor iedereen. Bij NS krijg je veel vrijheid. De kernwaarden van NS zijn open en betrouwbaar. Wij gaan voor resultaat en willen vooruit.
+Volledige vacaturetekst bekijken
+Accepteer alle cookies om deze video af te spelen
+Open je cookievoorkeuren en kies ‘Alle cookies’.
+Cookievoorkeuren openen
+NS
+Connecten
+Bij NS zetten we vol in op duurzaamheid, innovatie én jong talent. Want een treinreis lijkt misschien simpel. Maar achter die reis zit een organisatie vol techniek, IT, data, commercie, operatie en nog veel meer. Frisse blikken zijn nodig om in te spelen op de vraagstukken van morgen. Daarom investeren we vanaf dag één in jouw ontwikkeling.
+Transport & Logistiek
+Utrecht
+Actief in 1 land
+21.000 medewerkers
+50% mannen - 50% vrouwen
+Gemiddeld 41 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Medior Java Developer
+Conclusion
+Nieuwegein, NL
+Java Developer
+CGI
+Rotterdam, NL
+Java Developer
+Capgemini
+Utrecht, NL
+Java Developer
+ilionx
+Groningen, NL
+Java Developer
+Five Degrees
+Deventer, NL
+Java Developer
+Sogeti
+Utrecht, NL
+Java Developer
+Knowledge Values
+Amsterdam, NL
+Java Developer bij BeFrank
+NN Group
+Amsterdam, NL
+Java Developer
+BeFrank
+Amsterdam, NL
+Senior Java Developer
+Cleopatra Enterprise
+Zwijndrecht, NL
+Senior Java developer
+DHL eCommerce
+Utrecht, NL
+Senior Java developer
+Sterksen
+Apeldoorn, NL

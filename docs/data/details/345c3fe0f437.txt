@@ -1,0 +1,121 @@
+Alle foto’s bekijken
+Wolfpack IT
+ICT
+40 werknemers
+Tech Lead
+Baan
+•
+Eindhoven, NL
+Geplaatst 9 dec. 2026
+Vacature delen
+Werkervaring
+5 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Locatie: Eindhoven, op de campus van de Technische Universiteit Eindhoven
+Hours per week: Full-time [36-40h]
+Think and work level: Bachelor’s or Master degree | Computer Science or comparative
+Hybrid
+Experience level: Senior
+Wolfpack is anything but your average software agency. Based at the beating technological heart of innovation, the TU/e Campus in Eindhoven, we are a high end software development and data agency. We don’t just write code. We engineer the technical engine behind complex innovations, primarily in Healthcare, as well as Education and High-Tech manufacturing. We build software that matters.
+We are a Pack of Hungry Creators. At Wolfpack, we build innovative, intuitive software and data solutions we are genuinely proud of. And so are our clients and end users. We are only satisfied when the client's business goals are met and the end user is genuinely empowered.
+We work with the brightest, most talented professionals. (Smart energetic wolves, as we call them) Within the 'Pack, you will find a powerful culture that drives close collaboration, active knowledge sharing, continuous personal growth and pride of our deliverables. We don’t just engineer quality software; we ensure it integrates seamlessly into the client’s broader, complex IT landscape.
+Your Role: You are the Alpha wolf of the Pack
+As Tech Lead, you are the technical engine and the driving force behind your team. You lead a multidisciplinary team of experts where Teamwork & Trust form the foundation. You will partner with our Team Lead: while the Teamlead focusses on delivery and overall team dynamics, your focus will be entirely on content, technology, and engineering growth.
+You are a technical expert who strives for elegant, future-proof architecture, but you also understand exactly when a lean MVP is the smartest path to success. Additionally, you serve as a strategic sparring partner for our clients, proactively advising them on technical possibilities and ensuring we deliver on our promises.
+Together with the Product Owner, you will visit prospects and clients, comprehending their processes and architect solutions for complex challenges. Technically, you carry full ownership of your team's output, with a direct reporting line to the CTO.
+What you will do day-to-day
+Architecture & Strategy: Translate complex business challenges into a crystal clear technical blueprint. Visualize architectures using the C4 model and apply Domain Driven Design (DDD) & Clean Architecture. Design scalable foundations utilizing Onion Architecture to keep business logic at the core.
+Engineering & Execution: Work primarily with .NET, complemented by modern front-ends in Vue.js or Angular. Build cloud native solutions, maximizing Serverless architectures and advanced patterns like CQRS and Event Sourcing. Clean Code and 12-Factor App principles are your baseline. You code along, leading by example.
+Continuity & Cloud Ops: Ensure product stability within Kubernetes clusters using a tight DevOps setup. Implement Traceability & Observability in Grafana and Sentry to know exactly how systems perform under heavy load.
+Mentorship & QA: Coach and mentor your team members to help them accelerate their professional careers. Own the overall quality of the project and facilitate Quality Assurance (QA) across the entire Secure Software Development Lifecycle (SSDL).
+How Wolfpack delivers quality
+At Wolfpack, delivering premium products is never a stroke of coincidence. It is a continuous, structured process with clear stepping stones. Quality is at the heart of everything we do and directly driving faster adoption, lower drop offs, sticky users, and intuitive accessible interfaces. This is our quality foundation:
+Top-tier Colleagues (BSc/MSc): We exclusively recruit software scientists and top tier talent from Universities of Applied Sciences and Research Universities through a rigorous selection and onboarding process.
+Robust Architectural Choices: We build resilient applications. Our Techboard explicitly validates all architectural decisions to keep our standards exceptionally high.
+Refined Scoping & Estimation: We focus on 'on time & within budget' delivery through a proven scoping framework that minimizes risks right from the starting line.
+Security by Design: Security and privacy (by design) are fully integrated into the entire SSDL, from threat modeling to robust delivery.
+Solid Product Baseline: Every product is measured against our baseline. From the very first onboarding click to performance under peak load, we demand applications where both UX and technology are flawless.
+Reviews & Validation (Agile Building): We build in short, high impact sprints. Everything we develop is technically and functionally validated sprint by sprint, and reviewed directly with the client.
+Premium DevOps & Monitoring: Thanks to cross-functional teams and continuous monitoring of performance, availability and security, we deliver software that works as desired from day one.
+Job requirements
+What the Pack needs from you
+You deliver high quality output with a strong sense of responsibility and business sensitivity. As a pragmatic team player and a great listener, you enjoy moving your team forward. You permanently show ownership and hands on mindset.
+The following competencies define who you are:
+Technical Expertise: In depth knowledge of modern tech stacks and software architectures, utilizing principles like the 12-Factor App to build scalable, cloud-native solutions. You master the entire Secure Software Development Lifecycle (SSDL) and seamlessly embed security and privacy (by design) as core pillars of development, from threat modeling to robust deployment.
+Communication Skills: Strong verbal and written communication skills to articulate complex technical concepts clearly to both technical and non technical stakeholders. You effortlessly navigate communication across operational, tactical and strategic levels.
+Problem-Solving Power: You quickly cut to the heart of complex challenges, making deliberate trade offs between speed to market and preventing technical debt. You look far beyond the symptoms, tackling the root cause to ensure long term scalability and system stability.
+Commitment to Quality: Thorough in upholding quality standards and embedding best practices across software development and QA. This includes a robust QA framework with automated testing and continuous integration/continuous delivery (CI/CD). You protect code health through strict coding standards and leverage cutting edge tooling (like GitLab Duo) for code reviews, static analysis and shift left security.
+Leadership Capabilities: The innate ability to provide technical direction, inspire a team and champion a culture of collaboration.
+Coaching & Mentorship: Proven experience guiding and developing team members with a dedicated focus on accelerating their technical skill sets.
+Inspiration & Engagement: The drive and ability to cut straight to the heart of complex technical challenges and innovations, helping and encouraging the team to actively share and expand their knowledge.
+Information Security Mastery: Solid secure coding skills, backed by comprehensive knowledge of Privacy by Design, Privacy by Default, and Security by Design.
+What we offer you
+At Wolfpack, we believe premium quality can only be delivered when the conditions are good. Therefore we provide an environment that empowers you to perform at your best, grow and enjoy your work:
+Excellent Salary: Fully transparent and tied directly to the Wolfpack career ladder. Based on a deep-dive technical interview, we evaluate your starting level critically but always in open dialogue. From day one, you know exactly where you stand and what your growth path looks like.
+Green Pension: We build toward a sustainable future together. Your pension scheme is fully green and socially responsible.
+Personal Development & Education: Generous budgets and opportunities for training, dedicated study hours (for contracts of 36 hours or more), certifications, and tech conference visits, all backed by a personalized development roadmap tied to our career ladder.
+Hybrid Working with a Strong Home Base: We love seeing you in the office at least 3 days a week to collaborate as a pack. Every team has its own dedicated, comfortable office space with premium workstations. Additionally, we offer flexible perks tailored to your lifestyle, such as the option to purchase extra holiday days.
+A Well-Stocked Office: We keep you fueled with fresh fruit, soft drinks, and beverages. Enjoy a fully catered monthly team lunch and wrap up the week on Thursday and Friday with our very own custom-brewed Wolfpack craft beer.
+Inspiring Work Environment: Located on the vibrant, highly innovative TU/e Campus in Eindhoven, also surrounded by top tier talent, technology and beautiful green spaces.
+Great colleagues: A tight-knit community (our 'Pack') of exceptionally smart, driven and supportive professionals who are always there for one another.
+Top of the Line Gear: The latest and greatest hardware and software tools to ensure your workflow is seamless and efficient.
+Events & Fun: Regular team outings, hackathons, workations, sports competitions, legendary Friday drinks and unforgettable company wide events.
+Are you ready to lead the Pack?
+Volledige vacaturetekst bekijken
+Wolfpack IT
+Connecten
+Wolfpack provides software development solutions that allow your business to move forward. Over 40 talented developers have joined the pack over the past two years, and we welcome potential talents every week.
+The forefront of our company has a deep understanding of both tech and business. Wolfpack serves clients ranging from small start-ups to big corporates. All clients are helped with…
+Meer lezen
+ICT
+Eindhoven
+40 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Tech Lead
+SuitSupply
+Amsterdam, NL
+Tech Lead
+Basic Fit
+Tilburg, NL
+Tech Lead (Rotterdam)
+Schuberg Philis
+Rotterdam, NL
+Tech Lead Shopware (PHP/Symfony)
+H1 Webdevelopment
+Rotterdam, NL
+Tech Lead Outsystems
+Croonwolter&dros
+Rotterdam, NL
+Tech Lead Infra
+DHL eCommerce
+Utrecht, NL
+Tech Lead Workforce Intelligence
+Rabobank
+Utrecht, NL
+Tech Lead (Java)
+Picnic
+Amsterdam, NL
+Tech Lead B2B Integrations
+Sligro Food Group
+Veghel, NL
+Security Tech Lead Manager
+Catawiki
+Amsterdam, NL
+AI Techlead
+ABN AMRO
+Amsterdam, NL
+Tech Lead – Commerce Platform
+Rituals
+Amsterdam, NL
