@@ -552,5 +552,17 @@
   "gone": 98,
   "back": 48,
   "baseline": 0
+ },
+ {
+  "run_at": "2026-12-16T03:10:48+00:00",
+  "duration_s": 1,
+  "problems": [
+   "Trinamics (technical, NL-wide): partial - from your computer 2026-12-16 03:05: fail HTTP 500 on https://www.trinamics.nl/nl/technische-vacatures?page=5"
+  ],
+  "active": 7157,
+  "new": 95,
+  "gone": 263,
+  "back": 8,
+  "baseline": 0
  }
 ]
