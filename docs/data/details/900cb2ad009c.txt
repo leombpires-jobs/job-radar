@@ -1,0 +1,116 @@
+ESA
+Lucht- & Ruimtevaart
+4.000 werknemers
+Czech National Graduate Trainee in AI-Assisted Flight Software Development
+Traineeship
+•
+Noordwijk, NL
+Geplaatst 16 dec. 2026
+Vacature delen
+Werkervaring
+0 tot 2 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO master
+Taalvereisten
+Engels (Vloeiend)
+Frans (Vloeiend)
+Deadline
+18 januari 2027
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+As a Czech National Graduate Trainee in AI-Assisted Flight Software Development, you will support the Division’s efforts in advancing AI-assisted flight software development.
+Type of appointment: National Graduate Trainee
+The programmes are essentially similar to ESA’s own Graduate Trainee Programme, notably in offering the same employment conditions.
+The ESA National Graduate Trainee (NGT) Programmes offer recent Master’s graduates the opportunity to gain practical, hands-on experience at ESA across a range of space-related disciplines. They however differ in one important respect: each NGT Programme is funded by an individual ESA Member State or Associate Member under a bilateral partnership agreement concluded with ESA. As a result, a representative of the sponsoring State participates in the selection process. In addition to assessing candidates against the requirements of the position, the selection may also include an evaluation of their background and knowledge of the space policies and related activities of the sponsoring State.
+Location
+ESTEC, Noordwijk, Netherlands
+Our team and mission
+The Avionics and EEE Division plays a pivotal role in ensuring the reliability and advancement of spacecraft avionics and component technologies. Its mission spans design assurance, qualification and testing of electrical, electronic and electromechanical (EEE) components, as well as radiation hardness assurance for space systems in its area of responsibility. The Division operates specialised laboratories and provides expertise to ESA projects, industry and research partners. It actively disseminates knowledge through internal and external training, conference participation, and tutoring of PhD students and Graduate Trainees, fostering innovation and professional growth.
+Components
+The Components Section ensures that all Electrical, Electronic, Electromechanical, and Electro-optical (EEEE) components, both passive and active, flown on ESA missions are suitable for their intended applications and environments. It also leads the development and qualification of EEEE components, performs executive functions within European Space Components Coordination (ESCC), supports European Cooperation for Space Standardisation (ECSS) activities, and conducts research and development (R&D) in its area of responsibility.
+Radiation and Component Reliability
+The Radiation and Component Reliability Section assesses all radiation effects on EEEE components to ensure they are suitable for their intended applications and the radiation environments encountered throughout the missions they are flown on. It is also responsible for all EEEE component laboratory test and analysis activities. The Section conducts R&D activities in its area of responsibility and manages the EEE Component Laboratory Facility. Finally, it supports ESCC/ECSS standardisation activities.
+Microelectronics
+The Microelectronics Section develops and verifies all microelectronic devices flown on ESA missions, including AI accelerators, FPGAs, ASICs and microprocessors. Its activities also cover microelectronic processes, instruction set architecture, radiation-aware design, prototyping and testing for space grade microelectronics. The Section conducts R&D in its area of responsibility, manages the Microelectronics Laboratory Facility and supports ECSS standardisation activities.
+Avionics Architecture
+The Avionics Architecture Section supports all ESA missions in the area of avionics subsystem development, verification and validation, and qualification, in line with the Agency's strategic objectives.
+Data Handling
+The Data Handling Section is responsible for on-board data handling subsystems, at platform and payload level. It develops and qualifies equipment for data acquisition, processing and distribution (buses, interfaces, mass memory, data processing chains, remote interface units, etc.). On-board data processing is one of the Section’s key focus areas, including the development of turnkey AI hardware solutions for ESA missions. The Section conducts R&D activities in its area of responsibility, manages the Data Handling Laboratory Facility and supports ECSS/CCSDS standardisation activities.
+Flight Software
+The Flight Software Section designs and maintains flight software for spacecraft control and payload management. It addresses real-time operating systems, fault detection and recovery, and software validation frameworks. The Section also explores advanced concepts such as AI-assisted on-board processing, ensuring adaptability and resilience in increasingly complex missions. The Section conducts R&D activities in its area of responsibility, manages the Flight Software Laboratory Facility and actively supports ECSS/CCSDS standardisation activities.
+Field(s) of activity/research for the traineeship
+You will support the Division’s efforts in advancing AI-assisted flight software development by leveraging recently acquired hardware solutions. These solutions are used to benchmark and define a robust large language model (LLM) framework that supports software verification and validation activities. You will assist in configuring, optimising and utilising these high-performance platforms to run experiments that would otherwise be prohibitively slow on standard laptops, thereby ensuring that ESA projects benefit from efficient and practical AI workflows. Your role will include coordinating with other teams in the Division to maximise the shared use of hardware resources while maintaining flexibility for project-specific needs.
+Your duties will include preparing datasets, managing computational workloads, and validating AI-driven tools that enhance software assessment processes. By enabling AI-assisted analysis and automation, you will help shorten development cycles and improve reliability across ESA missions. While external High Performance Computer systems may be considered for large-scale training, the focus will remain on exploiting the internal AI PC hardware for day-to-day experimentation and model refinement, ensuring ESA maintains a cutting-edge capability in AI for space systems. Time permitting, you will also explore other processes in the Division that may benefit from AI assistance.
+Technical competencies
+Knowledge of relevant technical and functional domains
+Relevant experience gained during internships, project work and/or extracurricular or other activities
+General knowledge of the space sector and relevant activities
+Knowledge of ESA and its programmes and projects
+Behavioural competencies
+Result Orientation
+Operational Efficiency
+Fostering Cooperation
+Relationship Management
+Continuous Improvement
+Forward Thinking
+Education
+You should have recently completed or be in the final year of your master’s degree in computer science.
+Additional requirements
+You should have good interpersonal and communication skills and be able to work in a multicultural environment, both independently and as part of a team.
+Previous experience of working in international teams may be considered an asset.
+The working languages of the Agency are English and French. A good knowledge of one of these is required.
+Knowledge of another Member State language would be an asset.
+Applicants must be eligible to access information, technology, and hardware which is subject to European or US export control and sanctions regulations & eligible to acquire the security clearance by their national security administrations.
+Successful candidates will need to undergo basic screening before appointment, which will be conducted by an external background screening service, in compliance with the European Space Agency's security procedures.
+Applications can only be considered from nationals of Czech Republic or permanent residents of Czech Republic with the nationality of an ESA Member State, Associate Member or Cooperating State.
+Volledige vacaturetekst bekijken
+ESA
+Connecten
+The European Space Agency (ESA) is Europe’s gateway to space. Its mission is to shape the development of Europe’s space capability and ensure that investment in space continues to deliver benefits to the citizens of Europe and the world.
+Lucht- & Ruimtevaart
+Noordwijk
+4.000 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Czech National Graduate Trainee in FDIR System Engineering
+ESA
+Noordwijk, NL
+Software Development Manager
+VWE Automotive
+Heerhugowaard, NL
+Trainee AI Development & Product
+Hero Interim Professionals B.V.
+Wognum, NL
+Adviseur Software Development en Automatisering
+Iv
+Sliedrecht, NL
+Groepsleider Software Development
+VDL Groep
+Eindhoven, NL
+Afstudeerstage – Opleiding HBO‑ICT Software Development
+Five Degrees
+Deventer, NL
+Technology & AI Trainee
+NN Group
+Den Haag, NL
+Team Lead Software Development
+Allseas
+Delft, NL
+Junior AI-Assisted Software Engineer / Consultant
+CGI
+Rotterdam, NL
+Senior-Trainee
+Share Impact Accountants
+Den Haag, NL
+Jelmer Trainee
+Jelmer
+Breukelen, NL
+Trainee
+PwC
+Amsterdam, NL

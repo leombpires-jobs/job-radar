@@ -1,0 +1,104 @@
+Alle foto’s bekijken
+Takeaway.com
+ICT
+300 werknemers
+Platform Engineer
+Baan
+•
+Enschede, NL
+Geplaatst 16 dec. 2026
+Vacature delen
+Werkervaring
+2 tot 5 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Ready for a challenge?
+Then Just Eat Takeaway.com might be the place for you. We’re a leading global online food delivery platform, and our vision is to empower everyday convenience.
+About this role
+We’re looking for a Platform Engineer to join our Runtime team. This role is ideal for someone who enjoys building, operating, and improving reliable infrastructure while growing their skills in cloud-native platforms at scale.
+Exposure to or experience with AI-driven development workflows is strongly preferred as we integrate intelligent automation into our engineering processes.
+Location: Enschede De Ruyterlaan Office
+Full time
+You’ll work closely with senior engineers to help roll out, operate, and standardize core platform capabilities such as EKS clusters, HashiCorp Vault, and Argo-based delivery workflows. This is a hands-on role where you’ll contribute to platform services that enable application teams to deploy and run workloads securely and reliably.
+These are some of the key ingredients to the role:
+Design, deploy, and operate cloud workloads on AWS (primarily EKS, alongside services like EC2, Lambda, IAM, S3, RDS, and DynamoDB), contributing to cluster operations across multiple environments.
+Build and maintain cloud infrastructure using IaC tools such as Crossplane and Terraform, following established patterns and best practices.
+Implement and support monitoring, alerting, and observability using tools like Grafana, Prometheus, and Datadog.
+Work with Linux-based systems, assisting with debugging, performance tuning, and operational tasks.
+Support the rollout and usage of Helm, ArgoCD, and Argo Workflows as part of our GitOps approach.
+Collaborate with development teams to help them deploy and operate microservices and event-driven workloads.
+Participate in incident response, troubleshooting, and post-incident reviews, learning root-cause analysis techniques.
+Assist in operating HashiCorp Vault, including secret injection, access policies, and integrations with EKS workloads.
+Build and maintain continuous integration and deployment pipelines using GitHub Actions.
+Explore and integrate AI coding assistants and AI-driven automation tooling to optimize engineering workflows and improve developer productivity across platform operations.
+What will you bring to the table?
+Good understanding of Linux fundamentals, networking basics (DNS, TLS/SSL, HTTP), and containers.
+Hands-on experience with Kubernetes, ideally with EKS or another managed Kubernetes offering.
+Familiarity with RBAC, authentication concepts (OIDC), and basic secret management practices.
+Experience working with Crossplane, Terraform, and Helm for infrastructure or application deployment.
+Exposure to microservices or event-driven architectures.
+Interest in SRE practices, automation, monitoring, and operational excellence.
+Awareness of cloud security best practices and a desire to learn more.
+Scripting or programming experience in Go, Python, or Bash.
+A collaborative mindset and eagerness to learn from peers and contribute to team goals.
+At JET, this is on the menu:
+Our teams forge connections internally and work with some of the best-known brands on the planet, giving us truly international impact in a dynamic environment.
+Fun, fast-paced and supportive, the JET culture is about movement, growth and about celebrating every aspect of our JETers. Thanks to them we stay one step ahead of the competition.
+Volledige vacaturetekst bekijken
+Takeaway.com
+Connecten
+Hier bij Takeaway.com hebben we de afgelopen jaren een enorme groei doorgemaakt sinds onze lancering in 2000! We bereiken intussen klanten in maar liefst 11 landen - van Nederland tot Polen. We zijn hét toonaangevende online eten-bestelplatform in continentaal Europa en Israël. En we blijven altijd in beweging... Van geavanceerde technologie tot creatieve content en alles daartussenin. We zijn van alle markten thuis en zijn enorm trots op onze sociale cultuur en focus op persoonlijke groei.
+ICT
+Amsterdam
+Actief in 11 landen
+300 medewerkers
+50% mannen - 50% vrouwen
+Gemiddeld 32 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Platform Engineer
+Allseas
+Delft, NL
+Platform Engineer Hyperscalers
+Capgemini
+Utrecht, NL
+Platform Engineer
+The Sharing Group
+Amsterdam, NL
+Platform Engineer
+Enexis Groep B.V.
+'s-Hertogenbosch, NL
+Platform Engineer
+Cegeka
+Zoetermeer, NL
+Platform Engineer
+LINKIT
+Utrecht, NL
+Platform Engineer
+ICT Group
+Woerden, NL
+Platform Engineer
+Hot ITem
+Amsterdam, NL
+Platform Engineer
+Cimsolutions BV
+Vianen, NL
+Platform Engineer
+Five Degrees
+Deventer, NL
+Platform Engineer
+i-linked
+Rotterdam, NL
+Platform Engineer
+Catawiki
+Amsterdam, NL

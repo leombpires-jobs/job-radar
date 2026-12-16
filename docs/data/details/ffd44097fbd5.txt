@@ -1,0 +1,122 @@
+BYD Europe
+Automotive
+200.000 werknemers
+Senior Data Engineer – Aftersales Data Platform
+Baan
+•
+Hoofddorp, NL
+Geplaatst 16 dec. 2026
+Vacature delen
+Werkervaring
+5 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+About the Job
+As a Senior Data Engineer – Aftersales Data Platform, you will play a key role in building reliable, automated and reusable data engineering capabilities that support BYD’s aftersales business across Europe.
+Americas, Europe & MEA Auto Sales Division · Hoofddorp · On-site
+You will work closely with business teams, Digital Product Owners, Digital Platform Engineers and regional Digital Business Partners to understand business data needs and turn fragmented data from enterprise systems into trusted, business-ready data assets.
+This is not a traditional reporting or data analysis role. We are looking for a hands-on engineer who can independently design, develop, deploy and maintain data pipelines, data models and scalable data platform capabilities.
+Your initial focus will be supporting two strategic initiatives: the European Parts Planning Platform and Aftersales Data Analytics, including data automation, demand forecasting enablement, inventory and supply chain visibility, and cross-system business analytics.
+You will contribute across the full engineering lifecycle, from data source analysis and architecture design to development, integration, testing, deployment, operation and continuous improvement.
+We expect you to actively leverage AI-assisted development, automation and modern data engineering tools to improve delivery efficiency and engineering quality, while building reusable capabilities that support multiple business domains and European markets.
+Main Responsibilities
+Data Integration & Automation: Design, develop and maintain automated data pipelines across enterprise systems such as BSS, SAP/ERP, WMS, DMS and other aftersales platforms. Integrate data from APIs, databases, files and other structured or semi-structured sources. Implement batch and incremental data ingestion, transformation, scheduling and synchronization. Replace repetitive manual data extraction, Excel-based processing and fragmented data preparation with reliable automated solutions. Ensure data pipelines are maintainable, monitored and capable of handling failures, retries and recovery.
+Data Platform & Reusable Capability Development: Design and build data platform capabilities, including data lake, lakehouse or data warehouse solutions where appropriate. Develop reusable data ingestion frameworks, transformation components, standardized data models and data services. Collaborate with BYD HQ technical teams to leverage existing enterprise data infrastructure and avoid unnecessary duplication. Contribute to data architecture decisions, balancing scalability, maintainability, security, performance and cost efficiency. Enable efficient data sharing across different aftersales applications, analytics platforms and AI solutions.
+Data Modelling, Transformation & Quality: Transform raw operational data into accurate, consistent and business-ready datasets. Develop and maintain data models covering spare parts, inventory, purchase orders, shipments, dealer operations, repair orders and other relevant aftersales domains. Implement automated data validation, reconciliation, deduplication and data quality monitoring. Investigate data inconsistencies and integration issues, perform root-cause analysis and implement sustainable solutions. Maintain appropriate data definitions, documentation, lineage and traceability.
+Business Understanding & Data Solution Delivery: Work directly with business stakeholders and Digital Product Owners to understand operational processes, data requirements and business challenges. Translate business data needs into practical, reliable and scalable engineering solutions. Support the European Parts Planning Platform with automated data feeds for demand forecasting, inventory analysis and replenishment planning. Enable aftersales analytics and BI applications through reusable datasets and consistent data models. Take end-to-end technical ownership from solution design to production delivery and continuous improvement.
+Data Engineering, DevOps & Operation: Develop production-ready data solutions using modern software engineering practices, including Git, automated testing, CI/CD and technical documentation. Implement data pipeline monitoring, logging, alerting and operational recovery mechanisms. Ensure data processing solutions meet appropriate security, access control and data protection requirements. Continuously improve data pipeline reliability, performance and operational efficiency. Take ownership of production issues and proactively resolve recurring technical problems.
+AI-Native Engineering & Innovation: Actively use AI coding assistants and modern engineering tools to accelerate development, testing, troubleshooting and documentation. Explore the practical application of AI and automation in data processing, data quality and engineering productivity. Build reliable data foundations that support forecasting models, AI applications and intelligent business decision-making. Continuously evaluate emerging data engineering technologies and adopt solutions that deliver measurable business value.
+Cross-Team Collaboration: Work closely with European business teams, Digital Product Owners, Digital Platform Engineers, regional Digital Business Partners, BYD HQ development teams and external technology partners. Coordinate with enterprise system owners to establish reliable and secure access to required data. Communicate technical solutions, dependencies, risks and progress clearly to both technical and business stakeholders. Support the development of reusable data engineering standards and best practices across the European aftersales digitalization team.
+Qualification and Requirements
+Bachelor’s degree or higher in Computer Science, Software Engineering, Data Engineering, Information Systems or a related technical field.
+Preferably 5+ years of hands-on experience in data engineering, data platform development or a closely related software engineering role, with demonstrated ability to independently deliver production-ready data solutions.
+Strong proficiency in Python and SQL, with practical experience developing complex data transformation and automation solutions.
+Solid experience designing and implementing ETL/ELT pipelines, data ingestion processes and data integration workflows.
+Good understanding of relational databases, data modelling, data warehouses, data lakes and lakehouse architecture.
+Hands-on experience with at least one major cloud platform such as Azure, AWS or Google Cloud.
+Experience with modern data engineering technologies such as Apache Spark/PySpark, Databricks, Airflow, Dagster, dbt, Azure Data Factory or comparable solutions.
+Practical experience integrating enterprise systems using REST APIs, databases, files and other data interfaces.
+Good understanding of data quality management, pipeline monitoring, exception handling and automated recovery.
+Familiarity with software engineering practices such as Git, CI/CD, automated testing and cloud deployment.
+Strong analytical and problem-solving skills, with the ability to independently investigate complex data and integration challenges.
+Strong ownership mindset and ability to take responsibility for end-to-end technical delivery.
+Ability and willingness to understand business processes and operational problems rather than working only from predefined technical specifications.
+Good communication skills and ability to work effectively with international business stakeholders and technical teams.
+Fluent English is required. Dutch or Mandarin Chinese is a plus.
+Experience with SAP/ERP, WMS, supply chain, inventory management, automotive aftersales or other enterprise business systems is highly desirable, but not mandatory.
+Experience supporting business intelligence, forecasting, machine learning or AI applications is an advantage.
+What We Are Looking For
+We are looking for builders and problem solvers with strong data engineering expertise.
+You enjoy understanding how business systems work, identifying why data is fragmented or difficult to access, and developing engineering solutions that make data reliable, accessible and reusable.
+You are comfortable taking ownership of the complete data engineering lifecycle, from understanding data sources and designing pipelines to writing code, deploying solutions, monitoring operations and resolving production issues.
+You do not see data engineering simply as moving data between systems or preparing reports. You care about whether the resulting data is accurate, trusted and genuinely useful to business operations, digital products and AI applications.
+You actively leverage AI-assisted development and modern engineering tools to improve your productivity, while maintaining high standards of code quality, security and reliability.
+You also think beyond individual projects. Where possible, you look for opportunities to turn repeated data needs into reusable capabilities that can support multiple European markets and business domains.
+We Offer
+Performance- and experience-based competitive remuneration and pension plan.
+25 holidays with the option to purchase 5 additional holidays.
+Commuting allowance.
+Department and company-wide team-building events.
+The opportunity to take technical ownership of strategic data engineering and data platform initiatives supporting BYD’s European aftersales business.
+Exposure to intelligent spare parts planning, supply chain digitalization, business analytics, AI and modern data engineering technologies.
+Collaboration with international business and technology teams across Europe and BYD HQ.
+About BYD
+BYD is a leading high-tech multinational company headquartered in Shenzhen, China, operating across automotive, electronics, new energy and rail transit. BYD Europe serves as the company’s European headquarters and supports the continued growth of BYD’s mobility and new-energy business across the region.
+Volledige vacaturetekst bekijken
+BYD Europe
+Connecten
+As BYD’s first overseas subsidiary, BYD Europe B.V., now located in Schiedam, the Netherlands, was founded in 1998.
+BYD Europe mainly focuses on New Energy products, including Electric Vehicles (principally buses), Rechargeable batteries, Solar Panel, Energy Storage and Rail Transit.
+Besides that, BYD has two factories in Europe, one located in Komarom, Hungary, and the other located in Beauvais, France. Electric…
+Meer lezen
+Automotive
+Schiedam
+200.000 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior Data Engineer, Training Data Platform
+Prosus
+Amsterdam, NL
+Senior Data Engineer - Platforms
+SBM Offshore
+Rotterdam, NL
+Senior Data Platform Engineer
+Basic Fit
+Hoofddorp, NL
+Data Engineer - Data Platform
+Nedap
+Groenlo, NL
+Senior Data Engineer
+Sogeti
+Utrecht, NL
+(Senior) Data Engineer
+Emixa
+Naarden, NL
+Senior Data Engineer
+Hot ITem
+Amsterdam, NL
+Senior Data Engineer
+i-linked
+Rotterdam, NL
+Senior data engineer
+Ventolines
+Almere, NL
+Senior Data Engineer
+Anchormen
+Amsterdam, NL
+Senior Data Engineer
+LINKIT
+Utrecht, NL
+Senior Data Engineer
+de Volksbank
+Utrecht, NL
