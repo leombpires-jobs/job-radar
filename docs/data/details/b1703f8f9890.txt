@@ -1,0 +1,127 @@
+Alle foto’s bekijken
+ANWB
+Vrije tijd, Reizen & Toerisme
+4.000 werknemers
+Data Engineer
+Baan
+•
+Den Haag, NL
+Geplaatst 16 dec. 2026
+Vacature delen
+Werkervaring
+5 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 3.834 - € 6.153 per maand
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Nederlands (Vloeiend)
+Deadline
+11 juni 2027
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Werk jij graag met data die dagelijks wordt gebruikt voor analyses, campagnes en personalisatie? Bij de ANWB help je onze Marketing Database over te brengen naar Snowflake. Je werkt met SQL, dbt, Dagster en Python aan betrouwbare dataoplossingen, waarmee collega’s onze leden beter begrijpen en relevantere communicatie kunnen bieden.
+Data Engineer
+Den Haag
+€ 3.834 - € 6.153 per maand
+38 uur
+Tijdelijk dienstverband met uitzicht op vast
+Jouw rol
+Je bouwt mee aan de Marketing Database in Snowflake en helpt onze gebruikers om daar optimaal en veilig mee te werken. Concreet:
+Je migreert bestaande data en verwerkingen van Redshift naar Snowflake, en werkt onderdelen van de migratie zelfstandig uit.
+Je verwerkt en modelleert data met SQL en dbt in Snowflake tot begrijpelijke, herbruikbare dataproducten.
+Je ontwikkelt en onderhoudt Python-code voor het ophalen van brondata via Datahub, onze interne voorziening voor data-ingestion, en werkt aan dataprocessen met Dagster.
+Je stemt definities af met marketeers, analisten en data scientists, vertaalt hun behoeften naar technische oplossingen en documenteert die.
+Je automatiseert datakwaliteitstesten, bewaakt de dataprocessen en verhelpt fouten en datakwaliteitsissues.
+Je houdt rekening met performance, gebruiksgemak, onderhoudbaarheid en veiligheid en privacy.
+Tijdens de overgang help je ook met het beheer van de bestaande Redshift- en AWS-omgeving.
+Je werkt aan de centrale database die ANWB gebruikt voor marketing, analyses en personalisatie. De uitdaging zit in de techniek én in het gebruiksgemak: hoe richt je data zo in dat gebruikers er prettig en veilig mee werken? En hoe voer je een migratie uit terwijl campagnes, analyses en modellen blijven draaien? Je krijgt verantwoordelijkheid voor concrete onderdelen en invloed op de technische uitwerking en de migratieaanpak.
+Ons aanbod
+Je werkt aan bedrijfskritische processen, moderne technologie en innovatieve oplossingen die onze leden en collega's ondersteunen. Daar staat tegenover:
+Bruto maandsalaris tussen €3.834 en €6.153 (o.b.v. 38 uur)
+Eindejaarsuitkering (5,58%) en vakantiegeld (8%)
+Pensioenopbouw met volledige meeverzekering van nabestaanden en arbeidsongeschiktheid
+Hybride werken met een thuiswerkvergoeding van €2,45 per dag
+38 vrije dagen (25 vakantiedagen + 13 ADV) (zie opmerking hieronder)
+Fit-budget van €700 per jaar voor persoonlijke ontwikkeling, vitaliteit en duurzame inzetbaarheid
+Trainings- en ontwikkelmogelijkheden via de ANWB Academie
+Internetvergoeding van €35 per maand
+Reiskostenvergoeding: fiets of wandelen €0,23 per km, auto €0,20 per km tot 40 km woon-werk, OV 100%
+ANWB-lidmaatschap, aanvullende (zorg)verzekeringen en korting op ANWB-producten
+Goed om te weten
+In 2027 verhuist ons hoofdkantoor in Den Haag naar de Juliana van Stolberglaan
+Midden in het Central Innovation District: tussen Den Haag Centraal en Laan van NOI. Deze verhuizing geldt alleen voor het hoofdkantoor in Den Haag; onze andere vestigingen, waaronder Harderwijk, Assen en Hoogeveen, blijven op hun huidige locatie.
+Ons team
+Binnen DataOps Marketing werk je samen met vijf andere data engineers en de Product Owner. Samen ontwikkelen en beheren we de Marketing Database. Daarin combineren we diverse databronnen tot een breed analytisch klantbeeld. Collega’s gebruiken onze database voor marketing automation, diepgaande ledenanalyses en voorspelmodellen. We migreren de database van AWS Redshift naar Snowflake en bereiden ons voor op een nieuw datamodel. We nemen onze gebruikers mee in de overstap: wat verandert er voor hen, wat kunnen ze zelf doen en waar helpen wij bij? Tegelijkertijd blijven we nieuwe data ontsluiten en zorgen we dat bestaande dataprocessen betrouwbaar blijven draaien. We bespreken technische keuzes, reviewen elkaars werk en delen kennis. Je krijgt ruimte om zelfstandig oplossingen uit te werken en kunt met je collega’s sparren over de aanpak. Je schakelt direct met gebruikers, andere datateams en collega’s die werken aan ANWB-standaarden.
+Ontmoet je collega's
+“Het verraste me hoe goed ANWB nieuwe technologie omarmt”
+Jimmy
+“Ontwikkelkansen, flexibiliteit én sfeer: daarom blijf ik hier graag werken”
+Siep
+“Ik heb veel ruimte om te groeien als marketeer en leer veel van de specialisten met wie ik samenwerk.”
+Lauren
+Als achtergrond neem jij mee
+Je werkt zelfstandig en zoekt actief de samenwerking op, binnen en buiten je team. Je stelt vragen, doet voorstellen en communiceert proactief. Je kunt technische keuzes onderbouwen en complexe onderwerpen begrijpelijk uitleggen aan stakeholders uit verschillende disciplines. Verder heb je:
+Minimaal 5 jaar ervaring als data engineer, waarbij je zelfstandig dataoplossingen hebt ontwikkeld en opgeleverd.
+Een stevige basis in SQL en datamodellering.
+Ervaring met Python en Git.
+Ervaring met het opleveren van onderhoudbare dataoplossingen, inclusief geautomatiseerde datakwaliteitstesten en documentatie.
+Ervaring met Snowflake of een ander analytisch datawarehouse, zoals Redshift, BigQuery of Azure Synapse.
+Kennis van data governance-principes.
+Ervaring met dbt en Dagster is een pré.
+Ervaring met dataprocessen in de cloud, bijvoorbeeld met AWS S3 en Step Functions is een pré.
+Een goede beheersing van de Nederlandse taal.
+Volledige vacaturetekst bekijken
+ANWB
+Connecten
+Nederland zorgeloos en met plezier op weg helpen in een duurzame samenleving, daar staan we voor! Als trainee, starter of in je bijbaan maak je met jouw frisse blik blijvende impact op onze organisatie. Onze ambitie is groot: we willen het startpunt zijn voor alle Nederlanders om van huis en onderweg te gaan en de wereld te ontdekken! Maar dat kunnen we alleen bereiken door samen te groeien. Help je mee?
+Vrije tijd, Reizen & Toerisme
+Den Haag
+Actief in 1 land
+4.000 medewerkers
+50% mannen - 50% vrouwen
+Gemiddeld 42 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Data Engineer
+Inpact Solutions
+Veenendaal, NL
+Data Engineer
+EIFFEL
+Arnhem, NL
+Data Engineer
+SINCERIUS
+Amsterdam, NL
+Data Engineer
+DDi
+Veenendaal, NL
+Data Engineer
+Swiss Sense
+'s-Hertogenbosch, NL
+Data Engineer
+HVEG Fashion Group
+Leusden, NL
+Data Engineer
+KLM
+Schiphol-Oost, NL
+Data Engineer
+Van der Valk Service Center
+Breukelen, NL
+Data Engineer
+bQurius
+Schipluiden, NL
+Data Engineer
+ANWB
+Den Haag, NL
+Data Engineer
+CSU Total Care
+Uden, NL
+Data Engineer
+HANOS Internationale Horecagroothandel
+Apeldoorn, NL

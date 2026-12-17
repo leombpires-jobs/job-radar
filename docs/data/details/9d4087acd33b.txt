@@ -1,0 +1,114 @@
+Alle foto’s bekijken
+Shell
+Energie
+90.000 werknemers
+Senior Threat Analyst
+Baan
+•
+Amsterdam, NL
+Geplaatst 17 dec. 2026
+Vacature delen
+Werkervaring
+5 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Deadline
+28 december 2026
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+As a Senior Threat Analyst, you will play a critical role in strengthening Shell's cyber resilience by leading the execution and continuous improvement of our Cyber Threat Intelligence (CTI) capability. You will own the intelligence lifecycle from requirements and collection through analysis, dissemination, and feedback, transforming complex threat data into actionable intelligence that protects Shell from evolving cyber risks. Working closely with CyberDefence teams, you will integrate intelligence into detection, incident response, threat hunting, and vulnerability prioritisation, while driving automation and delivering high-quality intelligence products that enable faster, risk-informed decisions. You will also provide technical leadership, mentorship, and peer review to help elevate the capability of the wider team.
+Location: Amsterdam, Netherlands
+Time type: Full time
+Worker Type: Regular
+Posting Start Date: December 14, 2026
+Business Unit: Information & Digital Technology
+Experience Level: Experienced Professionals
+What’s the role
+As organisations continue to digitise, cyber threats are growing in both scale and sophistication, increasing the risk of business disruption, data breaches, operational impacts, and reputational damage. As part of the CISO organisation, the CyberDefence capability is at the forefront of identifying emerging threats, uncovering vulnerabilities, monitoring for malicious activity, and responding to security incidents. In this role, you will leverage intelligence from industry, government, and trusted external partners to anticipate threats, provide actionable insights, and help ensure Shell remains one step ahead of adversaries while supporting risk-based decision making across CyberDefence and the wider Information Risk Management (IRM) community.
+What you’ll be doing
+Own the monitoring, triage, and assessment of intelligence from open-source, commercial, industry, and government sources to identify and prioritize threats relevant to Shell's business, sectors, geographies, and technologies. Evaluate and recommend new intelligence sources and information-sharing partnerships.
+Produce high-quality intelligence products, including cyber threat advisories, threat actor and campaign profiles, and strategic briefings for senior leadership, applying structured analytical techniques and clearly articulated confidence assessments.
+Lead intelligence support for significant security incidents and complex Requests for Information (RFIs) from CyberDefence, IT, and business stakeholders, serving as a trusted advisor on threat actor intent, capabilities, and likely courses of action.
+Define and maintain standards for the enrichment, validation, confidence scoring, and lifecycle management of Indicators of Compromise (IoCs), ensuring intelligence is accurate, contextualized, and operationally relevant.
+Map adversary tactics, techniques, and procedures (TTPs) to frameworks such as MITRE ATT&CK and partner with detection engineering, threat hunting, and incident response teams to develop intelligence-led detections and investigations.
+Leverage SIEM and endpoint detection and response (EDR) platforms to validate threats, investigate indicators, and assess their relevance to Shell's environment.
+Analyze newly disclosed vulnerabilities and exploitation trends, assess potential business impact, and provide intelligence-driven recommendations to support vulnerability prioritization and remediation efforts.
+Monitor and assess developments across the cyber threat landscape, including geopolitical events and threats targeting Operational Technology (OT) and Industrial Control Systems (ICS), communicating implications clearly to both technical and senior business audiences.
+Drive the automation and optimization of intelligence collection, enrichment, analysis, and reporting workflows using scripting and orchestration tools, while evaluating emerging technologies and best practices.
+Develop realistic threat scenarios for enterprise tabletop exercises and cyber simulations and lead or support complex investigative and analytical casework.
+Own and continuously improve Threat Intelligence operating procedures, playbooks, and knowledge resources to enhance consistency, scalability, and operational effectiveness.
+Mentor and coach junior analysts, review intelligence products, and contribute to the growth of team capability while continuing to develop your own expertise through training, industry engagement, and professional certifications.
+Lead projects and strategic initiatives independently or as part of a cross-functional team, applying deep technical expertise and sound judgement to deliver impactful outcomes.
+What you bring
+Bachelor's degree in Cybersecurity, Computer Science, Information Technology, Intelligence or Security Studies, or a related discipline.
+Extensive experience in Cyber Threat Intelligence, Security Operations, Incident Response, or a related cybersecurity field, with a strong track record of producing actionable intelligence that informs decision-making.
+Strong analytical and critical-thinking skills, with a structured approach to assessing threats, evaluating source reliability, and communicating confidence levels and uncertainty.
+Excellent written and verbal communication skills, with the ability to distil complex technical information into clear, actionable insights for both technical and senior business audiences.
+Deep understanding of the cyber threat landscape, including threat actor behavior, malware, indicators of compromise, and frameworks such as MITRE ATT&CK, the Cyber Kill Chain, and the Diamond Model.
+Strong knowledge of the intelligence lifecycle and experience delivering strategic, operational, and tactical intelligence products tailored to diverse stakeholders.
+Solid technical foundation across networking, security technologies, log analysis, and Windows and Unix/Linux environments, with hands-on experience using SIEM platforms and modern EDR solutions.
+Experience working with Threat Intelligence Platforms (TIPs) and intelligence-sharing standards such as STIX/TAXII.
+Ability to automate analysis and operational workflows using scripting languages such as Python and PowerShell with familiarity across cloud environments including AWS and Azure.
+Proven ability to collaborate effectively across teams, influence stakeholders, and mentor junior analysts to build team capability.
+Strong organizational and prioritization skills, with the ability to work independently, manage competing demands, and consistently deliver high-quality outcomes.
+Demonstrated commitment to continuous learning and staying current with developments in cyber threat intelligence and cybersecurity.
+Passion for knowledge sharing and raising cybersecurity awareness across technical and business communities.
+Flexibility to participate in on-call support during critical incidents or crisis situations when required.
+Self-motivated, proactive, and results-driven, with a strong sense of ownership and accountability.
+Committed to upholding Shell's values and adhering to all applicable Shell HR, Ethics, and Compliance requirements.
+After you submit your application, you will receive an email providing a link to an online assessment that is a mandatory part of the process.
+Desirable skills
+Advanced cybersecurity or CTI certifications such as GIAC GCTI, GCIH, GREM, CISSP, or equivalent.
+Experience with MISP or commercial Threat Intelligence Platforms, including integrating intelligence into SIEM and SOAR ecosystems and automating intelligence workflows.
+Understanding of geopolitical risk, cyber threat actor motivations, and Operational Technology (OT/ICS) security, particularly within critical infrastructure or the energy sector.
+Experience contributing to intelligence-sharing communities (e.g., ISACs) or presenting insights to industry forums and professional networks.
+Additional language capabilities that support monitoring and analysis of regional threat reporting.
+Demonstrated ability to lead by example, foster collaboration, and contribute to solving complex cybersecurity challenges.
+What we offer
+You bring your skills and experience to Shell and in return you work with talented, committed people on one of the most important challenges facing our planet. You’ll have the opportunity to develop the skills you need to grow in an environment where we value honesty, integrity, and respect for one another. You’ll be able to balance your priorities as you become the best version of yourself.
+Progress as a person as we work on the energy transition together.
+Continuously grow the transferable skills you need to get ahead.
+Work at the forefront of technology, trends, and practices.
+Collaborate with experienced colleagues with unique expertise.
+Achieve your balance in a values-led culture that encourages you to be the best version of yourself.
+Benefit from flexible working hours, and the possibility of remote/mobile working.
+Perform at your best with a competitive starting salary and annual performance related salary increase – our pay and benefits packages are considered to be among the best in the world.
+Take advantage of paid parental leave, including for non-birthing parents.
+Grow as you progress through diverse career opportunities in national and international teams.
+Gain access to a wide range of training and development programmes.
+Volledige vacaturetekst bekijken
+Shell
+Connecten
+At Shell, we believe everyone has a part to play in the global transition to cleaner energy. We’re looking for students and graduates, whose energy and passion for change can help us achieve our goals of providing more and cleaner energy solutions.
+We have a range of opportunities, assessed internships and graduate programmes for you to explore. Discover your potential and join us on our journey to develop tomorrow’s energy solutions today.
+Energie
+Den Haag
+Actief in 30 landen
+90.000 medewerkers
+60% mannen - 40% vrouwen
+Gemiddeld 38 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+(Senior) Threat Hunter
+Deloitte
+Amsterdam, NL
+ANALYST
+YEALD
+Honselersdijk, NL
+Our Analyst Programme
+Eden McCallum
+Amsterdam, NL
+Detect & Respond Analyst
+Shell
+Den Haag, NL
+Analyst
+Lindenaar & Co Corporate Finance
+Utrecht, NL

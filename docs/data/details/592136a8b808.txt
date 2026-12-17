@@ -1,0 +1,129 @@
+Alle foto’s bekijken
+TicketSwap
+Entertainment
+180 werknemers
+Senior Security Engineer
+Baan
+•
+Amsterdam, NL
+Geplaatst 16 dec. 2026
+Vacature delen
+Werkervaring
+5 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 84.200 - € 135.100 per jaar
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+At TicketSwap, we're on a mission to become the experience marketplace that fans, organisers and partners love. With over 20 million fans across 42 countries, we connect people with the events they care about. We make it easier and safer for fans to attend, give organisers the tools to grow their audiences, and create lasting value for the partners who grow with us.
+Behind every great live experience is a platform fans can trust. That's why we're looking for a Senior Security Engineer to join our Security, Infrastructure & Performance (SIP) team and help keep our marketplace secure, reliable and ready to scale, and to shape how security works across the whole company.
+Love solving complex security challenges and making security work better for everyone? Keep reading! 👇
+Hybrid
+Amsterdam, Netherlands
+€84,200 - €135,100 per year
+Product Engineering
+32 - 40 hours per week
+Full-time, Fixed-term
+What you'll do
+As a Senior Security Engineer, you'll join two other SIP engineers to protect and improve the platform millions of users rely on. You'll combine hands-on security expertise with strong development skills, building tools, automating processes and helping every team at TicketSwap work securely.
+You'll take ownership of security initiatives, from identifying risks to implementing solutions and measuring their impact.
+This role goes beyond operations. You'll act as our security lead across departments: you set the standards, advise leadership, and make security part of how everyone works, not only engineering. As we grow, this is a real path to leading security at TicketSwap.
+Here's what you can expect:
+Strengthen platform security: Improve our inhouse WAAP/WAF and configurations and protect against DDoS attacks, bots, scraping and other threats while keeping the fan experience smooth.
+Defend against AI-powered threats: Track how attackers use AI (automated vulnerability discovery, smarter bots and scrapers, convincing phishing) and keep our patching, detection and defences a step ahead, so we find weak points before attackers do.
+Secure how we use AI: Set guardrails for the AI tools and agents our teams use: what data they can access, what permissions they get, and how we protect against prompt injection and data leaks.
+Build security into development: Build internal security tools and integrations, and improve software delivery pipelines making vulnerabilities easier to detect and resolve.
+Automate security policies: Implement policy-as-code solutions using tools like OPA to make secure infrastructure the default.
+Improve detection and incident response: Strengthen monitoring, alerting and runbooks, and actively contribute to our Computer Security Incident Response Team (CSIRT).
+Own security across the company: Work with your colleagues and different departments to find risks and make secure ways of working the default.
+Manage vendor and third-party risk: Review new vendors and integrations for security, and track what data they get and what access they have.
+Own security audits and risk management: Work with your fellow SIP engineers to coordinate audits, maintain security controls and turn risks and findings into improvements.
+Explore smarter security testing: Improve DAST and explore AI-assisted testing and automation to identify vulnerabilities and emerging threats.
+Share your expertise: Collaborate with engineering teams, lead knowledge-sharing sessions and help make secure development part of how we work.
+About you
+We're looking for an experienced security engineer who combines technical depth with a genuine love for building things. You take ownership, enjoy solving complex problems and know how to balance security with practical solutions, and you're just as comfortable in a meeting with a vendor or a manager as you are in a pull request.
+We think you'll be a great fit if you:
+Have strong hands-on experience in security engineering, SecOps or application security, and can independently own complex security initiatives.
+Have solid software development skills and experience writing clean, maintainable, production-quality code for tooling and automation (preferably PHP).
+Have experience with security tooling such as WAFs, vulnerability scanners, SAST or DAST, and understand common web application threats.
+Experience with web and mobile anti-bot solutions.
+Are comfortable with GitHub, CI/CD pipelines and modern software development practices.
+Have experience with incident response, security risk management and audit processes.
+Can balance security, performance and developer experience when making technical decisions.
+Experience in using AI agents for security work, for example code review for vulnerabilities, alert triage, or automating repetitive security tasks.
+Enjoy collaborating, sharing knowledge and taking initiative.
+Communicate clearly and confidently in English.
+Are legally authorised to work in the Netherlands or already hold a Highly Skilled Migrant (HSM) visa that can be transferred to TicketSwap.
+It's a big plus if you also have:
+Experience with AWS, Terraform, Kubernetes or other cloud infrastructure technologies.
+Experience with detection engineering, internal APIs or security integrations.
+Experience with pentesting
+Why you'll love it here
+At TicketSwap, you'll join an international team of curious, talented people who care about what they build and the fans they build it for.
+You'll have the freedom to take ownership, explore new technologies and shape how we approach security as we grow. We believe good ideas can come from anywhere, and we encourage everyone to challenge existing approaches, share knowledge and turn ideas into real improvements.
+Your work will directly contribute to a safer, more reliable marketplace for millions of users worldwide.
+Practical details
+Location: Amsterdam, the Netherlands (hybrid).
+Team: Security, Infrastructure & Performance, alongside two other engineers.
+Incident response: CSIRT participation, with an on-call rotation.
+Visa sponsorship: We can take over existing HSM sponsorships but are unable to support new HSM visa applications for this role.
+Employment: Full-time.
+Volledige vacaturetekst bekijken
+TicketSwap
+Connecten
+Join the TicketSwap team!
+Diversity and inclusion of all types of people is what makes a company super-productive and amazing. At TicketSwap we really value individuality and authenticity. Always be yourself!
+We are committed to creating and sustaining and open and supportive work environment. This includes equal opportunity in hiring, promotions and personal development within the company, regardless of one’s sexual orientation, gender identity or expression.
+Entertainment
+Amsterdam
+Actief in 7 landen
+180 medewerkers
+50% mannen - 50% vrouwen
+Gemiddeld 31 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior Security Engineer
+Vistra
+Amsterdam, NL
+(Senior) Security Engineer
+Deloitte
+Amsterdam, NL
+Senior security engineer
+Heijmans
+Rosmalen, NL
+Senior Security Engineer
+Mixpanel
+San Francisco, US
+Senior Security Engineer, AI Security
+Dropbox
+San Francisco, US
+Security Engineer
+PinkRoccade Healthcare
+Apeldoorn, NL
+Security Engineer
+Zeeman
+Alphen aan den Rijn, NL
+Security Engineer
+SLTN Inter Access
+Hilversum, NL
+Security Engineer
+Capgemini
+Leeuwarden, NL
+Security Engineer
+Schuberg Philis
+Schiphol-Rijk, NL
+Security Engineer
+Stedin
+Rotterdam, NL
+Security engineer
+AFAS
+Leusden, NL

@@ -1,0 +1,112 @@
+Alle foto’s bekijken
+Delft University of Technology
+Engineering
+5.000 werknemers
+Linked Data Software Engineer
+Baan
+•
+Delft, NL
+Geplaatst 16 dec. 2026
+Vacature delen
+Werkervaring
+2 tot 5 jaar
+Full-time / part-time
+Part-time
+Functie
+ICT
+Salaris
+€ 5.932 - € 7.573 per maand
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Deadline
+22 januari 2027
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Are you a linked data developer who enjoys building software that people use? Join the TDCC NES at 4TU.ResearchData and TU Delft to develop open source tools that help researchers use ontologies!
+Job description
+The role of Linked Data Software Engineer will help researchers use ontologies by developing two open source tools with colleagues at the Thematic Digital Competence Centre for the Natural and Engineering Sciences (TDCC NES), project partners and other stakeholders. The work is funded by Open Science NL (part of NWO).
+Ontologies give research data a shared meaning, making it possible to link it and reuse it across projects and disciplines. That makes them a basis for open science and for FAIR (Findable, Accessible, Interoperable and Reusable) research outputs. Creating a good ontology, or choosing among existing ones, still requires specialist knowledge that is outside the reach of most researchers and data stewards. At the TDCC NES, two ontology engineers offer free support with these tasks. In addition, to help researchers solve common issues themselves, they have started developing self-service tools geared towards the research community.
+The first tool is askwol (https://askwol.net), an online checker for OWL ontologies. Anyone can upload a file or enter a URL and get a class diagram and a report on metadata, licensing, identifiers, documentation and selected logical consistency checks, with a publishing guide that explains each finding. The current version of the tool reports common mistakes and possible improvements, but does not allow the user to edit the ontology. Your goal is to turn askwol into an interactive assistant that lets the user correct the ontology directly through the web interface. Some fixes are mechanical, like removing an unused prefix; others require human input, for example to choose a licence or define a term. Once a change is approved, askwol will update the ontology, check it again and return the improved version. You will start by reviewing the existing code (Python with FastAPI, RDFLib, pySHACL) and improving its performance and scalability, before building the new ontology correction features.
+The second tool is new. When researchers search for an ontology, lookup services give them a long list of candidates and little evidence to choose among them. The international OntoChoice initiative is developing a framework for selecting ontologies and terms, with criteria such as quality, reuse, governance and community relevance. You will develop a prototype implementation of this framework: a web application and a documented API for finding and comparing ontologies. For each candidate, users see an overall score and can trace it back to the individual criteria and the evidence behind them. The results will also be available as linked data, so that other services can easily reuse them. OntoChoice and the GO FAIR Foundation will advise the project.
+Your workplace is TU Delft Library, where TDCC NES is hosted within the 4TU.ResearchData team. Day to day, you will work in close collaboration with the TDCC NES ontology engineers: they will define the requirements and test the tools with researchers, while you will be responsible for the technical design and the implementation. You will also be connected with the broader 4TU.ResearchData team, particularly other software engineers. The role is offered at 0.8 FTE but there is flexibility for an appointment at a higher or lower FTE (from 0.6 to 1.0).
+About TDCC NES and 4TU.ResearchData
+The TDCC NES is one of three national centres set up by NWO and the Dutch academic community, each serving a different research domain. As a network organisation governed by stakeholder institutions from across the country, it connects researchers and research support staff and helps them develop joint projects. 4TU.ResearchData is a research infrastructure, community and training provider for the NES domain, whose services include a trusted repository for research data and software. 4TU.ResearchData is led by the four universities of the 4TU.Federation (TU Delft, University of Twente, TU Eindhoven and Wageningen University & Research) and hosted by TU Delft.
+Job requirements
+You develop usable and performant software that is readily employed by researchers without ontology expertise, and you write well-documented code that others can take over after the project ends. As an all-rounder, you are comfortable with both backend and frontend development. You make decisions independently and can explain them to non-technical colleagues.
+You have:
+Solid and demonstrated hands-on experience with linked data (RDF/S, SPARQL, SHACL) and ontologies (OWL).
+Several years of experience building and maintaining web applications and APIs in Python, and a good understanding of best practices for security and performance.
+Experience with designing software architectures and making independent technical decisions.
+Experience with frontend development in HTML/CSS and JavaScript.
+Experience with Git, Linux and automated testing.
+Good communication skills in English.
+It would be a plus if you also have experience with:
+OWL reasoning and RDF libraries for Python.
+Ontology repositories and lookup services, such as BioPortal or OLS.
+FAIR principles and research data infrastructure.
+User-centred design or usability testing.
+Maintaining open source projects with outside users and contributors.
+Please note that this position is based in the Netherlands (working remotely from abroad is not possible).
+University Corporate Office – TU Delft Library
+TU Delft Library is the largest technical-scientific library in the Netherlands, a physical and virtual meeting place. The Library helps to find valuable knowledge needed for education and research, and to publish and store the knowledge generated at TU Delft. The Library has chosen three strategic themes to guide its daily activities: Open Science; Visibility and impact; and Inspiring learning and working environment.
+Conditions of employment
+Duration of contract is 9 months (or equivalent at lower or higher FTE). Temporary external finance.
+A job of 28-32 hours per week.
+A salary based on Scale 12 of the CAO for Dutch Universities with a salary between €5932 - €7573 gross per month based on a fulltime contract (38 hours), plus 8% holiday allowance and an end-of-year bonus of 8.3%.
+An excellent pension scheme via the ABP.
+The possibility to compile an individual employment package every year.
+Discount with health insurers on supplemental packages.
+Flexible working week.
+Every year, 232 leave hours (at 38 hours). You can also sell or buy additional leave hours via the individual choice budget.
+Plenty of opportunities for education, training and courses.
+Partially paid parental leave.
+Attention for working healthy and energetically with the vitality program.
+Volledige vacaturetekst bekijken
+Delft University of Technology
+Connecten
+De fascinatie voor science, design en engineering is wat ruim 13000 bachelor & masterstudenten en 5000 medewerkers van de TU Delft drijft. De Technische Universiteit Delft is niet alleen de oudste, maar ook de grootste technische universiteit van Nederland: een universiteit die continu op zoek is naar jou als (inter)nationaal talent om het onderzoek en onderwijs van deze unieke instelling…
+Meer lezen
+Engineering
+Delft
+5.000 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior Data/Software Engineer
+Enexis Groep B.V.
+'s-Hertogenbosch, NL
+Senior Data / Software Engineer – Python
+Conclusion
+Driebergen-Rijsenburg, NL
+Software Engineer
+Allseas
+Delft, NL
+Software Engineer
+Essent
+Amsterdam, NL
+Software Engineer
+Teero
+Amsterdam, NL
+Software engineer
+Demcon
+Groningen, NL
+Software Engineer
+Atlassian
+Amsterdam, NL
+Software Engineer
+CGI
+Rotterdam, NL
+software engineer
+TCPM Ingenieurs & Adviseurs
+Apeldoorn, NL
+Software engineer
+jem-id
+Software Engineer
+Itility
+Eindhoven, NL
+Software Engineer
+Batenburg Techniek N.V.
+Schiedam, NL

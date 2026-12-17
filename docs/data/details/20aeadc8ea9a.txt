@@ -1,0 +1,75 @@
+UMC Utrecht
+Zorg & Welzijn
+10 werknemers
+Scientific Programmer
+Baan
+•
+Utrecht, NL
+Geplaatst 16 dec. 2026
+Vacature delen
+Werkervaring
+2 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 3.897 - € 5.341 per maand
+Opleidingsniveau
+HBO of WO master
+Taalvereiste
+Engels (Vloeiend)
+Deadline
+29 december 2026
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+As a Scientific Programmer, you will train advanced machine learning models from the ground up, contribute to innovative healthcare research, and work alongside clinicians, researchers, and data scientists.
+Bepaald
+32 - 36 uur
+Dit ga je doen
+Routine blood tests are among the most frequently performed diagnostic procedures worldwide. While modern hematology analyzers measure rich cell-level information for every sample, most of this data is compressed into a small set of reported blood counts and summary parameters. As a result, a vast amount of potentially valuable biological information remains unexplored.
+In the Hemalyx project, we are building a unique research infrastructure that unlocks this hidden data layer. By combining more than 4.5 million routine complete blood counts from over 2 million patients with longitudinal clinical data from the Utrecht Patient Oriented Database (UPOD), we aim to create one of the world's largest AI-ready resources for laboratory medicine.
+As a Scientific Programmer, you will join our interdisciplinary team of AI researchers, clinicians, laboratory specialists, and data scientists working on the development of this resource. Together, we will build a scalable pre-processing data pipeline that transforms raw analyzer outputs into research-ready datasets after which we will develop a novel foundation model capable of learning from millions of routine laboratory measurements.
+Your work will focus on developing robust software and machine learning infrastructure for large-scale healthcare data. You will contribute to data ingestion, harmonization, quality control, feature extraction, and model development, while ensuring that all code is reproducible, well documented, and suitable for long-term scientific use.
+Your responsibilities will include:
+Development of maintainable data processing pipelines.
+Apply and explore advanced machine learning techniques, such as multi-instance learning on heterogenous data.
+Write high-quality, reproducible and well-documented code.
+Contribute to open-source tools to support future research.
+Collaborate closely with data scientists and researchers.
+Hier ga je werken
+You will work in the UPOD research group of the Central Diagnostic Laboratory (CDL) of the UMC Utrecht. The CDL is a big laboratory of approximately 400 employees that generates, tests, shares and applies knowledge on laboratory diagnostics (hematology, clinical chemistry, immunology). The UPOD group is a translational research lab of around 25 data engineers, data scientists, and researchers with varying backgrounds. UPOD combines expertise on data, scientific research, implementation (including legislation and regulations) and the health care system, to conduct and support research on (re)use of routine care data. The Utrecht Patient Oriented Database (UPOD) gives us access to a large relational database that links laboratory data to clinical information of patients that were treated at our hospital. Our research focuses on diagnostics through the integration of multiple data sources (integrated diagnostics) and the use of data science methods. We collaborate closely with diagnostic and research departments of the UMC Utrecht, creating unique opportunities to develop and validate clinical decision support tools using real-world data. We are committed to developing innovations keeping implementation in mind, to ensure we create value for health care.
+Dit neem je mee
+We are looking for a candidate with a strong technical background in AI, solid programming skills, and a strong methodological approach to developing, training and evaluating AI models. Requirements are:
+MSc degree in Computer Science, AI, or a related field
+At least 2 years of demonstrable programming experience in AI or scientific programming
+Strong methodological knowledge and understanding of scientific methods, and model evaluation
+Able to work independently and carry out assignments from start to finish
+Experience training AI models from scratch with reproducible, well-documented code. A GitHub portfolio is very welcome
+Experience with natural language processing is appreciated, but not required.
+Enthusiasm for applying data science and AI in the biomedical field is a plus.
+Dit bieden we jou
+A salary between € 3.897.- and € 5.341,- gross per month (salary scale 9), based on full-time employment (36 hours).
+Year-end bonus of 8.3% and holiday allowance of 8%.
+Pension insurance with ABP. We take care of approximately 70% of the monthly contribution.
+100% public transport reimbursement. Are you coming on foot, by bike or by car? You will then receive a reimbursement of € 0.18 per km (by car up to a max. of 40 km one way).
+Possibilities to develop yourself personally and professionally.
+The option to select additional employment benefits in exchange for gross salary, such as purchasing a bicycle and memberships.
+Volledige vacaturetekst bekijken
+UMC Utrecht
+Connecten
+Het UMC Utrecht wil bijdragen aan een gezond leven en een gezonde maatschappij, ook voor de generaties na ons. Daarvoor is veel kennis nodig. Als academisch ziekenhuis doen we wetenschappelijk onderzoek naar verschillende ziekten en de werking van onze genen.
+Deze bedrijfspagina is automatisch gegenereerd en bevat daarom nog weinig informatie. Je vindt meer informatie over ‘bedrijfsnaam’ op hun website: ‘’Carrierewebsite’’
+Zorg & Welzijn
+Utrecht
+10 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior Fellow - Scientific AI Clinical Biostatistician
+McKinsey & Company
+Amsterdam, NL
+Scientific Trainee positions - JRC
+WerkenbijdeEU
+Petten, NL

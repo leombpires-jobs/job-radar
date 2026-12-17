@@ -1,0 +1,141 @@
+Alle foto’s bekijken
+Rabobank
+Financieel & Banken
+43.000 werknemers
+Solution Architect Identity & Access Management
+Baan
+•
+Utrecht, NL
+Geplaatst 16 dec. 2026
+Vacature delen
+Werkervaring
+2 tot 5 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 5.994 - € 8.563 per maand
+Opleidingsniveau
+HBO of WO
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+How would you design secure identity and access solutions for people, applications, machines and autonomous AI agents?
+Summary
+As a Solution Architect Identity & Access Management at Rabobank, you will work within Area IAM Foundation, part of Tribe IAM. You will design secure, scalable and maintainable solutions for identity management, authentication and authorisation.
+You will translate business, security and technology requirements into practical designs that engineering teams can implement and operate.
+Depending on priorities and your expertise, you may contribute to IAM Domain Orchestration, Real-Time Access Management (RTAM/x-BAC) or IAM for Agentic AI.
+Fulltime
+This is what we offer you
+Salary: Gross monthly salary between EUR 5,994 and EUR 8,563 (scale 10) for a 36-hour work week.
+Extras: a thirteenth month, 8% holiday allowance, and a 10% Employee Benefit Budget.
+Development budget: EUR 1,400 development budget per year for your growth and development.
+Hybrid working: a balance between home and office work (possible for most roles).
+Pension: decide for yourself the amount of your personal contribution.
+At a glance
+Design reusable IAM capabilities for applications, machines and people.
+Work with engineers, Product Owners, Tech Leads and architects to turn requirements into working solutions.
+Contribute to automated IAM processes, real-time access decisions and identity solutions for autonomous AI agents.
+This is a 36-hour position in salary scale 10, with hybrid working and Croeselaan 18, Utrecht as the office location.
+What will you do as a Solution Architect Identity & Access Management?
+As a Solution Architect Identity & Access Management, you work at the intersection of architecture, cybersecurity and engineering.
+You design solutions that help Rabobank manage digital identities and access rights securely, including in environments where applications, machines and AI agents interact.
+Your main responsibilities include:
+Design secure IAM solutions. Translate business, security and technology requirements into technical and functional designs covering identity, authentication, authorisation, APIs, workflows and policy-based access control.
+Turn architecture into working technology. Collaborate with engineers, Product Owners and Tech Leads to develop solutions that are secure, scalable, maintainable and practical to operate.
+Develop reusable architecture patterns. Design solutions for system integration, APIs, event-driven architectures, security, observability, error handling and resilience.
+Support the development of modern IAM capabilities. Depending on your assignment, contribute to automated IAM processes, real-time and context-aware access decisions, or identity and authorisation solutions for autonomous AI agents.
+Improve architectural consistency and implementation. Identify dependencies, architectural risks, deviations and technical debt. Work with other Solution Architects and Area or Tribe Architects to resolve cross-team dependencies and improve architecture standards.
+Your work may involve three areas of development:
+IAM Domain Orchestration
+Design automated IAM processes that connect different IAM capabilities into coherent workflows.
+Current initiatives include Application Onboarding and Authorization Design, using reusable services, APIs and BPMN-based process orchestration.
+Real-Time Access Management (RTAM/x-BAC)
+Design real-time, policy-based authorisation solutions.
+These solutions use information about identities, resources, requested actions and their context to support access decisions.
+IAM for Agentic AI
+Explore and design identity and authorisation capabilities for increasingly autonomous AI agents.
+Relevant challenges include agent identity, delegated authority, dynamic authorisation, agent-to-agent trust, runtime controls and auditability.
+The focus is on ensuring that an AI agent's authority remains governed while it operates.
+Skills, tools and areas of expertise
+Depending on your assignment, you may work with the following technologies, standards and architectural approaches:
+Authentication and authorisation: Apply OAuth 2.0, OpenID Connect, tokens, claims and policy-based authorisation to design secure access solutions.
+Integration architecture: Design solutions using REST APIs, events, service-oriented architectures, microservices and distributed systems.
+Process orchestration: Use BPMN 2.0, Camunda, APIs and reusable IAM services to support automated identity and access management processes.
+Real-time access management: Apply context-aware and attribute-based access control concepts, including x-BAC, to support real-time authorisation decisions.
+Engineering and operational architecture: Design solutions that account for cloud-native services, CI/CD, observability, resilience, security and lifecycle management.
+Your exact technology landscape will depend on the IAM capabilities and initiatives you contribute to.
+Together we achieve more than alone
+We are curious about what you will bring to our team IAM Foundation.
+Within Area IAM Foundation, part of Tribe IAM, we develop foundational Identity & Access Management capabilities used across Rabobank.
+You will work with engineers, Product Owners, Tech Leads and architects on security and technology challenges.
+The team develops solutions that help Rabobank manage identities and access rights across applications, systems and digital services.
+Your assignment may evolve as priorities change, giving you opportunities to contribute to different IAM capabilities and technologies.
+What do you bring?
+You combine knowledge of solution architecture, software engineering and security with the ability to turn complex requirements into practical technical solutions.
+Must-haves
+Bachelor’s or Master’s level thinking and working capability, for example in Computer Science, Information Technology, Cybersecurity or a related field.
+Several years of experience in software engineering, solution architecture or technical design within a complex IT environment.
+Understanding of modern integration architecture, including REST APIs, events, service-oriented or microservice architectures and distributed systems.
+Knowledge of authentication and authorisation, including concepts and standards such as OAuth 2.0, OpenID Connect, tokens, claims and policy-based authorisation.
+Understanding of security principles, including least privilege and Zero Trust.
+Ability to translate functional, non-functional and security requirements into technical solutions that engineering teams can implement.
+Understanding of DevOps engineering practices, including CI/CD, observability, resilience and lifecycle management.
+Ability to explain complex technical decisions and trade-offs clearly to technical and non-technical stakeholders.
+Ability to combine architectural thinking with practical engineering considerations, ensuring that solutions are secure, maintainable and suitable for implementation and operation.
+Nice-to-haves
+Experience with Identity & Access Management (IAM), including relevant identity, authentication or authorisation technologies.
+You do not need experience with every technology mentioned in this vacancy. Strong architecture fundamentals and the ability to develop expertise in new IAM technologies are important for this role.
+A reliability assessment is part of the procedure.
+Volledige vacaturetekst bekijken
+Rabobank
+Connecten
+Rabobank is a cooperative bank with a mission. Our goal is to help our customers achieve their goals. As an international financial institution, we contribute to the well-being and welfare of millions of people. In the Netherlands we serve retail and corporate clients. Internationally we focus on the food and agri sector. We have been facing societal challenges head on for more than 125 years and are dedicated to creating a future-proof society.
+Financieel & Banken
+Utrecht
+Actief in 35 landen
+43.000 medewerkers
+50% mannen - 50% vrouwen
+Gemiddeld 31 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Identity & Access Management Engineer
+PwC
+Amsterdam, NL
+IAM Consultant (Identity & Access Management)
+BOEM Cybersecurity
+Rotterdam, NL
+Senior Identity & Access Management Consultant
+Capgemini
+Utrecht, NL
+Join our Identity Access Management (IAM) team: we are hiring for Auth0/Omada/One Identity Specialists
+parsionate
+Amsterdam, NL
+Join our Identity Access Management (IAM) team: we are hiring for Auth0/Omada/One Identity Specialists
+Accenture
+Amsterdam, NL
+Senior Product Manager - Identity & Access Management (IAM)
+Wolters Kluwer
+Alphen aan den Rijn, NL
+Solution Architect CSO
+NS
+Utrecht, NL
+Solution Architect
+LINKIT
+Utrecht, NL
+Solution Architect Dynatrace
+Conclusion
+Nieuwegein, NL
+Solution Architect
+ilionx
+Utrecht, NL
+Solution Architect
+Dura Vermeer
+Rotterdam, NL
+Solution Architect
+Happy Horizon
+Den Haag, NL
