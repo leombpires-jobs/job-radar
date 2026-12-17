@@ -1,0 +1,91 @@
+Elastic
+ICT
+5.000 werknemers
+Principal Infrastructure Architect, Curriculum (Platform Engineering)
+Baan
+•
+Op afstand
+Geplaatst 17 dec. 2026
+Vacature delen
+Werkervaring
+8 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.
+Principal Infrastructure Architect, Curriculum (Platform Engineering)
+Distributed locations: Italy, Spain, Germany, The Netherlands, United Kingdom, and France.
+What is The Role:
+Elastic's Curriculum Engineering Infrastructure team builds and operates the platform behind our training, hands-on workshops, and certification program. That includes the cloud infrastructure, CI/CD, lab environments, certification systems, and observability that content teams, instructors, and field teams depend on.
+As a Principal Infrastructure Architect, you set technical direction across that platform, define the standards other engineers follow, and drive the architectural decisions that shape how it evolves. You stay hands-on. You write code, prototype solutions, and lead the highest-complexity work, and you raise the output of the whole team through your designs, reviews, and guidance.
+What You Will Be Doing:
+You will shape how the platform is designed, built, and run, and work closely with the engineers, content teams, and leaders who depend on it.
+Technical direction. You will define and maintain standards for infrastructure as code, CI/CD pipeline structure, image builds, observability, and security. You will guide architectural design for significant platform changes, from concept through implementation. You will also help shape decisions that span platform areas, such as secrets management, identity and access, and monitoring.
+Delivery. You will take responsibility for the most complex and highest-risk work, support other engineers on novel problems, and manage significant projects end to end, including workstreams, sequencing, dependencies, and capacity. You will coordinate with partner teams on agreed dates and deliverables. You will lead technical triage and planning for the team, and document decisions and follow-through so work continues between cycles.
+Quality and enablement. You will set engineering quality standards for code review, testing, documentation, and security controls, and build onboarding materials that help engineers ramp on complex systems without your direct involvement.
+You will also:
+Advise content and instructional design teams on platform capabilities and technical feasibility
+Advise senior stakeholders on platform capacity, build-versus-buy tradeoffs, and vendor evaluation
+Identify technical debt and platform risks early, and build a prioritized roadmap to address them
+Mentor Architects and Engineers, conduct technical interviews, and contribute to hiring decisions
+What You Bring:
+8+ years of engineering experience with increasing scope and ownership, including 2+ years in a technical lead or architecture role
+Deep expertise in cloud infrastructure (GCP or AWS) and Infrastructure as Code (Terraform)
+Solid CI/CD design experience, including architecting GitHub Actions workflows or equivalent systems at scale
+Experience with secrets management systems (Vault, cloud-native KMS, or similar)
+Proficiency in Python and/or Go for automation and platform tooling
+A track record of using AI tools to accelerate development and debugging while owning the final outcome
+A record of setting technical direction and guiding adoption across a team
+Clear communication with technical and non-technical audiences, and skill at negotiating technical requirements
+Bonus Points:
+Experience with identity and access management (IAM, workload identity federation, OIDC)
+Operational experience with Elasticsearch (cluster management, ingest pipelines)
+Experience in education platform, SaaS platform, or developer tooling infrastructure
+Additional Information - We Take Care of Our People:
+We strive to have parity of benefits across regions, and while regulations differ from place to place, we believe taking care of our people is the right thing to do.
+Competitive pay based on the work you do here and not your previous salary
+Health coverage for you and your family in many locations
+Ability to craft your calendar with flexible locations and schedules for many roles
+Generous number of vacation days each year
+Increase your impact - We match up to $2000 (or local currency equivalent) for financial donations and service
+Up to 40 hours each year to use toward volunteer projects you love
+Embracing parenthood with a minimum of 16 weeks of parental leave
+The typical starting salary range for this role in Paris, France:
+France — Premium: EUR 93,700–148,200
+Compensation for this role is in the form of base salary. This role does not have a variable compensation component.
+At Elastic, our compensation philosophy aims to provide fair, competitive and transparent remuneration. Salary ranges are established based on a combination of external market benchmarks, internal pay equity considerations, and the responsibilities and complexity associated with each role. This approach helps ensure consistency across comparable roles while remaining competitive within the relevant labour markets.
+The final compensation offered within the applicable range will be determined based on several objective factors, including relevant professional experience, level of skills and expertise, alignment with the role requirements, and the overall scope and complexity of the position.
+The typical starting salary range for this role is:
+France — Standard: EUR 78,100–123,500
+Germany: EUR 90,700–143,400
+Italy: EUR 80,400–127,200
+Netherlands: EUR 87,300–138,100
+Spain: EUR 77,900–123,300
+Elasticsearch develops and distributes technology and information that is subject to U.S. and other countries’ export controls and licensing requirements for individuals who are located in or are nationals of the following sanctioned countries and regions: Belarus, Cuba, Iran, North Korea, Syria, or Russia, including the Ukrainian territories annexed by Russia (The Crimea region of Ukraine, The Donetsk People's Republic (DNR), The Luhansk People's Republic (LNR), Kherson or Zaporizhzhia). If you are located in or are a national of one of the listed countries or regions, an export license may be required as a condition of your employment in this role.
+Volledige vacaturetekst bekijken
+Elastic
+Connecten
+Elastic (NYSE: ESTC) is a search company with a simple goal: to solve the world's data problems with products that delight and inspire. As the creators of the Elastic Stack, we help thousands of organizations including Cisco, eBay, Goldman Sachs, Microsoft, The Mayo Clinic, NASA, The New York Times, Wikipedia, Verizon, and many more use Elastic to power mission-critical systems.
+ICT
+Amsterdam
+5.000 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Principal Data Architect
+Sogeti
+Utrecht, NL
+Principal Data Architect
+Capgemini
+Utrecht, NL
+Curriculum Lead (Learning and Development)
+KPMG
+Amstelveen, NL
