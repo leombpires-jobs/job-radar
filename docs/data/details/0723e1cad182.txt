@@ -1,0 +1,116 @@
+Alle foto’s bekijken
+ASML
+Engineering
+42.000 werknemers
+Computer Systems Storage software engineer
+Baan
+•
+Eindhoven, NL
+Geplaatst 17 dec. 2026
+Vacature delen
+Werkervaring
+4 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Introduction to the job
+As a Computer Systems Storage software engineer, you will play a key role in Software Infrastructure and Computer Systems (SICS), the department that provides the software and hardware platform for ASML’s lithography systems. Using your expertise in Linux, NetApp NAS storage, Python and Ansible, you will contribute to reliable, secure and maintainable computer and storage platforms that support multiple ASML product lines and long product lifecycles.
+In this role, you will work closely with software engineers, technical leads, architects and other engineering stakeholders to help solve complex infrastructure challenges and deliver high-quality solutions. This position offers the opportunity to make a direct impact on the availability, performance, security and maintainability of ASML’s computer and storage platforms while working in a highly collaborative and innovative environment.
+If you are motivated by complex Linux environments, enterprise storage, infrastructure automation, technical ownership and problem solving, this role offers an opportunity to contribute to technologies that make a meaningful difference.
+Location: Eindhoven, Netherlands
+Team: Design Engineering and Architecture
+Work experience: 4-9 years, 10-15 years
+Educational background: Computer Science
+Technical field: Software
+Travel: No
+Programming languages: Python
+Workplace type: Hybrid
+Fulltime/parttime: Full time
+Role and Responsibilities
+In this role, you will be responsible for developing, integrating, automating and maintaining Lithography NAS storage capabilities. You will collaborate with software engineers, technical leads, architects and other stakeholders to achieve reliable and maintainable infrastructure solutions.
+You will work on Linux-based computer systems, NetApp NAS storage and infrastructure automation, contributing to improved reliability, availability, serviceability and lifecycle management.
+As a Storage software Engineer, you will:
+Design, implement, integrate and maintain NetApp NAS storage solutions.
+Configure, integrate and maintain NetApp storage environments and NFS and SMB/CIFS services across Linux and heterogeneous computing environments.
+Analyze and troubleshoot complex issues involving Linux, storage, networking, capacity, performance and availability.
+Develop infrastructure automation using Python and Ansible for installation, configuration, validation, monitoring, maintenance and upgrades.
+Develop and maintain reusable Ansible playbooks, roles and Python tooling to enable consistent, repeatable and version-controlled system configuration.
+Integrate third-party software and infrastructure components while applying security-by-design principles, system hardening and access controls.
+Collaborate with software engineers, technical leads and architects to translate requirements into scalable, maintainable solutions and document the resulting technical designs.
+Education and Experience
+Bachelor’s or Master’s degree in Computer Science, Software Engineering, Information Technology, Embedded Systems or a related technical field.
+Minimum 4 years of relevant experience in a complex, high-tech engineering or enterprise infrastructure environment.
+Hands-on experience with enterprise NAS storage solutions, preferably NetApp, including administration, configuration, integration, monitoring and troubleshooting.
+Experience with NAS protocols such as NFS and SMB/CIFS and with troubleshooting across storage, Linux, networking and application layers.
+Strong hands-on experience with Python and Ansible, including scripts, tooling, playbooks, roles and configuration management.
+Experience integrating third-party components and working with source-control and continuous-delivery tooling such as Git, Artifactory, Jenkins and Jira;
+Skills
+Working at the forefront of innovation means continuously solving new challenges while collaborating with colleagues across disciplines. Success in this role requires a combination of technical expertise, problem-solving capabilities, collaboration, and a willingness to continuously learn and improve.
+To thrive in this role, you are expected to demonstrate the following skills:
+Strong knowledge of enterprise NAS and file-storage solutions, preferably NetApp ONTAP, combined with solid experience in NFS, SMB/CIFS, TCP/IP, DNS, authentication services, and Linux environments.
+Strong hands-on experience developing infrastructure and system automation using Python and Ansible.
+Ability to design, integrate, troubleshoot and maintain Linux and enterprise storage solutions.
+Ability to diagnose complex storage availability, connectivity, capacity, configuration and performance issues.
+Experience converting manual infrastructure activities into reliable, repeatable and version-controlled automation.
+Experience managing interfaces between software engineers, technical leads, architects and other stakeholders, combined with technical ownership, structured problem solving and effective communication.
+Other information
+We are recruiting for multiple positions.
+This position requires access to controlled technology, as defined in the United States Export Administration Regulations (15 C.F.R. § 730, et seq.). Qualified candidates must be legally authorized to access such controlled technology prior to beginning work. Business demands may require ASML to proceed with candidates who are immediately eligible to access controlled technology.
+Volledige vacaturetekst bekijken
+ASML
+Connecten
+We're moving technology forward
+In fact, we’re probably a part of the electronic device you’re using right now. Our lithography technology is fundamental to mass producing semiconductor chips. With it, the world’s top chipmakers are creating microchips that are more powerful, faster and energy efficient.
+Engineering
+Veldhoven
+Actief in 16 landen
+42.000 medewerkers
+70% mannen - 30% vrouwen
+Gemiddeld 38 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Software Engineer Maritime Signature Systems
+TNO
+Den Haag, NL
+C++ Software Engineer
+Royal IHC
+Kinderdijk, NL
+Software engineer unmanned systems
+Demcon
+Enschede, NL
+Systems Engineer
+ProcessMinded
+Gorinchem, NL
+Systems Engineer
+OCI Global
+Sittard, NL
+Systems engineer
+Iv
+Papendrecht, NL
+Software engineer
+AFAS
+Leusden, NL
+Senior Software Engineer, Autonomous Freight Systems
+Flexport
+San Francisco, US
+Software Engineer Storage
+ChipSoft
+Amsterdam, NL
+Systems engineer
+Witteveen+Bos
+Amsterdam, NL
+Software Engineer
+CGI
+Rotterdam, NL
+software engineer
+TCPM Ingenieurs & Adviseurs
+Apeldoorn, NL

@@ -1,0 +1,107 @@
+Naar overzicht
+Senior Platform Engineer
+Nationaal Cyber Security Centrum
+Den Haag
+- route
+Universitair Master, Hbo bachelor
+36 uur
+Schaal 12 / €4.818 - €7.094 (bruto)
+Documentatie en Informatievoorziening, ICT, Juridisch, Orde / vrede / veiligheid
+Solliciteren
+Bewaar vacature: Senior Platform Engineer
+Print
+Kenmerk: 84581, Plaatsingsdatum: 17 december 2026
+Solliciteer voor 3 januari 2027
+Senior Platform Engineer
+Nationaal Cyber Security Centrum
+Bewaar vacature: Senior Platform Engineer
+Solliciteren
+voor 3 januari 2027
+Op deze pagina:
+Dit ga je doen
+Dit krijg je
+Dit bieden we nog meer
+Dit vragen wij
+Hier kom je te werken
+Bijzonderheden
+Over de functiegroep
+Stel gerust je vraag
+Dit ga je doen
+Binnen het platformteam staan we aan de vooravond van een grote doorontwikkeling. Als senior platform engineer neem je je collega’s mee in de nieuwste technieken, zorg je dat je samen de juiste keuzes maakt en waarborg je dat het technische platform en onderliggende infrastructuur op het juiste kwaliteitsniveau worden geïmplementeerd. Tegelijkertijd onderhoud je het bestaande platform (“verbouwen terwijl de winkel open is”).
+Met je DevOps-team zorg je voor de vereiste continuïteit en doorontwikkeling richting onze voornamelijk interne klanten, waarmee je een onmisbare schakel vormt in de 24/7 kritieke dienstverlening van het NCSC. Concreet levert jouw team het platform, inclusief ondersteuning, kennis en tools, waarop andere DevOps-teams hun producten kunnen ontwikkelen. Uiteraard wordt hierbij een Agile-werkwijze toegepast. Ook werk je regelmatig samen met externe partners en leveranciers.
+Als senior zul je nauw betrokken worden bij het ontwerpen en implementeren van kritieke infrastructuur. Monitoring, security en betrouwbaarheid zijn daarbij essentieel. Hierbij maak je gebruik van de nieuwste tools en mogelijkheden binnen het landschap en ben je op de hoogte van veelgebruikte technieken en best practices. Daarnaast werk je zoveel mogelijk op basis van automation en integraties binnen de CI/CD omgeving. Naast continue aandacht voor je persoonlijke ontwikkeling, neem je ook proactief je collega’s mee in onze producten en nieuwe innovaties, bijvoorbeeld tijdens demo’s en techtalks voor de rest van de organisatie.
+Een greep uit jouw werkzaamheden:
+Je beheert en ontwikkelt een platform op basis van Tanzu, Kubernetes, Ansible en Terraform. Hierbij maak je gebruik van een CI/CD-omgeving.
+Meerdere dagen per week ben je met je collega’s bezig met ontwikkelprojecten om het platform te verbeteren. In 2027 komt hier een significante vernieuwingsopgave bij.
+Je draait mee in de roulerende DailyOps-dienst, waarin je die dag eerste aanspreekpunt bent bij tweede- en derdelijns werkzaamheden, waaronder klantvragen, change requests en incidenten.
+Je neemt deel aan de dagelijkse standup en de andere bekende wekelijkse scrum-rituelen. Als senior ben je daarnaast ook vaak bezig met demo’s en andere kennisdelingsactiviteiten.
+Omdat het platform kritiek is voor de 24/7 dienstverlening van het NCSC, maakt een piketdienst (consignatiedienst) onderdeel uit van je taken.
+Omdat we intern in het Nederlands communiceren en documenteren, maar ook met Engelstalige partners communiceren, is het belangrijk dat je de Nederlandse en Engelse taal beheerst in woord en geschrift. Het NCSC is een crisisorganisatie. In geval van een opschaling kunnen alle medewerkers gevraagd worden om overige voorkomende werkzaamheden binnen hun bereik op te pakken. Als collega ben je daarnaast servicegericht en flexibel. Je handelt proactief, haakt de juiste partners en stakeholders aan en je weet je staande te houden in politiek-bestuurlijke omgevingen.
+Dit krijg je
+Schaal 12
+€4.818 - €7.094 (bruto)
+Arbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd
+12 maanden
+36 uur
+Het salaris is gebaseerd op een werkweek van 36 uur.
+Dit bieden we nog meer
+Naast het salaris ontvang je een individueel keuzebudget (IKB). Het IKB bestaat uit geld (16,5% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorwaarden zelf samenstellen. Je kunt er bijvoorbeeld voor kiezen om een deel van je maandinkomen te laten uitbetalen wanneer jij dat wenst. Ook kun je dit budget omzetten in verlof en andersom of besteden aan fiscaalvriendelijke doelen. De Rijksoverheid hecht sterk aan persoonlijke groei en loopbaanontwikkeling en biedt daarvoor tal van mogelijkheden. Tot de secundaire arbeidsvoorwaarden behoren onder meer verschillende studiefaciliteiten, bedrijfsfitness, volledige vergoeding van je ov-reiskosten woon-werkverkeer en gedeeltelijk betaald ouderschapsverlof.
+Dit vragen wij
+Je communiceert helder, waarbij je je ideeën en standpunten kunt presenteren en beargumenteren. Je werkt Agile/DevOps en weet teams mee te nemen in technologische vernieuwing en standaardisatie. Je bent bekend met security best practices en werken volgens security-by-design principes.
+Verder beschik je over:
+hbo/wo-werk- en -denkniveau of vergelijkbare ervaring;
+ruime aantoonbare werkervaring als platform engineer in grote en/of complexe omgevingen, inclusief ruime ervaring met containerisatie, Infrastructure as Code, automation en CI/CD;
+ervaring met containerplatformen zoals Kubernetes/Tanzu, bij voorkeur binnen hybride omgevingen met zowel cloud als on-premise componenten.
+Kennis en ervaring met…
+infrastructure-as-code tools, zoals Terraform en Ansible;
+scripting, zoals Bash, Python en PowerShell;
+GitOps en CI/CD pipelines, zoals GitLab CI en ArgoCD.
+Hier kom je te werken
+Over Nationaal Cyber Security Centrum
+Het NCSC werkt aan een digitaal veilig Nederland. Door het tempo waarin het cybersecuritydomein zich ontwikkelt en de rol van het NCSC daarin, ligt er een flinke uitdaging voor de toekomst. Het is voor ons als hét kennisinstituut van cybersecurity in Nederland essentieel dat wij Nederland van kwalitatief hoogwaardige en actuele informatie voorzien, in crisistijd en daarbuiten. Deze kennis en kunde halen wij mede uit en delen wij ook weer met ons netwerk (overheden, bedrijfsleven en andere nationale en internationale partners). Op deze wijze proberen we tijdig in te springen op nieuw ontdekte kwetsbaarheden, aanvalscampagnes en ernstige ICT-verstoringen om deze te voorkomen en op te lossen. Als het toch misgaat beperken we op deze manier de impact.
+Bijzonderheden
+Het Nationaal Cyber Security Centrum (NCSC) is een groeiende organisatie in transitie met uiteenlopende vraagstukken waarbij flexibiliteit gewenst is om ook in de toekomst wendbaar te blijven tegen cyberdreigingen. Interesse? Graag ontvangen wij jouw cv en motivatie als word- of pdf-bestand via onderstaande sollicitatiebutton. Werken bij een crisisorganisatie vraagt om flexibiliteit van onze medewerkers. Via een piket- en-of bereikbaarheid dienst (bepaalde functie) kan er in het geval van acute dreigingen en incidenten, ook buiten kantooruren een beroep op je worden gedaan. Als we goede sollicitaties binnenkrijgen kan het zijn dat we de sluitingstermijn niet afwachten. Heb je interesse, reageer dan snel!
+Wat mag je van ons verwachten? Wanneer we een match zien nemen we contact met je op om een eerste sollicitatiegesprek in te plannen. De sollicitatieprocedure bestaat uit twee sollicitatiegesprekken gevolgd door een arbeidsvoorwaardengesprek. Een casus, opdracht, assessment en/of vaardigheidstest kan deel uitmaken van het sollicitatieproces, net als het opvragen van referenties en het inzetten van een (online) screening.
+De eerste sollicitatiegesprekken vinden plaats in week 48.
+Het toetsen van de integriteit van onze nieuwe collega’s is voor het Nationaal Cyber Security Centrum van groot belang. Om die reden maakt een veiligheidsonderzoek op niveau A of B deel uit van het sollicitatieproces. Dit onderzoek wordt uitgevoerd door de Algemene Inlichtingen- en Veiligheidsdienst en neemt doorgaans acht weken in beslag. Meer informatie over het onderzoek vind je op https://www.aivd.nl/onderwerpen/veiligheidsonderzoek. Jouw werklocatie zal thuis en op kantoor zijn. Meer informatie hierover kun je terugvinden op CAO Rijk.
+Over de functiegroep Expert Iv
+Door het Functiegebouw Rijk worden medewerkers en leidinggevenden geholpen bij het maken van resultaat- en ontwikkelafspraken in functioneringsgesprekken en krijgt men inzicht in de loopbaanmogelijkheden binnen de Rijksoverheid.
+Meer informatie op Functiegebouw Rijksoverheid
+Stel gerust je vraag
+Meer informatie over deze vacature
+Team Recruitment
+recruitment.ncsc@minjenv.nl
+Meer informatie over de sollicitatieprocedure
+Team Recruitment
+recruitment.ncsc@minjenv.nl
+Solliciteren
+Nationaal Cyber Security Centrum nodigt je uit op hun site te solliciteren. Via onderstaande knop verlaat je deze site en ga je direct naar het sollicitatieformulier. Het Rijk hecht waarde aan een diverse en inclusieve organisatie. Werken in divers samengestelde teams maakt ons effectiever, innovatiever en het werk leuker. Eenieder wordt daarom uitgenodigd te solliciteren.
+Solliciteren op externe site
+Relevante vacatures
+Senior Infra Engineer
+Nationaal Cyber Security Centrum
+Den Haag
+Wo
+Hbo
+36 uur
+Schaal 12
+€4.818 - €7.094 (bruto)
+Bekijk de vacature
+Data Platform Engineer
+Nationaal Cyber Security Centrum
+Den Haag
+Wo
+Hbo
+32 - 36 uur
+Schaal 11, Schaal 12
+€4.132 - €7.094 (bruto)
+Bekijk de vacature
+Senior Bestuursadviseur
+Nationaal Cyber Security Centrum
+Den Haag
+Wo
+32 - 36 uur
+Schaal 12
+€4.818 - €7.094 (bruto)
+Bekijk de vacature
+Scroll naar de top van de pagina
