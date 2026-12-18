@@ -1,0 +1,113 @@
+Naar overzicht
+Data Platform Engineer
+Nationaal Cyber Security Centrum
+Den Haag
+- route
+Universitair Master, Hbo bachelor
+32 - 36 uur
+Schaal 11, Schaal 12 / €4.132 - €7.094 (bruto)
+Documentatie en Informatievoorziening, ICT, Sociaal / maatschappelijk / welzijn, Orde / vrede / veiligheid
+Solliciteren
+Bewaar vacature: Data Platform Engineer
+Print
+Kenmerk: 85363, Plaatsingsdatum: 17 december 2026
+Solliciteer voor 17 januari 2027
+Data Platform Engineer
+Nationaal Cyber Security Centrum
+Bewaar vacature: Data Platform Engineer
+Solliciteren
+voor 17 januari 2027
+Op deze pagina:
+Dit ga je doen
+Dit krijg je
+Dit bieden we nog meer
+Dit vragen wij
+Hier kom je te werken
+Bijzonderheden
+Over de functiegroep
+Stel gerust je vraag
+Dit ga je doen
+Het NCSC is een sterk datagedreven organisatie: wij verzamelen, analyseren, onderzoeken, verrijken en verspreiden data en informatie. Informatie en dataverwerking vormen daarmee de kern van onze activiteiten. De waarde en kwaliteit van onze producten en diensten hangen direct samen met de toegankelijkheid en kwaliteit van data. De manier waarop wij data verwerken en omzetten bepaalt de kwaliteit van het handelingsperspectief dat wij onze doelgroeporganisaties en partners kunnen bieden.
+Het Dataplatform team binnen het NCSC speelt hierin een cruciale rol. Het team is verantwoordelijk voor het ontwikkelen van het dataplatform en is een belangrijk fundament voor het datagedreven werken binnen het NCSC.
+Data Platform Engineer
+Als data platform engineer werk je op het snijvlak van data en DevOps en speel je een cruciale rol in het beheer en de doorontwikkeling van ons dataplatform. We verzamelen en verwerken grote hoeveelheden databronnen volledig geautomatiseerd, met behulp van tools zoals Dagster, dbt, Apache Pulsar en ClickHouse. Jouw expertise in Python en SQL helpt ons om deze processen soepel en efficiënt te laten verlopen.
+Ons platform draait volledig op cloud-native technologieën, die we zelf beheren met onder andere Kubernetes en Docker. Of het dataplatform nu in de cloud of on-premise draait, zou voor jou niet uit moeten maken – jij voelt je comfortabel in beide omgevingen en weet hoe je systemen stabiel, schaalbaar en beschikbaar houdt.
+Een greep uit jouw werkzaamheden:
+Je denkt mee over samenwerkingen en oplossingen met andere productteams. Denk hierbij aan het aansluiten van een ander product op het dataplatform om cyberdreigingsinformatie uit te wisselen en het mogelijk te maken dat data in real-time verrijkt en geanalyseerd wordt.
+Onderzoeken hoe AI kan bijdragen aan de verdere ontwikkeling en het gebruik van het dataplatform. Enerzijds zet je AI-tooling in om ontwikkel- en beheertaken efficiënter uit te voeren. Anderzijds denk je mee over AI-toepassingen waarmee onze gebruikers het platform beter kunnen benutten.
+Een datamodel in ons dbt-project leidt tot een enorme resource consumption, waardoor een Dagster job faalt. Je duikt in onze monitoring- en loggingstack en probeert te lokaliseren wat er aan de hand is. Samen met de Data Scientist of Engineer die de query heeft geschreven probeer je tot een oplossing te komen.
+Je komt in een team dat gezamenlijk verantwoordelijk is voor het stabiel houden, optimaliseren en uitbreiden van het dataplatform. Als data platform engineer werk je nauw samen met verschillende teams binnen de organisatie die data uit het platform gebruiken, of juist data in ons platform willen krijgen. Je ondersteunt hen bij het ontsluiten, verwerken en benutten van data, zodat zij daar uit waardevolle inzichten kunnen verkrijgen. Hierbij zijn we altijd op zoek naar manieren om datagedreven werken binnen de organisatie te verbeteren. Daarom ontwikkelen we onder meer een integratieplatform, waarmee applicaties efficiënter kunnen worden gekoppeld en data op een gestandaardiseerde manier kan worden uitgewisseld. Daarnaast bereiden we het dataplatform voor op de verantwoorde inzet van AI, zowel in onze eigen werkwijze als in de dienstverlening aan onze gebruikers. Zo dragen we bij aan kwalitatief hoogwaardige en toegankelijke data, die bepalend zijn voor de impact die het NCSC kan maken. Jouw werk is daarmee essentieel voor het bieden van betrouwbare en bruikbare dataoplossingen.
+Dit krijg je
+Schaal 11, Schaal 12
+€4.132 - €7.094 (bruto)
+Arbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd
+12 maanden
+32 - 36 uur
+Het salaris is gebaseerd op een werkweek van 36 uur.
+Dit bieden we nog meer
+Naast het salaris ontvang je een individueel keuzebudget (IKB). Het IKB bestaat uit geld (16,5% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorwaarden zelf samenstellen. Je kunt er bijvoorbeeld voor kiezen om een deel van je maandinkomen te laten uitbetalen wanneer jij dat wenst. Ook kun je dit budget omzetten in verlof en andersom of besteden aan fiscaalvriendelijke doelen. De Rijksoverheid hecht sterk aan persoonlijke groei en loopbaanontwikkeling en biedt daarvoor tal van mogelijkheden. Tot de secundaire arbeidsvoorwaarden behoren onder meer verschillende studiefaciliteiten, bedrijfsfitness, volledige vergoeding van je ov-reiskosten woon-werkverkeer en gedeeltelijk betaald ouderschapsverlof.
+Dit vragen wij
+Jij bent gedreven om jouw bijdrage te leveren aan de digitale veiligheid van Nederland. Je denkt graag op een creatieve wijze na over nieuwe kansen en oplossingen. Verder ben je in staat om het overzicht van het dataplatform te (be)houden en ziet waar kansen liggen op basis van ontwikkelingen binnen het tech-landschap. Keuzes hierin kan je technisch onderbouwen om zodoende samen met jouw team tot beslissingen te komen.
+Verder beschik je over:
+Hbo/wo- werk- en -denkniveau in Informatica, data-engineering of een verwant veld;
+Aantoonbare ervaring met Python en SQL;
+Sterke probleemoplossende vaardigheden en aandacht voor detail;
+Uitstekende beheersing van de Nederlandse en Engelse taal, zowel in woord en geschrift;
+Kennis rondom de inzet van AI-tooling binnen softwareontwikkeling of dataplatformen is van harte welkom.
+Bekend met het ontwikkelen en onderhouden van…
+DevOps-werkwijzen en development-ecosystemen, waaronder CI/CD-tooling en Git;
+Datamodellen en tooling voor datamodellering (bijvoorbeeld dbt, SQLMesh);
+Kubernetes- en Infrastructure as Code (IaC)-ecosystemen (Kubernetes, Docker, Terraform en Helm);
+Gedistribueerde data- en compute-systemen (bijvoorbeeld ClickHouse, Trino, Druid);
+Real-time- en batch-datapipelines (Kafka, Pulsar, Airflow).
+Ben je enthousiast over deze functie maar je twijfelt of je aan alle eisen voldoet? We moedigen je aan om toch te solliciteren!
+Hier kom je te werken
+Over Nationaal Cyber Security Centrum
+Het NCSC werkt aan een digitaal veilig Nederland. Door het tempo waarin het cybersecuritydomein zich ontwikkelt en de rol van het NCSC daarin, ligt er een flinke uitdaging voor de toekomst. Het is voor ons als hét kennisinstituut van cybersecurity in Nederland essentieel dat wij Nederland van kwalitatief hoogwaardige en actuele informatie voorzien, in crisistijd en daarbuiten. Deze kennis en kunde halen wij mede uit en delen wij ook weer met ons netwerk (overheden, bedrijfsleven en andere nationale en internationale partners). Op deze wijze proberen we tijdig in te springen op nieuw ontdekte kwetsbaarheden, aanvalscampagnes en ernstige ICT-verstoringen om deze te voorkomen en op te lossen. Als het toch misgaat beperken we op deze manier de impact.
+Bijzonderheden
+Het Nationaal Cyber Security Centrum (NCSC) is een groeiende organisatie in transitie met uiteenlopende vraagstukken waarbij flexibiliteit gewenst is om ook in de toekomst wendbaar te blijven tegen cyberdreigingen. Interesse? Graag ontvangen wij jouw cv en motivatie als word- of pdf-bestand via onderstaande sollicitatiebutton. Werken bij een crisisorganisatie vraagt om flexibiliteit van onze medewerkers. Via een piket- en-of bereikbaarheid dienst (bepaalde functie) kan er in het geval van acute dreigingen en incidenten, ook buiten kantooruren een beroep op je worden gedaan. Als we goede sollicitaties binnenkrijgen kan het zijn dat we de sluitingstermijn niet afwachten. Heb je interesse, reageer dan snel!
+Wat mag je van ons verwachten? Wanneer we een match zien nemen we contact met je op om een eerste sollicitatiegesprek in te plannen. De sollicitatieprocedure bestaat uit twee sollicitatiegesprekken gevolgd door een arbeidsvoorwaardengesprek. Een casus, opdracht, assessment en/of vaardigheidstest kan deel uitmaken van het sollicitatieproces, net als het opvragen van referenties en het inzetten van een (online) screening.
+Het toetsen van de integriteit van onze nieuwe collega’s is voor het Nationaal Cyber Security Centrum van groot belang. Om die reden maakt een veiligheidsonderzoek op niveau A of B deel uit van het sollicitatieproces. Dit onderzoek wordt uitgevoerd door de Algemene Inlichtingen- en Veiligheidsdienst en neemt doorgaans acht weken in beslag. Meer informatie over het onderzoek vind je op https://www.aivd.nl/onderwerpen/veiligheidsonderzoek. Jouw werklocatie zal thuis en op kantoor zijn. Meer informatie hierover kun je terugvinden op CAO Rijk.
+Acquisitie naar aanleiding van deze vacature wordt niet op prijs gesteld.
+Over de functiegroep Expert Iv
+Door het Functiegebouw Rijk worden medewerkers en leidinggevenden geholpen bij het maken van resultaat- en ontwikkelafspraken in functioneringsgesprekken en krijgt men inzicht in de loopbaanmogelijkheden binnen de Rijksoverheid.
+Meer informatie op Functiegebouw Rijksoverheid
+Stel gerust je vraag
+Meer informatie over deze vacature
+Team Recruitment
+recruitment.ncsc@minjenv.nl
+Meer informatie over de sollicitatieprocedure
+Team Recruitment
+recruitment.ncsc@minjenv.nl
+Solliciteren
+Nationaal Cyber Security Centrum nodigt je uit op hun site te solliciteren. Via onderstaande knop verlaat je deze site en ga je direct naar het sollicitatieformulier. Het Rijk hecht waarde aan een diverse en inclusieve organisatie. Werken in divers samengestelde teams maakt ons effectiever, innovatiever en het werk leuker. Eenieder wordt daarom uitgenodigd te solliciteren.
+Solliciteren op externe site
+Relevante vacatures
+Informatie Architect
+Nationaal Cyber Security Centrum
+Den Haag
+Wo
+Hbo
+32 - 36 uur
+Schaal 12
+€4.818 - €7.094 (bruto)
+Bekijk de vacature
+Senior Platform Engineer
+Nationaal Cyber Security Centrum
+Den Haag
+Wo
+Hbo
+36 uur
+Schaal 12
+€4.818 - €7.094 (bruto)
+Bekijk de vacature
+Senior Infra Engineer
+Nationaal Cyber Security Centrum
+Den Haag
+Wo
+Hbo
+36 uur
+Schaal 12
+€4.818 - €7.094 (bruto)
+Bekijk de vacature
+Scroll naar de top van de pagina

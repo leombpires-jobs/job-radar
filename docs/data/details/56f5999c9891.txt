@@ -1,0 +1,119 @@
+Alle foto’s bekijken
+Eneco
+Energie
+3.000 werknemers
+Solution Architect
+Baan
+•
+Rotterdam, NL
+Geplaatst 22 nov. 2026
+Vacature delen
+Werkervaring
+5 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 85.000 - € 120.000 per jaar
+Opleidingsniveau
+HBO of WO master
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+At Eneco we want to be fully climate-neutral by 2035. Our customers are a big part of that: they switch to green energy and add solar panels, heat pumps or a home battery. They expect digital service that just works. When a customer opens the app, gets an invoice or calls customer service, the data comes from the platforms you shape. If those platforms are fast, reliable and easy for teams to change, we can get new sustainable products to customers faster.
+We make changes in small, safe steps rather than all at once. You get room to try ideas out before teams commit to them, a learning budget, and an architecture community where people share what they know.
+Role: Solution Architect
+Location: Eneco - Rotterdam
+Experience level: > 5 years
+40 hours
+What you’ll do
+Turn business goals into a clear target architecture and a step-by-step modernisation roadmap.
+Guide the future of our operational data platform. This is a fast read layer that sits in front of our older core systems and serves customer data to the app, the website, customer service and billing. You help it grow into services that each team owns, with its own data.
+Design safe migration patterns such as change data capture (CDC), replay and reconciliation, so that systems using the platform can move over step by step without losing data.
+Shape the API layer behind our digital channels: contracts, versioning and consistent error handling (RFC 9457). You also help teams move off an older integration layer.
+Compare technology options, such as new data stores, and build business cases that cover cost, risk and the way teams will run them.
+Build security and privacy in from the start: encryption, access control, audit logging and reliable deletion of customer data when a customer asks for it.
+Get customer data ready for AI use cases, such as chatbots, in a safe and privacy-compliant way.
+Record key decisions in Architecture Decision Records (ADRs), which are short documents explaining what was decided and why. You also maintain clear C4 diagrams.
+Is this about you?
+You have a strong software engineering background and several years of experience as a solution architect on cloud-native, event-driven platforms.
+You have moved legacy systems to modern platforms using patterns such as strangler fig, CQRS or CDC.
+You know Kafka well and feel at home with Azure and Kubernetes.
+You have worked with NoSQL and search technology such as Cassandra, MongoDB, Elasticsearch or Redis.
+You know how to design good APIs (REST, OpenAPI, API management). Knowing .NET helps.
+You care about observability and use tools like OpenTelemetry or Dynatrace to set and track reliability targets.
+You win support with good arguments rather than authority, and you can explain trade-offs to engineers and managers alike.
+You speak fluent English. Dutch or experience in the energy sector is a plus.
+Recognise yourself in most of this, but not every requirement? We'd still love to hear from you.
+You’ll be responsible for
+A target architecture and roadmap that teams actually use, with ADRs for every major decision.
+Clear reliability targets for the platforms (for example API speed, data freshness and recovery time), with alerts that catch problems within minutes.
+Modernisation steps that go live without disrupting customers.
+Shared standards for APIs, error handling and monitoring that teams across the organisation adopt.
+Privacy and security by design, with evidence of compliance with GDPR and NIS2 (the European cybersecurity law).
+Clear ownership of each platform and a way of working the teams can sustain, so knowledge is shared and nothing depends on one or two people.
+Well-founded advice on cost, vendors and investments.
+This is where you’ll work
+You join B2C NL Tech, the technology organisation behind Eneco's Dutch consumer business. You work with about ten product teams, the platform team behind our API layer and the engineers who run the data platform. You team up with product owners, the Senior Engineering Manager, enterprise architects, Security and Privacy, and our data and cloud teams.
+This is an individual contributor role with no direct reports. Your impact comes from your expertise and the quality of your decisions. There is a clear growth path to Staff Solution Architect, based on the impact you make.
+What we have to offer
+Gross annual salary between €85.000 and €120.000
+Including FlexBudget, 8% holiday allowance, and depending on your role a bonus or collective profit sharing.
+FlexBudget
+Including FlexBudget, 8% holiday allowance, and depending on your role a bonus or collective profit sharing. Have it paid out, use it to buy extra holiday days or save it up for something nice, it's up to you.
+Personal and professional growth
+Eneco is fully committed to help you in your personal and professional development.
+Hybrid working: home, office or abroad
+Work 40% at the office, 40% from home, and 20% flexibly. With manager approval, you may work abroad (within approved countries) up to 3 weeks/year, max 2 consecutively.
+Volledige vacaturetekst bekijken
+Eneco
+Connecten
+Eneco heeft als missie 'duurzame energie van iedereen'. Samen met onze klanten en partners versnellen we de energietransitie en zorgen we ervoor dat mensen zelf hun eigen duurzame energie kunnen opwekken, gebruiken, opslaan of delen. We lopen voorop in duurzaamheid en innovatie. Dat maakt het werken bij Eneco afwisselend en uitdagend.
+Energie
+Rotterdam
+Actief in 4 landen
+3.000 medewerkers
+50% mannen - 50% vrouwen
+Gemiddeld 35 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Solution Architect
+ilionx
+Amersfoort, NL
+Solution Architect
+CGI
+Rotterdam, NL
+Solution Architect
+Eneco
+Amsterdam, NL
+Solution architect
+Boels Rental
+Dordrecht, NL
+Solution Architect
+Happy Horizon
+Den Haag, NL
+Solution Architect CSO
+NS
+Utrecht, NL
+Solution Architect
+Dura Vermeer
+Rotterdam, NL
+Solution Architect
+NEXXT
+Wognum, NL
+Solutions Architect
+Sterksen
+Den Haag, NL
+Solution Architect
+Cimsolutions BV
+Vianen, NL
+Solution Architect
+Royal FloraHolland
+Naaldwijk, NL
+Solution Architect
+Clockworks
+Rotterdam, NL

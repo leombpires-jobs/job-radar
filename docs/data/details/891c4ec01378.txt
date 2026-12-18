@@ -1,0 +1,125 @@
+Naar overzicht
+Medior / Senior Test Engineer
+Dienst ICT Uitvoering (DICTU)
+Assen
+- route
+Gepromoveerd, Wo, Universitair oude stijl, Universitair Master, Hbo, Hbo oude stijl, Hbo bachelor, Wo bachelor, Mbo, Mbo - 4, Mbo - 3, Mbo - 2, Mbo - 1
+36 uur
+Schaal 10 / €3.496 - €5.535 (bruto)
+ICT, Development en testing, Support
+Solliciteren
+Bewaar vacature: Medior / Senior Test Engineer
+Print
+Kenmerk: 84214, Plaatsingsdatum: 18 december 2026
+Solliciteer voor 28 februari 2027
+Medior / Senior Test Engineer
+Dienst ICT Uitvoering (DICTU)
+Bewaar vacature: Medior / Senior Test Engineer
+Solliciteren
+voor 28 februari 2027
+Op deze pagina:
+Dit ga je doen
+Dit krijg je
+Dit bieden we nog meer
+Dit vragen wij
+Hier kom je te werken
+Bijzonderheden
+Over de functiegroep
+Stel gerust je vraag
+Dit ga je doen
+Wil jij bijdragen aan betrouwbare ICT-oplossingen voor de Rijksoverheid? Goede software vraagt om meer dan alleen werkende functionaliteit. Het vraagt om een kritische blik, grip op kwaliteit en een doordachte testaanpak binnen complexe IT-landschappen. Bij DICTU krijg je als tester de ruimte om technische uitdagingen aan te pakken en de kwaliteit van applicaties continu te verbeteren. Heb jij affiniteit met testautomatisering en wil je daarin het verschil maken? Dan zijn wij van DICTU op zoek naar jou!
+Dit ga je doen
+Als Medior/Senior Test Engineer ben je verantwoordelijk voor het bewaken en verbeteren van de kwaliteit van applicaties binnen team Agro Klantinteractie en Telecom. Je werkt in een moderne IT-omgeving waarin applicaties zijn opgebouwd uit verschillende microservices die onderling met elkaar communiceren. Dat vraagt om een doordachte testaanpak, een kritische blik en waar mogelijk slimme automatisering.
+Je zorgt ervoor dat wijzigingen betrouwbaar en gecontroleerd naar productie kunnen. Daarbij werk je nauw samen met ontwikkelaars, andere testers en collega's binnen het team. Je denkt actief mee over de teststrategie en kijkt continu waar de kwaliteit en efficiëntie van het testproces verder verbeterd kunnen worden.
+Je houdt je onder andere bezig met:
+• Uitvoeren, ontwikkelen en verbeteren van tests, waarbij je gebruikmaakt van testautomatisering met Playwright (TypeScript/JavaScript) en REST Assured (Java in combinatie met Cucumber BDD);
+• Testen van REST- en SOAP-services binnen een microservicearchitectuur, waarbij je ook gebruikmaakt van WireMock om afhankelijkheden tussen services te simuleren;
+• Integreren en uitvoeren van geautomatiseerde tests binnen de CI/CD-pijplijnen van GitLab;
+• Werken met Docker, Kubernetes en GitOps, waarbij Argo CD wordt ingezet voor het beheren en uitrollen van applicaties;
+• Analyseren van testresultaten, signaleren van risico's en actief bijdragen aan het verbeteren van de softwarekwaliteit;
+• Samenwerken met het ontwikkelteam om testbaarheid, kwaliteit en betrouwbaarheid vanaf het begin mee te nemen in het ontwikkelproces.
+Afhankelijk van je ervaring pak je hierin steeds meer verantwoordelijkheid. Als senior neem je bovendien de inhoudelijke regie op complexe testvraagstukken, denk je mee over de verdere ontwikkeling van de testaanpak en help je collega's hun testkennis te vergroten.
+Dit krijg je
+Schaal 10
+€3.496 - €5.535 (bruto)
+Arbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd
+12 maanden
+36 uur
+Het salaris is gebaseerd op een werkweek van 36 uur.
+Dit bieden we nog meer
+• Een salaris in schaal 10 (€ 3.496 - € 5.535 bruto bij 36 uur), afhankelijk van je kennis en ervaring;
+• Een fulltime werkweek van 36 uur, met de mogelijkheid om (meer) uren te werken en extra verlof op te bouwen;
+• Een Individueel Keuzebudget (IKB) van 16,5% van je salaris dat je kunt inzetten voor extra verlof, uitbetaling op momenten die jij kiest of fiscaal aantrekkelijke doelen zoals een fiets, woningverduurzaming of aflossing van je studieschuld;
+• Een goede pensioenregeling op grond van het ABP-pensioenreglement;
+• Wij bieden een uitdagende functie met een gezonde balans tussen werk en privé en daarom werken wij hybride. Voor de dagen dat je naar kantoor of een externe locatie komt, ontvang je reiskostenvergoeding of reis je gratis met het OV;
+• Uitstekende opleidings- en ontwikkelmogelijkheden via DICTU Academy en andere leerprogramma’s, zodat je je kennis continu kunt verdiepen;
+• Goede verlofregelingen (onder andere zorgverlof en ouderschapsverlof) en faciliteiten zoals bedrijfsfitness.
+Dit vragen wij
+Je bent een tester die verder kijkt dan het uitvoeren van tests. Je denkt kritisch mee, stelt vragen en neemt initiatief wanneer je verbeterkansen ziet. Je hebt affiniteit met testautomatisering en vindt het leuk om met nieuwe technologieën te werken. Je voelt je thuis in een omgeving waarin kwaliteit, samenwerking en continue verbetering centraal staan.
+Daarnaast heb je:
+• Aantoonbare ervaring met softwaretesten en affiniteit met testautomatisering, bij voorkeur met Playwright in TypeScript/JavaScript en REST Assured met Java en Cucumber BDD;
+• Ervaring met het testen van applicaties binnen een microservicearchitectuur, inclusief REST- en SOAP-services;
+• Ervaring met JWT, OAuth2 en OpenID Connect (OIDC);
+• Kennis van GitLab en GitLab CI/CD en ervaring met GitOps, bij voorkeur met Argo CD;
+• Ervaring met Docker en Kubernetes. Ervaring met WireMock is een pré;
+• Een proactieve en kritische houding. Je neemt initiatief, bent assertief in het bespreken van bevindingen en blijft jezelf ontwikkelen.
+Ervaring met performancetesten, bijvoorbeeld met Gatling, is een mooie pré. Ook ervaring met het testen van beveiligingsaspecten, zoals authenticatie en autorisatie, is een pré.
+Voor de seniorrol verwachten we daarnaast dat je zelfstandig complexe testvraagstukken kunt oppakken, richting kunt geven aan de testaanpak en actief bijdraagt aan de kennisontwikkeling binnen het team.
+Hier kom je te werken
+Meer over jouw toekomstige plek in de organisatie
+Je komt te werken bij team Agro Klantinteractie en Telecom binnen de Dienst ICT Uitvoering (DICTU). Binnen dit team werk je samen met professionals aan de ontwikkeling en het beheer van ICT-oplossingen. Je maakt deel uit van een multidisciplinair team waarin ontwikkelaars, testers en andere specialisten gezamenlijk verantwoordelijk zijn voor de kwaliteit en continuïteit van de applicaties.
+De samenwerking is open en gericht op verbetering. Je krijgt de ruimte om initiatief te nemen, technische oplossingen aan te dragen en mee te denken over de manier waarop het team werkt. Daarbij is kennisdeling belangrijk: samen zorg je ervoor dat de kwaliteit van het product én het ontwikkelproces steeds verder groeit.
+Over Dienst ICT Uitvoering (DICTU)
+DICTU is één van de grootste ICT-dienstverleners binnen de Rijksoverheid. Ruim 1.800 gedreven professionals werken in Den Haag, Assen en Zwolle vol enthousiasme en met focus op de klant aan voor Nederland belangrijke IT-systemen. Dat kunnen bedrijfsvoering applicaties, websites en apps zijn, maar ook digitale werkplekken en applicaties op het gebied van subsidies, inspecties en registers. Wij maken daarbij gebruik van moderne technieken en ontwikkelingen zoals Cloud, Mobile en Big Data. Samen met onze klanten kijken we naar de technologische oplossingen voor morgen: afgestemd op de gebruikers en continu inspelend op innovaties!
+Bijzonderheden
+De vacature kan bij voldoende geschikte kandidaten eerder worden gesloten. Na het sluiten van de vacature zullen de vacaturetekst en de gegevens van de vacaturehouder online niet meer zichtbaar zijn. Om te voorkomen dat je deze moet opvragen, verzoeken wij je de vacaturetekst te bewaren.
+Ben je nieuw bij DICTU (en de Rijksoverheid)? Dan is de intentie om, na de periode van een tijdelijke arbeidsovereenkomst, de overeenkomst voor onbepaalde tijd voort te zetten. Wanneer je al een vaste overeenkomst bij de Rijksoverheid hebt, dan behoud je deze.
+Tot slot vinden wij het belangrijk om een diverse en inclusieve organisatie te zijn. Werken in divers samengestelde teams maakt ons effectiever, innovatiever en het werk leuker. We streven naar een cultuur van gelijkwaardigheid en van veiligheid, waar je kunt zijn wie je bent. Waar je ingezet wordt op je unieke kwaliteiten en waar je gestimuleerd wordt om je talenten verder te ontwikkelen. We willen dat onze organisatie een nog betere afspiegeling van de maatschappij is en daarom nodigen wij eenieder uit om te solliciteren!
+Sluiten jouw werkervaring en ambities goed aan op deze vacature? Dan zien we jouw sollicitatie graag tegemoet! Bij voldoende geschikte reacties zal de vacature eerder sluiten.
+DICTU is groot voorstander van technologische innovaties, waaronder het gebruik van AI. We vragen je daarom transparant te zijn over eventueel gebruik van AI in je sollicitatie. DICTU maakt géén gebruik van AI bij de beoordeling van sollicitaties.
+Tip: geef in je motivatiebrief concrete voorbeelden die jouw competenties onderbouwen!
+DICTU maakt dat het werkt, werk jij mee?
+Acquisitie naar aanleiding van onze vacatures wordt niet op prijs gesteld.
+Voor meer informatie over de vacature graag contact opnemen met: Jennifer Admiraal via j.admiraal@dictu.nl.
+Over de functiegroep Adviseur Bedrijfsvoering
+Door het Functiegebouw Rijk worden medewerkers en leidinggevenden geholpen bij het maken van resultaat- en ontwikkelafspraken in functioneringsgesprekken en krijgt men inzicht in de loopbaanmogelijkheden binnen de Rijksoverheid.
+Meer informatie op Functiegebouw Rijksoverheid
+Stel gerust je vraag
+Meer informatie over deze vacature
+Jennifer Admiraal
+j.admiraal@dictu.nl
+Meer informatie over de sollicitatieprocedure
+Recruitment
+werving@dictu.nl
+Solliciteren
+Dienst ICT Uitvoering (DICTU) nodigt je uit op hun site te solliciteren. Via onderstaande knop verlaat je deze site en ga je direct naar het sollicitatieformulier. Het Rijk hecht waarde aan een diverse en inclusieve organisatie. Werken in divers samengestelde teams maakt ons effectiever, innovatiever en het werk leuker. Eenieder wordt daarom uitgenodigd te solliciteren.
+Solliciteren op externe site
+Relevante vacatures
+Medior Netwerk Engineer
+Dienst ICT Uitvoering (DICTU)
+Assen Den Haag
+Hbo
+36 uur
+Schaal 10
+€3.496 - €5.535 (bruto)
+Bekijk de vacature
+Delivery Manager
+Dienst ICT Uitvoering (DICTU)
+Den Haag
+Gepromoveerd
+Wo
+36 uur
+Schaal 12
+€4.818 - €7.094 (bruto)
+Bekijk de vacature
+Solution Architect MCID
+Dienst ICT Uitvoering (DICTU)
+Assen, Den Haag
+Gepromoveerd
+Wo
+Hbo
+36 uur
+Schaal 12
+€4.818 - €7.094 (bruto)
+Bekijk de vacature
+Scroll naar de top van de pagina

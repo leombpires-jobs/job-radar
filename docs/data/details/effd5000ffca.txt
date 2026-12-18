@@ -1,0 +1,109 @@
+Axelera AI
+ICT
+300 werknemers
+Senior CPU Design Engineer
+Baan
+•
+Op afstand
+Geplaatst 17 dec. 2026
+Vacature delen
+Werkervaring
+5 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 75.000 - € 85.000 per jaar
+Opleidingsniveau
+HBO of WO master
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+About Us
+Axelera AI builds the most power-efficient AI inference hardware and software on the market, from the edge to the data center. Our Digital In-Memory Computing architecture powers the Metis™ platform, the Europa™ AIPU for multi-user generative AI and computer vision, and our third-generation Titania™ architecture for data-center inference, all running on one Voyager™ SDK. For customers, that means more AI inference per watt and per euro than GPU-based alternatives.
+In just five years, we have raised a total of $450 million and have built a world-class team of 250+ employees (including 60+ PhDs with more than 40,000 citations), both remotely from 20 different countries and with offices in Belgium, France, Switzerland, Italy, the UK, headquartered at the High Tech Campus in Eindhoven, Netherlands.
+Are you up for the challenge?
+Position Overview
+We’re seeking an experienced, self-driven Senior CPU Design Engineer specializing in CPU development to join our RISC-V core team building high-performance RISC-V cores for our AI accelerator product line.
+Department: Research & Development
+Full time.
+Candidates must have deep expertise in CPU design, analysis, and implementation, with a sharp grasp of performance, power, and area (PPA) trade-offs. Experience integrating architectural features into CPUs based on major ISAs (RISC-V, ARM, x86) is highly advantageous.
+You will independently evaluate architectural proposals (modeling, design, and prototyping) and take ownership of developing and validating innovative implementations to meet evolving AI and high-performance computing needs.
+Key responsibilities:
+Design & Analysis: Research, design, and evaluate CPU microarchitectural components (pipelines, fetch/decode/rename/issue, branch prediction, caches, memory hierarchy, arithmetic/SIMD/vector units). Analyze and optimize PPA trade-offs for AI, HPC, and cloud workloads.
+ISA Implementation: Develop and evaluate architectural extensions within RISC-V; assess their performance, programmability, and toolchain compatibility.
+Innovation & Prototyping: Propose, model, and prototype new mechanisms to improve efficiency, scalability, and performance.
+Collaboration & Research: Work closely with architecture, verification, physical design, compiler, and system software teams to iterate on the design and align on features and capabilities. Stay ahead of trends in CPU, memory, interconnect, and AI-adjacent architectures.
+Qualifications:
+Essential:
+MS/PhD in CE/EE/CS (or a related field) with focus on CPU architecture or microarchitecture.
+Deep academic or professional expertise in CPU design and PPA optimization.
+Proficiency in RTL design and validation (Verilog/SystemVerilog), including simulation, synthesis, and FPGA/emulation bring-up.
+Self-driven and independent: able to take ownership of complex architectural tasks, structure ambiguous problems, make sound technical decisions, and deliver results end to end.
+Strong analytical, collaborative, and communication skills with proven ability to drive design proposals from concept to implementation.
+Fluent in English.
+Able to work from one of our European offices or remotely.
+Preferred:
+Experience integrating architectural features into CPU designs based on a major ISA (RISC-V, ARM, or x86).
+Knowledge of compiler/toolchain integration, low-level software (C/C++/assembly), Linux kernel/driver development, and performance tuning for ISA features.
+Familiarity with ASIC design flows and industry-standard EDA tools for synthesis, place-and-route, and timing and power analysis.
+Location
+We offer a flexible working arrangement, with options to:
+Work from one of our Axelera AI offices (Leuven in Belgium, Amsterdam and Eindhoven in the Netherlands, Zurich in Switzerland, Florence and Milan in Italy or Bristol in the United Kingdom) if you're already based in the vicinity.
+Work fully remotely from any European country (incl. the UK) you are already in.
+Relocate with us and work from Italy (Florence or Milan) or the Netherlands (Amsterdam or Eindhoven).
+Compensation
+Salary: €75,000 – €85,000 gross per year, this is a rough outline, dependant on experience and skillset relevant to the role. Employment under the Italian CCNL Commercio
+What we offer
+This is your chance to shape and be part of a dynamic, fast-growing, international organisation. We offer an attractive compensation package, including a pension plan, extensive employee insurances and the option to get company shares.
+An open culture that supports creativity and continual innovation is awaiting you. Collaborative ownership and freedom with responsibility is characteristic for the way we act and work as a team.
+Volledige vacaturetekst bekijken
+Axelera AI
+Connecten
+Axelera AI develops AI-native hardware and software platforms for accelerating artificial intelligence, with products spanning embedded, edge and server deployments. Its technology focuses on efficient AI inference silicon and software for computer vision, generative AI and high-performance computing use cases.
+ICT
+Eindhoven
+Actief in 15 landen
+300 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior CPU Design Engineer
+Axelera AI
+Amsterdam, NL
+Structured Cabling Design Engineer
+Nebius
+Amsterdam, NL
+Design Engineer
+Neways Electronics International
+Nijmegen, NL
+Software Design Engineer - Leveling
+ASML
+Veldhoven, NL
+Senior IC Design Engineer
+Nexperia
+Nijmegen, NL
+Principal Digital Design Engineer
+NXP Semiconductors
+Eindhoven, NL
+Design Engineer Elektrotechniek
+Arcadis
+Maastricht, NL
+FPGA Design Engineer
+Aeronamic
+Enschede, NL
+Eplan Design Engineer
+Focus Engineering
+Rotterdam, NL
+Mechanical Design Engineer - Nozzles
+Damen Shipyards Group
+Hardinxveld-Giessendam, NL
+Mechanical Design Engineer
+Delft Circuits
+Delft, NL
+System Design Engineer
+Vanderlande
+Veghel, NL
