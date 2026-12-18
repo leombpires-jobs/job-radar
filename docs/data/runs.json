@@ -638,5 +638,15 @@
   "gone": 68,
   "back": 19,
   "baseline": 0
+ },
+ {
+  "run_at": "2026-12-18T10:32:00+00:00",
+  "duration_s": 1,
+  "problems": [],
+  "active": 7141,
+  "new": 37,
+  "gone": 155,
+  "back": 9,
+  "baseline": 0
  }
 ]

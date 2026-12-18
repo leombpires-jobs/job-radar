@@ -1,0 +1,74 @@
+Binnen IV Douane, team DECO zijn we op zoek naar een ervaren Java ontwikkelaar voor keten Aangifte. De keten Aangifte is verantwoordelijk voor het ontwikkelen, beheren en beschikbaar stellen van IV-voorzieningen voor oa de processen mbt het doen van aangifte van goederen. De ontwikkeling van nieuwe applicaties en het verbeteren of uitbreiden van bestaande applicaties in de keten Aangifte vindt kort-cyclisch plaats m.b.v. Agile-ontwikkelmethoden. Binnen de keten zijn meerdere multidisciplinaire teams werkzaam. Teams bestaan uit een mix (multidisciplinair) van ontwikkelaars, aangevuld met een scrummaster en productowner. Gemiddeld zijn de teams 9 man groot.
+Voor team DECO (Douane eCommerce) zoeken we een ervaren Java ontwikkelaar. Daarbij moet de opgedane kennis van DECO-applicaties en processen (actief) overgedragen worden aan het team middels documentatie en kennis-sessies.
+De werkzaamheden zullen vooral uit bouwen bestaan maar ook zaken als ontwerp en test zullen binnen het team opgepakt moeten worden als de situatie daarom vraagt (bereidheid tot T-shape model).
+Het werk zelf wordt door het team i.o.m. productowner en businessowner bepaald, vastgesteld per PI en in 5 sprints van 2 weken elk uitgevoerd.
+De java ontwikkelaar moet kennis en ruime ervaring hebben in het vakgebied als JAVA-developer binnen een multidisciplinair team.
+Algemene Taken van een teamlid in een MD-team zijn:
+• Je draagt bij aan het verfijnen van backlog items.
+• Je draagt bij aan het plannen van iteraties.
+• Je draagt bij aan het meten en verbeteren van de uitgevoerde werkzaamheden.
+• Je neemt actief deel aan de benodigde scrum sessies en events.
+• Je werkt samen met andere multidisciplinaire teams om te zorgen dat de keten altijd blijft werken.
+• Je ondersteunt en vervangt daar waar nodig collega’s binnen het multidisciplinaire team.
+Na
+We zoeken mensen die gemotiveerd zijn om in een Agile/scrum omgeving te werken binnen de IV-keten Douane, breder dan hun eigen vakgebied.
+De Europese Commissie is een voorvechter van het vrije verkeer van goederen en diensten en maakt er zich hard voor dat "personen en bedrijven op basis van eerlijke concurrentie vlot onlineactiviteiten kunnen uitoefenen en daar toegang toe kunnen krijgen". Hieruit is de applicatie DECO (Douane eCommerce) ontstaan. Deze applicatie neemt een essentiele rol in in het aangeven van goederen en het beheren van administratie daaromheen.
+Voor DECO is de technologische opzet: Java/MQ/REST en SOAP webservices/XML-database op z/OS. Front-end is op basis van Angular.
+Functie-eisen
+Harde Eisen:
+Applicatieontwikkeling-Java/JEE op zOS
+Applicatieontwikkeling-DB2
+Applicatieontwikkeling -XML
+2.1.1 APPLICATIEONTWIKKELING -OCP (of vergelijkbaar)
+Hoog niveau kennis en ervaring van Java/EE, Angular en REST (minimaal 5 jaar). -5jr
+Wensen:
+OCP, JAVA/EE, Angular
+Kennis van Git, JIRA, Bitbucket, Confluence
+Kennis van Jenkins, Maven, Sonarcube, Webservices, Angular
+Kennis van testframeworks, zoals Junit, Robot Framework , Cucumber, Fitnesse
+Kennis van IBM WebSphere Application Server (WAS)
+Kennis van REST en SOAP webservices
+Deze opdracht staat ook open voor doorleen (leveranciers). ZZP is niet toegestaan. Ben je zzp’er en sta je open voor een projectcontract? We gaan graag met je in gesprek!
+Competenties
+goede communicatieve vaardigheden, analytisch,
+gericht op samenwerking (“teamplayer”) en kennisdeling/overdracht,
+flexibele instelling, drive en doorzettingsvermogen
+Arbeidsvoorwaarden
+Doorleen:
+Deze opdracht staat open voor doorleenkandidaten. Wil je een kandidaat aanbieden? Neem contact op om toegang te krijgen tot ons leveranciersportaal.
+ZZP:
+Ben je zzp'er? Dan biedt Randstad Digital met prolance een aantrekkelijk alternatief voor je volgende opdracht, de vrijheid van het zzp-schap met de fiscale veiligheid van een arbeidsovereenkomst. We gaan graag met je in gesprek over de mogelijkheden voor jouw expertise.
+Detachering:
+Via Randstad digital kun je aan de slag op detacheringsbasis bij het Ministerie van Financiën. Hier krijg je mooie voorwaarden als:
+Een uitstekend salaris;
+Een contract voor de duur van de opdracht, waarbij we graag toewerken naar een onbepaalde tijdscontract;
+Een dertiende maandsalaris of vergelijkbare bonusregeling;
+8% vakantiegeld;
+25 vakantiedagen per jaar o.b.v. 40 uur;
+Een aantrekkelijke Pensioen Plus regeling
+Bedrijfsinformatie
+Het programma Duurzaam in beheer heeft tot doel om de informatiehuishouding van de Belastingdienst op orde te brengen, door: bestaande (incl. fysieke) overheidsinformatie binnen kantoorautomatisering (zoals netwerkschijven, Connect People, Webex en iBabs duurzaam toegankelijk onder beheer te brengen. Voorwaardelijke IV-voorzieningen en middelen voor het bereiken van de voorgaande doelen invullen, zoals: een voorziening voor het toegankelijk maken, analyseren en verrijken van bestaande overheidsinformatie. Een voorziening voor het migreren van bestaande overheidsinformatie naar daarvoor bestemde informatiesystemen (GDA/Digidoc). Een risicogerichte aanpak voor het vernietigen van overheidsinformatie, die voldoende zekerheid biedt om de weerstand en uitstelgedrag weg te nemen. Voorzieningen beschikbaar te stellen en optimaal te configureren voor ondersteuning van de voorgaande doelen (bijv. indexering, inhoudelijke analyse, metadata verrijking, migratieservice). De Belastingdienst draagt bij aan een financieel gezond Nederland. Dat doen we door eerlijk en zorgvuldig belasting te heffen en te innen. Met deze missie zorgen we ervoor dat er in Nederland geld is voor onder meer zorg, onderwijs en openbaar vervoer. Onze visie helpt ons om onze taken uit te voeren in een steeds veranderende samenleving. De IV- organisatie van de Belastingdienst is verantwoordelijk voor en verzorgt de ICT- voorzieningen. Dit gebeurt deels door gebruik te maken van de expertise die intern aanwezig is, maar ook door het aantrekken van (kant-en-klaar) oplossingen en expertise uit de markt.
+Uiteraard staat deze vacature open voor iedereen die zich hierin herkent.
+solliciteer via Randstad Professional
+contact
+Pippa Goudsmit
+pippa.goudsmit@randstaddigital.nl
++31623772761
+Het sollicitatieproces
+Zo verloopt het solliciteren via Randstad Professional. Ontdek hoe we jou kunnen helpen om een baan te vinden.
+1 van 5
+Onze consultant Pippa Goudsmit bekijkt je profiel
+We kijken altijd verder met oog op jouw talent en ervaring
+2 van 5
+We geven je snel duidelijkheid
+Binnen 2 werkdagen weet je precies waar je staat en wat de vervolgstappen zijn
+3 van 5
+Persoonlijk advies
+Bij een match duiken we samen in jouw ambities, expertise en carrièremogelijkheden
+4 van 5
+Voorstellen bij topopdrachtgevers
+We stellen je voor bij de klant en begeleiden je naar de perfecte uitdaging
+5 van 5
+Een aanbod op maat
+Samen sluiten we de deal met een aantrekkelijk contract voor een interim-opdracht of vaste functie
+print verstuur via e-mail
