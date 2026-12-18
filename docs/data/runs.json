@@ -660,5 +660,18 @@
   "gone": 77,
   "back": 112,
   "baseline": 0
+ },
+ {
+  "run_at": "2026-12-18T23:45:44+00:00",
+  "duration_s": 0,
+  "problems": [
+   "Manpower (50 km): drop - only 10 jobs, usually ~270 - not marking anything gone",
+   "Magnet.me ICT jobs (NL-wide, every level): partial - from your computer 2026-12-18 23:42: fail Page.navigate: no answer"
+  ],
+  "active": 7261,
+  "new": 5,
+  "gone": 14,
+  "back": 10,
+  "baseline": 0
  }
 ]
