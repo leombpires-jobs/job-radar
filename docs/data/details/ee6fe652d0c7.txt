@@ -1,0 +1,136 @@
+Nebius
+ICT
+1.782 werknemers
+Process Automation Specialist
+Baan
+•
+Amsterdam, NL
+Geplaatst 18 dec. 2026
+Vacature delen
+Werkervaring
+2 tot 5 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+About Nebius:
+Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.
+Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.
+Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&D.
+The role
+The Process Automation Specialist builds small, fast automations — scripts, RPA bots, spreadsheet tools, workflow and AI-assisted helpers — that remove manual work from transport and warehouse logistics. The role takes requests from the teams, delivers working tools in days or weeks rather than months, and keeps them running.
+The specialist complements large system projects (ERP, WMS/TMS, planning tool): it covers the gaps between systems and the routine tasks that do not justify a full IT project.
+Amsterdam, Netherlands; Remote - Europe
+You’re welcome to work from our Amsterdam office or remotely from Europe.
+Work Mode: Hybrid or remote.
+Example automations
+Area
+Example
+Transportation
+Pull shipment milestones from forwarder portals / Project44 into the tracking sheet and Jira
+Transportation
+Generate commercial invoices and packing lists from PO and serial data
+Customs
+Check HS codes, ECCN and values across shipping documents before submission
+Warehouse
+Auto-create ERP/WMS receipts from ASNs and 3PL stock reports
+Warehouse
+Daily reconciliation of 3PL stock vs. NetSuite with exception list to Back Office
+Back Office
+Match forwarder and 3PL invoices to rate cards and shipments; flag mismatches
+Planning
+Weekly delivery forecast built automatically from tracking and vendor confirmations
+Security
+Send pre-arrival information (vehicle, driver, ETA) to site security from booking data
+Your responsibilities will include:
+Intake & Prioritisation
+Collect automation requests from Transportation, Warehouse, 3PL, Planning and Back Office teams.
+Assess each request: manual hours saved, error reduction, frequency, complexity, risk.
+Maintain the automation backlog and agree priorities with the Head of Project Office and team leads.
+Build Automations
+Map the current process with the users, define inputs, outputs and exceptions before building.
+Develop scripts (Python, Google Apps Script, VBA), RPA bots, workflow automations and spreadsheet tools.
+Use AI tools (LLMs) where they add value: document data extraction, email triage, classification.
+Test with real data, run a short pilot with users, then hand over for daily use.
+Integrations & Data
+Connect tools via APIs, exports and scheduled jobs: NetSuite, WMS/TMS, Jira, Project44, forwarder and 3PL portals, Google Workspace, Slack.
+Build clean data pipelines and small reports that feed dashboards used by logistics teams.
+Coordinate with IT on access, service accounts and integration standards.
+Support & Maintenance
+Monitor running automations, fix failures quickly, and adapt them when source systems or processes change.
+Keep an inventory of all automations: owner, purpose, systems touched, schedule, status.
+Retire tools that are replaced by core systems (e.g. after WMS/TMS go-live).
+Governance, Security & Compliance
+Follow IT security rules: credentials management, access rights, data protection.
+Document each automation (purpose, logic, run instructions, fallback) so others can support it.
+Ensure automations touching financial or inventory data keep audit trails and meet SOX control requirements.
+Enablement
+Train users on new tools and write short how-to guides.
+Coach Key Users in the teams to build simple automations themselves (formulas, no-code workflows).
+Share reusable components and templates across teams and regions.
+We expect you to have:
+Autonomy: Independently delivers automations from request to production within agreed priorities and IT security rules.
+Impact: Frees logistics teams from routine manual work and reduces errors in data and documents.
+Communication: Works directly with users in all logistics teams; explains trade-offs in plain language.
+Travel: Rare; occasional site visits to understand warehouse processes.
+Benefits & Perks:
+Competitive compensation
+Career growth and learning opportunities
+Flexibility and ownership
+Collaborative and innovative culture
+Opportunity to work on impactful AI projects
+International environment and talented teams
+Applicants must be authorized to work in the country in which they apply and will be required to provide proof of employment eligibility as a condition of hire.
+Volledige vacaturetekst bekijken
+Nebius
+Connecten
+Nebius provides AI cloud infrastructure, offering a full-stack cloud platform for AI developers, enterprises, and research institutes to build and deploy generative AI applications and train and run machine learning models in a secure, high-performance, and cost-optimized environment.
+ICT
+Amsterdam
+1.782 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Tax and Legal, Process & Automation Specialist
+Deloitte
+Utrecht, NL
+Junior Creative Automation Specialist
+valantic
+Rotterdam, NL
+Marketing automation specialist
+Work-on
+Rotterdam, NL
+Marketing Automation Specialist (MAS)
+KPMG
+Amstelveen, NL
+Marketing Automation Specialist
+Plato Group
+Helmond, NL
+Meewerkstage Process Automation
+BMW Group Nederland
+Rijswijk, NL
+SEA automation specialist
+Online Klik
+Eindhoven, NL
+Automation Specialist
+Henkel
+Scheemda, NL
+AI & Automation Specialist
+Fingerspitz
+Breda, NL
+Regional Quality Process Automation & AI Intern
+Hill's Pet Nutrition
+Etten-Leur, NL
+Manager Intelligent Process Automation
+Capgemini
+Utrecht, NL
+Robotic Process Automation (RPA) ontwikkelaar
+Ministerie van Defensie
+Utrecht, NL

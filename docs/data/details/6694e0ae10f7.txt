@@ -1,0 +1,98 @@
+Nebius
+ICT
+1.782 werknemers
+Senior System Engineer (Storage Virtualization Team)
+Baan
+•
+Amsterdam, NL
+Geplaatst 18 dec. 2026
+Vacature delen
+Werkervaring
+6 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+About Nebius:
+Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.
+Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.
+The role
+We’re looking for a Senior System Engineer (Storage Virtualization Team) to join our Storage Virtualization Team, building a distributed, fault-tolerant storage system for Nebius’ hyperscaler cloud.
+You’ll work on high-performance block and filesystem storage that delivers sub-millisecond latency, millions of IOPS and terabytes per second of throughput, even in the face of hardware failures.
+Amsterdam, Netherlands; Berlin, Germany; London, United Kingdom; Remote - Europe
+What You’ll Work On:
+Virtualization: virtio-blk and virtio-fs, QEMU and vhost-user, performance-critical I/O paths
+Networking: high-throughput VM-to-storage transport over TCP and RoCEv2 (RDMA)
+Storage systems: replication, consensus, self-healing, and data migration
+Must-haves:
+6+ years of professional software engineering experience, with a focus on systems programming.
+Strong C++ skills and experience developing performance-critical software.
+Hands-on experience with virtualization technologies such as QEMU/KVM, virtio, or vhost-user.
+Solid understanding of Linux internals, including I/O, memory management, scheduling, and the interaction between kernel and user space.
+Solid understanding of algorithms and data structures.
+Ability to write reliable, maintainable code and debug complex systems.
+Team-oriented mindset and fluency in English.
+Nice-to-haves:
+Experience with SPDK, FUSE, or high-performance storage I/O.
+Familiarity with RDMA/RoCEv2 and network performance optimization.
+Experience with DPUs, hardware offload, or encryption in storage and networking systems.
+Benefits & Perks:
+Competitive compensation
+Career growth and learning opportunities
+Flexibility and ownership
+Collaborative and innovative culture
+Opportunity to work on impactful AI projects
+International environment and talented teams
+Applicants must be authorized to work in the country in which they apply and will be required to provide proof of employment eligibility as a condition of hire.
+Volledige vacaturetekst bekijken
+Nebius
+Connecten
+Nebius provides AI cloud infrastructure, offering a full-stack cloud platform for AI developers, enterprises, and research institutes to build and deploy generative AI applications and train and run machine learning models in a secure, high-performance, and cost-optimized environment.
+ICT
+Amsterdam
+1.782 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior System Engineer (DaaS)
+SLTN Inter Access
+Hilversum, NL
+Senior System Engineer (CloudGate)
+Nebius
+Amsterdam, NL
+Software Engineer Storage
+ChipSoft
+Amsterdam, NL
+Senior System Engineer
+Futureproof Group
+Den Haag, NL
+Sr. Software Engineer - Storage I/O
+Databricks
+Amsterdam, NL
+System engineer DataPower
+Belastingdienst
+Apeldoorn, NL
+System Engineer
+A-ware Food Group
+5G System Engineer
+ESA
+Noordwijk, NL
+System engineer
+AFAS
+Leusden, NL
+IT System Engineer
+Brabant Water N.V
+'s-Hertogenbosch, NL
+IT System Engineer
+Allseas
+Delft, NL
+software system engineer
+Demcon
+Eindhoven, NL

@@ -648,5 +648,17 @@
   "gone": 155,
   "back": 9,
   "baseline": 0
+ },
+ {
+  "run_at": "2026-12-18T22:18:05+00:00",
+  "duration_s": 0,
+  "problems": [
+   "Magnet.me ICT jobs (NL-wide, every level): partial - from your computer 2026-12-18 22:13: fail net::ERR_CONNECTION_RESET on https://magnet.me/nl-NL/banen/nederland/it?page=43"
+  ],
+  "active": 7260,
+  "new": 84,
+  "gone": 77,
+  "back": 112,
+  "baseline": 0
  }
 ]
