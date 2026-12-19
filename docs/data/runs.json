@@ -673,5 +673,17 @@
   "gone": 14,
   "back": 10,
   "baseline": 0
+ },
+ {
+  "run_at": "2026-12-19T04:46:47+00:00",
+  "duration_s": 2804,
+  "problems": [
+   "Adecco (50 km): fail - TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.adecco.com/nl-nl/vacatures?jobLocation=Zwolle%2C+Netherlands&radius=50&pg=6\", waiting until \"domcontentloaded\"\n"
+  ],
+  "active": 7213,
+  "new": 1,
+  "gone": 54,
+  "back": 5,
+  "baseline": 0
  }
 ]
