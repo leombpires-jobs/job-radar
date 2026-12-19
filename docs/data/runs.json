@@ -695,5 +695,18 @@
   "gone": 63,
   "back": 9,
   "baseline": 0
+ },
+ {
+  "run_at": "2026-12-19T22:15:39+00:00",
+  "duration_s": 0,
+  "problems": [
+   "Magnet.me ICT jobs (NL-wide, every level): partial - from your computer 2026-12-19 22:13: fail net::ERR_CONNECTION_RESET on https://magnet.me/nl-NL/banen/nederland/it?page=37",
+   "Magnet.me traineeships, all fields (NL-wide; his fields only): partial - from your computer 2026-12-19 22:13: fail net::ERR_CONNECTION_RESET on https://magnet.me/nl-NL/traineeships/nederland?page=34"
+  ],
+  "active": 7179,
+  "new": 5,
+  "gone": 12,
+  "back": 10,
+  "baseline": 0
  }
 ]
