@@ -1,0 +1,93 @@
+Alle foto’s bekijken
+Conxillium Group
+ICT
+210 werknemers
+Ops Engineer (v/m/x)
+Baan
+•
+Capelle aan den IJssel, NL
+Geplaatst 20 dec. 2026
+Vacature delen
+Werkervaring
+2 tot 5 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO
+Taalvereisten
+Engels (Vloeiend)
+Nederlands (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+“Software voor de overheid, maar niet werken zoals de overheid.”
+Hosting, cloud en security voor software waar meer dan 200 gemeenten en ruim 7 miljoen inwoners elke dag op draaien. Daar mogen geen fouten in zitten. Tegelijk werk je bij ons in een relaxte, informele club waar niemand over je schouder meekijkt. Kun jij dat combineren en haal je je discipline uit jezelf, niet uit regels of controle van bovenaf? Dan moeten we praten.
+Ops Engineer (v/m/x)
+Hybride
+Capelle aan den IJssel, Zuid-Holland, Nederland
+Nederland
+Over Shift2
+Shift2 is onderdeel van de Conxillium Group en bouwt software voor lokale overheden: voor verkiezingen, gemeentelijke websites, BRP-systemen, formulieren en burgerparticipatie. Serieus werk dat maatschappelijk ertoe doet. Maar waar veel overheidsleveranciers groot, traag en hiërarchisch zijn, zijn wij wendbaar, direct en nuchter. Met ruim 50 collega's werken we vanuit huis, op klantlocaties en op ons kantoor in Capelle aan den IJssel. Onze cultuur is relaxed, informeel en Rotterdams: niet lullen maar poetsen. Iedereen is laagdrempelig benaderbaar, van collega tot directie. We nemen ons werk serieus, onszelf niet te.
+Wat ons anders maakt:
+Werk met impact. Wat jij bouwt en beheert, draait voor meer dan 200 gemeenten en wordt uiteindelijk gebruikt door miljoenen inwoners. Geen marketingtool die over een jaar weer weg is, maar systemen die ertoe doen.
+We schudden de markt op. Overheids-IT wordt vaak gedomineerd door gevestigde partijen met dure licenties en vendor lock-in. Wij laten zien dat het beter, opener en efficiënter kan. Je werkt dus niet alleen aan projecten, maar aan een beweging.
+Vrijheid en vertrouwen. Je krijgt verantwoordelijkheid en niemand kijkt constant over je schouder mee. We gaan ervan uit dat jij zelf weet hoe je je werk het beste doet.
+Security zonder bureaucratie. Veiligheid en betrouwbaarheid nemen we bloedserieus. Maar dat regelen we met vakmanschap en eigenaarschap, niet met eindeloze lagen goedkeuring.
+Thuiswerken als norm. Je werkt grotendeels vanuit huis en ziet je collega's één dag per week op kantoor. Hoe je je week indeelt, bepaal je zelf, zolang het werk goed gebeurt.
+Vooruitstrevend met AI. Waar veel organisaties in deze sector AI nog afhouden, werken wij AI-first: verantwoord, met oog voor security en met de mens die beslist.
+Wat ga je doen?
+Als Ops Engineer werk je in het infrateam aan de hosting van onze SaaS-oplossingen voor lokale overheden: kritische applicaties die 24/7 veilig en betrouwbaar moeten draaien. Je bent een hands-on bouwer. Je zet omgevingen op, houdt ze up-to-date en voert migraties en upgrades uit, binnen de kaders die de Ops Architect stelt. En je zorgt samen met de softwareteams dat hun applicaties veilig en betrouwbaar blijven draaien.
+Omgevingen bouwen als code. Je zet test-, acceptatie- en productieomgevingen op en beheert ze met infrastructure as code, volgens vaste uitgangspunten. Geen handmatige aanpassingen, maar slimme automatisering. Bestaande configuraties breng je naar de geldende standaard.
+Upgraden, patchen en migreren. Je patcht omgevingen en upgradet tooling, componenten en databaseclusters, samen met de ontwikkelteams. Migraties tussen platforms en omgevingen voer je zelfstandig uit: goed voorbereid en met zo min mogelijk impact voor klanten.
+AI-first infrawerk. AI is bij ons gewoon gereedschap, ook in infra. Je laat IaC genereren en reviewen binnen vaste rules, en de AI wijst je ook op securityrisico's.
+Devteams verder helpen. De devteams zijn jouw interne klanten. Hun verzoeken uit de backlog pak je snel en goed op, zodat hun applicaties veilig en betrouwbaar draaien.
+Security in je dagelijkse werk. Je beoordeelt binnenkomende beveiligingsissues en handelt ze af via de SEC board, en je voert logfilecontroles uit. Met je team borg je de hostingnormen voor DigiD-assessments, BIO en ISO 27001. Geen bureaucratie, maar onderdeel van het vak.
+Standaard en reproduceerbaar. Je werkt met vaste standaarden en templates, zodat er geen ongemerkte afwijkingen in configuraties sluipen en elke omgeving reproduceerbaar en herstelbaar is. Zie je een afwijking of verbeterpunt? Dan meld je dat bij de Lead Ops Engineer en de Ops Architect.
+Monitoring en incidenten. Je houdt de omgevingen in de gaten, lost verstoringen op en draagt bij aan de evaluatie na een incident. Een incident, een migratie en een vraag van een devteam op één dag? Je schakelt, en pakt daarna gewoon de draad weer op.
+Vastleggen. Wat je bouwt of wijzigt, leg je vast in documentatie en procedures, zodat het overdraagbaar en auditbaar is.
+Bijblijven en meedenken. Je houdt je kennis van cloud, containers, netwerk en hosting actueel en denkt mee over de doorontwikkeling van het platform.
+Jouw team
+Je komt terecht in het team Software & Infrastructuur (21 collega's), in het infrateam: vijf ervaren en enthousiaste engineers. Hoe enthousiast? Veel teamleden werken hier al meer dan 10 en zelfs 20 jaar. Genoeg uitdagende projecten dus, en we vertellen je er graag meer over.
+Wie ben jij?
+Je bent zorgvuldig, ook als het spannend wordt. Je werkt secuur, controleert je eigen werk en neemt geen shortcuts, ook niet onder tijdsdruk of als een developer aandringt. Bij elke wijziging denk je: wat kan hier misgaan en wie krijgt hier toegang toe? Security is voor jou een denkwijze, geen afvinklijstje. Je gaat discreet om met gevoelige informatie en bent eerlijk over je eigen fouten, zodat problemen snel boven water komen.
+Je neemt eigenaarschap. Je pakt dingen op zonder dat iemand het vraagt en maakt ze ook af, in overleg. Wat je kunt automatiseren, automatiseer je, en afspraken over standaarden houd je aan. Je stelt zelf prioriteiten, weet wanneer je moet escaleren of hulp moet vragen en kunt inschatten wanneer iets goed genoeg is en wanneer extra zorgvuldigheid echt nodig is.
+Je schaakt op meerdere borden. Je houdt verzoeken, upgrades en migraties tegelijk bij zonder dat er iets tussen wal en schip valt. Als alles tegelijk urgent lijkt, blijf jij kalm en precies. En ingewikkelde puzzels? Die vind je gewoon leuk.
+Je zegt nee als het moet, en helpt dan verder. Je werkt nauw samen met de ontwikkelteams en legt technische en securitykeuzes helder uit, ook aan mensen die vooral snel willen opleveren. Je durft "nee" of "niet zo" te zeggen, maar komt dan met een alternatief. Geen poortwachter die alles blokkeert, geen pleaser die alles toestaat. Past iets niet binnen de afgesproken kaders? Dan stem je af met de Lead Ops Engineer of de Ops Architect.
+Je past bij ons. Je deelt kennis, helpt collega's en bent benaderbaar, ook voor "domme" vragen. Juist dat maakt het makkelijk om risico's te melden. Je bent van nature leergierig, maakt nieuwe dingen snel eigen en blijft bij met nieuwe dreigingen, tools en technieken. Feedback geven en ontvangen in reviews en het vier-ogenprincipe gaat je goed af, met een informele toon.
+Wat neem je mee?
+Hands-on cloudervaring. Je hebt recente hands-on werkervaring met cloudinfrastructuur in omgevingen waar veel van afhangt. Ervaring met AWS is daarbij wel vereist, en interesse in andere clouds hoort erbij.
+Netwerk en hosting. Je hebt relevante kennis van netwerken en hosting.
+Infrastructure as code en containers. Je hebt ervaring met infrastructure as code (CDK en CloudFormation), containers (zoals Kubernetes en ECS), serverless en databaseclusters.
+Python. Basiskennis van Python is zeer wenselijk, omdat onze infrastructuurcode in Python is geschreven.
+Automatisering en tooling. Bij voorkeur heb je ervaring met GitLab CI, Puppet, Nginx en PHP-installaties.
+Niveau en taal. Je hebt hbo- of wo-werk- en denkniveau en communiceert uitstekend in het Nederlands en het Engels (Nederlands is een must).
+Wat bieden wij?
+Kantoor in Capelle aan den IJssel. Eén dag per week zie je elkaar op kantoor om te sparren en bij te praten, met onder meer een gameroom, fitnessruimte en flexplekken. Je werktijden zijn flexibel.
+Moderne technologie. Een open source stack, ruimte voor AI-tools en de vrijheid om nieuwe dingen te proberen. Je werk is zichtbaar en deelbaar, ook in open source.
+Variatie. Je werkt met meerdere teams en projecten tegelijk, dus het wordt nooit eentonig.
+Groeien. Stilstand is achteruitgang. Trainingen en certificeringen, conferenties, ruimte om te experimenteren en leren van elkaar in een team met veel kennis en korte lijnen.
+Salaris: tot 5.575 euro bruto op basis van 40 uur.
+En verder: 25 vakantiedagen (met optie tot 5 extra), 8% vakantiegeld, een uitstekende pensioenregeling, reiskosten- of OV-vergoeding, een Windows- of Mac-laptop en een collectieve bonus.
+Zin in?
+Let op: voor indiensttreding is een Verklaring Omtrent Gedrag (VOG) vereist, om de veiligheid van klantgegevens te waarborgen.
+Volledige vacaturetekst bekijken
+Conxillium Group
+Connecten
+Conxillium focusses on the domains Public/Civil Affairs and Public Space. Conxillium is made up of seven Dutch companies that have chosen to specialise in high-quality software for local government. Also in Belgium, Germany, Aruba and Curaçao Conxillium is providing its services to a growing number of customers.
+ICT
+Capelle aan den IJssel
+Actief in 5 landen
+210 medewerkers
+80% mannen - 20% vrouwen
+Gemiddeld 39 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+OPS-stagiair(e)
+Mooie Boules
+Amsterdam, NL
+GTM Engineer (RevOps / Marketing Ops / Automation)
+Studytube
+Amsterdam, NL

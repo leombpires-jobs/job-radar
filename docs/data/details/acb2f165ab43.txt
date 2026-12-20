@@ -1,0 +1,124 @@
+Alle foto’s bekijken
+Eneco
+Energie
+3.000 werknemers
+Senior Platform Engineer (Trade Platform)
+Baan
+•
+Rotterdam, NL
+Geplaatst 20 dec. 2026
+Vacature delen
+Werkervaring
+5 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 80.000 - € 130.000 per jaar
+Opleidingsniveau
+HBO of WO master
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Eneco's Virtual Power Plant (VPP) connects batteries, solar parks, wind turbines and other flexible assets, and trades their output on energy markets around the clock. As more renewable energy joins the grid, this flexibility helps keep it in balance. The Trade Platform team builds the foundation that all VPP teams run on, so a secure, reliable and easy-to-use platform directly supports the energy transition.
+The VPP is growing and more workloads are moving onto the platform. Over the next two years, the goal is to scale without adding complexity. That makes this a role with real ownership: you help decide how the platform evolves, and your improvements reach every team that depends on it.
+You'll also join a team that takes learning seriously. We write our thinking down, challenge each other's ideas openly, review incidents without blame and run hackathons on our own problems.
+Senior Platform Engineer (Trade Platform)
+Eneco - Rotterdam
+> 5 jaar
+40 uur
+€80.000 - €130.000
+You shape the platform that every team behind Eneco's Virtual Power Plant builds and ships on, in a team of five where your work makes a visible difference.
+You work with Azure, AKS and OpenShift, Terraform and Terragrunt, ArgoCD and Dagger, and you help lead the move to layered infrastructure as code.
+Design comes first here: you write proposals, weigh trade-offs and have a real say in where the platform goes next.
+Why choose Eneco?
+Eneco's Virtual Power Plant (VPP) connects batteries, solar parks, wind turbines and other flexible assets, and trades their output on energy markets around the clock. As more renewable energy joins the grid, this flexibility helps keep it in balance. The Trade Platform team builds the foundation that all VPP teams run on, so a secure, reliable and easy-to-use platform directly supports the energy transition.
+The VPP is growing and more workloads are moving onto the platform. Over the next two years, the goal is to scale without adding complexity. That makes this a role with real ownership: you help decide how the platform evolves, and your improvements reach every team that depends on it.
+You'll also join a team that takes learning seriously. We write our thinking down, challenge each other's ideas openly, review incidents without blame and run hackathons on our own problems.
+What you’ll do
+You move monolithic Terraform setups to a layered Terragrunt structure, with reusable, production-grade modules and a simple YAML interface so teams can manage their own infrastructure.
+You replace tickets with self-service, so VPP teams can manage permissions, environments and access themselves.
+You shorten the path from commit to production with reproducible CI in Azure DevOps and Dagger, and better quality checks with SonarCloud.
+You build a standard observability setup with OpenTelemetry, Prometheus and Grafana, so teams get metrics and alerts without writing instrumentation code.
+You automate repetitive operational work, track how much time it takes and help optimise cloud spend across our Kubernetes and OpenShift footprint.
+You take your turn on call: one week at a time, 24/7. During the day you handle operational requests so your teammates can focus on the roadmap, and at the end of your shift you add what you learned to the troubleshooting guide.
+You write short design proposals and help make our repositories ready for AI agents, using GitHub Copilot in your daily work.
+Is this about you?
+You have 5 or more years of experience building and running production infrastructure on a public cloud (Azure, AWS or Google Cloud), including on-call or incident response.
+You've run Kubernetes in production, including the clusters themselves: upgrades, capacity and troubleshooting when workloads or nodes fail.
+You've designed reusable infrastructure as code modules with Terraform or a similar tool that other teams use.
+You write software in a language such as Go, Python or TypeScript to build tools, automation or pipelines that other engineers rely on.
+You write clear design proposals in English that cover trade-offs, failure modes and running costs, and you can explain technical choices to an engineer, a product manager or an external partner.
+You fix the cause, not the symptom. You prefer simple solutions, share your view openly with evidence and change your mind when someone has better evidence.
+It's a plus if you know Azure and Entra ID in depth, have moved infrastructure as code to a layered structure, have built self-service for other engineers (for example with ArgoCD), have designed for failure in always-on systems or have led technical work across several teams. Experience in energy, trading or another regulated industry also helps, as does daily use of AI coding tools such as GitHub Copilot or Claude Code.
+Recognise yourself in most of this, but not every requirement? We'd still love to hear from you.
+You’ll be responsible for
+A secure, observable and reliable platform for a 24/7 trading system.
+Your own area of the roadmap, from written design to production.
+Visible results for VPP teams, such as tasks they can now do themselves instead of asking us.
+Less toil and a shorter, more predictable path from commit to production.
+Handling incidents independently and making sure the follow-up actually happens.
+Raising the bar for the team through reviews, mentoring and hiring.
+This is where you’ll work
+You join Trade Platform, a team of five engineers who cover the whole platform lifecycle, from architecture and infrastructure as code to operations and developer experience. You work closely with the VPP engineering teams, product managers and third-party partners. Important decisions start as a short written proposal that anyone can comment on. Every backlog item names who it helps, and we measure toil so the time we win back goes into automation. You work from our Rotterdam office two days a week and organise the rest of your week yourself. We trust you to keep your work visible and to raise problems early.
+What we have to offer
+Gross annual salary between €80.000 and €130.000
+Including FlexBudget, 8% holiday allowance, and depending on your role a bonus or collective profit sharing.
+FlexBudget
+Have it paid out, use it to buy extra holiday days or save it up for something nice, it's up to you.
+Personal and professional growth
+Eneco is fully committed to help you in your personal and professional development.
+Hybrid working: home, office or abroad
+Work 40% at the office, 40% from home, and 20% flexibly. With manager approval, you may work abroad (within approved countries) up to 3 weeks/year, max 2 consecutively.
+Volledige vacaturetekst bekijken
+Eneco
+Connecten
+Eneco heeft als missie 'duurzame energie van iedereen'. Samen met onze klanten en partners versnellen we de energietransitie en zorgen we ervoor dat mensen zelf hun eigen duurzame energie kunnen opwekken, gebruiken, opslaan of delen. We lopen voorop in duurzaamheid en innovatie. Dat maakt het werken bij Eneco afwisselend en uitdagend.
+Energie
+Rotterdam
+Actief in 4 landen
+3.000 medewerkers
+50% mannen - 50% vrouwen
+Gemiddeld 35 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior Platform Engineer
+The Sharing Group
+Amsterdam, NL
+Senior Platform Engineer
+Future Facts B.V.
+Amsterdam, NL
+Senior Platform Engineer
+Treatwell
+Amsterdam, NL
+Senior Platform Engineer
+Tiqets.com
+Amsterdam, NL
+Senior Platform Engineer
+NIBC Bank
+Den Haag, NL
+Platform Engineer
+i-linked
+Rotterdam, NL
+Platform Engineer
+Sogeti
+Utrecht, NL
+Platform Engineer
+Catawiki
+Amsterdam, NL
+Platform Engineer
+ilionx
+Amersfoort, NL
+Platform Engineer
+Takeaway.com
+Enschede, NL
+Platform Engineer
+Allseas
+Delft, NL
+Platform Engineer
+Five Degrees
+Deventer, NL
