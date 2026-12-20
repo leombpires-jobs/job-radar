@@ -1,0 +1,110 @@
+Alle foto’s bekijken
+Van Lanschot Kempen
+Financieel & Banken
+1.700 werknemers
+Senior Dynamics Engineer - Digital Innovation & Analytics
+Baan
+•
+Amsterdam, NL
+Geplaatst 12 nov. 2026
+Vacature delen
+Werkervaring
+3 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 5.600 - € 7.000 per maand
+Opleidingsniveau
+HBO of WO
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Geef vorm aan de toekomst van Dynamics 365 voor marketing, websites en klantdata. Neem eigenaarschap over oplossingen van ontwerp tot deployment, monitoring en productie-support. Combineer hands-on engineering met directe invloed op architectuur en de platform-roadmap.
+Daar zet jij je talenten voor in als Senior Dynamics Engineer bij Van Lanschot Kempen. Als technische partner van Marketing configureer en breid je Dynamics 365 Customer Insights en Dataverse uit, terwijl je integraties ontwikkelt die het platform verbinden met onze websites en kernsystemen. In een klein multidisciplinair team heb je end-to-end verantwoordelijkheid voor schaalbare oplossingen die gevoelige, grootschalige klant-, consent- en securitiesdata verwerken.
+Locatie: Amsterdam.
+32-40 uur.
+Opleidingsniveau: ≥ Bachelor.
+Je hebt daarnaast de volgende taken:
+Optreden als technische partner voor Marketing en andere businesslijnen, inclusief onze Belgische zusterorganisatie. Verzoeken vertalen naar werkende oplossingen, journeys, segmenten, events en consent ondersteunen en Dynamics integreren met onze Sitecore-websites.
+Configureren en uitbreiden van Dynamics 365 Customer Insights – Journeys en Dataverse, inclusief journeys, triggers, events, consent, datamodellen en solution management over DEV, ACC en PROD. Ontwikkelen van schaalbare oplossingen voor use cases zoals segmentatie, eventregistratie, rapportage en gedeelde data.
+Bouwen en onderhouden van C#/.NET-integraties die Dynamics verbinden met ons core CRM-systeem, Azure SQL en Sitecore via Azure Functions en API’s. Zorgen voor betrouwbare datasynchronisatie en consistente consent- en abonnementsvoorkeuren over systemen heen.
+Eigenaarschap nemen over cloud delivery en productiekwaliteit met Azure DevOps, Bicep, monitoring en geautomatiseerd testen. Incidenten onderzoeken, root causes oplossen, data veilig herstellen en bijdragen aan code reviews.
+Nauw samenwerken met business-, IT-, web-, data-, security- en compliancecollega’s aan solution design, integraties, GDPR en data access. Risico’s vroegtijdig signaleren en actief bijdragen aan de architectuur, technische roadmap en langetermijnontwikkeling van Dynamics.
+Binnen een multidisciplinair Business & IT-team ideeën omzetten in werkende oplossingen terwijl je actief meebouwt aan de technische roadmap, architectuur en lange termijn-evolutie van Dynamics.
+Jouw talenten
+Analytisch, servicegericht en samenwerkingsgericht. Zo omschrijven we je het beste in de rol van Senior Dynamics Engineer. Talenten die je dagelijks inzet om onze klanten te begeleiden in een continu veranderende wereld. Door out of the box te denken en vragen te stellen. Je combineert gestructureerd probleemoplossen met eigenaarschap voor productie-issues. Je communiceert helder met zowel technische als niet-technische stakeholders en vindt het leuk om behoeften te vertalen naar praktische oplossingen.
+Je beschikt daarnaast over:
+Essentieel
+Minimaal 3 jaar hands-on ervaring met Microsoft Dynamics 365 / Dataverse (Customer Insights – Journeys of Marketing bij voorkeur).
+Sterke C#-/ .NET-ontwikkelvaardigheden, inclusief de Dataverse SDK of Web API.
+Ervaring met Azureservices, bij voorkeur Azure Functions, Key Vault, Storage en managed identities.
+Goede SQL- en datamodelleringsvaardigheden.
+Ervaring met het bouwen van integraties en API’s (REST; SOAP is een plus).
+Bekendheid met Dynamics solution management en het Dataverse-securitymodel (business units, rollen, eigenaarschap).
+Ervaring met Git, CI/CD en geautomatiseerd testen.
+Een analytische, gestructureerde manier van debuggen en het vertrouwen om issues in productie echt te ownen.
+Een servicegerichte houding: je ondersteunt graag niet-technische collega’s en legt technische onderwerpen helder en in gewone taal uit.
+Duidelijke communicatie met zowel technische als businessstakeholders, in het Engels.
+Nice to have
+Customer Insights – Data (unified profiles, identity matching).
+Ervaring met consent- en preference management in Dynamics, of ervaring met GDPR-gevoelige data.
+Ervaring met Sitecore of andere webplatformen, en het integreren daarvan met Dynamics.
+Infrastructure as code (Bicep/ARM) en Azure DevOps-pipelines.
+Monitoring met Application Insights / KQL.
+Power Automate / Power Platform.
+Ervaring in financial services of een andere gereguleerde sector.
+Nederlandse taalvaardigheid.
+Zet je volgende stap bij Van Lanschot Kempen
+Investeren in lijn met de overtuigingen en doelen van onze cliënten en hen helpen met toekomstgerichte, duurzame en datagedreven besluitvorming. Zowel nationaal als internationaal. Met bijna 300 jaar ervaring maken we van die ambitie realiteit bij Van Lanschot Kempen. Dat doen we met zo’n 2.300 collega’s verdeeld over verschillende expertises.
+Het team opereert binnen Digital Innovation & Analytics en is verantwoordelijk voor Dynamics 365 Customer Insights en de publieke websites van Van Lanschot Kempen. Business en IT werken zij aan zij in dit multidisciplinaire team en zetten ideeën snel om in werkende oplossingen. Je sluit aan bij een kleine engineeringomgeving met end-to-end eigenaarschap, nauwe samenwerking met Marketing en directe invloed op architectuur en de langetermijnontwikkeling van Dynamics.
+Turning talent into value!
+Dat is wat we doen! Want als jij waarde toevoegt, mag je hetzelfde van ons terug verwachten. Een goede werk-privébalans met onze ‘hybride manier van werken’ is daar een goed voorbeeld van. Als Senior Dynamics Engineer krijg je daarnaast:
+een bruto maandsalaris tussen € 5600 en € 7000, passend bij jouw kennis en ervaring.
+een aanvullend flexibel budget van 19,47% van je brutosalaris, inclusief dertiende maand, 8% vakantiegeld en 7 extra wettelijke verlofdagen. Je kunt dit gebruiken voor bijvoorbeeld een fiets, een maandabonnement op de sportschool of sparen voor een sabbatical. Ook kun je het volledige budget op ieder moment in het jaar laten uitbetalen.
+een medewerkersparticipatieplan, waarbij Van Lanschot Kempen jouw investering in aandelen Van Lanschot Kempen verdubbelt tot maximaal € 3.500 per jaar.
+27 verlofdagen, waarvan 7 onderdeel zijn van het flexibel budget.
+thuiswerkvoorzieningen zoals een elektrisch zit-stabureau, stoel en een aantal schermen naar keuze, die kunnen worden besteld en thuisbezorgd.
+maatwerkverlofregelingen voor bepaalde levensgebeurtenissen, zoals grootouderverlof, transitieverlof, rouwverlof, enzovoort.
+1 maand volledig betaald wanneer je een sabbatical van 3 maanden of langer opneemt.
+vergoeding van je woon-werkverkeer, inclusief groene opties zoals lopen en fietsen naar kantoor.
+een thuiswerkvergoeding.
+een gratis bankrekening bij Van Lanschot Kempen en andere medewerkersvoorwaarden, zoals korting op een Evi-beleggingsrekening.
+een oppasbudget voor werkende ouders met kinderen van 0 tot 12 jaar.
+een marktconforme pensioenregeling. De exacte bijdrage is gebaseerd op je salaris en leeftijd. In het algemeen kunnen de meeste mensen rekenen op ongeveer 20% bijdrage, waarvan 4% werknemersbijdrage is.
+flexibele werktijden; je komt naar kantoor voor teammeetings of brainstormsessies en werkt in onderling overleg vanuit huis.
+tot 2 maanden per jaar werken vanuit het buitenland. Je hebt de mogelijkheid om je vakantie te verlengen door in onderling overleg op afstand te werken.
+diverse communities en evenementen gedurende het jaar, zoals Young Professionals, Women, International, Pride, Sustainability, sportclubs enzovoort.
+wekelijkse borrel in onze bar op kantoor.
+Nederlandse en Engelse taalcursussen.
+Volledige vacaturetekst bekijken
+Accepteer alle cookies om deze video af te spelen
+Open je cookievoorkeuren en kies ‘Alle cookies’.
+Cookievoorkeuren openen
+Van Lanschot Kempen
+Connecten
+Van Lanschot Kempen is an independent specialized wealth manager, active in private banking, investment banking and investment management. Established in 1737, we are the oldest independent financial institution in the Netherlands. Every day, we work to preserve and build wealth in a sustainable way, both for our clients and for the society we are part of. Would you like to contribute? Then take a look at our vacancies.
+Financieel & Banken
+Amsterdam
+Actief in 40 landen
+1.700 medewerkers
+70% mannen - 30% vrouwen
+Gemiddeld 44 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior Dynamics Powerplatform Engineer
+Salta Group
+Hilversum, NL
+Software Engineer - Digital Assurance and Innovation
+KPMG
+Amstelveen, NL
+Applicatiemanager Kernsystemen (Dynamics)
+KNVB
+Zeist, NL
+Sr. Global Digital Innovation & Experience Lead, Beauty
+Philips
+Amsterdam, NL

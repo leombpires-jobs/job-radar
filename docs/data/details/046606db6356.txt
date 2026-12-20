@@ -1,0 +1,113 @@
+Alle foto’s bekijken
+Online Payment Platform
+ICT
+120 werknemers
+Data Platform Engineer
+Baan
+•
+Delft, NL
+Geplaatst 12 nov. 2026
+Vacature delen
+Werkervaring
+2 tot 5 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 60.000 - € 97.000 per jaar
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+3 reasons you should join our team as Data Platform Engineer:
+High-throughput payments scale: With over 10 million users, millions of transactions, and billions in volume flowing through our platform, you’ll tackle complex, real-world data challenges where consistency and millisecond precision actually matter.
+Production scale meets greenfield freedom: While our core Snowflake data warehouse is live in production, major platform pillars (from modern orchestration and reporting architecture to automated team onboarding) are still genuine greenfield domains waiting for your blueprints.
+The best of both worlds: The flat hierarchy and autonomy of an ambitious fintech scale-up in the heart of Delft, backed by the stability and reach of Worldline.
+Hybrid
+Delft, Netherlands
+The Role: Scale & harden our data backbone
+As our Data Platform Engineer, you will join our core data platform team working alongside your colleague Data Engineer, the DevOps team (4 engineers), and our Data Analyst.
+We maintain a clear distinction between platform engineering and business analytics. While our Data Analysts drive business intelligence and reporting insights, your dedicated focus will be purely on the infrastructure, streaming pipelines, cost-efficiency, and data integrity that power our core platform.
+What you will be working on:
+Real-time DWH & Pipeline evolution: Transition our current architecture toward a robust, real-time data warehouse. Build and optimize streaming and batch ingestion pipelines with minimal production disruption.
+Orchestration architecture: Implement and own orchestration tooling (such as Dagster or Airflow) to automate pipelines and enable self-service onboarding for other teams.
+Data quality & validation controls: Establish automated validation checks, schema enforcement, and reconciliation mechanisms across pipeline stages to guarantee high-integrity payment data.
+Monitoring, notifications & alerting: Build end-to-end observability across the data lifecycle, ensuring timely alerts and actionable metrics before anomalies hit downstream systems.
+Cost control & resource optimization: Actively monitor, analyze, and optimize AWS and Snowflake usage to keep pipeline execution and storage lean and scalable.
+Integration architecture: Implement scalable ingestion patterns, utilizing tools like AWS DMS, Glue, and Snowflake native connectors to streamline our data ingestion.
+Infrastructure as Code & Security: Automate cloud resources using Terraform and CI/CD pipelines, enforcing strict IAM and RBAC policies aligned with industry standards and security best practices
+Make paying online easy and safe for everyone
+If you’ve ever paid other users on platforms like Marktplaats, eBay-Kleinanzeigen, and Gumtree, or booked a holiday home via Nature.house or Micazu, chances are you’ve already met us. Our fintech platform powers marketplaces. Not just by arranging payments, it also allows marketplaces to accept, hold, and disburse funds for their users. That makes our solution a bit more sophisticated, yet ready to continue growing internationally.
+Job requirements
+Your trackrecord
+Core Data Engineering Principles: Solid foundation in distributed systems, stream & batch processing, modern data orchestration (e.g., Dagster, Airflow), and schema modeling.
+Cloud & AWS Ecosystem: Practical experience architecting data services on AWS. Strong working knowledge of services like Kinesis, DMS, Glue, and Lambda.
+Modern Data Stack: Hands-on experience with modern cloud data warehouses such as Snowflake (Databricks, BigQuery, or ClickHouse experience is also welcome).
+Software Engineering Mindset: Advanced SQL, production-level Python (or Scala), and clean code engineering practices (GitLab CI/CD, testing, containerization).
+Infrastructure, Networking & Security: Experience with Infrastructure as Code (Terraform), foundational cloud networking concepts (VPC, subnets, routing), and robust security practices (IAM roles, RBAC, encryption at rest/in transit).
+Engineering Ownership: You care about system resilience, dig deep to uncover root causes, keep an eye on operational costs, and enjoy sparring with DevOps and data peers to build dependable systems.
+What We Offer
+A company is only as strong as the people building it. We provide competitive compensation, clear progression through our transparent Salary House, and an environment where you have real ownership:
+An all-in annual salary between €60.000 and €97.000 (depending on experience).
+A modern, flexible workplace with hybrid working.
+24 vacation days and 2 Diversity Days ⚡.
+12-month contract with the possibility of extension and a permanent contract.
+The tools you need: a MacBook, €1.000 budget for your home office setup, and an NS Business Card.
+An attractive bike plan if you work 24 hours or more.
+A developers-only office at Lange Geer 26, within walking distance of our sales and product teams in the heart of Delft.
+A great work atmosphere with catered lunches and regular team drinks.
+Good to know: a reference check is part of our hiring process, as we love hearing from your former colleagues about what makes you great to work with!
+“Did you know that our APIs are called millions of times a day? Help us keep our platform lightning fast - let’s meet!”
+Volledige vacaturetekst bekijken
+Online Payment Platform
+Connecten
+Powering marketplaces , starts with powering our people to do the best work of their career. At OPP you work on things that matter. Technology that directly impacts millions of people and companies like eBay, Nature.house, and /marktplaats. Here, you become a senior faster than anywhere else, supported by experts and all the resources you need.
+ICT
+Delft
+Actief in 3 landen
+120 medewerkers
+60% mannen - 40% vrouwen
+Gemiddeld 32 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Data (Platform) Engineer
+Xccelerated
+Amsterdam, NL
+Data Platform Engineer
+ilionx
+Woerden, NL
+Data Platform Engineer
+Coolblue
+Rotterdam, NL
+Data Platform Engineer
+Volkswagen Pon Financial Services
+Amersfoort, NL
+Data platform engineer
+Blinck Accountants & Adviseurs
+Heerhugowaard, NL
+Data Platform Engineer
+Basic Fit
+Hoofddorp, NL
+Medior Data Platform Engineer
+DHL eCommerce
+Utrecht, NL
+Data Platform Lead
+Studytube
+Amsterdam, NL
+Microsoft Data Platform Engineer
+BearingPoint
+Amsterdam, NL
+Platform Engineer
+i-linked
+Rotterdam, NL
+Platform Engineer
+Takeaway.com
+Enschede, NL
+EDA Platform Engineer
+Itility
+Eindhoven, NL
