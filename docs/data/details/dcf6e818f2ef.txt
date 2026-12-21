@@ -1,0 +1,106 @@
+Alle foto’s bekijken
+The Sharing Group
+Overig
+180 werknemers
+Senior Platform Engineer
+Baan
+•
+Amsterdam, NL
+Geplaatst 9 nov. 2026
+Vacature delen
+Werkervaring
+5 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 4.800 - € 6.800 per maand
+Opleidingsniveau
+HBO of WO
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Job description
+Leafcloud is a sovereign cloud provider based in the Netherlands. We run real European infrastructure on open standards — OpenStack, Ceph, Kubernetes (Gardener) — for customers who care where their data lives and how their compute is powered.
+We are also unusual in how we run our infrastructure. Our Leaf Sites are distributed compute installations placed inside buildings that need heat: data centres that warm offices, hotels, and apartments instead of sending hot air into the sky. The result is genuinely lower-carbon cloud — not a marketing claim, an architectural choice.
+We’re a small team in a serious moment. We’re rebuilding our second OpenStack core, adding Leaf Sites, launching managed databases, and laying the groundwork for sovereign AI inference. There’s real ownership available to people who want to shape what European cloud looks like.
+About the role
+We’re building Leafcloud’s customer-facing platform layer — managed Kubernetes (Gardener), managed databases (CloudNativePG), and the customer portal that ties it all together. This role is the senior engineering anchor for that work.
+You’ll partner directly with the CTO on technical direction, and pair with a second platform engineer on delivery. There is no Platform Lead above you. The platform layer is your domain to shape, alongside the CTO, with real authority on architectural decisions.
+The first hundred days are about shipping DBaaS — internal beta, external beta with design partners, then GA — while standing up the customer-facing Gardener experience. After that, the customer portal direction lands and the work expands accordingly.
+What you’ll do
+Architect and deliver our managed database product on top of CloudNativePG and others
+Shape the customer-facing Kubernetes experience (Gardener Shoots, lifecycle, onboarding, SLA)
+Drive customer portal direction (Skyline, Exosphere, or something custom — open conversation)
+Make the calls on operator patterns, API design, and lifecycle automation
+Pair with a second platform engineer on delivery; review their work; help them grow
+Eventually: contribute to other managed services on our roadmap
+Job requirements
+Required:
+5+ years operating Kubernetes in production
+You’ve built or operated a custom controller or operator at meaningful scale
+Strong Go and/or TypeScript; comfortable across the stack
+You’ve shipped a multi-tenant SaaS or platform product end-to-end, including its customer-facing UX
+Design literacy — you can evaluate UX options and give meaningful feedback on customer-facing flows, even if you’re not writing React yourself
+One concrete CNCF or Kubernetes-ecosystem contribution we can look at: an issue, a PR, a blog post, a talk
+Strongly preferred:
+Gardener specifically
+CloudNativePG or another operator-pattern database
+OpenStack as a substrate (you don’t need to be an OpenStack engineer; understanding it as the layer below helps)
+Customer-facing platform background, not just internal platform
+Hands-on React
+Not required:
+OpenStack engineering, bare-metal, Ceph, or network depth — that sits with our SRE team
+Volledige vacaturetekst bekijken
+The Sharing Group
+Connecten
+At The Sharing Group we share goals, technology and knowledge. We are a group of colleagues, brands, members and investors with a shared interest. Making more impact on society with less impact on the environment.
+The Sharing Group is impact driven. We operate in different markets with a strong focus on Tech, Energy and Mobility. Our foothold is in the Netherlands and we are gradually expanding across Europe. Brands part of The Sharing Group are, f.e.: Mijndomein, MyWheels and EnergyZero.
+Overig
+Amsterdam
+Actief in 1 land
+180 medewerkers
+60% mannen - 40% vrouwen
+Gemiddeld 34 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior Platform Engineer
+Future Facts B.V.
+Amsterdam, NL
+Senior Platform Engineer
+Treatwell
+Amsterdam, NL
+Senior Platform Engineer
+NIBC Bank
+Den Haag, NL
+Senior Platform Engineer
+Tiqets.com
+Amsterdam, NL
+Senior Platform Engineer (Trade Platform)
+Eneco
+Rotterdam, NL
+Platform Engineer
+i-linked
+Rotterdam, NL
+Platform Engineer
+ilionx
+Amersfoort, NL
+Platform Engineer
+Takeaway.com
+Enschede, NL
+EDA Platform Engineer
+Itility
+Eindhoven, NL
+Platform Engineer Hyperscalers
+Capgemini
+Utrecht, NL
+Platform Engineer
+The Sharing Group
+Amsterdam, NL
+Platform Engineer
+Allseas
+Delft, NL

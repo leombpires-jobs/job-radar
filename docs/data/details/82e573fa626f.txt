@@ -1,0 +1,103 @@
+Alle foto’s bekijken
+Check.
+ICT
+45 werknemers
+Data Scientist
+Baan
+•
+Amsterdam, NL
+Geplaatst 20 dec. 2026
+Vacature delen
+Werkervaring
+2 tot 4 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 4.000 - € 5.300 per maand
+Opleidingsniveau
+WO master
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+In a nutshell.
+Check operates shared electric mopeds and cars across cities in the Netherlands. Every day, thousands of rides generate operational, financial, and behavioral data—from user onboarding and trip patterns to vehicle state at the end of a ride.
+We are building a centralized MLOps platform to standardize how we run inference in production and expand how machine learning drives decisions in our app. Join a focused data team and take ownership of Data Science at Check.
+Location: HQ
+Department: Product
+€4,000 – €5,300/month
+Employment type: Full-time
+Minimum education level: WO (Academic degree)
+Native dutch? No
+The role.
+You will be the Data Scientist on a three-person data team, working alongside a Data Engineer and a Product Analyst. Together with Product and the Data team, you will co-own Check’s ML and AI roadmap—deciding which problems to solve, designing the modeling approach, and delivering reliable models to production.
+We are setting up our MLOps foundation around MLflow, Airflow, ClickHouse, dbt, and Kubernetes. You will own the modeling lifecycle end-to-end: migrating existing models onto the new platform and building new models that directly improve user verification, risk control, growth, and fleet operations.
+What You’ll Do.
+Own Delivery: Lead end-to-end delivery of data science initiatives, from problem scoping and offline evaluation to production deployment and monitoring.
+Co-Own Strategy & Prioritization: Partner with Product, Data Engineering, and Product Analytics to identify high-impact ML opportunities and translate business challenges into clear technical specifications.
+Migrate & Standardize Models: Refactor and migrate existing inference models onto our new MLflow-based platform with reproducible training, versioning, and clean Python code.
+Build Core Product & Risk Models: Develop, evaluate, and maintain tabular ML models that drive live decisions in the Check app—including user scoring, fraud detection, customer lifetime value (LTV), and upsell targeting.
+Develop Operational AI Workflows: Build practical computer vision and AI solutions for fleet operations, such as visual vehicle damage detection, using pretrained vision or multimodal models.
+Establish Standards & Monitoring: Document methodology, metric choices, and evaluation results clearly. Implement experiment tracking, performance monitoring, and data drift checks to keep production models reliable
+Requirements.
+2-4 years of hands-on Data Science experience, preferably in a scale-up, marketplace, fintech, or mobility environment where models run in production and affect real users.
+Proven end-to-end ownership: Experience shipping models beyond notebooks, learning from real-world production edge cases, and working independently without heavy oversight.
+Applied AI: Exposure to modern AI workflows, pretrained computer vision models, or multimodal APIs, with a pragmatic mindset toward choosing off-the-shelf models vs. custom training.
+Production-quality Python and SQL: Strong software engineering habits in Python (modular code, testing, version control, code reviews) and strong SQL skills. Experience with ClickHouse and dbt is a plus.
+Strong foundation in core ML: Solid command of classification, regression, ranking, threshold calibration, and experimental design, particularly on imbalanced tabular datasets (such as fraud or risk).
+Practical MLOps experience: Working knowledge of experiment tracking, model registries, and scheduled or real-time pipelines (MLflow, Airflow, Docker, and familiarity with containerized workflows on Kubernetes).
+Clear communication: Ability to document technical decisions concisely and discuss trade-offs, metrics, and business impact clearly with Product, Engineering, and Operations.
+Volledige vacaturetekst bekijken
+Check.
+Connecten
+Check is your fastest way around town. We want everyone in every city to be able to reach their destination as easily as possible. We do this by introducing new and smart mobility forms. Our shared electric mopeds, scooters and cars are available in cities throughout The Netherlands and Germany.
+At our Amsterdam based HQ you’ll be one of our first…
+Meer lezen
+ICT
+Amsterdam
+Actief in 2 landen
+45 medewerkers
+60% mannen - 40% vrouwen
+Gemiddeld 31 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Data Scientist
+Sterksen
+Utrecht, NL
+Data Scientist
+a.s.r.
+Utrecht, NL
+Data Scientist
+NN Group
+Den Haag, NL
+Data Scientist
+Zonneplan
+Zwolle, NL
+Data Scientist
+CGI
+Rotterdam, NL
+Data Scientist
+ilionx
+Groningen, NL
+Data Scientist
+Basic Fit
+Hoofddorp, NL
+Data Scientist
+Capgemini
+Utrecht, NL
+Data Scientist
+Itility
+Eindhoven, NL
+Data Scientist
+i2i
+Amsterdam, NL
+Data Scientist
+Intergamma
+Leusden, NL
+Data Scientist
+Sogeti
+Utrecht, NL
