@@ -1,273 +1,205 @@
 {
- "run_at": "2026-12-21T05:04:07+00:00",
- "duration_s": 2795,
+ "run_at": "2026-12-21T10:29:17+00:00",
+ "duration_s": 0,
  "counts": {
-  "active": 7193,
-  "new": 9,
-  "gone": 26,
-  "back": 17,
+  "active": 7177,
+  "new": 15,
+  "gone": 42,
+  "back": 11,
   "baseline": 0
  },
  "problems": [],
  "new": [
   {
-   "id": "d954c3710d19",
-   "source": "rijksoverheid-ict",
-   "title": "Senior functioneel applicatiebeheerder",
-   "url": "https://www.werkenvoornederland.nl/vacatures/senior-functioneel-applicatiebeheerder-NVWA-2026-9412",
-   "first_seen": "2026-12-21T05:04:07+00:00",
-   "card": "Senior functioneel applicatiebeheerder\nNederlandse Voedsel- en Warenautoriteit (NVWA)\nUtrecht\n32 - 36 uur\nSchaal 11\n€4.132 - €6.275 (bruto)\nHbo\nSolliciteer voor 11 januari 2027\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 21 december 2026\nAls senior functioneel applicatiebeheerder in Utrecht zorg je ervoor dat een digitaal systeem van de Nederlandse Voedsel- en Warenautoriteit (NVWA) betrouwbaar blijft werken en aansluit bij de behoeften van gebruikers. Je combineert jouw IT-kennis met sterke communicatievaardigheden om complexe vraagstukken.",
+   "id": "ad07121c88dc",
+   "source": "olympia",
+   "title": "Productiemedewerker",
+   "url": "https://www.olympia.nl/vacature/productiemedewerker_181172002",
+   "first_seen": "2026-12-21T10:29:17+00:00",
+   "card": "Nieuw\nProductiemedewerker\nAls productiemedewerker help je mee om producten zorgvuldig te maken, te verpakken en klaar te zetten voor verzending. Je werkt bij een productiebedrijf in de regio Sneek of Bolsward. Omdat we met verschillende bedrijven\n€ 2.700 - € 3.200\nHeerenveen\n32 - 40 uur",
    "hints": {
-    "pay_min": 4132.0,
-    "pay_max": 6275.0,
+    "pay_min": 2700.0,
+    "pay_max": 3200.0,
     "pay_unit": "month",
-    "pay_month_min": 4132,
-    "pay_month_max": 6275,
-    "hours": 36,
-    "posting_lang": "nl",
-    "track": "?",
-    "shifts": true,
-    "edu": [
-     "bachelor",
-     "hbo"
-    ],
-    "senior": true,
-    "exp_years": 5
-   },
-   "detail_excerpt": "Naar overzicht Senior functioneel applicatiebeheerder Nederlandse Voedsel- en Warenautoriteit (NVWA) Utrecht\nSchaal 11 / €4.132 - €6.275 (bruto)\nDocumentatie en Informatievoorziening, ICT, Facilitair / dienstverlening\nNederlandse Voedsel- en Warenautoriteit (NVWA)\nAls senior functioneel applicatiebeheerder in Utrecht zorg je ervoor dat een digitaal systeem van de Nederlandse Voedsel- en Warenautoriteit (NVWA) betrouwbaar blijft werken en aansluit bij de behoeften van gebruikers. J\nZet je idealen om in daden en draag bij aan betrouwbare digitale dienstverlening en een veilige internationale handel. Solliciteer en word onze nieuwe collega.\n€4.132 - €6.275 (bruto)\nHet salaris is gebaseerd op een werkweek van 36 uur.\nNaast een inwerkprogramma dat past bij jouw functie en ruime opleidings- en/of coaching mogelijkheden voor jouw verdere professionele ontwikkeling, bieden we ook de onderstaande secundaire arbeidsvoorwaarden:\nJe krijgt een Individueel Keuzebudget (IKB) van 16,50% van je bruto jaarsalaris. Je kunt je IKB bijvoorbeeld laten uitbetalen, bijvoorbeeld per maand of per jaar, maar je kunt ook extra verlofuren kopen. Daarnaast kun je"
-  },
-  {
-   "id": "4cc113447791",
-   "source": "rijksoverheid-ict",
-   "title": "Specialist netwerkbeveiliging",
-   "url": "https://www.werkenvoornederland.nl/vacatures/specialist-netwerkbeveiliging-AIVD-2026-4148",
-   "first_seen": "2026-12-21T05:04:07+00:00",
-   "card": "Specialist netwerkbeveiliging\nAlgemene Inlichtingen- en Veiligheidsdienst\nZoetermeer\n28 - 36 uur\nSchaal 12\n€4.818 - €7.094 (bruto)\nWo\nSolliciteer voor 18 januari 2027\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 21 december 2026\nWil jij meewerken aan het opsporen van kwetsbaarheden in producten die Nederland moeten beschermen tegen kwaadwillende actoren? We kunnen jouw kennis van netwerken en security, creativiteit en nieuwe ideeën goed gebruiken voor het beveiligen van staatsgeheimen! Wat ga je doen?...\nBekijk vacature\nBewaar vacature: Speci",
-   "hints": {
-    "pay_min": 4818.0,
-    "pay_max": 7094.0,
-    "pay_unit": "month",
-    "pay_month_min": 4818,
-    "pay_month_max": 7094,
-    "hours": 36,
-    "posting_lang": "nl",
-    "track": "dev",
-    "shifts": true,
-    "edu": [
-     "hbo",
-     "mbo",
-     "wo"
-    ]
-   },
-   "detail_excerpt": "Naar overzicht Specialist netwerkbeveiliging Algemene Inlichtingen- en Veiligheidsdienst Zoetermeer\nSchaal 12 / €4.818 - €7.094 (bruto)\nAlgemene Inlichtingen- en Veiligheidsdienst\nEén van onze opdrachten is het beveiligen van de informatiesystemen van de Rijksoverheid en bedrijven in vitale sectoren. Bij de afdeling Ontwikkeling & Evaluatie van de Unit Weerbaarheid werken we daarvoor samen met het\nJouw team is de laatste verdedigingslinie tussen de inzet van een (mogelijk slechte) oplossing en de bescherming van essentiële systemen. Belangrijk werk dus. In je werk is niet alleen veel ruimte voor jouw expertise, ma\n€4.818 - €7.094 (bruto)\nHet salaris is gebaseerd op een volledige werkweek. Daarnaast is aan het werken bij de AIVD een toeslag verbonden. Deze toeslag bedraagt bij indiensttreding € 275,04 en loopt op tot maximaal € 862,71 bruto per maand bij \nNaast het salaris ontvang je een Individueel Keuzebudget (IKB). Het IKB bestaat uit geld (16,5% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorwa\n• een wo werk- en denkniveau;\n• een goede beheersing van de Engelse taal (geschreven en gesproken)."
-  },
-  {
-   "id": "1fa2b4dd9544",
-   "source": "rijksoverheid-ict",
-   "title": "Productmanager Cybersecurity",
-   "url": "https://www.werkenvoornederland.nl/vacatures/productmanager-cybersecurity-AIVD-2026-4441",
-   "first_seen": "2026-12-21T05:04:07+00:00",
-   "card": "Productmanager Cybersecurity\nAlgemene Inlichtingen- en Veiligheidsdienst\nZoetermeer\n28 - 36 uur\nSchaal 12\n€4.818 - €7.094 (bruto)\nWo, Hbo\nSolliciteer voor 18 januari 2027\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 21 december 2026\nWil jij de Rijksoverheid beschermen tegen geavanceerde cyberaanvallen en bijdragen aan de ontwikkeling van hoogwaardig technologische producten? Wil je de bouwende en verbindende factor zijn in een dynamisch speelveld aan stakeholders? Dan is dit jouw volgende stap in het cybersecuritydomein....\nBekijk vacature\nBe",
-   "hints": {
-    "pay_min": 4818.0,
-    "pay_max": 7094.0,
-    "pay_unit": "month",
-    "pay_month_min": 4818,
-    "pay_month_max": 7094,
-    "hours": 36,
-    "posting_lang": "nl",
-    "track": "dev",
-    "shifts": true,
-    "edu": [
-     "bachelor",
-     "hbo",
-     "mbo",
-     "wo"
-    ]
-   },
-   "detail_excerpt": "Naar overzicht Productmanager Cybersecurity Algemene Inlichtingen- en Veiligheidsdienst Zoetermeer\nWo, Wo bachelor\nSchaal 12 / €4.818 - €7.094 (bruto)\nAlgemene Inlichtingen- en Veiligheidsdienst\nDe unit Weerbaarheid van de Algemene Inlichtingen- en Veiligheidsdienst (AIVD) begeleidt technologische ontwikkelingen en evalueert beveiligingsproducten van de hoogste kwaliteit. Denk aan veilige telefoons voor het besp\nTot slot ben je binnen jouw domein een strategische en richtinggevende sparringpartner voor het management en de rest van de organisatie. Dit alles doe je natuurlijk niet alleen. Je gaat samenwerken productmanagers en an\n€4.818 - €7.094 (bruto)\nHet salaris is gebaseerd op een volledige werkweek. Daarnaast is aan het werken bij de AIVD een toeslag verbonden. Deze toeslag bedraagt bij indiensttreding € 275,04 en loopt op tot maximaal € 862,71 bruto per maand bij \nNaast het salaris ontvang je een Individueel Keuzebudget (IKB). Het IKB bestaat uit geld (16,5% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorwa\n- minimaal drie jaar werkervaring in de ICT, bij voorkeur met het ontwikkelen en implementeren van soft- en hardware;"
-  },
-  {
-   "id": "ec6d48f6d4aa",
-   "source": "rijksoverheid-ict",
-   "title": "Scrum Master",
-   "url": "https://www.werkenvoornederland.nl/vacatures/scrum-master-OCW-2026-7653",
-   "first_seen": "2026-12-21T05:04:07+00:00",
-   "card": "Scrum Master\nRijksdienst voor het Cultureel Erfgoed\nAmersfoort\n36 uur\nSchaal 11, Schaal 12\n€4.132 - €7.094 (bruto)\nWo, Hbo\nSolliciteer voor 9 januari 2027\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 21 december 2026\nWil jij het verschil maken voor het Cultureel Erfgoed in Nederland? Kom dan als Scrum Master werken bij ons Digitale Processen team dat onze erfgoed specialisten ondersteunt bij het doorgeven van cultureel erfgoed aan de volgende generaties. Om de toekomst...\nBekijk vacature\nBewaar vacature: Scrum Master",
-   "hints": {
-    "pay_min": 4132.0,
-    "pay_max": 7094.0,
-    "pay_unit": "month",
-    "pay_month_min": 4132,
-    "pay_month_max": 7094,
-    "posting_lang": "nl",
-    "track": "dev",
-    "shifts": true,
-    "edu": [
-     "bachelor",
-     "hbo",
-     "master",
-     "wo"
-    ],
-    "exp_years": 2
-   },
-   "detail_excerpt": "Naar overzicht Scrum Master Rijksdienst voor het Cultureel Erfgoed Amersfoort\nUniversitair oude stijl, Hbo oude stijl, Hbo bachelor, Wo bachelor\nSchaal 11, Schaal 12 / €4.132 - €7.094 (bruto)\nBewaar vacature: Scrum Master\nRijksdienst voor het Cultureel Erfgoed\nBewaar vacature: Scrum Master\nWil jij het verschil maken voor het Cultureel Erfgoed in Nederland? Kom dan als Scrum Master werken bij ons Digitale Processen team dat onze erfgoed specialisten ondersteunt bij het doorgeven van cultureel erfgoed aan de\nAls Scrum Master ben je de drijvende kracht achter het succes en het werkplezier van onze Agile werkende teams. Je zorgt ervoor dat de teams optimaal samenwerken, gefocust blijven en elke sprint maximale waarde leveren. \nTeamontwikkeling en zelfsturing: Je draagt zorg voor een veilige, open teamcultuur waarin het team zelfstandig beslissingen neemt en eigenaarschap toont.\nBegeleiden van Scrum-events: Je faciliteert sprintplanning, daily stand-ups, sprint reviews en retrospectives en bewaakt de structuur en doelgerichtheid.\n€4.132 - €7.094 (bruto)\nHet salaris is gebaseerd op een werkweek van 36 uur."
-  },
-  {
-   "id": "e06f3732e09a",
-   "source": "rijksoverheid-ict",
-   "title": "Functioneel beheerder",
-   "url": "https://www.werkenvoornederland.nl/vacatures/functioneel-beheerder-OCW-2026-1647",
-   "first_seen": "2026-12-21T05:04:07+00:00",
-   "card": "Functioneel beheerder\nRijksdienst voor het Cultureel Erfgoed\nAmersfoort\n36 uur\nSchaal 9\n€3.579 - €4.999 (bruto)\nHbo\nSolliciteer voor 9 januari 2027\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 21 december 2026\nWil jij het verschil maken voor het Cultureel Erfgoed in Nederland? Kom dan werken bij ons Functioneel Beheer team dat onze erfgoed specialisten ondersteunt bij het doorgeven van cultureel erfgoed aan de volgende generaties. Om de toekomst een verleden te...\nBekijk vacature\nBewaar vacature: Functioneel beheerder",
-   "hints": {
-    "pay_min": 3579.0,
-    "pay_max": 4999.0,
-    "pay_unit": "month",
-    "pay_month_min": 3579,
-    "pay_month_max": 4999,
-    "posting_lang": "nl",
-    "track": "dev",
-    "shifts": true,
-    "edu": [
-     "bachelor",
-     "hbo",
-     "master",
-     "wo"
-    ],
-    "exp_years": 2
-   },
-   "detail_excerpt": "Naar overzicht Functioneel beheerder Rijksdienst voor het Cultureel Erfgoed Amersfoort\nHbo, Hbo oude stijl, Hbo bachelor, Wo bachelor\nSchaal 9 / €3.579 - €4.999 (bruto)\nRijksdienst voor het Cultureel Erfgoed\nJe bent verantwoordelijk voor de zelfredzaamheid van onze gebruikers : het ondersteunen van gebruikers bij implementatie en gebruik door opstellen van handleidingen, opleidingsmateriaal en opleiden van gebruikers.\n€3.579 - €4.999 (bruto)\nHet salaris is gebaseerd op een werkweek van 36 uur.\nNaast het salaris ontvang je een Individueel Keuzebudget (IKB). Het IKB bestaat uit geld (16,5% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorwa\nJe hebt een afgeronde HBO of WO -opleiding.\nJe hebt kennis van functioneel beheer (bv BiSL, vakopleiding Functioneel Beheer, beheerprocessen; ITIL Foundation).\nJe hebt tenminste 2 jaar ervaring met functioneel beheer.\nJe hebt ervaring met het opzetten van testscripts en het voorbereiden en uitvoeren van functionele tests. Je voert dit alles secuur uit.\nJe hebt ervaring in het verbeteren van processen voor gebruikers. Je bent een netwerker, de gebruikers in de organisatie weten wie je bent. Door je klantgerichte instelling snap je wat gebruikers nodig hebben en weet je "
-  },
-  {
-   "id": "0b5db3812f0e",
-   "source": "rijksoverheid-ict",
-   "title": "Data analist erfgoed/programmasecretaris",
-   "url": "https://www.werkenvoornederland.nl/vacatures/data-analist-erfgoed-programmasecretaris-OCW-2026-2259",
-   "first_seen": "2026-12-21T05:04:07+00:00",
-   "card": "Data analist erfgoed/programmasecretaris\nRijksdienst voor het Cultureel Erfgoed\nAmersfoort\n36 uur\nSchaal 11\n€4.132 - €6.275 (bruto)\nWo, Hbo\nSolliciteer voor 11 januari 2027\nArbeidsovereenkomst voor bepaalde tijd\nVacature\nPlaatsingsdatum: 21 december 2026\nWe zoeken een enthousiaste collega met kennis van data-analyse en kennisontwikkeling en met affiniteit met erfgoed. Als medewerker van team Erfgoedmonitor werk je voor twee derde van je tijd aan de Erfgoedmonitor van de RCE. Die bevat feiten en cijfers...\nBekijk vacature\nBewaar vacature: Data analist erfgoed/programmasecretaris",
-   "hints": {
-    "pay_min": 4132.0,
-    "pay_max": 6275.0,
-    "pay_unit": "month",
-    "pay_month_min": 4132,
-    "pay_month_max": 6275,
-    "posting_lang": "nl",
-    "track": "dev",
-    "shifts": true,
-    "edu": [
-     "bachelor",
-     "hbo",
-     "master",
-     "wo"
-    ]
-   },
-   "detail_excerpt": "Naar overzicht Data analist erfgoed/programmasecretaris Rijksdienst voor het Cultureel Erfgoed Amersfoort\nUniversitair Master, Hbo oude stijl, Hbo bachelor, Wo bachelor\nSchaal 11 / €4.132 - €6.275 (bruto)\nRijksdienst voor het Cultureel Erfgoed\nAls medewerker van team Erfgoedmonitor werk je voor twee derde van je tijd aan de Erfgoedmonitor van de RCE. Die bevat feiten en cijfers waarmee beleidsmakers bij rijk, provincies en gemeenten erfgoedbeleid onderbouwen e\n€4.132 - €6.275 (bruto)\nHet salaris is gebaseerd op een werkweek van 36 uur.\nNaast het salaris ontvang je een Individueel Keuzebudget (IKB). Het IKB bestaat uit geld (16,5% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorwa\nJe hebt een HBO/WO werk- en denkniveau en aantoonbare ervaring met datawerk: datasets controleren, analyseren en interpreteren.\nJe hebt affiniteit met het erfgoedveld en nieuwsgierigheid naar de vragen die beleidsmakers aan de Erfgoedmonitor stellen. Je hoeft niet per se een erfgoedopleiding te hebben gevolgd. We zoeken vooral iemand die thuis is\nErvaring met AI-toepassingen is een plus. Je hebt interesse in wat AI kan betekenen voor de werkprocessen van het team, binnen de rijksoverheid.\nOver Rijksdienst voor het Cultureel Erfgoed"
-  },
-  {
-   "id": "283a9b4ffe01",
-   "source": "magnet-ict",
-   "title": "Junior Reporting Specialist",
-   "url": "https://magnet.me/nl-NL/vacature/1133698/junior-reporting-specialist",
-   "first_seen": "2026-12-21T05:04:07+00:00",
-   "card": "Achmea\nVerzekeringen\n•\n13.000 medewerkers\nJunior Reporting Specialist\nApeldoorn\n0 - 3 jaar ervaring\nHBO\n€ 3.423 - € 4.594 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 3423.0,
-    "pay_max": 4594.0,
-    "pay_unit": "month",
-    "pay_month_min": 3423,
-    "pay_month_max": 4594,
-    "hours": 34,
-    "posting_lang": "nl",
-    "track": "?",
-    "shifts": true,
-    "edu": [
-     "hbo"
-    ],
-    "exp_years": 3
-   },
-   "detail_excerpt": "Alle foto’s bekijken Achmea Verzekeringen 13.000 werknemers\n€ 3.423 - € 4.594 per maand\nOpleidingsniveau\nNederlands (Vloeiend)\n€3.423 - €4.594\nJe speelt een belangrijke rol bij het automatiseren en verbeteren van financiële rapportages. Denk aan de jaarrekeningen van Achmea en haar dochterondernemingen en verschillende kwartaalrapportages. Jij zorgt ervoor dat \nJe sluit nieuwe databronnen en rapportages aan en vertaalt veranderende informatiebehoeften naar passende technische oplossingen.\nJe stemt regelmatig af met collega's binnen Finance en IT en vertaalt hun wensen naar oplossingen die aansluiten op het volledige rapportageproces.\nJe werkt vanuit Apeldoorn voor 34 uur per week. Daarbij combineren we thuiswerken met samenwerken op kantoor. Minimaal één dag per week werk je samen met je team op kantoor. Afhankelijk van de werkzaamheden en de samenwe\nJe hebt een afgeronde hbo-opleiding, bij voorkeur in de richting van bedrijfseconomie of IT.\nAls medewerker bij Achmea zet jij je elke dag in voor een gezonde, veilige én duurzame toekomst. En daar belonen we je graag voor! Natuurlijk krijg je bij ons een goed salaris, een mooie pensioenregeling mét lage eigen b"
-  },
-  {
-   "id": "38c92fb8a30b",
-   "source": "magnet-ict",
-   "title": "Functioneel Beheerder Sociaal Domein",
-   "url": "https://magnet.me/nl-NL/vacature/1133685/functioneel-beheerder-sociaal-domein",
-   "first_seen": "2026-12-21T05:04:07+00:00",
-   "card": "Gemeente Den Haag\nOverheid\n•\n8.000 medewerkers\nFunctioneel Beheerder Sociaal Domein\nDen Haag\n3 - 25 jaar ervaring\nHBO\n€ 3.824 - € 5.624 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 3824.0,
-    "pay_max": 5624.0,
-    "pay_unit": "month",
-    "pay_month_min": 3824,
-    "pay_month_max": 5624,
-    "posting_lang": "nl",
-    "track": "dev",
-    "shifts": true,
-    "edu": [
-     "hbo",
-     "master"
-    ]
-   },
-   "detail_excerpt": "Alle foto’s bekijken Gemeente Den Haag Overheid 8.000 werknemers\n€ 3.824 - € 5.624 per maand\nOpleidingsniveau\nNederlands (Vloeiend)\nIT/Data Delen: Functioneel Beheerder Sociaal Domein. Verbind jij gebruikers, processen en applicaties voor een betere dienstverlening binnen het sociaal domein?\nAls functioneel beheerder zorg je dat medewerkers binnen het sociaal domein goed en veilig met hun applicaties kunnen werken. Je richt je daarbij op de informatievoorziening voor Onderwijs, Cultuur en Welzijn (OCW). Dit \nJe biedt tweedelijnsondersteuning aan gebruikers en lost complexe functionele vragen en verstoringen op. Bij wijzigingen stel je testplannen op, voer je functionele testen uit en beoordeel je wat de gevolgen zijn voor ge\nJe krijgt een veelzijdige functie binnen het sociaal domein, waar je werkt aan maatschappelijk belangrijke ontwikkelingen die de dienstverlening aan inwoners van Den Haag direct raken. Je werkt met moderne systemen en kr\neen 36-urige werkweek met een salaris van minimaal €3.824,- en maximaal €5.624,- bruto per maand (schaal 10), op basis van een volledige (36-urige) werkweek;\neen arbeidsovereenkomst voor bepaalde tijd voor de duur van 12 maanden met de mogelijkheid tot verlenging of een arbeidsovereenkomst voor onbepaalde tijd;"
-  },
-  {
-   "id": "9fd48fca21b1",
-   "source": "magnet-ict",
-   "title": "HR Innovatie en Data specialist",
-   "url": "https://magnet.me/nl-NL/vacature/1133659/hr-innovatie-en-data-specialist",
-   "first_seen": "2026-12-21T05:04:07+00:00",
-   "card": "Dura Vermeer\nBouw\n•\n5.000 medewerkers\nHR Innovatie en Data specialist\nRotterdam\n2 - 5 jaar ervaring\nHBO\n€ 4.291 - € 5.364 per maand\nLiken\nSolliciteren",
-   "hints": {
-    "pay_min": 4291.0,
-    "pay_max": 5364.0,
-    "pay_unit": "month",
-    "pay_month_min": 4291,
-    "pay_month_max": 5364,
-    "posting_lang": "nl",
-    "track": "dev",
-    "edu": [
-     "hbo"
-    ],
-    "exp_years": 5
-   },
-   "detail_excerpt": "Alle foto’s bekijken Dura Vermeer Bouw 5.000 werknemers\n€ 4.291 - € 5.364 per maand\nOpleidingsniveau\nNederlands (Vloeiend)\nAls HR Innovatie en Data Specialist bij Dura Vermeer Groep in Rotterdam ben jij verantwoordelijk voor het beheer en de doorontwikkeling van het HR IT-landschap, waarbij jouw expertise in functioneel beheer van AFAS zoals\nEen hbo werk- en denkniveau bij voorkeur in de richting van ICT, HRM, Bedrijfskunde of vergelijkbare opleiding;\nErvaring in een vergelijkbare rol als functioneel applicatiebeheerder of HR IT-specialist;\nAantoonbare ervaring met procesoptimalisatie, workflow-automatisering en data-analyse;\nKennis en ervaring van AFAS (of vergelijkbaar HR systeem) is een pré;\nErvaring met het vertalen van complexe vraagstukken naar concrete oplossingen\nGoed beloond € 4.291 - € 5.364 bruto (o.b.v. 40 uur). Aangevuld met 8% vakantiegeld en 2,3% duurzaam inzetbaarheidsbudget.\nRuimte om op te laden Je krijgt 43 verlofdagen. 13 dagen worden uitbetaald in je individuele budget, maar je kunt ze ook terugkopen als je liever extra vrije tijd hebt.\nWe bouwen graag lang met je door Daarom ontvang je direct een contract voor onbepaalde tijd, met een proeftijd van 2 maanden."
-  }
- ],
- "back": [
-  {
-   "id": "5071a80981a8",
-   "source": "youngcapital",
-   "title": "German-Speaking Jobs in the Netherlands – Find Your Next Career Opportunity",
-   "url": "https://www.youngcapital.nl/vacatures/8283183-german-speaking-jobs-in-the-netherlands-find-your-next-career-opportunity",
-   "first_seen": "2026-11-29T05:12:45+00:00",
-   "card": "German-Speaking Jobs in the Netherlands – Find Your Next Career Opportunity\nLandelijk (dus ook bij jou in de buurt)\nIn overeenstemming\n1 - 40 uur per week\nNieuw! Solliciteer als één van de eersten\nLees meer",
-   "hints": {
+    "pay_month_min": 2700,
+    "pay_month_max": 3200,
     "hours": 40,
-    "english_ok": true,
-    "posting_lang": "en",
+    "track": "stepup"
+   }
+  },
+  {
+   "id": "e1b450b9c0fd",
+   "source": "youngcapital",
+   "title": "Fulltime Schadebehandelaar bij Nationale-Nederlanden in Zwolle",
+   "url": "https://www.youngcapital.nl/vacatures/9712097-fulltime-schadebehandelaar-bij-nationale-nederlanden-in-zwolle",
+   "first_seen": "2026-12-21T10:29:17+00:00",
+   "card": "Fulltime Schadebehandelaar bij Nationale-Nederlanden in Zwolle\nZwolle\nTussen €2.779 en €3.032 Per maand\n32 - 36 uur per week\nNieuw! Solliciteer als één van de eersten\nLees meer",
+   "hints": {
+    "pay_min": 2779.0,
+    "pay_max": 3032.0,
+    "pay_unit": "month",
+    "pay_month_min": 2779,
+    "pay_month_max": 3032,
+    "hours": 36,
+    "posting_lang": "nl",
     "track": "?",
+    "shifts": true,
+    "edu": [
+     "hbo",
+     "mbo"
+    ]
+   },
+   "agent": {
+    "level": "junior",
+    "dutch": "required",
+    "english": "required",
+    "diploma": "mbo",
+    "remote": "hybrid",
+    "pay_per": "month",
+    "hours_min": 32,
+    "hours_max": 36,
+    "pay_min": 2779,
+    "pay_max": 3032,
+    "schedule": [
+     "day",
+     "flexible"
+    ],
+    "skills": [
+     "Wft Basis licence",
+     "Wft Schade Particulier licence",
+     "experience handling traffic damage claim"
+    ],
+    "place": "Zwolle",
+    "summary": "Handle business traffic damage claims from start to finish for Nationale-Nederlanden in Zwolle, hybrid, 32-36 hours per week.",
+    "at": "2026-12-21T10:25:38"
+   },
+   "detail_excerpt": "Nieuw! Solliciteer als één van de eersten Fulltime Schadebehandelaar bij Nationale-Nederlanden in Zwolle Fulltime Schadebehandelaar bij Nationale-Nederlanden in Zwolle. Ga aan de slag met schadeafwikkeling en administratie. Solliciteer direct! SOLLICITEER DIRECT\nJe verdient € 2.799 bruto per maand op basis van een 36-urige werkweek.\nTel je daar je dertiende maand bij op? Dan komt je maandloon uit op € 3.032 bruto per maand .\nKom je liever met de auto naar Zwolle? Dan krijg je gewoon een kilometervergoeding van € 0,23 per kilometer .\nVoor elke week dat je werkt, krijg je € 8,08 om de kosten van je internetverbinding thuis te dekken.\nJe hoeft niet elke dag naar kantoor. In overleg met je team verdeel je je week flexibel tussen thuiswerken en ons kantoor in Zwolle.\nMinimaal een mbo 4-diploma.\nRelevante werkervaring met het afhandelen van verkeersschades.\nUitstekende beheersing van zowel het Nederlands als het Engels.\nBeschikbaarheid voor minimaal 32 uur per week.\nOpleidingsniveaus\nMBO, HBO, Universiteit\nDienstverbanden\nFulltime (startersfunctie), Parttime (overdag), Thuiswerk\nSalarisindicatie\nTussen €2.779 en €3.032 Per maand\nZwolle | Administratieve vacatures | Callcenter vacatures | Sales vacatures | Vacatures administratief medewerker | Vacatures commercieel medewerker | Fulltime (startersfunctie) | Parttime (overdag) | Thuiswerk | MBO | H\n32 - 36 uur per week\nTussen €2.779 en €3.032 Per maand\nMBO, HBO, Universiteit"
+  },
+  {
+   "id": "a357141ec1b2",
+   "source": "randstad",
+   "title": "Database Administrator, Ministerie van Financiën",
+   "url": "https://www.randstad.nl/vacatures/9220563/database-administrator",
+   "first_seen": "2026-12-21T10:29:17+00:00",
+   "card": "Randstad Digital\nDatabase Administrator, Ministerie van Financiën\nWalterbos 7314 PS Apeldoorn\n€ 4.750 per maand\n36 uur\nMinisterie van Financiën\nbekijk vacature",
+   "hints": {
+    "pay_min": 4750.0,
+    "pay_max": 4750.0,
+    "pay_unit": "month",
+    "pay_month_min": 4750,
+    "pay_month_max": 4750,
+    "posting_lang": "nl",
+    "track": "dev"
+   },
+   "agent": {
+    "level": "senior",
+    "contract": "agency",
+    "pay_per": "month",
+    "hours_min": 36,
+    "hours_max": 36,
+    "pay_min": 4750,
+    "pay_max": 4750,
+    "experience_years": 5,
+    "schedule": [
+     "day"
+    ],
+    "skills": [
+     "DB2 z/OS",
+     "performance optimization",
+     "indexing",
+     "partitioning",
+     "capacity management",
+     "analytical platforms"
+    ],
+    "place": "Apeldoorn",
+    "summary": "Senior DB2 z/OS database administrator for Ministry of Finance applications (Inning & Betalingsverkeer), placed via Randstad Digital.",
+    "at": "2026-12-21T10:25:38"
+   },
+   "detail_excerpt": "Optimaliseren database voor datamigratie. Optimaliseren database voor overige functionaliteiten. Meedenken over het ontwerp van nieuwe Datastructuren vanuit een technisch oogpunt Performance analyses\nErvaring met analytische platformen -3jr\nErvaring met hybride datamodellen waarbij relationele en JSON-structuren gecombineerd worden.\nErvaring met het borgen van herstelbaarheid, auditability, bewaartermijnen en lifecycle management van data.\nErvaring met analytische platformen zoals DSP/Teradata en je begrijpt de impact van toekomstige migraties.\nErvaring met het stimuleren van een geautomatiseerde werkwijze via database-as-code, CI/CD en geautomatiseerde dataplatformprocessen.\nDeze opdracht staat ook open voor doorleen (leveranciers). ZZP is niet toegestaan. Ben je zzp’er en sta je open voor een projectcontract? We gaan graag met je in gesprek!\nDeze opdracht staat open voor doorleenkandidaten. Wil je een kandidaat aanbieden? Neem contact op om toegang te krijgen tot ons leveranciersportaal.\nEen uitstekend salaris;\nEen contract voor de duur van de opdracht, waarbij we graag toewerken naar een onbepaalde tijdscontract;\nEen dertiende maandsalaris of vergelijkbare bonusregeling;\n25 vakantiedagen per jaar o.b.v. 40 uur;"
+  },
+  {
+   "id": "c9d9ff2ab183",
+   "source": "dutch-games",
+   "title": "Developer",
+   "url": "https://www.dutchgamesindustry.nl/job/job_c7f163b4208c8782408ee595f11c795d",
+   "first_seen": "2026-12-21T10:29:17+00:00",
+   "card": "Developer\nDevelopment\nFirst Found today\n→",
+   "hints": {
+    "posting_lang": "en",
+    "track": "dev",
     "shifts": true
    },
    "agent": {
-    "hours_min": 1,
-    "hours_max": 40,
-    "other_languages": [
-     "German"
-    ],
-    "place": "Landelijk (nationwide, Netherlands)",
-    "summary": "Recruiter listing for German-speaking professionals seeking roles at international companies across the Netherlands in various fields and levels.",
-    "at": "2026-12-01T22:18:30"
+    "place": "Utrecht",
+    "summary": "Developer role at Maxymum, a game development tools company in Utrecht; the ad gives no further details.",
+    "at": "2026-12-21T10:25:38"
    },
-   "detail_excerpt": "Nieuw! Solliciteer als één van de eersten German-Speaking Jobs in the Netherlands – Find Your Next Career Opportunity Vacature bij Undutchables in Heel Nederland. SOLLICITEER DIRECT\nAre you fluent in German and looking for a new career opportunity in the Netherlands? Undutchables helps German-speaking professionals find their next job at international companies across the country.\nWe have a wide range of vacancies where your German language skills are highly valued. Opportunities are available in areas such as Customer Service, Sales, Finance, Administration, Logistics, Marketing and other special\nWhether you already live in the Netherlands or are considering making the move, there are opportunities for different levels of experience. Many of our clients are international companies where you can work in a multicul\nWe are looking for German-speaking professionals who are motivated to take the next step in their career. Depending on the position, you may need fluent German alongside English and/or Dutch. Your previous experience, sk\nWhy work through Undutchables?\nUndutchables specialises in connecting international professionals with companies in the Netherlands. Our consultants know the Dutch job market and can help you find a position that matches your experience and career goa\nOpleidingsniveaus\nLandelijk (dus ook bij jou in de buurt)\nDienstverbanden"
+   "detail_excerpt": "Home › Jobs › Maxymum › Developer DEVELOPMENT Developer at Maxymum\nDutch Games Industry\nDeveloper is an open job vacancy at Maxymum, a game development tools based in Utrecht, the Netherlands. We first spotted this position in our Dutch Games Industry directory on December 21, 2026 (today), meaning the vaca\nBased on the vacancy details, this position is categorized under Development. Maxymum is an active member of the Dutch game development ecosystem, founded in 2025 and employing approximately 10+ people. Alongside this ro\nHow to Apply: This is an official vacancy from Maxymum tracked by the Dutch Games Industry job board. Because the full role description, candidate requirements, and application form are hosted on the studio's own recruit\nExplore all active job vacancies and internships across Dutch game studios and service providers."
   },
   {
-   "id": "7faa754a5dbd",
+   "id": "f2486f00805a",
+   "source": "dutch-games",
+   "title": "Junior Producer",
+   "url": "https://www.dutchgamesindustry.nl/job/job_419d9ed959c2fec781881fbc9d3571fc",
+   "first_seen": "2026-12-21T10:29:17+00:00",
+   "card": "Junior Producer\nJunior\nProduct\nFirst Found today\n→",
+   "hints": {
+    "posting_lang": "en",
+    "track": "dev",
+    "shifts": true
+   },
+   "agent": {
+    "level": "junior",
+    "place": "Utrecht",
+    "summary": "Junior Producer role at Maxymum, a Utrecht game development tools company; full requirements are only on the company careers page.",
+    "at": "2026-12-21T10:25:38"
+   },
+   "detail_excerpt": "Home › Jobs › Maxymum › Junior Producer JUNIOR PRODUCT Junior Producer\nDutch Games Industry\nJunior Producer is an open job vacancy at Maxymum, a game development tools based in Utrecht, the Netherlands. We first spotted this position in our Dutch Games Industry directory on December 21, 2026 (today), meaning th\nBased on the vacancy details, this position is categorized under Junior, Product. Maxymum is an active member of the Dutch game development ecosystem, founded in 2025 and employing approximately 10+ people. Alongside thi\nHow to Apply: This is an official vacancy from Maxymum tracked by the Dutch Games Industry job board. Because the full role description, candidate requirements, and application form are hosted on the studio's own recruit\nExplore all active job vacancies and internships across Dutch game studios and service providers."
+  },
+  {
+   "id": "5ea68d9c6f71",
    "source": "rijksoverheid-ict",
-   "title": "Senior LLM / Agentic implementatie-engineer",
-   "url": "https://www.werkenvoornederland.nl/vacatures/senior-llm-agentic-implementatie-engineer-NFI-2026-6912",
-   "first_seen": "2026-12-17T22:30:34+00:00",
-   "card": "Senior LLM / Agentic implementatie-engineer\nNederlands Forensisch Instituut\nDen Haag / Ypenburg\n32 - 36 uur\nSchaal 12\n€4.818 - €7.094 (bruto)\nHbo\nSolliciteer voor 11 januari 2027\nArbeidsovereenkomst voor bepaalde tijd\nVacature\nPlaatsingsdatum: 17 december 2026\nWil jij zorgen dat Large Language Models (LLMs) ook echt gebruikt worden in digitaal forensisch werk? Als senior LLM / Agentic implementatie-engineer verbind je techniek, gebruikersbehoeften en organisatie. Je zorgt dat Digitale en Biometrische Sporen (DBS) beschikt over een veilige,...\nBekijk vacature\nBewaar vacature: Senior LLM / Agent",
+   "title": "Teamleider Regie",
+   "url": "https://www.werkenvoornederland.nl/vacatures/teamleider-regie-JIO-2026-5736",
+   "first_seen": "2026-12-21T10:29:17+00:00",
+   "card": "Teamleider Regie\nMinisterie van Justitie en Veiligheid, Justitiële ICT Organisatie (JIO)\nGouda\n32 - 36 uur\nSchaal 12\n€4.818 - €7.094 (bruto)\nWo\nSolliciteer voor 1 januari 2027 Nog 11 dagen\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 21 december 2026\nBen jij op zoek naar een uitdagende leidinggevende functie Zijn de afspraken met de opdrachtgevers over onze dienstverlening bij jou in goede handen? Weet jij hoe je als leidinggevende een team met professionals verder kan ontwikkelen? Reageer dan op onze...\nBekijk vacature\nBewaar vacature: Teaml",
+   "hints": {
+    "pay_min": 4818.0,
+    "pay_max": 7094.0,
+    "pay_unit": "month",
+    "pay_month_min": 4818,
+    "pay_month_max": 7094,
+    "hours": 36,
+    "posting_lang": "nl",
+    "track": "both",
+    "edu": [
+     "hbo",
+     "wo"
+    ]
+   },
+   "agent": {
+    "level": "senior",
+    "diploma": "wo",
+    "contract": "temporary",
+    "pay_per": "month",
+    "hours_min": 32,
+    "hours_max": 36,
+    "pay_min": 4818,
+    "pay_max": 7094,
+    "place": "Gouda",
+    "diploma_field": "relevant academic degree, e.g. business administration or ec",
+    "summary": "Team leader for a 21-person service management team at the Dutch Ministry of Justice's ICT organisation (JIO), based in Gouda, moving to Utrecht in 2027.",
+    "at": "2026-12-21T10:25:38"
+   },
+   "detail_excerpt": "Naar overzicht Teamleider Regie Ministerie van Justitie en Veiligheid, Justitiële ICT Organisatie (JIO) Gouda\nSchaal 12 / €4.818 - €7.094 (bruto)\nBen jij op zoek naar een uitdagende leidinggevende functie Zijn de afspraken met de opdrachtgevers over onze dienstverlening bij jou in goede handen? Weet jij hoe je als leidinggevende een team met professionals verder k\nAls teamleider Regie geef je hiërarchisch leiding aan een team met 21 servicemanagers. Jij zorgt voor de onderlinge verbinding en een prettige thuisbasis binnen het team. Onze servicemanagers onderhouden het contact met \nDaarnaast speel je een belangrijke rol in het versterken van de regie op de dienstverlening. Je stimuleert een meer eenduidige en samenhangende werkwijze, waarbij harmonisatie en vereenvoudiging centraal staan. Ook zorg \nAls teamleider bepaal je samen met je medewerkers de koers van je team en zie je toe op de uitvoering van de werkzaamheden. Jouw focus ligt op de verbinding met onze omgeving en het versterken en professionaliseren van h\nBinnen de afdeling Portfolio en Regie werk je nauw samen met het afdelingshoofd, dat direct leiding geeft aan in totaal 13 account-, product- en portfoliomanagers. Samen zijn jullie verantwoordelijk voor de afstemming tu"
+  },
+  {
+   "id": "1f4f97b0b2a8",
+   "source": "rijksoverheid-ict",
+   "title": "Senior adviseur Business Continuity Management",
+   "url": "https://www.werkenvoornederland.nl/vacatures/senior-adviseur-business-continuity-management-JIO-2026-3703",
+   "first_seen": "2026-12-21T10:29:17+00:00",
+   "card": "Senior adviseur Business Continuity Management\nMinisterie van Justitie en Veiligheid, Justitiële ICT Organisatie (JIO)\nGouda\n32 - 36 uur\nSchaal 12\n€4.818 - €7.094 (bruto)\nWo, Hbo\nSolliciteer voor 1 januari 2027 Nog 11 dagen\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 21 december 2026\nGoede en veilige dienstverlening aan onze opdrachtgevers. Dat is waar wij als Justitiële ICT Organisatie voor aan de lat staan. Dit doen wij in een wereld waarin ontwikkelingen op het gebied van informatiebeveiliging zich in een hoog tempo opvolgen. Deze...\nBeki",
    "hints": {
     "pay_min": 4818.0,
     "pay_max": 7094.0,
@@ -277,9 +209,7 @@
     "hours": 36,
     "posting_lang": "nl",
     "track": "dev",
-    "shifts": true,
     "edu": [
-     "bachelor",
      "hbo",
      "wo"
     ],
@@ -294,82 +224,19 @@
     "hours_max": 36,
     "pay_min": 4818,
     "pay_max": 7094,
-    "experience_years": 4,
-    "skills": [
-     "LLM model serving",
-     "vLLM or Ollama",
-     "GPU clusters",
-     "LiteLLM",
-     "Linux",
-     "model deployment"
-    ],
-    "place": "Den Haag",
-    "diploma_field": "informatica, data science, AI",
-    "summary": "Senior engineer implementing and running LLM and agentic AI infrastructure for digital forensic work at the Netherlands Forensic Institute (NFI).",
-    "at": "2026-12-17T22:26:02"
+    "place": "Gouda",
+    "summary": "Senior advisor on business continuity management at the Dutch Ministry of Justice's ICT organisation, developing BCM policy and continuity and crisis plans.",
+    "at": "2026-12-21T10:25:38"
    },
-   "detail_excerpt": "Naar overzicht Senior LLM / Agentic implementatie-engineer Nederlands Forensisch Instituut Den Haag / Ypenburg\nSchaal 12 / €4.818 - €7.094 (bruto)\nNederlands Forensisch Instituut\nWil jij zorgen dat Large Language Models (LLMs) ook echt gebruikt worden in digitaal forensisch werk? Als senior LLM / Agentic implementatie-engineer verbind je techniek, gebruikersbehoeften en organisatie. Je zorgt dat \nHet NFI neemt nieuwe AI-rekencapaciteit in gebruik. Jij bent verantwoordelijk voor de implementatie: van technische inrichting en ingebruikname tot adoptie. Je werkt nauw samen met digitaal forensisch onderzoekers en tec\nJe start bij teams met een concrete hulpvraag en breidt daarna uit naar teams waar AI kansrijk is, maar de behoefte nog moet worden ontwikkeld. Je organiseert demonstraties, ontwikkelt use-cases en zorgt dat techniek, we\nJe beheert en evalueert een hybride LLM-landschap met on-premise oplossingen en commerciële diensten zoals OpenAI/ChatGPT, Claude, Gemini, Grok/xAI, DeepSeek en GLM/Z.ai. Je vertaalt gebruikersbehoeften naar voorzieninge\nJe bewaakt de planning, afhankelijkheden, risico’s, besluitvorming en voortgang. Daarbij verbind je technische teams en gebruikersgroepen, zodat gemaakte keuzes zowel technisch uitvoerbaar als praktisch bruikbaar zijn. O"
+   "detail_excerpt": "Naar overzicht Senior adviseur Business Continuity Management Ministerie van Justitie en Veiligheid, Justitiële ICT Organisatie (JIO) Gouda\nSchaal 12 / €4.818 - €7.094 (bruto)\nGoede en veilige dienstverlening aan onze opdrachtgevers. Dat is waar wij als Justitiële ICT Organisatie voor aan de lat staan. Dit doen wij in een wereld waarin ontwikkelingen op het gebied van informatiebeveiliging zic\nAls adviseur business continuity management (hierna: adviseur BCM) ben je verantwoordelijk voor het (door)ontwikkelen en onderhouden van ons beleid op het gebied van BCM, de daaraan gelieerde continuïteitsplannen en voor\nDe Justitiële ICT Organisatie heeft als ICT dienstverlener een unieke positie. Als adviseur heb je een belangrijke rol om ervoor te zorgen dat de continuïteit van onze organisatie geborgd is, in het belang van het minist\nAls adviseur BCM kom je te werken bij de afdeling Bestuur en Strategie. Deze afdeling maakt onderdeel uit van de Directie Strategie en Bedrijfsvoering en is verantwoordelijk voor de visie-, strategie- en beleidsvorming v\nBinnen de afdeling wordt onder andere intensief samengewerkt op het gebied van strategie, informatiebeveiliging & privacy, communicatie en enterprise architectuur - cruciale pijlers die de betrouwbaarheid en effectivitei\n€4.818 - €7.094 (bruto)"
   },
   {
-   "id": "1c8ad2f0e802",
+   "id": "989f059253fc",
    "source": "rijksoverheid-ict",
-   "title": "Senior Platform Engineer",
-   "url": "https://www.werkenvoornederland.nl/vacatures/senior-platform-engineer-NCSC-2026-6031",
-   "first_seen": "2026-12-17T22:30:34+00:00",
-   "card": "Senior Platform Engineer\nNationaal Cyber Security Centrum\nDen Haag\n36 uur\nSchaal 12\n€4.818 - €7.094 (bruto)\nWo, Hbo\nSolliciteer voor 3 januari 2027 Nog 13 dagen\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 17 december 2026\nBinnen het platformteam staan we aan de vooravond van een grote doorontwikkeling. Als senior platform engineer neem je je collega’s mee in de nieuwste technieken, zorg je dat je samen de juiste keuzes maakt en waarborg je dat het technische...\nBekijk vacature\nBewaar vacature: Senior Platform Engineer",
-   "hints": {
-    "pay_min": 4818.0,
-    "pay_max": 7094.0,
-    "pay_unit": "month",
-    "pay_month_min": 4818,
-    "pay_month_max": 7094,
-    "hours": 36,
-    "english_ok": true,
-    "posting_lang": "nl",
-    "track": "dev",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "master",
-     "wo"
-    ],
-    "senior": true
-   },
-   "agent": {
-    "level": "senior",
-    "dutch": "required",
-    "english": "required",
-    "diploma": "hbo",
-    "contract": "temporary",
-    "pay_per": "month",
-    "hours_min": 36,
-    "hours_max": 36,
-    "pay_min": 4818,
-    "pay_max": 7094,
-    "schedule": [
-     "irregular"
-    ],
-    "skills": [
-     "Kubernetes/Tanzu",
-     "Terraform",
-     "Ansible",
-     "CI/CD (GitLab CI, ArgoCD)",
-     "Python/Bash/PowerShell scripting"
-    ],
-    "place": "Den Haag",
-    "diploma_field": "ICT or related fields",
-    "summary": "Senior platform engineer maintaining and developing the NCSC's 24/7 critical Kubernetes/Tanzu platform, including on-call duty.",
-    "at": "2026-12-17T22:26:02"
-   },
-   "detail_excerpt": "Naar overzicht Senior Platform Engineer Nationaal Cyber Security Centrum Den Haag\nUniversitair Master, Hbo bachelor\nSchaal 12 / €4.818 - €7.094 (bruto)\nBinnen het platformteam staan we aan de vooravond van een grote doorontwikkeling. Als senior platform engineer neem je je collega’s mee in de nieuwste technieken, zorg je dat je samen de juiste keuzes maakt en waarborg j\nMet je DevOps-team zorg je voor de vereiste continuïteit en doorontwikkeling richting onze voornamelijk interne klanten, waarmee je een onmisbare schakel vormt in de 24/7 kritieke dienstverlening van het NCSC. Concreet l\nAls senior zul je nauw betrokken worden bij het ontwerpen en implementeren van kritieke infrastructuur. Monitoring, security en betrouwbaarheid zijn daarbij essentieel. Hierbij maak je gebruik van de nieuwste tools en mo\nJe draait mee in de roulerende DailyOps-dienst, waarin je die dag eerste aanspreekpunt bent bij tweede- en derdelijns werkzaamheden, waaronder klantvragen, change requests en incidenten.\nOmdat het platform kritiek is voor de 24/7 dienstverlening van het NCSC, maakt een piketdienst (consignatiedienst) onderdeel uit van je taken."
-  },
-  {
-   "id": "07bc01b19fa4",
-   "source": "rijksoverheid-ict",
-   "title": "Backend developer",
-   "url": "https://www.werkenvoornederland.nl/vacatures/backend-developer-BD-2026-8036",
-   "first_seen": "2026-12-16T03:10:48+00:00",
-   "card": "Backend developer\nBelastingdienst\nAmsterdam\n32 - 36 uur\nSchaal 11\n€4.132 - €6.275 (bruto)\nHbo\nSolliciteer voor 6 januari 2027\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 16 december 2026\nWil jij bijdragen aan een veilige digitale omgeving voor opsporingsdiensten? Wij zijn op zoek naar een medior backend developer die het leuk vindt te werken binnen een hecht Scrum team. Collega’s uit de intel en opsporing delen hun kennis en...\nBekijk vacature\nBewaar vacature: Backend developer",
+   "title": "Senior Microsoft System Administrator",
+   "url": "https://www.werkenvoornederland.nl/vacatures/senior-microsoft-system-administrator-NFI-2026-6072",
+   "first_seen": "2026-12-21T10:29:17+00:00",
+   "card": "Senior Microsoft System Administrator\nNederlands Forensisch Instituut\nDen Haag Ypenburg\n36 uur\nSchaal 11\n€4.132 - €6.275 (bruto)\nHbo\nSolliciteer voor 12 januari 2027\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 21 december 2026\nAls Senior Microsoft System Administrator ben jij de steunpilaar van onze IT-infrastructuur. Je bent verantwoordelijk voor het centraal beheren, optimaliseren en beveiligen van onze hybride Windows-omgeving. Met jouw kennis van Microsoft-technologieën zorg je ervoor dat onze servers, applicaties en endpoints...\nBekijk",
    "hints": {
     "pay_min": 4132.0,
     "pay_max": 6275.0,
@@ -377,483 +244,49 @@
     "pay_month_min": 4132,
     "pay_month_max": 6275,
     "hours": 36,
-    "dutch_required": true,
     "posting_lang": "nl",
     "track": "dev",
-    "shifts": true,
-    "edu": [
-     "hbo"
-    ],
-    "exp_years": 3
-   },
-   "agent": {
-    "level": "medior",
-    "dutch": "required",
-    "diploma": "hbo",
-    "contract": "temporary",
-    "remote": "hybrid",
-    "pay_per": "month",
-    "hours_min": 32,
-    "hours_max": 36,
-    "pay_min": 4132,
-    "pay_max": 6275,
-    "experience_years": 3,
-    "skills": [
-     "Java",
-     "Kotlin",
-     "Spring Boot",
-     "Python",
-     "Kubernetes",
-     "Kafka"
-    ],
-    "place": "Amsterdam",
-    "summary": "Medior backend developer for FIOD (Belastingdienst) building microservices and data products on a Kubernetes platform, in a Scrum team.",
-    "at": "2026-12-16T03:05:35"
-   },
-   "detail_excerpt": "Naar overzicht Backend developer Belastingdienst Amsterdam\nSchaal 11 / €4.132 - €6.275 (bruto)\nBelastingdienst\nWil jij bijdragen aan een veilige digitale omgeving voor opsporingsdiensten? Wij zijn op zoek naar een medior backend developer die het leuk vindt te werken binnen een hecht Scrum team. Collega’s uit de intel en opsporin\nDit doe je bij de Belastingdienst\nAls back-end softwareontwikkelaar bij IBS FIOD houd je je primair bezig met ontwikkeling en beheer van backend services binnen een microservice-architectuur. Op dit moment zijn dit vooral Java en Kotlin services die gebr\nBij IBS-FIOD land je in een unieke werkomgeving. Je werkt samen met alle bloedgroepen binnen de IT aan een platform waarop staatsgeheime informatie verwerkt wordt. Om kunnen gaan met dynamiek en integer handelen is dus b\nje ontwikkelt en beheert backend services binnen een moderne microservice-architectuur met technologieën zoals Java, Kotlin, Python, Spring Boot en Kubernetes.\n€4.132 - €6.275 (bruto)\nInschaling vindt plaats in de bij de functie behorende salarisschaal. Elke salarisschaal kent 11 salarisnummers met bijbehorende maandbedragen; deze staan vermeld in de salaristabel op de website CAO Rijk. De inschaling "
-  },
-  {
-   "id": "d197ed9eb31d",
-   "source": "rijksoverheid-ict",
-   "title": "Senior adviseur Omgevingsdocumenten (Omgevingswet en DSO)",
-   "url": "https://www.werkenvoornederland.nl/vacatures/senior-adviseur-omgevingsdocumenten-omgevingswet-en-dso-BZK-2026-6942",
-   "first_seen": "2026-12-16T22:30:44+00:00",
-   "card": "Senior adviseur Omgevingsdocumenten (Omgevingswet en DSO)\nMinisterie van Binnenlandse Zaken en Koninkrijksrelaties\nDen Haag\n36 uur\nSchaal 11, Schaal 12\n€4.132 - €7.094 (bruto)\nWo\nSolliciteer voor 11 januari 2027\nArbeidsovereenkomst voor onbepaalde tijd\nVacature\nPlaatsingsdatum: 16 december 2026\nWil jij de digitale transformatie van de Omgevingswet vormgeven? De Omgevingswet vraagt veel van overheden. Omgevingsvisies, programma's en omgevingsplannen moeten niet alleen inhoudelijk en juridisch kloppen, maar ook goed digitaal toepasbaar zijn. Dat is een uitdaging waarbij jouw expertise het...\nBek",
-   "hints": {
-    "pay_min": 4132.0,
-    "pay_max": 7094.0,
-    "pay_unit": "month",
-    "pay_month_min": 4132,
-    "pay_month_max": 7094,
-    "hours": 36,
-    "posting_lang": "nl",
-    "track": "?",
-    "edu": [
-     "wo"
-    ],
-    "senior": true
-   },
-   "agent": {
-    "level": "senior",
-    "diploma": "wo",
-    "contract": "permanent",
-    "pay_per": "month",
-    "hours_min": 36,
-    "hours_max": 36,
-    "pay_min": 4132,
-    "pay_max": 7094,
-    "skills": [
-     "Omgevingswet",
-     "DSO (Digitaal Stelsel Omgevingswet)",
-     "juridische regelgeving fysieke leefomgev",
-     "digitalisering en informatiemanagement",
-     "ondersteuningsproducten voor professione"
-    ],
-    "place": "Den Haag",
-    "summary": "Senior advisor at the Ministry of BZK helping municipalities, provinces and water boards draft and digitally publish environmental documents under the Omgevingswet and DSO.",
-    "at": "2026-12-17T10:25:59"
-   },
-   "detail_excerpt": "Naar overzicht Senior adviseur Omgevingsdocumenten (Omgevingswet en DSO) Ministerie van Binnenlandse Zaken en Koninkrijksrelaties Den Haag\nSchaal 11, Schaal 12 / €4.132 - €7.094 (bruto)\nDe Omgevingswet vraagt veel van overheden. Omgevingsvisies, programma's en omgevingsplannen moeten niet alleen inhoudelijk en juridisch kloppen, maar ook goed digitaal toepasbaar zijn. Dat is een uitdaging waarbij jouw e\nAls senior-adviseur Omgevingsdocumenten help je gemeenten, provincies en waterschappen om hun omgevingsdocumenten op een goede manier op te stellen, te digitaliseren en beschikbaar te stellen via het Digitaal Stelsel Omg\nMet jouw kennis, advies en praktische ondersteuning help je overheden verder. Je ontwikkelt handreikingen, organiseert workshops, denkt mee over oplossingen en brengt partijen bij elkaar. Zo draag je bij aan een Omgeving\nWil jij jouw expertise inzetten voor een goed werkende Omgevingswet en bijdragen aan de verdere ontwikkeling van de digitale dienstverlening van de overheid? Dan maken we graag kennis met je!\nJe signaleert waar overheden tegenaan lopen en vertaalt hun behoeften naar praktische ondersteuningsproducten, zoals handreikingen, instructies en voorbeelden. Je ziet kansen voor standaardisering en nieuwe werkwijzen en"
-  },
-  {
-   "id": "b7998dc017f4",
-   "source": "rijksoverheid-ict",
-   "title": "Continuity Manager",
-   "url": "https://www.werkenvoornederland.nl/vacatures/continuity-manager-NCSC-2026-8824",
-   "first_seen": "2026-12-16T22:30:44+00:00",
-   "card": "Continuity Manager\nNationaal Cyber Security Centrum\nDen Haag\n36 uur\nSchaal 12, Schaal 13\n€4.818 - €7.956 (bruto)\nWo, Hbo\nSolliciteer voor 10 januari 2027\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 16 december 2026\nHet NCSC heeft deze zomer de transitie naar de vernieuwde organisatie doorgemaakt. Dit maakt dat de hele organisatie in ontwikkeling is. Daarom breiden we ook ons continuity management uit en zoeken we twee continuity managers die zich integraal bezig gaan...\nBekijk vacature\nBewaar vacature: Continuity Manager",
-   "hints": {
-    "pay_min": 4818.0,
-    "pay_max": 7956.0,
-    "pay_unit": "month",
-    "pay_month_min": 4818,
-    "pay_month_max": 7956,
-    "hours": 36,
-    "posting_lang": "nl",
-    "track": "?",
-    "shifts": true,
-    "edu": [
-     "bachelor",
-     "hbo",
-     "master",
-     "wo"
-    ]
-   },
-   "agent": {
-    "diploma": "hbo",
-    "contract": "temporary",
-    "hours_min": 36,
-    "hours_max": 36,
-    "pay_min": 4818,
-    "pay_max": 7956,
-    "skills": [
-     "business continuity management (BCM)",
-     "IT continuity management (ITCM)",
-     "BIA and BIV analysis",
-     "disaster recovery planning",
-     "audits and self-assessments",
-     "risk management"
-    ],
-    "place": "Den Haag",
-    "summary": "Continuity manager at the Dutch National Cyber Security Centre (NCSC), focused on business and IT continuity; one of two roles offered.",
-    "pay_per": "month",
-    "at": "2026-12-17T10:25:59"
-   },
-   "detail_excerpt": "Naar overzicht Continuity Manager Nationaal Cyber Security Centrum Den Haag\nUniversitair Master, Hbo bachelor\nSchaal 12, Schaal 13 / €4.818 - €7.956 (bruto)\nDocumentatie en Informatievoorziening, ICT, Orde / vrede / veiligheid, Facilitair / dienstverlening\nAls continuity manager heb je een belangrijke missie: het NCSC altijd draaiende houden. Dit doe je natuurlijk niet alleen, maar in nauwe samenwerking met bedrijfsvoering, het CIO-Office, het management en collega’s uit a\nJe brengt risico’s in kaart, monitort verstoringen in processen en diensten, en vertaalt deze bevindingen door naar passende maatregelen. Je helpt ons hiermee goed voorbereid te zijn op incidenten, crisissituaties en (hy\nContinuïteitsvereisten in kaart brengen vanuit processen en diensten, kritieke en bedrijfskritische processen definiëren, en passende maatregelen en processen inrichten om de bedrijfscontinuïteit te waarborgen;\n€4.818 - €7.956 (bruto)\nHet salaris is gebaseerd op een werkweek van 36 uur.\nNaast het salaris ontvang je een individueel keuzebudget (IKB). Het IKB bestaat uit geld (16,5% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorwa"
-  },
-  {
-   "id": "99f8ebf6c770",
-   "source": "rijksoverheid-ict",
-   "title": "Senior adviseur toepasbare regels Omgevingswet",
-   "url": "https://www.werkenvoornederland.nl/vacatures/senior-adviseur-toepasbare-regels-omgevingswet-BZK-2026-1456",
-   "first_seen": "2026-12-16T22:30:44+00:00",
-   "card": "Senior adviseur toepasbare regels Omgevingswet\nMinisterie van Binnenlandse Zaken en Koninkrijksrelaties\nDen Haag\n36 uur\nSchaal 11, Schaal 12\n€4.132 - €7.094 (bruto)\nWo\nSolliciteer voor 11 januari 2027\nArbeidsovereenkomst voor onbepaalde tijd\nVacature\nPlaatsingsdatum: 16 december 2026\nWat ga je doen? Je adviseert overheden en koepelorganisaties (VNG, UvW, IPO) over het opstellen en beheren van toepasbare regels. Je ondersteunt bij het ontwerpen van logische, gebruiksvriendelijke beslisbomen op basis van juridische regels, zodat inwoners en ondernemers zelfstandig kunnen...\nBekijk vacature\nBewaa",
-   "hints": {
-    "pay_min": 4132.0,
-    "pay_max": 7094.0,
-    "pay_unit": "month",
-    "pay_month_min": 4132,
-    "pay_month_max": 7094,
-    "hours": 36,
-    "posting_lang": "nl",
-    "track": "?",
-    "edu": [
-     "wo"
-    ],
-    "senior": true
-   },
-   "agent": {
-    "level": "senior",
-    "dutch": "required",
-    "diploma": "wo",
-    "contract": "permanent",
-    "remote": "hybrid",
-    "pay_per": "month",
-    "hours_min": 36,
-    "hours_max": 36,
-    "pay_min": 4132,
-    "pay_max": 7094,
-    "skills": [
-     "informatievoorziening",
-     "digitalisering",
-     "beleidsuitvoering"
-    ],
-    "place": "Den Haag",
-    "summary": "Senior advisor at the Ministry of BZK to build user-friendly digital decision rules for the Omgevingswet and the DSO, advising government bodies.",
-    "at": "2026-12-17T10:25:59"
-   },
-   "detail_excerpt": "Naar overzicht Senior adviseur toepasbare regels Omgevingswet Ministerie van Binnenlandse Zaken en Koninkrijksrelaties Den Haag\nSchaal 11, Schaal 12 / €4.132 - €7.094 (bruto)\nJe fungeert als verbinder tussen diverse partijen, zoals de experts op het gebied van het DSO van de afdeling Dienstverlening en Uitvoeringsondersteuning (DUO), Regionale Implementatiecoaches Omgevingswet (RIO’s), regela\nDoorontwikkeling DSO-functionaliteiten: Je draagt bij aan de verdere verbetering van de gebruiksvriendelijkheid en digitalisering van het Digitaal Stelsel Omgevingswet (DSO).\n€4.132 - €7.094 (bruto)\nVaste dienst voorafgegaan door een jaarcontract\nHet salaris is gebaseerd op een werkweek van 36 uur.\nJij bent een ervaren professional met een wo werk- en denkniveau, die complexe materie niet alleen begrijpt, maar ook begrijpelijk maakt voor anderen. Je hebt aantoonbare ervaring met informatievoorziening, digitaliserin\nAffiniteit heeft met digitalisering, informatiemanagement of de fysieke leefomgeving\nErvaring heeft met het ontwikkelen van ondersteuningsproducten (handreikingen, instructies, tools) voor professionele gebruikers.​⁠⁠​​​​​​​​⁠​⁠​⁠​⁠⁠​​⁠​​⁠⁠​​​⁠​​​​​⁠​⁠​​⁠⁠​⁠​⁠​​​​​⁠​⁠​​⁠​​⁠\nErvaring met de Omgevingswet, DSO of vergelijkbare digitale stelsels;"
-  },
-  {
-   "id": "2e921d9293f3",
-   "source": "rijksoverheid-ict",
-   "title": "Solution Architect voor API Management en Event-streaming",
-   "url": "https://www.werkenvoornederland.nl/vacatures/solution-architect-voor-api-management-en-event-streaming-DEF-2026-3946",
-   "first_seen": "2026-12-16T03:10:48+00:00",
-   "card": "Solution Architect voor API Management en Event-streaming\nMinisterie van Defensie\nUtrecht\n38 uur\nSchaal 12\n€6.244 - €8.067 (bruto)\nHbo\nSolliciteer voor 3 januari 2027 Nog 13 dagen\nTijdelijke aanstelling met uitzicht op vaste aanstelling\nVacature\nPlaatsingsdatum: 15 december 2026\nAls Solution Architect zorg jij ervoor dat data gaat stromen. Data die cruciaal is om de juiste beslissingen te nemen op elke niveau van de organisatie. Als je kiest voor een baan bij Defensie, dan kies je voor maatschappelijk relevant...\nBekijk vacature\nBewaar vacature: Solution Architect voor API Management en Event-",
-   "hints": {
-    "pay_min": 6244.0,
-    "pay_max": 8067.0,
-    "pay_unit": "month",
-    "pay_month_min": 6244,
-    "pay_month_max": 8067,
-    "hours": 36,
-    "posting_lang": "nl",
-    "track": "dev",
-    "shifts": true,
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ],
-    "senior": true,
-    "exp_years": 5
-   },
-   "agent": {
-    "level": "senior",
-    "diploma": "hbo",
-    "contract": "temporary",
-    "remote": "hybrid",
-    "hours_min": 38,
-    "hours_max": 38,
-    "pay_min": 6244,
-    "pay_max": 8067,
-    "experience_years": 5,
-    "schedule": [
-     "flexible"
-    ],
-    "skills": [
-     "API design (REST, GraphQL, gRPC)",
-     "Real-time transport protocols",
-     "Cloud technology (containerisation, orch",
-     "Jira",
-     "Confluence",
-     "CI/CD and data pipelines"
-    ],
-    "place": "Utrecht",
-    "summary": "Solution architect designing and governing the API management and event-streaming architecture for the Dutch Ministry of Defence.",
-    "pay_per": "month",
-    "at": "2026-12-16T10:26:10"
-   },
-   "detail_excerpt": "Naar overzicht Solution Architect voor API Management en Event-streaming Ministerie van Defensie Utrecht\nSchaal 12 / €6.244 - €8.067 (bruto)\nAls Solution Architect binnen het API Exchange & Enablement Services Team ben je verantwoordelijk voor het vormen van het ontwikkelen, onderhouden en optimaliseren van de technische architectuur van de API en integratie-\nOm snel te kunnen schakelen op behoeften en inzichten, werk je Agile. Daarnaast werk je volgens het DRY principe; bij repeterend werk, kijk je hoe het efficiënter kan. Snelheid is belangrijk, zorgvuldigheid belangrijker.\nTechnische architectuur: Ontwerpen en onderhouden van de end‑to‑end architectuur van ons api-management en event‑streaming ecosysteem: micro‑services, event‑driven data‑pipelines, real‑time analytics en fallback‑mechanis\nJe werkt in een dynamisch en enthousiast team en krijgt mee te vormen hoe wij Defensie mode kans om te werken met de nieuwste technologieën, terwijl je bijdraagt aan de veiligheid en dienstverlening binnen Defensie.\n€6.244 - €8.067 (bruto)\nHet genoemde salaris is gebaseerd op een volledige werkweek van 38 uur. Je inschaling wordt gebaseerd op je werkervaring en opleidingsachtergrond."
-  },
-  {
-   "id": "346d560a59e7",
-   "source": "rijksoverheid-ict",
-   "title": "Senior PlatformOps Engineer API Management",
-   "url": "https://www.werkenvoornederland.nl/vacatures/senior-platformops-engineer-api-management-DEF-2026-9869",
-   "first_seen": "2026-12-16T03:10:48+00:00",
-   "card": "Senior PlatformOps Engineer API Management\nMinisterie van Defensie\nUtrecht\n38 uur\nSchaal 11\n€5.184 - €7.114 (bruto)\nHbo\nSolliciteer voor 3 januari 2027 Nog 13 dagen\nTijdelijke aanstelling met uitzicht op vaste aanstelling\nVacature\nPlaatsingsdatum: 15 december 2026\nAls Senior PlatformOps engineer werk je binnen een dynamisch en innovatief team en zorg je er samen voor dat development teams makkelijk, snel en veilig data kunnen delen via API’s. Werken bij het ministerie Defensie, maar niet als militair? Als...\nBekijk vacature\nBewaar vacature: Senior PlatformOps Engineer API Management",
-   "hints": {
-    "pay_min": 5184.0,
-    "pay_max": 7114.0,
-    "pay_unit": "month",
-    "pay_month_min": 5184,
-    "pay_month_max": 7114,
-    "hours": 36,
-    "posting_lang": "nl",
-    "track": "dev",
-    "shifts": true,
-    "edu": [
-     "bachelor",
-     "hbo"
-    ],
-    "senior": true,
-    "exp_years": 2
-   },
-   "agent": {
-    "level": "senior",
-    "diploma": "hbo",
-    "contract": "temporary",
-    "remote": "hybrid",
-    "hours_min": 36,
-    "hours_max": 40,
-    "pay_min": 5184,
-    "pay_max": 7114,
-    "experience_years": 4,
-    "schedule": [
-     "flexible"
-    ],
-    "skills": [
-     "Kubernetes",
-     "Linux",
-     "VMware",
-     "CI/CD tools",
-     "Terraform",
-     "Ansible"
-    ],
-    "place": "Utrecht",
-    "summary": "Senior PlatformOps engineer managing and developing the API Management platform for Defence's IT command (COMMIT) in Utrecht.",
-    "pay_per": "month",
-    "at": "2026-12-16T10:26:10"
-   },
-   "detail_excerpt": "Naar overzicht Senior PlatformOps Engineer API Management Ministerie van Defensie Utrecht\nSchaal 11 / €5.184 - €7.114 (bruto)\n€5.184 - €7.114 (bruto)\nTijdelijke aanstelling met zicht op vast dienstverband.\nHet genoemde salaris is gebaseerd op een volledige werkweek van 38 uur. Je inschaling wordt gebaseerd op je werkervaring en opleidingsachtergrond.\nBij indiensttreding kan je ervoor kiezen om je arbeidsduur te verlengen naar 40 uur, of te verkorten naar 36 uur per week, waarbij 4 keer 9 uur in de week werken mogelijk is.\nBij Defensie bouw je in plaats van vakantietoeslag of een eindejaarsuitkering elke maand een Individueel Keuzebudget op. Dit is 16,33% van het bruto jaarsalaris. Je kunt het gebruiken voor het kopen van extra verlofuren \nWij vinden het ook belangrijk dat je het jouw werk goed met jouw privéleven kunt combineren. Diverse verlofregelingen, zoals 75% betaald ouderschapsverlof, en flexibele werktijden dragen bij aan een goede balans.\nVerder kan je bij Defensie thuiswerken en krijg je voor de thuiswerkdagen een vergoeding. Je kan de aangeschafte thuiswerkmiddelen vergoed krijgen om je thuiswerkplek in te richten.\nOpleidingseisen: HBO Diploma of MBO4 diploma en HBO werk- en denkniveau aantoonbaar via assessment.\nErvaringseisen:"
-  },
-  {
-   "id": "e6f3c04f1112",
-   "source": "rijksoverheid-ict",
-   "title": "Competentiemanager",
-   "url": "https://www.werkenvoornederland.nl/vacatures/competentiemanager-NCSC-2026-3919",
-   "first_seen": "2026-12-16T03:10:48+00:00",
-   "card": "Competentiemanager\nNationaal Cyber Security Centrum\nDen Haag\n32 - 36 uur\nSchaal 12, Schaal 13\n€4.818 - €7.956 (bruto)\nWo, Hbo\nSolliciteer voor 10 januari 2027\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 14 december 2026\nMensen laten groeien begint met goed kijken en luisteren; wie heb ik voor mij, hoe kunnen we ervoor zorgen dat de talenten goed ingezet worden binnen het Nationaal Cyber Security Centrum (NCSC) en wat heeft iemand nodig om die talenten...\nBekijk vacature\nBewaar vacature: Competentiemanager",
-   "hints": {
-    "pay_min": 4818.0,
-    "pay_max": 7956.0,
-    "pay_unit": "month",
-    "pay_month_min": 4818,
-    "pay_month_max": 7956,
-    "hours": 36,
-    "posting_lang": "nl",
-    "track": "?",
     "heavy": true,
     "shifts": true,
     "edu": [
      "bachelor",
      "hbo",
-     "master",
      "wo"
-    ]
+    ],
+    "senior": true
    },
    "agent": {
     "level": "senior",
     "diploma": "hbo",
     "contract": "temporary",
     "pay_per": "month",
-    "hours_min": 32,
+    "hours_min": 36,
     "hours_max": 36,
-    "pay_min": 4818,
-    "pay_max": 7956,
+    "pay_min": 4132,
+    "pay_max": 6275,
+    "experience_years": 5,
     "skills": [
-     "Leidinggevende ervaring",
-     "Strategic workforce planning",
-     "Lean/Agile methodieken",
-     "Budget management",
-     "Coaching en ontwikkeling van medewerkers",
-     "Matrixorganisatie"
+     "Active Directory",
+     "Group Policy",
+     "Windows Server",
+     "SCCM",
+     "Exchange",
+     "Microsoft Defender for Endpoint"
     ],
     "place": "Den Haag",
-    "summary": "Competentiemanager at the Dutch National Cyber Security Centre, leading a competence cluster for staff development, coaching and HR tasks.",
-    "at": "2026-12-16T10:26:10"
+    "diploma_field": "ICT, Beheer",
+    "summary": "Senior Microsoft systems administrator managing the hybrid Windows infrastructure at the Netherlands Forensic Institute (NFI).",
+    "at": "2026-12-21T10:25:38"
    },
-   "detail_excerpt": "Naar overzicht Competentiemanager Nationaal Cyber Security Centrum Den Haag\nUniversitair oude stijl, Universitair Master, Hbo bachelor\nSchaal 12, Schaal 13 / €4.818 - €7.956 (bruto)\nICT, Juridisch, Sociaal / maatschappelijk / welzijn, Onderwijs / opleiding, Onderzoek / wetenschap, Personeel en organisatie\nMensen laten groeien begint met goed kijken en luisteren; wie heb ik voor mij, hoe kunnen we ervoor zorgen dat de talenten goed ingezet worden binnen het Nationaal Cyber Security Centrum (NCSC) en wat heeft iemand nodig \nAls competentiemanager binnen de directie Samenwerking en Digitale Weerbaarheid, (SDW) beweeg je je in een complex speelveld waarin verschillende opgaven, expertises en belangen samenkomen. Je werkzaamheden bestaan uit p\nVormgeven van een competentiecluster dat aansluit bij de behoefte van de organisatie, waarbij oog is voor een goede balans tussen vaste medewerkers en inhuur;\n€4.818 - €7.956 (bruto)\nHet salaris is gebaseerd op een werkweek van 36 uur.\nNaast het salaris ontvang je een individueel keuzebudget (IKB). Het IKB bestaat uit geld (16,5% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorwa\nHbo/wo-werk- en -denkniveau;"
+   "detail_excerpt": "Naar overzicht Senior Microsoft System Administrator Nederlands Forensisch Instituut Den Haag Ypenburg\nSchaal 11 / €4.132 - €6.275 (bruto)\nNederlands Forensisch Instituut\nAls Senior Microsoft System Administrator ben jij de steunpilaar van onze IT-infrastructuur. Je bent verantwoordelijk voor het centraal beheren, optimaliseren en beveiligen van onze hybride Windows-omgeving. Met jouw ken\nIn deze rol gaan jouw technische expertise, zelfstandigheid en plezier in samenwerken hand in hand. Je werkt nauw samen met collega-beheerders, security-specialisten en de helpdesk om incidenten op te lossen, wijzigingen\n€4.132 - €6.275 (bruto)\nOp deze functie is het Functiegebouw Rijk van toepassing in combinatie met de KWIV-profielen (Kwaliteitsraamwerk IV). Inschaling vindt plaats op basis van je opleiding en ervaring overeenkomstig met schaal 10 CAO Rijk. V\nNaast het salaris ontvang je een individueel keuzebudget (IKB). Het IKB bestaat uit geld (16,5 % van je brutojaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorwa\nJe hebt ruim 5 tot 8 jaar relevante/aantoonbaar werkervaring opgedaan als Windows/Microsoft Systeembeheerder in een middelgrote tot grote organisatie."
   },
   {
-   "id": "15341c407a41",
+   "id": "2c00c7a9c101",
    "source": "rijksoverheid-ict",
-   "title": "Senior Technisch Specialist Voertuig- en Wapensystemen",
-   "url": "https://www.werkenvoornederland.nl/vacatures/senior-technisch-specialist-voertuig-en-wapensystemen-DEF-2026-4302",
-   "first_seen": "2026-12-12T05:37:46+00:00",
-   "card": "Senior Technisch Specialist Voertuig- en Wapensystemen\nMinisterie van Defensie\nAmersfoort\n38 uur\nSchaal 10\n€3.913 - €6.244 (bruto)\nHbo\nSolliciteer voor 3 januari 2027 Nog 13 dagen\nTijdelijke aanstelling met uitzicht op vaste aanstelling\nVacature\nPlaatsingsdatum: 11 december 2026\nWerken bij het ministerie Defensie, maar niet als militair? Als je kiest voor een baan bij Defensie, dan kies je voor maatschappelijk relevant werk. Je draagt echt iets bij aan een veilig Nederland. Naast 44.500 beroepsmilitairen en 8.500 reservisten werken...\nBekijk vacature\nBewaar vacature: Senior Technisch Specialis",
-   "hints": {
-    "pay_min": 3913.0,
-    "pay_max": 6244.0,
-    "pay_unit": "month",
-    "pay_month_min": 3913,
-    "pay_month_max": 6244,
-    "posting_lang": "nl",
-    "track": "dev",
-    "shifts": true,
-    "edu": [
-     "bachelor",
-     "hbo",
-     "mbo",
-     "wo"
-    ],
-    "senior": true
-   },
-   "detail_excerpt": "Naar overzicht Senior Technisch Specialist Voertuig- en Wapensystemen Ministerie van Defensie Amersfoort\nHbo bachelor, Wo bachelor\nSchaal 10 / €3.913 - €6.244 (bruto)\nAls Senior Technisch Specialist Voertuig- en Wapensystemen ben je verantwoordelijk voor de technische integratie van hardware in militaire voertuigen en wapensystemen. Samen met het team Engineering werk je aan uiteenlop\nOntwerpen en testen: Je adviseert over technische ontwerpen, bouwt prototypes en test of deze voldoen aan de gestelde eisen. De resultaten vertaal je naar technische documenten en handleidingen voor serie-inbouw en onder\nTechnisch adviseren: Je adviseert projectmanagers, systeemmanagers en andere betrokkenen over technische en logistieke vraagstukken. Daarbij houd je rekening met operationele, financiële, contractuele en technische randv\nJe werkt zelfstandig of samen met collega's van Engineering. Daarbij krijg je de ruimte om jouw technische kennis, ervaring en creativiteit in te zetten en een belangrijke bijdrage te leveren aan betrouwbare technische o\n€3.913 - €6.244 (bruto)\nHet genoemde salaris is gebaseerd op een volledige werkweek van 38 uur. Je inschaling wordt gebaseerd op je werkervaring en opleidingsachtergrond."
-  },
-  {
-   "id": "e9956a70700d",
-   "source": "rijksoverheid-ict",
-   "title": "Senior Assortimentsmanager",
-   "url": "https://www.werkenvoornederland.nl/vacatures/senior-assortimentsmanager-KL-2026-1574",
-   "first_seen": "2026-12-12T05:37:46+00:00",
-   "card": "Senior Assortimentsmanager\nMinisterie van Defensie\nUtrecht\n32 - 38 uur\nSchaal 12\n€6.244 - €8.067 (bruto)\nWo, Hbo\nSolliciteer voor 3 januari 2027 Nog 13 dagen\nTijdelijke aanstelling\nVacature\nPlaatsingsdatum: 11 december 2026\nDe huidige geopolitieke situatie vraagt om een krijgsmacht die altijd operationeel gereed is en snel kan opschalen. Binnen het Materieellogistiek Commando (MatlogCo) sturen we daarom continu op de optimale inzetbaarheid van onze eenheden. Een feilloze logistieke keten en een slim...\nBekijk vacature\nBewaar vacature: Senior Assortimentsmanager",
-   "hints": {
-    "pay_min": 6244.0,
-    "pay_max": 8067.0,
-    "pay_unit": "month",
-    "pay_month_min": 6244,
-    "pay_month_max": 8067,
-    "hours": 38,
-    "posting_lang": "nl",
-    "track": "?",
-    "edu": [
-     "bachelor",
-     "hbo",
-     "master",
-     "wo"
-    ],
-    "senior": true
-   },
-   "detail_excerpt": "Naar overzicht Senior Assortimentsmanager Ministerie van Defensie Utrecht\nWo, Universitair Master, Wo bachelor\nSchaal 12 / €6.244 - €8.067 (bruto)\nBinnen de afdeling Logistiek, sectie Assortimentsmanagement & Voorraadbeheersing (ASSM & VRDBH), vervul jij precies die strategische sleutelpositie. Als senior projectleider fungeer je als het vaste klankbord en de onmis\nJe bewaakt de planning, capaciteiten en ons contractportfolio zodat de juiste contracten op het juiste moment beschikbaar zijn.\nJe onderhoudt actief het netwerk met alle interne en externe partijen die invloed hebben op de prestaties van de logistieke keten: de depots, de inkoopafdeling, Finance & Control, Contract- en Leveranciersmanagement en S\nJe stuurt de (inhuur)pool van projectleiders en PVE-schrijvers aan; zorgt dat projectcapaciteit wordt ingezet op basis van de juiste prioriteit.\nJe werkt aan trajecten die breed en duurzaam zijn, zonder kortetermijndenken.\n€6.244 - €8.067 (bruto)\nHet salaris is gebaseerd op een werkweek van 38 uur.\nDefensie heeft goede secundaire arbeidsvoorwaarden, vanaf 2025 ontvangen defensiemedewerkers voortaan het vakantiegeld en de eindejaarsuitkering niet meer als afzonderlijke uitkeringen, maar bouwen ze dit maandelijks op "
-  },
-  {
-   "id": "241c1af79b71",
-   "source": "rijksoverheid-ict",
-   "title": "Business Continuity- en Crisismanager",
-   "url": "https://www.werkenvoornederland.nl/vacatures/business-continuity-en-crisismanager-SSCI-2026-3269",
-   "first_seen": "2026-12-12T05:37:46+00:00",
-   "card": "Business Continuity- en Crisismanager\nSSC-ICT (Ministerie van BZK)\nDen Haag\n36 uur\nSchaal 12\n€4.818 - €7.094 (bruto)\nWo\nSolliciteer voor 29 december 2026 Nog 8 dagen\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 11 december 2026\nWil jij bijdragen aan de weerbaarheid van de Rijksoverheid en ervoor zorgen dat SSC-ICT voorbereid is op onverwachte verstoringen en crisissituaties? Als business continuity- en crisismanager speel je een belangrijke rol in het waarborgen van de continuïteit van onze ICT-dienstverlening...\nBekijk vacature\nBewaar vacatu",
-   "hints": {
-    "pay_min": 4818.0,
-    "pay_max": 7094.0,
-    "pay_unit": "month",
-    "pay_month_min": 4818,
-    "pay_month_max": 7094,
-    "posting_lang": "nl",
-    "track": "dev",
-    "shifts": true,
-    "edu": [
-     "hbo",
-     "wo"
-    ]
-   },
-   "detail_excerpt": "Naar overzicht Business Continuity- en Crisismanager SSC-ICT (Ministerie van BZK) Den Haag\nSchaal 12 / €4.818 - €7.094 (bruto)\nWil jij bijdragen aan de weerbaarheid van de Rijksoverheid en ervoor zorgen dat SSC-ICT voorbereid is op onverwachte verstoringen en crisissituaties? Als business continuity- en crisismanager speel je een belangrijke rol\nBuiten crisissituaties richt je je op het versterken van de bedrijfscontinuïteit en de voorbereiding van de crisisorganisatie. Je brengt structuur aan, stimuleert samenwerking en zorgt dat beleid en werkwijzen aansluiten\nWanneer zich een crisis voordoet, verschuift je focus volledig naar crisismanagement. Je ondersteunt en coördineert het Crisis Management Team en zorgt dat betrokken partijen beschikken over de juiste informatie om tijdi\n€4.818 - €7.094 (bruto)\nHet salaris is gebaseerd op een werkweek van 36 uur.\nNaast het salaris ontvang je een Individueel Keuzebudget (IKB). Het IKB bestaat uit geld (16,50% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorw\nEen wo-werk- en denkniveau.\nMinimaal vijf jaar aantoonbare werkervaring binnen crisismanagement.\nKennis van crisismanagement en ervaring met het voorbereiden, coördineren en begeleiden van crisissituaties."
-  },
-  {
-   "id": "050cb0681151",
-   "source": "rijksoverheid-ict",
-   "title": "Senior Platform Engineer - Logius Private Cloud (LPC)",
-   "url": "https://www.werkenvoornederland.nl/vacatures/senior-platform-engineer-logius-private-cloud-lpc-LOG-2026-1474",
-   "first_seen": "2026-12-12T05:37:46+00:00",
-   "card": "Senior Platform Engineer - Logius Private Cloud (LPC)\nLogius (Ministerie van BZK)\nDen Haag\n36 uur\nSchaal 12\n€4.818 - €7.094 (bruto)\nWo, Hbo\nSolliciteer voor 26 december 2026 Nog 5 dagen\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 11 december 2026\nBouw jij als Senior Platform Engineer mee aan het fundament onder DigiD, MijnOverheid en Digipoort? Hoe zorg je ervoor dat voorzieningen waar miljoenen burgers en bedrijven dagelijks op rekenen, draaien op een platform dat veilig, stabiel en toekomstbestendig is? Logius...\nBekijk vacature\nBewaar vac",
-   "hints": {
-    "pay_min": 4818.0,
-    "pay_max": 7094.0,
-    "pay_unit": "month",
-    "pay_month_min": 4818,
-    "pay_month_max": 7094,
-    "posting_lang": "nl",
-    "track": "dev",
-    "shifts": true,
-    "edu": [
-     "bachelor",
-     "hbo",
-     "master",
-     "wo"
-    ],
-    "senior": true,
-    "exp_years": 5
-   },
-   "detail_excerpt": "Naar overzicht Senior Platform Engineer - Logius Private Cloud (LPC) Logius (Ministerie van BZK) Den Haag\nWo, Wo bachelor, Hbo\nSchaal 12 / €4.818 - €7.094 (bruto)\nArchitectuur en infrastructuur\nHoe zorg je ervoor dat voorzieningen waar miljoenen burgers en bedrijven dagelijks op rekenen, draaien op een platform dat veilig, stabiel en toekomstbestendig is? Logius bouwt daarvoor de Logius Private Cloud (LPC). Dat\nAls Senior Platform Engineer werk je in een multidisciplinair platformteam binnen de Agile Release Train Platform & Connectiviteit (P&C). Het team werkt volgens SAFe in sprints van twee weken en is samen verantwoordelijk\nHet platform is volop in ontwikkeling. Er komen nieuwe platformtechnieken bij, terwijl er nu al belangrijke productie op draait. Je komt dus niet in een volledig gespreid bedje terecht. Juist daarom zoeken we iemand met \nIncidenten en bereikbaarheid: je lost verstoringen op en draait met het hele team 24/7 bereikbaarheidsdiensten, ongeveer eens in de zes weken;\nOndersteuning van applicatieteams: je bent voor de teams die het platform gebruiken de sparringpartner voor infrastructuur, security en deployment;\nTechnische regie: je doet code reviews, maakt technische keuzes in lijn met de architectuur en neemt het initiatief voor guidelines en best practices;"
-  },
-  {
-   "id": "46e4e8dd8c45",
-   "source": "rijksoverheid-ict",
-   "title": "Servicemanager IT",
-   "url": "https://www.werkenvoornederland.nl/vacatures/servicemanager-it-RVIG-2026-3541",
-   "first_seen": "2026-12-12T05:37:46+00:00",
-   "card": "Servicemanager IT\nRijksdienst voor Identiteitsgegevens (Ministerie van BZK)\nDen Haag\n32 - 36 uur\nSchaal 12\n€4.818 - €7.094 (bruto)\nWo\nSolliciteer voor 4 januari 2027 Nog 14 dagen\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 11 december 2026\nGoede IT-dienstverlening begint bij regie en voor die regie ben jij als Service Manager IT verantwoordelijk. Je bent verantwoordelijk voor één of meerdere IT-diensten die de dienstverlening van de Rijksdienst voor Identiteitsgegevens (RvIG) ondersteunen, bijvoorbeeld op het gebied van de...\nBekijk vacature",
-   "hints": {
-    "pay_min": 4818.0,
-    "pay_max": 7094.0,
-    "pay_unit": "month",
-    "pay_month_min": 4818,
-    "pay_month_max": 7094,
-    "hours": 36,
-    "posting_lang": "nl",
-    "track": "dev",
-    "edu": [
-     "hbo",
-     "wo"
-    ]
-   },
-   "detail_excerpt": "Naar overzicht Servicemanager IT Rijksdienst voor Identiteitsgegevens (Ministerie van BZK) Den Haag\nSchaal 12 / €4.818 - €7.094 (bruto)\nRijksdienst voor Identiteitsgegevens (Ministerie van BZK)\nGoede IT-dienstverlening begint bij regie en voor die regie ben jij als Service Manager IT verantwoordelijk. Je bent verantwoordelijk voor één of meerdere IT-diensten die de dienstverlening van de Rijksdienst voor Identi\nAls Service Manager zorg je ervoor dat de IT-dienstverlening van RvIG als geheel goed functioneert. Je stuurt op kwaliteit, beschikbaarheid en continuïteit en zorgt dat de dienstverlening aansluit op de behoeften van de \nJe werkt zelfstandig binnen het Service Management Team en bent verantwoordelijk voor je eigen dienstverlening. Tegelijkertijd werk je nauw samen met de andere Service Managers en deel je kennis en ervaringen. Samen zorg\nJe verbindt de business en gebruikers met interne IT-teams en externe leveranciers. Daarbij werk je nauw samen met Leveranciersmanagement, Contractmanagement en Inkoop. Iedereen heeft daarin zijn eigen verantwoordelijkhe\nRegie op dienstverlening en leveranciers\nde regie op de kwaliteit, prestaties en continuïteit van één of meerdere IT-diensten voeren."
-  },
-  {
-   "id": "8fe507741169",
-   "source": "rijksoverheid-ict",
-   "title": "Medior Software Engineer Luchtmacht",
-   "url": "https://www.werkenvoornederland.nl/vacatures/medior-software-engineer-luchtmacht-DEF-2026-9821",
-   "first_seen": "2026-12-10T13:15:24+00:00",
-   "card": "Medior Software Engineer Luchtmacht\nMinisterie van Defensie\nVolkel\n38 uur\nSchaal 11\n€5.184 - €7.114 (bruto)\nHbo\nSolliciteer voor 3 januari 2027 Nog 13 dagen\nTijdelijke aanstelling met uitzicht op vaste aanstelling\nVacature\nPlaatsingsdatum: 10 december 2026\nWerken bij het ministerie Defensie, maar niet als militair? Als je kiest voor een baan bij Defensie, dan kies je voor maatschappelijk relevant werk. Je draagt echt iets bij aan een veilig Nederland. Naast 44.500 beroepsmilitairen en 8.500 reservisten werken...\nBekijk vacature\nBewaar vacature: Medior Software Engineer Luchtmacht",
-   "hints": {
-    "pay_min": 5184.0,
-    "pay_max": 7114.0,
-    "pay_unit": "month",
-    "pay_month_min": 5184,
-    "pay_month_max": 7114,
-    "dutch_required": true,
-    "posting_lang": "nl",
-    "track": "dev",
-    "shifts": true,
-    "edu": [
-     "bachelor",
-     "hbo",
-     "wo"
-    ]
-   },
-   "detail_excerpt": "Naar overzicht Medior Software Engineer Luchtmacht Ministerie van Defensie Volkel\nHbo oude stijl, Wo bachelor\nSchaal 11 / €5.184 - €7.114 (bruto)\nSoftware ontwikkeling op grondgebonden IT behorende bij het vliegtuig of helikopter, zodanig dat dit binnen de bestaande ICT infrastructuur van Defensie wordt gebracht. Hiervoor moet maatwerk worden geleverd.\nHet ontwikkelen en beheren van softwareproducten die het mogelijk maken data uit vliegtuigen en helikopters te ontsluiten dan wel koppelvlakken met de bestaande ICT infrastructuur te bouwen.\n€5.184 - €7.114 (bruto)\nHet genoemde salaris is gebaseerd op een volledige werkweek van 38 uur. Je inschaling wordt gebaseerd op je werkervaring en opleidingsachtergrond.\nBij Defensie bouw je elke maand 16,33% van het bruto salaris op in het Individueel Keuzebudget. Je kunt het gebruiken voor het kopen van extra verlofuren of voor fiscale doeleinden.\n#LI-MS1 #LI-Hybrid\nHBO werk- en denkniveau, verkregen door een afgeronde technische HBO-opleiding;\nMinimaal 5 jaar aantoonbare ervaring (in de afgelopen 10 jaar) met applicatieontwerp en -beheer;\nMinimaal 2 jaar aantoonbare ervaring (in de afgelopen 10 jaar) met UNIX/Linux-systemen en CI/CD-pipeline technieken en -processen;"
-  },
-  {
-   "id": "e875d9562d09",
-   "source": "rijksoverheid-ict",
-   "title": "Functioneel Beheerder",
-   "url": "https://www.werkenvoornederland.nl/vacatures/functioneel-beheerder-RDI-2026-8673",
-   "first_seen": "2026-12-10T13:15:24+00:00",
-   "card": "Functioneel Beheerder\nRijksinspectie Digitale Infrastructuur\nGroningen\n32 - 36 uur\nSchaal 10\n€3.496 - €5.535 (bruto)\nHbo\nSolliciteer voor 6 januari 2027\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 10 december 2026\nWil jij een belangrijke rol spelen in het vernieuwen van de informatiehuishouding binnen de RDI? Voor ons team functioneel beheer zoeken wij een enthousiaste collega die helpt om de implementatie van RijksDoc tot een succes te maken. Met dit nieuwe...\nBekijk vacature\nBewaar vacature: Functioneel Beheerder",
+   "title": "Werkplekbeheerder",
+   "url": "https://www.werkenvoornederland.nl/vacatures/werkplekbeheerder-NFI-2026-3525",
+   "first_seen": "2026-12-21T10:29:17+00:00",
+   "card": "Werkplekbeheerder\nNederlands Forensisch Instituut\nDen Haag Ypenburg\n36 uur\nSchaal 10\n€3.496 - €5.535 (bruto)\nHbo\nSolliciteer voor 12 januari 2027\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 21 december 2026\nZorg jij dat NFI-collega’s veilig en betrouwbaar kunnen werken ? Als werkplekbeheerder beheer en verbeter je de digitale werkplek van ruim 800 collega’s. Je werkt met moderne Microsoft-technologie én met onze on-premises omgeving. Daarbij krijg je de ruimte om zelf...\nBekijk vacature\nBewaar vacature: Werkplekbeheerder",
    "hints": {
     "pay_min": 3496.0,
     "pay_max": 5535.0,
@@ -870,191 +303,951 @@
      "wo"
     ]
    },
-   "detail_excerpt": "Naar overzicht Functioneel Beheerder Rijksinspectie Digitale Infrastructuur Groningen\nHbo, Hbo bachelor\nSchaal 10 / €3.496 - €5.535 (bruto)\nRijksinspectie Digitale Infrastructuur\nIn jouw rol als functioneel beheerder ben jij de schakel tussen de gebruikers, de organisatie en de centrale RijksDoc-dienstverlening. Je denkt actief mee over de inrichting van de applicatie, vertaalt gebruikerswensen n\n€3.496 - €5.535 (bruto)\nHet salaris is gebaseerd op een werkweek van 36 uur.\nNaast het salaris ontvang je een Individueel Keuzebudget (IKB). Het IKB bestaat uit geld (16,5% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorwa\nJe hebt HBO werk- en denkniveau en hebt een afgeronde opleiding in de richting van ICT of een vergelijkbare studie. Je kunt aantonen dat je ervaring hebt op het gebied van implementatie of beheer van een documentmanageme\nTeam Sturing en Beheersing: zijn er voldoende vitale, goed opgeleide en betaalbare collega’s?\nCIO Office: zorgen we voor een goede sturing op informatievoorziening, een passende informatiearchitectuur en een veilige omgang met informatie, waarbij informatiebeveiliging en privacy centraal staan?\nOver Rijksinspectie Digitale Infrastructuur"
-  }
- ],
- "gone": [
-  {
-   "id": "31f4c636aaae",
-   "source": "magnet-ict",
-   "title": "Informatie Analist/Data Engineer Stations BI (Dutch speaking only)",
-   "url": "https://magnet.me/nl-NL/vacature/1133175/informatie-analist-data-engineer-stations-bi--dutch-speaking-only-",
-   "first_seen": "2026-12-20T10:27:35+00:00"
+   "agent": {
+    "level": "senior",
+    "diploma": "hbo",
+    "contract": "temporary",
+    "pay_per": "month",
+    "hours_min": 36,
+    "hours_max": 36,
+    "pay_min": 3496,
+    "pay_max": 5535,
+    "experience_years": 5,
+    "skills": [
+     "Active Directory",
+     "Microsoft Intune",
+     "Microsoft Entra ID",
+     "Windows 10/11",
+     "PowerShell",
+     "Windows Autopilot"
+    ],
+    "place": "Den Haag",
+    "summary": "Workplace administrator managing and improving the digital workplace for about 800 staff at the Netherlands Forensic Institute (NFI).",
+    "at": "2026-12-21T10:25:38"
+   },
+   "detail_excerpt": "Naar overzicht Werkplekbeheerder Nederlands Forensisch Instituut Den Haag Ypenburg\nSchaal 10 / €3.496 - €5.535 (bruto)\nNederlands Forensisch Instituut\n€3.496 - €5.535 (bruto)\nOp deze functie is het Functiegebouw Rijk van toepassing in combinatie met de KWIV-profielen (Kwaliteitsraamwerk IV). Inschaling vindt plaats op basis van je opleiding en ervaring overeenkomstig met schaal 10 CAO Rijk. D\nNaast het salaris ontvang je een individueel keuzebudget (IKB). Het IKB bestaat uit geld (16,5 % van je brutojaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorwa\nJe beschikt over Hbo werk- en denkniveau.\nJe hebt 5-7 jaar aantoonbaar werkervaring, waarbij je ervaring hebt opgedaan met onder andere Active Directory, Microsoft Intune, Microsoft Entra ID, Windows 10/11, MacOS, en(/of) Powershell/CMD.\nJe hebt ervaring met Update management, Global Secure Access en Windows Autopilot.\nJe communiceert gemakkelijk met gebruikers en collega’s. Je werkt proactief en zelfstandig en zoekt daarbij actief de samenwerking op. Je neemt eigenaarschap en denkt graag mee over verbeteringen. Daarnaast deel je jouw "
   },
   {
-   "id": "6fdf55492579",
+   "id": "c4e8a62d959d",
+   "source": "rijksoverheid-ict",
+   "title": "Functioneel Beheerder",
+   "url": "https://www.werkenvoornederland.nl/vacatures/functioneel-beheerder-DUO-2026-2933",
+   "first_seen": "2026-12-21T10:29:17+00:00",
+   "card": "Functioneel Beheerder\nDienst Uitvoering Onderwijs (DUO)\nGroningen\n32 - 36 uur\nSchaal 10\n€3.496 - €5.535 (bruto)\nHbo\nSolliciteer voor 7 januari 2027\nArbeidsovereenkomst voor onbepaalde tijd\nVacature\nPlaatsingsdatum: 21 december 2026\nHoe zorg je ervoor dat applicaties goed werken en aansluiten bij de behoeften van gebruikers? Als Functioneel beheerder bij DUO beheer je SAP en verschillende ondersteunende bedrijfsvoeringpakketten. Je zorgt voor gebruiksvriendelijke en goed ingerichte systemen en ondersteunt gebruikers bij het...\nBekijk vacature\nBewaar vacature: Functioneel Beheerder",
+   "hints": {
+    "pay_min": 3496.0,
+    "pay_max": 5535.0,
+    "pay_unit": "month",
+    "pay_month_min": 3496,
+    "pay_month_max": 5535,
+    "hours": 36,
+    "dutch_required": true,
+    "posting_lang": "nl",
+    "track": "dev",
+    "edu": [
+     "bachelor",
+     "hbo",
+     "wo"
+    ]
+   },
+   "agent": {
+    "dutch": "required",
+    "diploma": "hbo",
+    "contract": "permanent",
+    "pay_per": "month",
+    "hours_min": 32,
+    "hours_max": 36,
+    "pay_min": 3496,
+    "pay_max": 5535,
+    "schedule": [
+     "flexible"
+    ],
+    "skills": [
+     "SAP"
+    ],
+    "place": "Groningen",
+    "diploma_field": "ICT (preferred)",
+    "summary": "Functional administrator who manages SAP and other business applications for DUO's internal operations in Groningen.",
+    "at": "2026-12-21T10:25:38"
+   },
+   "detail_excerpt": "Naar overzicht Functioneel Beheerder Dienst Uitvoering Onderwijs (DUO) Groningen\nSchaal 10 / €3.496 - €5.535 (bruto)\nDienst Uitvoering Onderwijs (DUO)\nJe doorgrondt de werking van verschillende systemen en weet vanuit je ICT-achtergrond hoe je de inrichting kunt aanpassen en verbeteren. Wanneer gebruikers een melding of vraag hebben, analyseer je deze en bied je eerste\n€3.496 - €5.535 (bruto)\nHet salaris is gebaseerd op een werkweek van 36 uur.\neen Individueel Keuzebudget (IKB) van 16,5% van je bruto jaarsalaris, voor bijvoorbeeld de aflossing van je studieschuld, een (elektrische) fiets inclusief accessoires, verduurzaming van je woning, extra verlof of andere\nvolledige vergoeding van je ov-reiskosten. Reis je met de auto? Dan geldt een kilometervergoeding\n• Een hbo-diploma of vergelijkbaar werk- en denkniveau, bij voorkeur in een ICT-richting;\n• Een goede beheersing van de Nederlandse taal, zowel mondeling als schriftelijk.\nHet SAPcc ontwikkelt en beheert het SAP-systeem van DUO, maar ook bedrijfsvoering applicaties. SAP wordt onder meer ingezet voor de ondersteuning van de financiële, personele en salarisadministratie, logistieke processen\nOver Dienst Uitvoering Onderwijs (DUO)"
+  },
+  {
+   "id": "07f9c041068f",
+   "source": "rijksoverheid-ict",
+   "title": "Solution Architect IAM",
+   "url": "https://www.werkenvoornederland.nl/vacatures/solution-architect-iam-DICT-2026-8706",
+   "first_seen": "2026-12-21T10:29:17+00:00",
+   "card": "Solution Architect IAM\nDienst ICT Uitvoering (DICTU)\nDen Haag, Zwolle\n36 uur\nSchaal 12\n€4.818 - €7.094 (bruto)\nGepromoveerd, Wo\nSolliciteer voor 31 december 2026 Nog 10 dagen\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 10 oktober 2026\nVeilige digitale toegang tot overheidsapplicaties is onmisbaar, en het IAM-landschap van DICTU verandert snel. Bestaande oplossingen worden gemoderniseerd, cloud en hybride dienstverlening vragen om nieuwe keuzes en thema’s als digitale soevereiniteit en open source spelen een steeds grotere rol. Als...\nBekijk",
+   "hints": {
+    "pay_min": 4818.0,
+    "pay_max": 7094.0,
+    "pay_unit": "month",
+    "pay_month_min": 4818,
+    "pay_month_max": 7094,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "hbo",
+     "master",
+     "wo"
+    ],
+    "senior": true
+   },
+   "agent": {
+    "level": "medior",
+    "dutch": "required",
+    "english": "required",
+    "diploma": "hbo",
+    "contract": "temporary",
+    "pay_per": "month",
+    "hours_min": 36,
+    "hours_max": 36,
+    "pay_min": 4818,
+    "pay_max": 7094,
+    "skills": [
+     "ICT architecture",
+     "IAM domain experience",
+     "ArchiMate and/or Enterprise Architect",
+     "Agile environment",
+     "architecture methods and techniques"
+    ],
+    "place": "Den Haag, Zwolle",
+    "summary": "Solution Architect for Identity and Access Management (IAM) services at DICTU, the Dutch government ICT agency, designing and guiding IAM architecture choices across Agile teams.",
+    "at": "2026-12-21T10:25:38"
+   },
+   "detail_excerpt": "Naar overzicht Solution Architect IAM Dienst ICT Uitvoering (DICTU) Den Haag, Zwolle\nGepromoveerd, Wo, Universitair oude stijl, Universitair Master\nSchaal 12 / €4.818 - €7.094 (bruto)\nDienst ICT Uitvoering (DICTU)\nVeilige digitale toegang tot overheidsapplicaties is onmisbaar, en het IAM-landschap van DICTU verandert snel. Bestaande oplossingen worden gemoderniseerd, cloud en hybride dienstverlening vragen om nieuwe keuzes en them\nBinnen de afdeling Identiteit en Authenticatiediensten werken verschillende Agile teams aan digitale identiteiten, authenticatie, autorisatie en bevoegdhedenbeheer. Als Solution Architect werk je over deze teams heen. Je\nDaarbij verbind je techniek, informatiebeveiliging en organisatie. Je kijkt verder dan een oplossing of team en zorgt dat architectuurkeuzes niet alleen technisch kloppen, maar ook passen binnen de bredere architectuur e\n• geef je richting aan de architectuur van de IAM-diensten en bewaak je de samenhang tussen de verschillende oplossingen;\n• vertaal je behoeften van opdrachtgevers en ontwikkelingen binnen het IAM-domein naar concrete architectuurkeuzes;\n• begeleid je architectuurvraagstukken rondom onder andere modernisering, hybride cloud, digitale soevereiniteit en open source;"
+  },
+  {
+   "id": "320a0642f4f0",
    "source": "magnet-ict",
-   "title": "Freelance Network Engineer",
-   "url": "https://magnet.me/nl-NL/vacature/1132209/freelance-network-engineer",
-   "first_seen": "2026-12-17T10:32:17+00:00"
+   "title": "Engineering Manager - Android",
+   "url": "https://magnet.me/nl-NL/vacature/1133777/engineering-manager---android",
+   "first_seen": "2026-12-21T10:29:17+00:00",
+   "card": "Adyen\nFinancieel & Banken\n•\n1.700 medewerkers\nEngineering Manager - Android\nAmsterdam\n7 - 25 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
+   "hints": {
+    "posting_lang": "en",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "bachelor",
+     "hbo",
+     "wo"
+    ]
+   },
+   "agent": {
+    "level": "senior",
+    "english": "required",
+    "diploma": "hbo",
+    "remote": "onsite",
+    "experience_years": 7,
+    "skills": [
+     "Android",
+     "Kotlin",
+     "people management"
+    ],
+    "place": "Amsterdam",
+    "summary": "Lead and grow an Android engineering team for in-store payment integrations at Adyen in Amsterdam.",
+    "at": "2026-12-21T10:25:38"
+   },
+   "detail_excerpt": "Alle foto’s bekijken Adyen Financieel & Banken 1.700 werknemers\nOpleidingsniveau\nHBO of WO bachelor\nEngels (Vloeiend)\nFor the Engineering Manager - Android role, we're looking for experienced Engineering Managers to lead one of our Android teams within Channels, part of our Payment Engineering organization. These teams build and operate\nExperienced engineering leader: you bring a wealth of knowledge, with 7+ years in the Mobile (Android) and/or IoT software development industry within a fast-paced tech environment and 2+ years in a people management pos\nTechnical skills: the team will primarily code in Android, iOS or Kotlin. You have significant experience with one of these languages.\nIn store domain expertise: your team will own payment method integrations for in store payments, this includes knowledge around payment kernels, pci, p2pe and pci pin. Having experience with these protocols will be a sig\nThis role is based out of our Amsterdam office. We are an office-first company and value in-person collaboration; we do not offer remote-only roles."
+  },
+  {
+   "id": "98aa2dd2de43",
+   "source": "magnet-ict",
+   "title": "Java Software Engineer - Payments",
+   "url": "https://magnet.me/nl-NL/vacature/1133776/java-software-engineer---payments",
+   "first_seen": "2026-12-21T10:29:17+00:00",
+   "card": "Adyen\nFinancieel & Banken\n•\n1.700 medewerkers\nJava Software Engineer - Payments\nAmsterdam\n5 - 10 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
+   "hints": {
+    "posting_lang": "en",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "bachelor",
+     "hbo",
+     "wo"
+    ],
+    "exp_years": 10
+   },
+   "agent": {
+    "level": "senior",
+    "english": "required",
+    "diploma": "hbo",
+    "remote": "onsite",
+    "experience_years": 5,
+    "skills": [
+     "Java",
+     "REST APIs",
+     "web services",
+     "SQL",
+     "PostgreSQL"
+    ],
+    "place": "Amsterdam",
+    "summary": "Senior Java engineer building high-throughput payment processing and merchant APIs at Adyen in Amsterdam.",
+    "at": "2026-12-21T10:25:38"
+   },
+   "detail_excerpt": "Alle foto’s bekijken Adyen Financieel & Banken 1.700 werknemers\nOpleidingsniveau\nHBO of WO bachelor\nEngels (Vloeiend)\nBuilding connections to all relevant payment methods and card schemes (Visa, Mastercard, Amex, etc) worldwide. Removing the complexity for our businesses to integrate them separately. Create a high-available, highly-scal\nDeliver an industry leading user experience\nYou have experience with Java, web services, REST APIs and SQL / PostgreSQL\nNice to have: experience with RabbitMQ, Kafka, Elasticsearch\nThese roles are based out of our Amsterdam office. We are an office-first company and value in-person collaboration; we do not offer remote-only roles.\nWe took an unobvious approach to starting a payments company, building a platform from scratch. Today, we're the payments platform of choice for the world's brightest companies. Our unobvious approach is a product of our"
+  },
+  {
+   "id": "300897c6fa4b",
+   "source": "magnet-ict",
+   "title": "Senior AI Engineer (Forward Deployed Engineering)",
+   "url": "https://magnet.me/nl-NL/vacature/1133770/senior-ai-engineer--forward-deployed-engineering-",
+   "first_seen": "2026-12-21T10:29:17+00:00",
+   "card": "Adyen\nFinancieel & Banken\n•\n1.700 medewerkers\nSenior AI Engineer (Forward Deployed Engineering)\nAmsterdam\n5 - 10 jaar ervaring\nHBO of WO bachelor\nLiken\nSolliciteren",
+   "hints": {
+    "posting_lang": "en",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "bachelor",
+     "hbo",
+     "wo"
+    ],
+    "senior": true,
+    "exp_years": 10
+   },
+   "agent": {
+    "level": "senior",
+    "english": "required",
+    "diploma": "hbo",
+    "remote": "onsite",
+    "experience_years": 5,
+    "skills": [
+     "GCP",
+     "Vertex AI",
+     "LLMs",
+     "Google ADK",
+     "Kubernetes",
+     "LangChain"
+    ],
+    "place": "Amsterdam",
+    "summary": "Senior AI engineer at Adyen building internal AI and automation solutions for teams like Legal, Support and Operations, based in Amsterdam.",
+    "at": "2026-12-21T10:25:38"
+   },
+   "detail_excerpt": "Alle foto’s bekijken Adyen Financieel & Banken 1.700 werknemers\nOpleidingsniveau\nHBO of WO bachelor\nEngels (Vloeiend)\nYou build robust and resilient systems where maintenance is lower or non-existent. You build on top of our existing internal ecosystem or stakeholder tooling to accelerate teams productivity and user experience.\nAutomate complex internal processes using Google Vertex AI, Google’s Agent Development Kit (ADK), and software engineering to provide solutions(e.g., automated support agents, intelligent documentation retrieval, contrac\nYou have client facing experiences like Solutions Architect, Solutions Engineers\nYou have a deep understanding of LLMs, prompt engineering, and applied ML workflows. You have hands-on experience integrating third-party AI models (e.g., Gemini) and using agentic orchestration frameworks (e.g., LangCha\nYou have hands-on experience with Google Cloud Platform (GCP) especially integrating applications across services like Vertex AI as well as deploying to on-premise infrastructure such as K8S, Postgres, Redis etc.\nYou apply a security-first mindset, designing solutions that safeguard data and systems while maintaining a seamless user experience."
+  },
+  {
+   "id": "9747ffe584af",
+   "source": "magnet-ict",
+   "title": "Technisch specialist glasvezel",
+   "url": "https://magnet.me/nl-NL/vacature/1133737/technisch-specialist-glasvezel",
+   "first_seen": "2026-12-21T10:29:17+00:00",
+   "card": "Technisch specialist glasvezel\nAmsterdam\n2 - 5 jaar ervaring\nHBO of WO bachelor\n€ 3.400 - € 4.200 per maand\nLiken\nSolliciteren",
+   "hints": {
+    "pay_min": 3400.0,
+    "pay_max": 4200.0,
+    "pay_unit": "month",
+    "pay_month_min": 3400,
+    "pay_month_max": 4200,
+    "hours": 40,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "bachelor",
+     "hbo",
+     "wo"
+    ],
+    "exp_years": 5
+   },
+   "agent": {
+    "level": "medior",
+    "dutch": "required",
+    "english": "required",
+    "diploma": "hbo",
+    "remote": "hybrid",
+    "pay_per": "month",
+    "hours_min": 32,
+    "hours_max": 40,
+    "pay_min": 3400,
+    "pay_max": 4200,
+    "experience_years": 2,
+    "schedule": [
+     "day",
+     "flexible"
+    ],
+    "skills": [
+     "network fundamentals and network layers",
+     "ticketing systems (2nd line)",
+     "complex fault troubleshooting in network",
+     "network monitoring",
+     "writing work instructions"
+    ],
+    "place": "Amsterdam",
+    "summary": "Technical support specialist for fibre-optic network: 2nd-line ticket troubleshooting, network monitoring, and customer/supplier contact at a small telecom-focused company.",
+    "at": "2026-12-21T10:25:38"
+   },
+   "detail_excerpt": "Alle foto’s bekijken Work-on Staffing 25 werknemers\n€ 3.400 - € 4.200 per maand\nOpleidingsniveau\nHBO of WO bachelor\nTaalvereisten\nEngels (Vloeiend)\nNederlands (Vloeiend)\nAls technisch specialist glasvezel werk je aan tickets waar de 1e lijn niet uitkomt. Je duikt in de netwerkapparatuur en legt verbanden tussen systemen tot je de oorzaak hebt. Staat er geen ticket open? Dan monitor je he\nSalaris tussen €3.400,- en €4.200,- bruto per maand o.b.v. 40 uur\nNa het inwerken hybride werken, met vaste kantoordagen op dinsdag en donderdag\nFlexibele start tussen 07:30 en 09:30 uur en geen avond- of weekenddiensten\n25 vakantiedagen, 8% vakantiegeld, vergoeding van je reiskosten en een pensioenregeling\nErvaring met technische, complexe cases en ticketsystemen in de 2e lijn\nJe legt abstracte informatie helder uit, in goed Nederlands en Engels\n32-40 uur per week beschikbaar en flexibel voor af en toe een training of werkdag in Rotterdam\nErvaring bij een internetprovider is een grote plus\nOplossen van tickets die de 1e lijn doorzet, door in netwerkapparatuur de oorzaak van complexe storingen te achterhalen"
+  }
+ ],
+ "back": [
+  {
+   "id": "6b5e30ecd459",
+   "source": "ingamejob-nl",
+   "title": "Generalist Technical Artist",
+   "url": "https://nl.ingamejob.com/en/job/generalist-technical-artist",
+   "first_seen": "2026-12-04T00:59:09+00:00",
+   "card": "Generalist Technical Artist\nWonderBrains Recruiting Agency\nRemote\nPosted today\nSenior\nNegotiable\nFull time",
+   "hints": {
+    "posting_lang": "en",
+    "track": "?",
+    "shifts": true,
+    "exp_years": 2
+   },
+   "detail_excerpt": "We gebruiken essentiële cookies voor het functioneren van onze site. We kunnen met uw toestemming ook gebruikmaken van niet-essentiële cookies om de gebruikservaring te verbeteren en het websiteverkeer te analyseren. Door op ”Accepteren” te klikken, gaat u akkoord met het gebruik van cookies op onze\nCreate and optimize 2D/3D assets for playable ads and interactive experiences\nExperience using AI tools and agentic workflows to rapidly create games, gameplay systems, animations, assets, and interactive experiences\nExperience working with AI coding assistants and creative development tools\n3+ years of experience in Technical Art, Game Art, Playables, or Interactive Design\n3+ years of hands-on experience using Blender to create game-ready 3D assets\n2+ years of experience building interactive HTML5 playable ads using web-based game frameworks\nExperience working in the mobile gaming industry\nStrong experience with:\nExperience creating mobile game animations, UI animations, VFX, and gameplay feedback systems\nExperience using AI tools, agentic workflows, and AI coding assistants in creative or development pipelines\nExperience with Unity or Unreal Engine\nExperience writing GLSL shaders or creating custom shader effects\nA fully remote position, giving you the flexibility to work from anywhere."
+  },
+  {
+   "id": "cd8f4dbe088d",
+   "source": "ingamejob-nl",
+   "title": "Creative Producer - Playable Ads",
+   "url": "https://nl.ingamejob.com/en/job/creative-producer-playable-ads-1",
+   "first_seen": "2026-12-04T00:59:09+00:00",
+   "card": "Creative Producer - Playable Ads\nWonderBrains Recruiting Agency\nRemote\nPosted today\nSenior\n$4,000 - $5,500 / Month\nFull time",
+   "hints": {
+    "posting_lang": "en",
+    "track": "?",
+    "shifts": true
+   },
+   "detail_excerpt": "We gebruiken essentiële cookies voor het functioneren van onze site. We kunnen met uw toestemming ook gebruikmaken van niet-essentiële cookies om de gebruikservaring te verbeteren en het websiteverkeer te analyseren. Door op ”Accepteren” te klikken, gaat u akkoord met het gebruik van cookies op onze\nExperience writing creative briefs and concept documentation\nExperience creating playable ads\nExperience working with Casual Puzzle, Match-3, or Puzzle game creatives\nMotion design experience\nExperience using AI tools for ideation and content creation\nRemote, Cyprus"
+  },
+  {
+   "id": "f1b2036bd924",
+   "source": "dutch-games",
+   "title": "footer.careers",
+   "url": "https://www.dutchgamesindustry.nl/job/job_9e23d7eb705cb9f9e78cd3cba3e6c724",
+   "first_seen": "2026-12-01T10:26:24+00:00",
+   "card": "Bohemia Interactive B.V.\nAmsterdam\n1 open position\n8 employees\nfooter.careers\nFirst Found today\n→",
+   "hints": {
+    "hours": 20,
+    "posting_lang": "en",
+    "track": "dev"
+   },
+   "agent": {
+    "place": "Amsterdam",
+    "summary": "Open vacancy titled 'footer.careers' at game studio Bohemia Interactive B.V. in Amsterdam; the full role description is not included in the ad.",
+    "at": "2026-12-01T10:22:01"
+   },
+   "detail_excerpt": "Home › Jobs › Bohemia Interactive B.V. › footer.careers footer.careers at Bohemia Interactive B.V. Amsterdam\nfooter.careers is an open job vacancy at Bohemia Interactive B.V., a game development studio based in Amsterdam, the Netherlands. We first spotted this position in our Dutch Games Industry directory on December 1, 2026 (\nBohemia Interactive B.V. is an active member of the Dutch game development ecosystem, founded in 2016 and employing approximately 8 people. Their portfolio includes titles such as Arma 3: Art of War DLC, Arma 3: Contact \nHow to Apply: This is an official vacancy from Bohemia Interactive B.V. tracked by the Dutch Games Industry job board. Because the full role description, candidate requirements, and application form are hosted on the stu\nOffice Manager - On-site, 16-20 hours\nEconomy & Balancing Game Designer - Casual HTML5 Games (remote, fulltime)\nDirecteur-bestuurder Stichting HackShield\nExplore all active job vacancies and internships across Dutch game studios and service providers."
   },
   {
    "id": "01260a2c69cd",
    "source": "rijksoverheid-ict",
    "title": "Security Manager",
    "url": "https://www.werkenvoornederland.nl/vacatures/security-manager-JIO-2026-8521",
-   "first_seen": "2026-12-15T05:52:32+00:00"
+   "first_seen": "2026-12-15T05:52:32+00:00",
+   "card": "Security Manager\nMinisterie van Justitie en Veiligheid, Justitiële ICT Organisatie (JIO)\nGouda\n36 uur\nSchaal 12\n€4.818 - €7.094 (bruto)\nHbo\nSolliciteer voor 1 januari 2027 Nog 11 dagen\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 14 december 2026\nDe Justitiële ICT Organisatie – een grote ICT-leverancier binnen de Overheid – is op zoek naar een Security Manager Red Hat Linux . Het team Platformen Ontwikkeling maakt onderdeel uit van de Directie Basisvoorzieningen (BVZ). Daarbinnen valt het team onder...\nBekijk vacature\nBewaar vacature: Securit",
+   "hints": {
+    "pay_min": 4818.0,
+    "pay_max": 7094.0,
+    "pay_unit": "month",
+    "pay_month_min": 4818,
+    "pay_month_max": 7094,
+    "hours": 36,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "hbo",
+     "wo"
+    ]
+   },
+   "agent": {
+    "level": "senior",
+    "diploma": "hbo",
+    "contract": "temporary",
+    "pay_per": "month",
+    "hours_min": 36,
+    "hours_max": 36,
+    "pay_min": 4818,
+    "pay_max": 7094,
+    "experience_years": 5,
+    "skills": [
+     "Red Hat Linux",
+     "SIEM",
+     "Ansible",
+     "XDR/IDS/IPS",
+     "Python",
+     "Oracle/PostgreSQL"
+    ],
+    "place": "Gouda",
+    "summary": "Security Manager for Red Hat Linux infrastructure at the Justitiële ICT Organisatie (Ministry of Justice and Security), 36 hours a week.",
+    "at": "2026-12-16T03:05:35"
+   },
+   "detail_excerpt": "Naar overzicht Security Manager Ministerie van Justitie en Veiligheid, Justitiële ICT Organisatie (JIO) Gouda\nSchaal 12 / €4.818 - €7.094 (bruto)\nHet team Platformen Ontwikkeling maakt onderdeel uit van de Directie Basisvoorzieningen (BVZ). Daarbinnen valt het team onder de afdeling Infrastructuur, Platformen en Werkplekken (IPW). Samen met je collega Linux-, Open\n€4.818 - €7.094 (bruto)\nVaste dienst voorafgegaan door een jaarcontract\nHet salaris is gebaseerd op een werkweek van 36 uur.\nJe hebt minimaal een afgeronde HBO opleiding, of werkt al minstens 5 jaar aantoonbaar op een vergelijkbaar niveau. Daarbij heb je minimaal 5 jaar aantoonbare relevante ervaring op het gebied van complexe technische infra\nJe houdt vakkennis bij, kan nieuwe onderwerpen je snel eigen maken en leert van eigen ervaring en van collega’s.\nErvaring met het inrichten van onderdelen van security infrastructuur zoals SIEM, XDR, IDS/IPS, FW, PAM\nErvaring met programmeer talen om POC’s e.d. te ontwikkelen. Python, bash, JS, SQL, C e.d.\nVergaande ervaring met complexe security audits.Overige arbeidsvoorwaarden\nNaast het salaris ontvang je een individueel keuzebudget (IKB). Het IKB bestaat uit geld (16,5% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorwa"
   },
   {
    "id": "62289b49bbbc",
    "source": "rijksoverheid-ict",
    "title": "SAP Applicatiebeheerder (aanmelden talentpool)",
    "url": "https://www.werkenvoornederland.nl/vacatures/sap-applicatiebeheerder-aanmelden-talentpool-SSCI-2026-1223",
-   "first_seen": "2026-12-15T05:52:32+00:00"
+   "first_seen": "2026-12-15T05:52:32+00:00",
+   "card": "SAP Applicatiebeheerder (aanmelden talentpool)\nSSC-ICT (Ministerie van BZK)\nDen Haag\n36 uur\nSchaal 11\n€4.132 - €6.275 (bruto)\nWo\nSolliciteer voor 26 december 2026 Nog 5 dagen\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 14 december 2026\nWil jij werken met de nieuwste technologieën zoals HANA en Fiori? En lijkt het je wat om als SAP applicatiebeheerder te werken binnen één van de grootste SAP-landschappen van Europa? Binnen ons SAP Competence Center zijn er regelmatig mogelijkheden voor...\nBekijk vacature\nBewaar vacature: SAP Applicatiebeheerd",
+   "hints": {
+    "pay_min": 4132.0,
+    "pay_max": 6275.0,
+    "pay_unit": "month",
+    "pay_month_min": 4132,
+    "pay_month_max": 6275,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "hbo",
+     "master",
+     "wo"
+    ],
+    "exp_years": 5
+   },
+   "agent": {
+    "level": "senior",
+    "diploma": "hbo",
+    "contract": "temporary",
+    "remote": "hybrid",
+    "hours_min": 36,
+    "hours_max": 36,
+    "pay_min": 4132,
+    "pay_max": 6275,
+    "experience_years": 5,
+    "schedule": [
+     "shifts"
+    ],
+    "skills": [
+     "SAP application management",
+     "coordination skills",
+     "agile working"
+    ],
+    "place": "Den Haag",
+    "summary": "Senior SAP application manager role at SSC-ICT (Ministry of BZK), signing up to a talent pool.",
+    "pay_per": "month",
+    "at": "2026-12-16T10:26:10"
+   },
+   "detail_excerpt": "Naar overzicht SAP Applicatiebeheerder (aanmelden talentpool) SSC-ICT (Ministerie van BZK) Den Haag\nSchaal 11 / €4.132 - €6.275 (bruto)\nSSC-ICT is een van de grootste ICT-dienstverleners van de Rijksoverheid. De afdeling Enterprise Applicaties beheert de cruciale bedrijfsprocessen van meerdere ministeries en aanverwante organisaties. Ons team streeft ern\nEen dag in het leven van een SAP applicatiebeheerder is nooit hetzelfde. Als je ‘s ochtends dienst hebt, kun je vanuit huis beginnen. Je doet de dagelijkse controle van de systemen en de performance checks. Eventuele cal\n€4.132 - €6.275 (bruto)\nHet salaris is gebaseerd op een werkweek van 36 uur.\nNaast het salaris ontvang je een Individueel Keuzebudget (IKB). Het IKB bestaat uit geld (16,50% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorw\nJe hebt een hbo- of wo-werk en -denkniveau.\nJe hebt minimaal 5 jaar ervaring als senior SAP applicatiebeheerder.\nJe hebt ervaring met agile werken en cloudoplossingen.\nWij zijn SSC-ICT, een van de grootste ICT-dienstverleners van en voor de Rijksoverheid. Met onze ICT-diensten zorgen we ervoor dat bijna 60.000 rijkscollega's van 7 ministeries hun werk in dienst van de samenleving altij"
   },
   {
    "id": "8eeaa9c28461",
    "source": "rijksoverheid-ict",
    "title": "Security Specialist",
    "url": "https://www.werkenvoornederland.nl/vacatures/security-specialist-NCSC-2026-6254",
-   "first_seen": "2026-12-15T05:52:32+00:00"
-  },
-  {
-   "id": "164463916f37",
-   "source": "magnet-ict",
-   "title": "Senior data platform core engineer-data management",
-   "url": "https://magnet.me/nl-NL/vacature/1128475/senior-data-platform-core-engineer-data-management",
-   "first_seen": "2026-12-11T05:49:43+00:00"
+   "first_seen": "2026-12-15T05:52:32+00:00",
+   "card": "Security Specialist\nNationaal Cyber Security Centrum\nDen Haag\n32 - 36 uur\nSchaal 11\n€4.132 - €6.275 (bruto)\nWo, Hbo\nSolliciteer voor 5 januari 2027\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 14 december 2026\nAls Security Specialist bij het Nationaal Cyber Security Centrum (NCSC) sta je in het hart van de Nederlandse cybersecurity. Dagelijks heb je te maken met dreigingen, informatie en partners tot wie maar weinig toegang hebben. In deze uitdagende rol zet...\nBekijk vacature\nBewaar vacature: Security Specialist",
+   "hints": {
+    "pay_min": 4132.0,
+    "pay_max": 6275.0,
+    "pay_unit": "month",
+    "pay_month_min": 4132,
+    "pay_month_max": 6275,
+    "hours": 36,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "bachelor",
+     "hbo",
+     "master",
+     "wo"
+    ]
+   },
+   "agent": {
+    "level": "medior",
+    "dutch": "required",
+    "english": "required",
+    "diploma": "hbo",
+    "contract": "temporary",
+    "remote": "hybrid",
+    "pay_per": "month",
+    "hours_min": 32,
+    "hours_max": 36,
+    "pay_min": 4132,
+    "pay_max": 6275,
+    "experience_years": 2,
+    "schedule": [
+     "flexible",
+     "irregular"
+    ],
+    "skills": [
+     "network forensics",
+     "malware analysis",
+     "reverse engineering",
+     "Windows/Linux OS internals",
+     "scripting"
+    ],
+    "place": "Den Haag",
+    "diploma_field": "technical IT (e.g. Informatica, Cybersecurity)",
+    "summary": "Technical security specialist at the Dutch NCSC doing incident response, malware analysis and threat research.",
+    "at": "2026-12-16T10:26:10"
+   },
+   "detail_excerpt": "Naar overzicht Security Specialist Nationaal Cyber Security Centrum Den Haag\nUniversitair Master, Hbo bachelor\nSchaal 11 / €4.132 - €6.275 (bruto)\nAls Security Specialist bij het Nationaal Cyber Security Centrum (NCSC) sta je in het hart van de Nederlandse cybersecurity. Dagelijks heb je te maken met dreigingen, informatie en partners tot wie maar weinig toegang he\nJe staat in de frontlinie bij ernstige cyberaanvallen. Met jouw ervaring zie je verbanden die anderen missen en ben je een sparringspartner voor collega’s. Dit is een technische rol waarin veel zelfstandigheid wordt gevr\nIncident Response (warme fase): Is er een groot incident met nationale impact, zoals een grootschalige hack bij een vitaal bedrijf of een actieve aanvalscampagne van een statelijke actor? Dan ben jij een van de drijvende\nJouw werk als Security Specialist bij het NCSC is relevant, operationeel en uitdagend. Daarbij werk je samen met inlichtingendiensten (AIVD/MIVD), politie en andere nationale en internationale partners.\nImpact: Je werk haalt het nieuws. Je draagt direct bij aan de veiligheid van de Nederlandse samenleving.\n€4.132 - €6.275 (bruto)\nHet salaris is gebaseerd op een werkweek van 36 uur."
   },
   {
    "id": "b58c7315d72b",
    "source": "rijksoverheid-ict",
    "title": "Senior Productspecialist EM housing",
    "url": "https://www.werkenvoornederland.nl/vacatures/senior-productspecialist-em-housing-DEF-2026-7281",
-   "first_seen": "2026-12-10T13:15:24+00:00"
-  },
-  {
-   "id": "0281acc58d74",
-   "source": "rijksoverheid-ict",
-   "title": "Hardware R&D Engineer - High Tech Lab",
-   "url": "https://www.werkenvoornederland.nl/vacatures/hardware-r-d-engineer-high-tech-lab-KMAR-2026-6360",
-   "first_seen": "2026-12-10T05:52:24+00:00"
-  },
-  {
-   "id": "7b950789822e",
-   "source": "magnet-ict",
-   "title": "Epic AI Consultant",
-   "url": "https://magnet.me/nl-NL/vacature/1125888/epic-ai-consultant",
-   "first_seen": "2026-12-09T23:17:42+00:00"
-  },
-  {
-   "id": "f8c544022789",
-   "source": "rijksoverheid-ict",
-   "title": "Technisch Documentatiespecialist ICT",
-   "url": "https://www.werkenvoornederland.nl/vacatures/technisch-documentatiespecialist-ict-DEF-2026-1289",
-   "first_seen": "2026-12-09T23:17:42+00:00"
-  },
-  {
-   "id": "8761d304c363",
-   "source": "rijksoverheid-ict",
-   "title": "traineeship bij de Service Desk Defensie (SDD)",
-   "url": "https://www.werkenvoornederland.nl/vacatures/traineeship-bij-de-service-desk-defensie-sdd-DEF-2026-2360",
-   "first_seen": "2026-12-09T23:17:42+00:00"
+   "first_seen": "2026-12-10T13:15:24+00:00",
+   "card": "Senior Productspecialist EM housing\nMinisterie van Defensie\nMaasland\n38 uur\nSchaal 11\n€5.184 - €7.114 (bruto)\nHbo\nSolliciteer voor 3 januari 2027 Nog 13 dagen\nTijdelijke aanstelling\nVacature\nPlaatsingsdatum: 10 december 2026\nWil jij een belangrijke rol spelen in het waarborgen van de continuïteit, beschikbaarheid en veiligheid van onze datacenters? Heb je ruime technische kennis en ervaring met kritische gebouwgebonden installaties? Dan zijn wij op zoek naar jou! Als Senior Productspecialist...\nBekijk vacature\nBewaar vacature: Senior Productspecialist EM housing",
+   "hints": {
+    "pay_min": 5184.0,
+    "pay_max": 7114.0,
+    "pay_unit": "month",
+    "pay_month_min": 5184,
+    "pay_month_max": 7114,
+    "posting_lang": "nl",
+    "track": "?",
+    "shifts": true,
+    "edu": [
+     "bachelor",
+     "hbo",
+     "mbo"
+    ],
+    "senior": true
+   },
+   "agent": {
+    "level": "senior",
+    "diploma": "hbo",
+    "contract": "temporary",
+    "remote": "onsite",
+    "hours_min": 38,
+    "hours_max": 38,
+    "pay_min": 5184,
+    "pay_max": 7114,
+    "schedule": [
+     "flexible"
+    ],
+    "skills": [
+     "ITIL",
+     "Scrum or PRINCE2",
+     "environmental management",
+     "VCA/VOL-VCA",
+     "CDCP",
+     "CDCS"
+    ],
+    "place": "Maasland",
+    "diploma_field": "Bedrijfskunde and/or IT",
+    "summary": "Senior product specialist responsible for critical technical installations in Defence data centres, on a temporary contract in Maasland.",
+    "pay_per": "month",
+    "at": "2026-12-10T13:10:32"
+   },
+   "detail_excerpt": "Naar overzicht Senior Productspecialist EM housing Ministerie van Defensie Maasland\nSchaal 11 / €5.184 - €7.114 (bruto)\nWil jij een belangrijke rol spelen in het waarborgen van de continuïteit, beschikbaarheid en veiligheid van onze datacenters? Heb je ruime technische kennis en ervaring met kritische gebouwgebonden installaties? Dan zijn\nSamen met je collega's opereer je vanuit de afdeling Environmental Management (EM). Vanuit deze afdeling draag je zorg voor het beheer, de ontwikkeling en de instandhouding van de technische infrastructuur en bijbehorend\nIn deze seniorfunctie vervul je een belangrijke inhoudelijke en coördinerende rol. Je bent een technisch aanspreekpunt binnen jouw vakgebied en adviseert over de kwaliteit, betrouwbaarheid, veiligheid en verdere ontwikke\nJe werkt nauw samen met andere product /technische verantwoordelijken, ontwerpers en diverse andere beheerafdelingen t.a.v. de technische componenten en infrastructuur van onze datacenter.\n€5.184 - €7.114 (bruto)\nJe start met een tijdelijke aanstelling\nHet genoemde salaris is gebaseerd op een volledige werkweek van 38 uur. Je inschaling wordt gebaseerd op je werkervaring en opleidingsachtergrond.\nNaast jouw salaris ontvang je:"
   },
   {
    "id": "373e256c5d0c",
    "source": "rijksoverheid-ict",
    "title": "Sr mdw Opleiden & Trainen (568882)",
    "url": "https://www.werkenvoornederland.nl/vacatures/sr-mdw-opleiden-trainen-568882-DEF-2026-7401",
-   "first_seen": "2026-12-09T05:43:17+00:00"
+   "first_seen": "2026-12-09T05:43:17+00:00",
+   "card": "Sr mdw Opleiden & Trainen (568882)\nMinisterie van Defensie\nSoesterberg\n38 uur\nSchaal 7\n€3.297 - €4.568 (bruto)\nMbo\nSolliciteer voor 3 januari 2027 Nog 13 dagen\nTijdelijke aanstelling met uitzicht op vaste aanstelling\nVacature\nPlaatsingsdatum: 9 december 2026\n1. Is specifiek belast met taken op het gebied van cyber opleiding en training door: - Het op basis van zijn vaktechnische kennis ondersteunen bij het ontwerpen, uitwerken en evalueren van nieuwe Cyber gerelateerde opleidingen en trainingen en het bijhouden...\nBekijk vacature\nBewaar vacature: Sr mdw Opleiden & Trainen (568882)",
+   "hints": {
+    "pay_min": 3297.0,
+    "pay_max": 4568.0,
+    "pay_unit": "month",
+    "pay_month_min": 3297,
+    "pay_month_max": 4568,
+    "posting_lang": "nl",
+    "track": "?",
+    "edu": [
+     "hbo",
+     "mbo",
+     "wo"
+    ]
+   },
+   "agent": {
+    "level": "senior",
+    "english": "required",
+    "diploma": "mbo",
+    "contract": "temporary",
+    "pay_per": "month",
+    "hours_min": 38,
+    "hours_max": 38,
+    "pay_min": 3297,
+    "pay_max": 4568,
+    "schedule": [
+     "flexible"
+    ],
+    "skills": [
+     "Training and course design",
+     "E-learning development",
+     "Cyber awareness training",
+     "English STANAG SLP 3333",
+     "SG A-700 security screening"
+    ],
+    "place": "Soesterberg",
+    "diploma_field": "MBO/NCO (onderofficier) training",
+    "summary": "Senior cyber education and training role at the Dutch Ministry of Defence, based in Soesterberg.",
+    "at": "2026-12-09T23:12:21"
+   },
+   "detail_excerpt": "Naar overzicht Sr mdw Opleiden & Trainen (568882) Ministerie van Defensie Soesterberg\nSchaal 7 / €3.297 - €4.568 (bruto)\n1. Is specifiek belast met taken op het gebied van cyber opleiding en training door:\n- Het op basis van zijn vaktechnische kennis ondersteunen bij het ontwerpen, uitwerken en evalueren van nieuwe Cyber gerelateerde opleidingen en trainingen en het bijhouden van de voortgangscontrole van de diverse O&T as\n- Het faciliteren van huishoudelijke eh inwendige diensten voor de werkgroep Cyber O&T;\n- Het uitwerken en invulling geven aan het CWTC-Cyber opleidings- en trainingsplan;\n- Het ten behoeve van de opleiding(activiteiten) inplannen van de Cyber Awareness Trainer (CAT) en het cyberlab voor trainings- en opleidingsdoeleinden;\n- Het op basis van zijn kennis en ervaring inbrengen van ideeën en bijdragen aan de ontwikkeling van cyberinstrumenten voor wervingsdoeleinden (bijv. challenge);\n€3.297 - €4.568 (bruto)\nHet salaris is gebaseerd op een 38-urige werkweek.\nHet Ministerie van Defensie hecht sterk aan persoonlijke groei en loopbaanontwikkeling en biedt daarvoor tal van mogelijkheden. Naast het salaris ontvang je een Individueel Keuzebudget (IKB). Het IKB bestaat uit geld (16"
   },
   {
-   "id": "530930c97b39",
+   "id": "f8c544022789",
    "source": "rijksoverheid-ict",
-   "title": "Test Engineer",
-   "url": "https://www.werkenvoornederland.nl/vacatures/test-engineer-DEF-2026-7504",
-   "first_seen": "2026-12-07T10:29:38+00:00"
+   "title": "Technisch Documentatiespecialist ICT",
+   "url": "https://www.werkenvoornederland.nl/vacatures/technisch-documentatiespecialist-ict-DEF-2026-1289",
+   "first_seen": "2026-12-09T23:17:42+00:00",
+   "card": "Technisch Documentatiespecialist ICT\nMinisterie van Defensie\nAmersfoort\n38 uur\nSchaal 9\n€4.087 - €5.878 (bruto)\nHbo\nSolliciteer voor 3 januari 2027 Nog 13 dagen\nTijdelijke aanstelling\nVacature\nPlaatsingsdatum: 9 december 2026\nAls Technisch Documentatiespecialist vertaal je complexe ICT-oplossingen naar heldere, begrijpelijke en actuele documentatie. Je zorgt ervoor dat technische kennis toegankelijk wordt voor ontwikkelaars en operationele eindgebruikers. Zo draag je direct bij aan het veilig en effectief gebruik van onze ICT-systemen....\nBekijk vacature\nBewaar vacature: Technisch Documentatie",
+   "hints": {
+    "pay_min": 4087.0,
+    "pay_max": 5878.0,
+    "pay_unit": "month",
+    "pay_month_min": 4087,
+    "pay_month_max": 5878,
+    "dutch_required": true,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "bachelor",
+     "hbo",
+     "wo"
+    ]
+   },
+   "detail_excerpt": "Naar overzicht Technisch Documentatiespecialist ICT Ministerie van Defensie Amersfoort\nHbo bachelor, Wo bachelor\nSchaal 9 / €4.087 - €5.878 (bruto)\nAls Technisch Documentatiespecialist vertaal je complexe ICT-oplossingen naar heldere, begrijpelijke en actuele documentatie. Je zorgt ervoor dat technische kennis toegankelijk wordt voor ontwikkelaars en operationele ei\nJe werkt binnen de afdeling Hoog Gerubriceerde Infrastructuur (HGI). Binnen HGI ontwerpen, bouwen en testen we de ICT-infrastructuur voor het veilig uitwisselen van geclassificeerde informatie.\nAls Technisch Documentatiespecialist werk je nauw samen met ontwikkelaars, materiedeskundigen en operationele gebruikers om te documenteren. Je zorgt ervoor dat technische informatie wordt vertaald naar duidelijke, gestr\nBewaak je de inhoud, structuur, kwaliteit en uniformiteit van documentatie;\n€4.087 - €5.878 (bruto)\nJe start met een tijdelijke aanstelling\nHet genoemde salaris is gebaseerd op een volledige werkweek van 38 uur. Je inschaling wordt gebaseerd op je werkervaring en opleidingsachtergrond.\nNaast jouw salaris ontvang je:\nEen individueel keuzebudget dat bestaat uit 16,33% van het jaarsalaris. Dit budget kan je laten uitbetalen of bijvoorbeeld inzetten voor extra verlofuren en fiscaalvriendelijke doeleinde."
   },
   {
-   "id": "675114cab4dd",
+   "id": "8761d304c363",
    "source": "rijksoverheid-ict",
-   "title": "Test engineer",
-   "url": "https://www.werkenvoornederland.nl/vacatures/test-engineer-JUID-2026-7888",
-   "first_seen": "2026-12-04T02:08:24+00:00"
-  },
-  {
-   "id": "bf943a82b9f0",
-   "source": "rijksoverheid-ict",
-   "title": "Security Officer - Stelseldiensten",
-   "url": "https://www.werkenvoornederland.nl/vacatures/security-officer-stelseldiensten-LOG-2026-8056",
-   "first_seen": "2026-12-03T22:28:15+00:00"
-  },
-  {
-   "id": "7d21f0ff5d71",
-   "source": "youngcapital",
-   "title": "Geneesmiddelenonderzoek ZE6234-0020-GRQ(Vergoeding van €10.622,-)",
-   "url": "https://www.youngcapital.nl/vacatures/9572332-geneesmiddelenonderzoek-ze6234-0020-grq-vergoeding-van-10-622",
-   "first_seen": "2026-12-01T10:26:24+00:00"
-  },
-  {
-   "id": "2a9fac3761e4",
-   "source": "rijksoverheid-ict",
-   "title": "Programmamanagement ondersteuner JusticeLink",
-   "url": "https://www.werkenvoornederland.nl/vacatures/programmamanagement-ondersteuner-justicelink-NFI-2026-9937",
-   "first_seen": "2026-12-01T10:26:24+00:00"
-  },
-  {
-   "id": "11faeb4a81e1",
-   "source": "rijksoverheid-ict",
-   "title": "Senior Ketenbeheerder - Toegangsvoorzieningen en Wallet",
-   "url": "https://www.werkenvoornederland.nl/vacatures/senior-ketenbeheerder-toegangsvoorzieningen-en-wallet-LOG-2026-8375",
-   "first_seen": "2026-11-30T21:16:29+00:00"
-  },
-  {
-   "id": "96422f4fc061",
-   "source": "rijksoverheid-ict",
-   "title": "IT-auditor Cyber- en Fysieke Weerbaarheid",
-   "url": "https://www.werkenvoornederland.nl/vacatures/it-auditor-cyber-en-fysieke-weerbaarheid-NVWA-2026-6624",
-   "first_seen": "2026-11-30T10:22:56+00:00"
-  },
-  {
-   "id": "6bbeb5e84231",
-   "source": "rijksoverheid-ict",
-   "title": "InformatieManager",
-   "url": "https://www.werkenvoornederland.nl/vacatures/informatiemanager-DEF-2026-4876",
-   "first_seen": "2026-11-30T02:10:32+00:00"
-  },
-  {
-   "id": "628f02da5383",
-   "source": "rijksoverheid-ict",
-   "title": "Business Change Officer",
-   "url": "https://www.werkenvoornederland.nl/vacatures/business-change-officer-IND-2026-6549",
-   "first_seen": "2026-11-30T02:10:32+00:00"
+   "title": "traineeship bij de Service Desk Defensie (SDD)",
+   "url": "https://www.werkenvoornederland.nl/vacatures/traineeship-bij-de-service-desk-defensie-sdd-DEF-2026-2360",
+   "first_seen": "2026-12-09T23:17:42+00:00",
+   "card": "traineeship bij de Service Desk Defensie (SDD)\nMinisterie van Defensie\nHuis ter Heide (Ut)\n38 uur\nSchaal 7\n€3.297 - €4.568 (bruto)\nMbo\nSolliciteer voor 3 januari 2027 Nog 13 dagen\nTijdelijke aanstelling met uitzicht op vaste aanstelling\nVacature\nPlaatsingsdatum: 9 december 2026\nWil jij werken aan de ICT die Defensie elke dag draaiende houdt? Als trainee bij de Service Desk Defensie (SDD) krijg je twee jaar lang de ruimte om te leren, ontdekken en groeien. Je start met een intensieve bootcamp en...\nBekijk vacature\nBewaar vacature: traineeship bij de Service Desk Defensie (SDD)",
+   "hints": {
+    "pay_min": 3297.0,
+    "pay_max": 4568.0,
+    "pay_unit": "month",
+    "pay_month_min": 3297,
+    "pay_month_max": 4568,
+    "posting_lang": "nl",
+    "track": "dev",
+    "edu": [
+     "hbo",
+     "mbo"
+    ],
+    "exp_years": 3
+   },
+   "detail_excerpt": "Naar overzicht traineeship bij de Service Desk Defensie (SDD) Ministerie van Defensie Huis ter Heide (Ut)\nSchaal 7 / €3.297 - €4.568 (bruto)\nWil jij werken aan de ICT die Defensie elke dag draaiende houdt? Als trainee bij de Service Desk Defensie (SDD) krijg je twee jaar lang de ruimte om te leren, ontdekken en groeien. Je start met een intensieve bootcamp en\nJe draait direct mee in de praktijk, werkt aan echte verbetertrajecten en ontwikkelt vaardigheden in ICT, dienstverlening en procesoptimalisatie. Met trainingen, begeleiding en veel verantwoordelijkheid groei jij uit tot\nBen jij klaar om een vliegende start te maken in de wereld van ICT? Als trainee bij de Service Desk Defensie (SDD) krijg je twee jaar lang de kans om te ontdekken, te leren én actief mee te draaien in de kern van de ICT-\nJe begint met een intensieve bootcamp, waarin je wordt klaargestoomd voor jouw eerste rol als Helpdeskmedewerker. Je leert de systemen kennen, raakt vertrouwd met klantvragen en bouwt een stevige basis in ICT en dienstve\nDaarna begint het echte traineeship: je rouleert tussen álle belangrijke teams binnen de SDD. Denk aan Incidentcoördinatie, Kwaliteitszorg, Procesondersteuning, Kennis & Contentmanagement en zelfs Teamleiding. In elk tea"
   },
   {
    "id": "140ad7e06c66",
    "source": "rijksoverheid-ict",
    "title": "Senior Java ontwikkelaar Douane",
    "url": "https://www.werkenvoornederland.nl/vacatures/senior-java-ontwikkelaar-douane-BD-2026-3520",
-   "first_seen": "2026-11-30T02:10:32+00:00"
+   "first_seen": "2026-11-30T02:10:32+00:00",
+   "card": "Senior Java ontwikkelaar Douane\nBelastingdienst\nApeldoorn\n32 - 36 uur\nSchaal 11\n€4.132 - €6.275 (bruto)\nHbo\nSolliciteer voor 4 januari 2027 Nog 14 dagen\nArbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd\nVacature\nPlaatsingsdatum: 23 november 2026\nBen jij een software engineer die wil bijdragen aan een veiliger Nederland? Bij de Douane werk je in een complexe omgeving waarin je technologie en processen naar een hoger niveau tilt. Jij helpt ons innovatieve verbeteringen door te voeren om...\nBekijk vacature\nBewaar vacature: Senior Java ontwikkelaar Douane",
+   "hints": {
+    "pay_min": 4132.0,
+    "pay_max": 6275.0,
+    "pay_unit": "month",
+    "pay_month_min": 4132,
+    "pay_month_max": 6275,
+    "hours": 36,
+    "dutch_required": true,
+    "posting_lang": "nl",
+    "track": "dev",
+    "shifts": true,
+    "edu": [
+     "hbo"
+    ],
+    "senior": true
+   },
+   "detail_excerpt": "Naar overzicht Senior Java ontwikkelaar Douane Belastingdienst Apeldoorn\nSchaal 11 / €4.132 - €6.275 (bruto)\nBelastingdienst\nDit doe je bij de Belastingdienst\nHierbij ben je betrokken bij het vertalen van wensen naar technische ontwerpen, het bouwen van hoogwaardige software en het uitvoeren van zowel handmatige als geautomatiseerde tests. Met jouw ervaring in Java-ontwikkelin\nje hybride werkt, zowel thuis als op kantoor.\n“In de Rotterdamse haven komen grote containerschepen binnen die diverse waren moeten aangeven. Zonder onze applicaties kunnen zij niets meer in- of uitvoeren. Er ontstaan dan bijvoorbeeld lange files van vrachtwagens di\n€4.132 - €6.275 (bruto)\nInschaling vindt plaats in de bij de functie behorende salarisschaal. Bij het ontbreken van relevante kennis en ervaring kan tijdelijk een lagere salarisschaal worden toegepast.\nNaast salaris ontvang je ook een individueel keuzebudget (IKB). Jouw IKB bestaat uit geld (IKB-budget) en tijd (IKB-uren). Het IKB geeft je de mogelijkheid om naar eigen keuze een deel van je IKB-budget te laten uitbetal"
+  }
+ ],
+ "gone": [
+  {
+   "id": "b912eb9ea422",
+   "source": "youngcapital",
+   "title": "Word customer care medewerker voor KPN tech vanuit huis!",
+   "url": "https://www.youngcapital.nl/vacatures/9634345-word-customer-care-medewerker-voor-kpn-tech-vanuit-huis",
+   "first_seen": "2026-12-18T22:18:05+00:00"
   },
   {
-   "id": "7730243bd2f8",
+   "id": "7ba6b84af12a",
+   "source": "youngcapital",
+   "title": "Klantcontact medewerker voor KPN tech vanuit huis",
+   "url": "https://www.youngcapital.nl/vacatures/9634084-klantcontact-medewerker-voor-kpn-tech-vanuit-huis",
+   "first_seen": "2026-12-18T22:18:05+00:00"
+  },
+  {
+   "id": "aa3e652a6816",
+   "source": "youngcapital",
+   "title": "Wordt klantenservice medewerker voor KPN tech vanuit huis!",
+   "url": "https://www.youngcapital.nl/vacatures/9634074-wordt-klantenservice-medewerker-voor-kpn-tech-vanuit-huis",
+   "first_seen": "2026-12-18T22:18:05+00:00"
+  },
+  {
+   "id": "4f9e3deeca36",
+   "source": "startpeople",
+   "title": "Logistiek medewerker",
+   "url": "https://www.startpeople.nl/vacatures/logistiek-medewerker-4069903",
+   "first_seen": "2026-12-18T10:32:00+00:00"
+  },
+  {
+   "id": "9316d396dd36",
    "source": "rijksoverheid-ict",
-   "title": "Technisch applicatiebeheerder - team apps",
-   "url": "https://www.werkenvoornederland.nl/vacatures/technisch-applicatiebeheerder-team-apps-RO-2026-9573",
+   "title": "Adviseur business intelligence & analytics",
+   "url": "https://www.werkenvoornederland.nl/vacatures/adviseur-business-intelligence-analytics-RWS-2026-2240",
+   "first_seen": "2026-12-18T04:54:01+00:00"
+  },
+  {
+   "id": "8553b53b65e7",
+   "source": "rijksoverheid-ict",
+   "title": "DevOps engineer",
+   "url": "https://www.werkenvoornederland.nl/vacatures/devops-engineer-BD-2026-3796",
+   "first_seen": "2026-12-18T04:54:01+00:00"
+  },
+  {
+   "id": "e624ec32c009",
+   "source": "youngcapital",
+   "title": "Geneesmiddelenonderzoek BA0028-0581-GRQ(Vergoeding van €3.833,- tot €6.569,-)",
+   "url": "https://www.youngcapital.nl/vacatures/9688305-geneesmiddelenonderzoek-ba0028-0581-grq-vergoeding-van-3-833-tot-6-569",
+   "first_seen": "2026-12-17T22:30:34+00:00"
+  },
+  {
+   "id": "f85ed18dac4c",
+   "source": "magnet-ict",
+   "title": "BI Specialist HR Insights (Dutch Speaking Only)",
+   "url": "https://magnet.me/nl-NL/vacature/1128634/bi-specialist-hr-insights--dutch-speaking-only-",
+   "first_seen": "2026-12-11T05:49:43+00:00"
+  },
+  {
+   "id": "b1e7ed85145b",
+   "source": "rijksoverheid-ict",
+   "title": "Senior privacy adviseur",
+   "url": "https://www.werkenvoornederland.nl/vacatures/senior-privacy-adviseur-JUSB-2026-5503",
+   "first_seen": "2026-12-08T10:28:14+00:00"
+  },
+  {
+   "id": "d1c668b9b12d",
+   "source": "rijksoverheid-ict",
+   "title": "Coördinator netwerk wijzigingen",
+   "url": "https://www.werkenvoornederland.nl/vacatures/coordinator-netwerk-wijzigingen-DEF-2025-2517",
+   "first_seen": "2026-12-08T10:28:14+00:00"
+  },
+  {
+   "id": "d9e3ac70b9b4",
+   "source": "rijksoverheid-ict",
+   "title": "Servicemanager",
+   "url": "https://www.werkenvoornederland.nl/vacatures/servicemanager-NCG-2026-9266",
+   "first_seen": "2026-12-08T10:28:14+00:00"
+  },
+  {
+   "id": "1b07a5a5fb9a",
+   "source": "rijksoverheid-ict",
+   "title": "Senior Scrum Master",
+   "url": "https://www.werkenvoornederland.nl/vacatures/senior-scrum-master-DEF2682-2008-1610",
+   "first_seen": "2026-12-08T10:28:14+00:00"
+  },
+  {
+   "id": "cc13221c7b3a",
+   "source": "rijksoverheid-ict",
+   "title": "Data Engineer",
+   "url": "https://www.werkenvoornederland.nl/vacatures/data-engineer-DOU-2026-4795",
+   "first_seen": "2026-12-08T10:28:14+00:00"
+  },
+  {
+   "id": "b3d01e750d68",
+   "source": "rijksoverheid-ict",
+   "title": "Data Steward FIOD",
+   "url": "https://www.werkenvoornederland.nl/vacatures/data-steward-fiod-BD-2026-2434",
+   "first_seen": "2026-12-08T05:16:01+00:00"
+  },
+  {
+   "id": "b9fb2630cde8",
+   "source": "magnet-ict",
+   "title": "Test Engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1123292/test-engineer",
+   "first_seen": "2026-12-07T10:29:38+00:00"
+  },
+  {
+   "id": "816ee20382b1",
+   "source": "ingamejob-nl",
+   "title": "Project Manager",
+   "url": "https://nl.ingamejob.com/en/job/project-manager-270",
+   "first_seen": "2026-12-04T00:59:09+00:00"
+  },
+  {
+   "id": "654e4b944450",
+   "source": "ingamejob-nl",
+   "title": "Senior Data Analyst",
+   "url": "https://nl.ingamejob.com/en/job/senior-data-analyst-18",
+   "first_seen": "2026-12-04T00:59:09+00:00"
+  },
+  {
+   "id": "0cc804afcbe1",
+   "source": "ingamejob-nl",
+   "title": "Business Development Manager",
+   "url": "https://nl.ingamejob.com/en/job/business-development-manager-91",
+   "first_seen": "2026-12-04T00:59:09+00:00"
+  },
+  {
+   "id": "c4f374cf4dfa",
+   "source": "workwithindies",
+   "title": "Social Media Manager & Content Creator",
+   "url": "https://www.workwithindies.com/careers/3guns-social-media-manager-content-creator",
+   "first_seen": "2026-12-04T00:59:09+00:00"
+  },
+  {
+   "id": "90d0f6efeeb1",
+   "source": "startpeople",
+   "title": "Monteur Technische Dienst",
+   "url": "https://www.startpeople.nl/vacatures/monteur-technische-dienst-4038934",
+   "first_seen": "2026-12-03T22:28:15+00:00"
+  },
+  {
+   "id": "8ca8e2ed785f",
+   "source": "rijksoverheid-ict",
+   "title": "OpenShift engineer",
+   "url": "https://www.werkenvoornederland.nl/vacatures/openshift-engineer-RWS-2026-4738",
+   "first_seen": "2026-12-03T06:41:02+00:00"
+  },
+  {
+   "id": "01bdc4ef4f19",
+   "source": "rijksoverheid-ict",
+   "title": "Solution Architect IAD",
+   "url": "https://www.werkenvoornederland.nl/vacatures/solution-architect-iad-DICT-2026-8706",
    "first_seen": "2026-11-30T02:10:32+00:00"
   },
   {
-   "id": "3065d051c05b",
+   "id": "3aa5e7b4355d",
    "source": "magnet-ict",
-   "title": "Technisch applicatiebeheerder – team apps",
-   "url": "https://magnet.me/nl-NL/vacature/1115022/technisch-applicatiebeheerder--team-apps",
+   "title": "Functioneel Applicatiebeheerder Oracle",
+   "url": "https://magnet.me/nl-NL/vacature/1113875/functioneel-applicatiebeheerder-oracle",
    "first_seen": "2026-11-30T02:10:32+00:00"
   },
   {
-   "id": "f76e87d0a043",
+   "id": "5d8a820430e3",
    "source": "magnet-ict",
-   "title": "Technisch applicatiebeheerder – team apps",
-   "url": "https://magnet.me/nl-NL/vacature/1114741/technisch-applicatiebeheerder--team-apps",
+   "title": "Senior Consultant SAP Master Data Governance",
+   "url": "https://magnet.me/nl-NL/vacature/1069728/senior-consultant-sap-master-data-governance",
    "first_seen": "2026-11-30T02:10:32+00:00"
   },
   {
-   "id": "616ade069271",
+   "id": "8ff572b18317",
    "source": "magnet-ict",
-   "title": "Technisch specialist glasvezel",
-   "url": "https://magnet.me/nl-NL/vacature/1113917/technisch-specialist-glasvezel",
+   "title": "Manager Digital Identity",
+   "url": "https://magnet.me/nl-NL/vacature/1102773/manager-digital-identity",
    "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "92007b530aa1",
+   "source": "magnet-ict",
+   "title": "Senior Consultant SAP SuccessFactors Technology & Process Advisory",
+   "url": "https://magnet.me/nl-NL/vacature/1099022/senior-consultant-sap-successfactors-technology---process-advisory",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "87f574235f28",
+   "source": "magnet-ict",
+   "title": "SAP SuccessFactors HCM Manager",
+   "url": "https://magnet.me/nl-NL/vacature/1095528/sap-successfactors-hcm-manager",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "21aba4bf73f2",
+   "source": "magnet-ict",
+   "title": "Senior Cyber Threat Intelligence Specialist",
+   "url": "https://magnet.me/nl-NL/vacature/1089006/senior-cyber-threat-intelligence-specialist",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "d578459cf6a8",
+   "source": "magnet-ict",
+   "title": "Deloitte Global, Senior Red Team Operator",
+   "url": "https://magnet.me/nl-NL/vacature/1089005/deloitte-global--senior-red-team-operator",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "830c1139efee",
+   "source": "magnet-ict",
+   "title": "(Senior) Manager Master Data Management",
+   "url": "https://magnet.me/nl-NL/vacature/1086291/-senior--manager-master-data-management",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "e5a40d960853",
+   "source": "magnet-ict",
+   "title": "(Senior) Consultant Oracle Fusion Data Intelligence",
+   "url": "https://magnet.me/nl-NL/vacature/1086289/-senior--consultant-oracle-fusion-data-intelligence",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "8e0e29c6a3df",
+   "source": "magnet-ict",
+   "title": "(Senior) Security Engineer",
+   "url": "https://magnet.me/nl-NL/vacature/1012776/-senior--security-engineer",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "c418ced1b79d",
+   "source": "magnet-ict",
+   "title": "SAP SD/MM Consultant",
+   "url": "https://magnet.me/nl-NL/vacature/1084616/sap-sd-mm-consultant",
+   "first_seen": "2026-11-30T02:10:32+00:00"
+  },
+  {
+   "id": "08a823eb9dcf",
+   "source": "olympia",
+   "title": "Magazijnmedewerker",
+   "url": "https://www.olympia.nl/vacature/magazijnmedewerker_178168001",
+   "first_seen": "2026-11-30T00:09:13+00:00"
+  },
+  {
+   "id": "c9c154b4ed50",
+   "source": "olympia",
+   "title": "Tekenaar Verkeerstechniek",
+   "url": "https://www.olympia.nl/vacature/tekenaar-verkeerstechniek_169526003",
+   "first_seen": "2026-11-30T00:09:13+00:00"
+  },
+  {
+   "id": "6e682205e242",
+   "source": "manpower",
+   "title": "Technisch Operator GKN Fokker Hoogeveen",
+   "url": "https://www.manpower.nl/nl/vacatures/241660/technisch-operator-gkn-fokker-hoogeveen",
+   "first_seen": "2026-11-28T12:33:41+00:00"
+  },
+  {
+   "id": "8764b2234660",
+   "source": "randstad",
+   "title": "Full Stack Developer, Opticode B.V.",
+   "url": "https://www.randstad.nl/vacatures/9217989/full-stack-developer",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "8c8d56b849cd",
+   "source": "youngcapital",
+   "title": "Wordt full- of parttime telefonisch verkoop medewerker vanuit huis!",
+   "url": "https://www.youngcapital.nl/vacatures/6646373-wordt-full-of-parttime-telefonisch-verkoop-medewerker-vanuit-huis",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "2930b70066ce",
+   "source": "youngcapital",
+   "title": "Fulltime schadebehandelaar bij Nationale-Nederlanden Zwolle",
+   "url": "https://www.youngcapital.nl/vacatures/9468499-fulltime-schadebehandelaar-bij-nationale-nederlanden-zwolle",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "825200e21c51",
+   "source": "startpeople",
+   "title": "Productiemedewerker Carroserie",
+   "url": "https://www.startpeople.nl/vacatures/productiemedewerker-carroserie-4003779",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "e5fa6888da7c",
+   "source": "startpeople",
+   "title": "Assemblage trailers",
+   "url": "https://www.startpeople.nl/vacatures/assemblage-trailers-4003703",
+   "first_seen": "2026-11-28T12:02:55+00:00"
+  },
+  {
+   "id": "6d6d8f9f43e9",
+   "source": "startpeople",
+   "title": "Logistiek medewerker",
+   "url": "https://www.startpeople.nl/vacatures/logistiek-medewerker-4020456",
+   "first_seen": "2026-11-28T12:02:55+00:00"
   }
  ]
 }
