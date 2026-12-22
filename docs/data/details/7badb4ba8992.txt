@@ -1,0 +1,92 @@
+Alle foto’s bekijken
+Openbaar Ministerie
+Juridisch
+5.200 werknemers
+OpenShift Engineer – Platform team
+Baan
+•
+Utrecht, NL
+Geplaatst 11 nov. 2026
+Vacature delen
+Werkervaring
+5 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 4.133 - € 6.276 per maand
+Opleidingsniveau
+HBO
+Taalvereiste
+Nederlands (Vloeiend)
+Deadline
+3 januari 2027
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Bouw mee aan het digitale fundament van de rechtsstaat als OpenShift Engineer – Platform team. Binnen het programma EMMA werken we aan een modern, veilig en toekomstbestendig IT-landschap voor het Openbaar Ministerie. Ben jij een ervaren OpenShift Engineer die impact wil maken met technologie? Dan maken we graag kennis met je.
+Standplaats: Utrecht.
+Wat ga je doen?
+Als OpenShift Engineer bouw, beheer en verbeter je ons OpenShift-containerplatform: de technische basis waarop applicaties binnen ons nieuwe zaaksysteem EMMA draaien. Je maakt onderdeel uit van het Platform Team en werkt nauw samen met DevOps-teams, architecten, securityspecialisten en leveranciers. Samen zorgen jullie voor een betrouwbaar, veilig en toekomstbestendig platform waarmee ontwikkelteams optimaal kunnen werken.Je bent verantwoordelijk voor het ontwerpen, ontwikkelen en beheren van een schaalbaar, veilig en multi-tenant OpenShift-platform. Daarbij houd je je bezig met onder meer capaciteit- en resourcemanagement, upgrades, storage, back-up en herstelbaarheid. Je automatiseert en standaardiseert het platform met GitOps en CI/CD en ontwikkelt herbruikbare bouwblokken, zoals Docker-images, Helm charts en Git-configuraties.Ook speel je een belangrijke rol op het gebied van security en compliance. Je implementeert en beheert oplossingen voor vulnerability scanning, secrets management, certificaten en IAM/SSO-integraties. Daarnaast richt je netwerk-, firewall- en ingress/egress-configuraties in en bewaak je de kwaliteit van het platform met monitoring, logging, testing en validatie.Je draagt actief bij aan de verdere volwassenheid van het platform door standaarden, richtlijnen, blueprints en self-servicevoorzieningen te ontwikkelen. Daarbij los je structurele knelpunten op en help je bij de verdere ontwikkeling en stabiliteit van het platform.
+Wat deze functie bijzonder maakt:
+Je werkt aan de digitale infrastructuur van een organisatie met grote maatschappelijke impact.
+Je bouwt mee aan generieke platformdiensten en standaarden die organisatiebreed worden gebruikt.
+Je werkt in een omgeving waar betrouwbaarheid, security en continuïteit essentieel zijn.
+Je krijgt veel ruimte om tooling, processen en werkwijzen daadwerkelijk te verbeteren.
+Wie ben jij?
+Jij bent een ervaren Platform-, DevOps- of OpenShift Engineer die graag werkt aan betrouwbare en schaalbare platformen. Je combineert technische diepgang met een pragmatische aanpak en krijgt energie van automatiseren, standaardiseren en het ondersteunen van ontwikkelteams. Verder hanteer je een accurate werkhouding en ben je leergierig ingesteld.
+Je hebt een hbo-werk- en –denkniveau met idealiter een diploma in Informatica, Computer Science of Technische Informatica en beschikt over een Certified Kubernetes Administrator (CKA) certificering.
+Daarnaast breng je het volgende mee:
+Ervaring met OpenShift, Kubernetes en Docker.
+Kennis van containerplatformen, inclusief storage, capaciteit, back-up en herstel.
+Kennis van GitOps, Argo CD en CI/CD.
+Kennis van Grafana, Prometheus, Loki en Thanos voor monitoring en observability.
+Ervaring met IAM, OAuth2/OIDC, Keycloak, Vault, certificaatbeheer en Kyverno/OPA.
+Ervaring met netwerk-, firewall- en ingress/egress-configuraties.
+Kennis van SQL en werken via de CLI.
+Vink je niet álle punten af, maar denk je dat deze functie goed bij je past? Dan nodigen we je van harte uit om te solliciteren. We kijken graag samen naar de mogelijkheden.
+Werken bij het Openbaar Ministerie
+Het Openbaar Ministerie (OM) zorgt voor opsporing en vervolging van strafbare feiten. Bij het OM werken rond de 7.000 medewerkers met diverse (culturele) achtergronden, opleidingen en kwaliteiten.
+Over de afdeling
+Je komt te werken in het Platform Team van programma EMMA, onderdeel van IVOM. Binnen dit multidisciplinaire team staan samenwerking, kennisdeling en continu verbeteren centraal. EMMA is een belangrijke pijler in de digitale vernieuwing van het Openbaar Ministerie en werkt aan de modernisering van applicaties, ontwikkelplatformen en de software delivery keten. Door standaardisatie, automatisering en self-service te vergroten, creëren we een moderne ontwikkel- en beheeromgeving waarin betrouwbaarheid, veiligheid en snelheid vooropstaan. Als OpenShift Engineer draag je direct bij aan de platformdiensten waarop de digitale dienstverlening van het OM draait en help je mee bouwen aan het fundament van de rechtsstaat.
+Overige Arbeidsvoorwaarden
+Naast het salaris ontvang je een individueel keuzebudget (IKB). Dit bestaat uit geld (16,50% van je bruto jaarsalaris) en tijd. Die tijd zijn bovenwettelijke uren, naar rato omvang dienstverband en leeftijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorwaarden zelf samenstellen. Je kunt er bijvoorbeeld voor kiezen om een deel van het budget te laten uitbetalen wanneer jij dat wenst. Ook kun je dit budget omzetten in extra verlof en andersom, of besteden aan fiscaalvriendelijke doelen. De Rijksoverheid hecht sterk aan persoonlijke groei en loopbaanontwikkeling en biedt daarvoor tal van mogelijkheden. Tot de secundaire arbeidsvoorwaarden behoren onder meer verschillende studiefaciliteiten, bedrijfsfitness, volledige vergoeding van je ov-reiskosten woon-werkverkeer en gedeeltelijk betaald ouderschapsverlof.
+Bijzonderheden
+De functie is ingeschaald in schaal 11 van de CAO Rijk (€ 4.132,76 - € 6.275,94 bruto);
+Het betreft een functie voor 36 uur per week;
+Je ontvangt een arbeidsovereenkomst voor bepaalde tijd met uitzicht op een arbeidsovereenkomst voor onbepaalde tijd;
+Voor deze functie is een Verklaring Omtrent het Gedrag (VOG-P) vereist;
+We selecteren zo objectief mogelijk; upload daarom een cv zonder foto;
+We voeren ieder selectiegesprek volgens dezelfde STARR-methodiek en beoordelen de competenties uit de vacature.
+Volledige vacaturetekst bekijken
+Openbaar Ministerie
+Connecten
+Het OM is de enige instantie in Nederland die verdachten voor de strafrechter kan brengen. Het OM zorgt ervoor dat strafbare feiten worden opgespoord en vervolgd. Daarvoor wordt samengewerkt met politie en andere opsporingsdiensten. De officier van justitie leidt het opsporingsonderzoek.
+Juridisch
+Den Haag
+Actief in 1 land
+5.200 medewerkers
+40% mannen - 60% vrouwen
+Gemiddeld 40 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+OpenShift containerplatform engineer
+Belastingdienst
+Apeldoorn, NL
+Senior Openshift Consultant
+SLTN Inter Access
+Hilversum, NL
+Senior Software Engineer: Platform
+Flexport
+Amsterdam, NL
+Senior Openshift Platform Engineer
+KPN
+Amersfoort, NL
+Senior Openshift Platform Engineer
+KPN New Business
+Amersfoort, NL
+CI/CD Specialist - EMS Platform Team
+Capgemini
+Arnhem, NL

@@ -1,0 +1,108 @@
+Naar overzicht
+OpenShift Engineer – Platform team
+Openbaar Ministerie
+Utrecht
+- route
+Hbo
+36 uur
+Schaal 11 / €4.132 - €6.275 (bruto)
+ICT
+Solliciteren
+Bewaar vacature: OpenShift Engineer – Platform team
+Print
+Kenmerk: 4959, Plaatsingsdatum: 6 november 2026
+Solliciteer voor 4 januari 2027
+Nog 13 dagen
+OpenShift Engineer – Platform team
+Openbaar Ministerie
+Bewaar vacature: OpenShift Engineer – Platform team
+Solliciteren
+voor 4 januari 2027
+Op deze pagina:
+Dit ga je doen
+Dit krijg je
+Dit vragen wij
+Hier kom je te werken
+Bijzonderheden
+Over de functiegroep
+Dit ga je doen
+Als OpenShift Engineer bouw, beheer en verbeter je ons OpenShift-containerplatform: de technische basis waarop applicaties binnen ons nieuwe zaaksysteem EMMA draaien. Je maakt onderdeel uit van het Platform Team en werkt nauw samen met DevOps-teams, architecten, securityspecialisten en leveranciers. Samen zorgen jullie voor een betrouwbaar, veilig en toekomstbestendig platform waarmee ontwikkelteams optimaal kunnen werken.
+Je bent verantwoordelijk voor het ontwerpen, ontwikkelen en beheren van een schaalbaar, veilig en multi-tenant OpenShift-platform. Daarbij houd je je bezig met onder meer capaciteit- en resourcemanagement, upgrades, storage, back-up en herstelbaarheid. Je automatiseert en standaardiseert het platform met GitOps en CI/CD en ontwikkelt herbruikbare bouwblokken, zoals Docker-images, Helm charts en Git-configuraties.
+Ook speel je een belangrijke rol op het gebied van security en compliance. Je implementeert en beheert oplossingen voor vulnerability scanning, secrets management, certificaten en IAM/SSO-integraties. Daarnaast richt je netwerk-, firewall- en ingress/egress-configuraties in en bewaak je de kwaliteit van het platform met monitoring, logging, testing en validatie.
+Je draagt actief bij aan de verdere volwassenheid van het platform door standaarden, richtlijnen, blueprints en self-servicevoorzieningen te ontwikkelen. Daarbij los je structurele knelpunten op en help je bij de verdere ontwikkeling en stabiliteit van het platform.
+Wat deze functie bijzonder maakt:
+Je werkt aan de digitale infrastructuur van een organisatie met grote maatschappelijke impact.
+Je bouwt mee aan generieke platformdiensten en standaarden die organisatiebreed worden gebruikt.
+Je werkt in een omgeving waar betrouwbaarheid, security en continuïteit essentieel zijn.
+Je krijgt veel ruimte om tooling, processen en werkwijzen daadwerkelijk te verbeteren.
+Dit krijg je
+Schaal 11
+€4.132 - €6.275 (bruto)
+Arbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd
+1 jaar
+36 uur
+Het salaris is gebaseerd op een werkweek van 36 uur.
+Dit vragen wij
+Jij bent een ervaren Platform-, DevOps- of OpenShift Engineer die graag werkt aan betrouwbare en schaalbare platformen. Je combineert technische diepgang met een pragmatische aanpak en krijgt energie van automatiseren, standaardiseren en het ondersteunen van ontwikkelteams. Verder hanteer je een accurate werkhouding en ben je leergierig ingesteld.
+Je hebt een hbo-werk- en –denkniveau met idealiter een diploma in Informatica, Computer Science of Technische Informatica en beschikt over een Certified Kubernetes Administrator (CKA) certificering.
+Daarnaast breng je het volgende mee:
+Ervaring met OpenShift, Kubernetes en Docker.
+Kennis van containerplatformen, inclusief storage, capaciteit, back-up en herstel.
+Kennis van GitOps, Argo CD en CI/CD.
+Kennis van Grafana, Prometheus, Loki en Thanos voor monitoring en observability.
+Ervaring met IAM, OAuth2/OIDC, Keycloak, Vault, certificaatbeheer en Kyverno/OPA.
+Ervaring met netwerk-, firewall- en ingress/egress-configuraties.
+Kennis van SQL en werken via de CLI.
+Vink je niet álle punten af, maar denk je dat deze functie goed bij je past? Dan nodigen we je van harte uit om te solliciteren. We kijken graag samen naar de mogelijkheden.
+Hier kom je te werken
+Meer over Informatie Voorziening Openbaar Ministerie (IVOM)
+Je komt te werken in het Platform Team van programma EMMA, onderdeel van IVOM. Binnen dit multidisciplinaire team staan samenwerking, kennisdeling en continu verbeteren centraal. EMMA is een belangrijke pijler in de digitale vernieuwing van het Openbaar Ministerie en werkt aan de modernisering van applicaties, ontwikkelplatformen en de software delivery keten. Door standaardisatie, automatisering en self-service te vergroten, creëren we een moderne ontwikkel- en beheeromgeving waarin betrouwbaarheid, veiligheid en snelheid vooropstaan. Als OpenShift Engineer draag je direct bij aan de platformdiensten waarop de digitale dienstverlening van het OM draait en help je mee bouwen aan het fundament van de rechtsstaat.
+Over Openbaar Ministerie
+Het Openbaar Ministerie (OM) zorgt voor opsporing en vervolging van strafbare feiten. Bij het OM werken bijna 7.000 medewerkers met diverse (culturele) achtergronden, opleidingen en kwaliteiten. Het is belangrijk dat alle collega’s zich bij het OM thuis voelen en gerespecteerd en gewaardeerd worden. Ook in talent en groei. Lees hier meer.
+Bijzonderheden
+De functie is ingeschaald in schaal 11 van de CAO Rijk (€ 4.132,76 - € 6.275,94);
+Het betreft een functie voor 36 uur per week;
+Je ontvangt een arbeidsovereenkomst voor bepaalde tijd met uitzicht op een arbeidsovereenkomst voor onbepaalde tijd;
+Voor indiensttreding is een VOG-P vereist;
+We selecteren zo objectief mogelijk; upload daarom een cv zonder foto;
+We voeren ieder selectiegesprek volgens dezelfde STARR-methodiek en beoordelen de competenties uit de vacature.
+Tot slot
+Deze vacature staat gedurende twee maanden open. We beoordelen sollicitaties echter al tijdens de publicatieperiode. Wanneer we geschikte kandidaten vinden, kunnen we hen direct uitnodigen voor een selectiegesprek. Dit betekent ook dat de vacature eerder dan de aangegeven sluitingsdatum kan worden gesloten. We adviseren je daarom om niet te lang te wachten met solliciteren.
+Meer informatie?
+Voor inhoudelijke vragen over de functie kun je contact opnemen met Menno van Bers (Manager Beheer) via telefoonnummer 06-46838578 of via e-mail m.van.bers@om.nl
+Sollicitatieprocedure
+Wil je meer weten over de procedure? Dan kun je contact opnemen met Tim Spijker (Recruitment Adviseur) via telefoonnummer 06-42400400 of via e-mail t.spijker@om.nl
+Sollicitatiewijze
+Je kunt je motivatiebrief en cv uploaden tot en met 03-01-2027 via de sollicitatieknop.
+Over de functiegroep Senior Medewerker Iv
+Door het Functiegebouw Rijk worden medewerkers en leidinggevenden geholpen bij het maken van resultaat- en ontwikkelafspraken in functioneringsgesprekken en krijgt men inzicht in de loopbaanmogelijkheden binnen de Rijksoverheid.
+Meer informatie op Functiegebouw Rijksoverheid
+Solliciteren
+Openbaar Ministerie nodigt je uit op hun site te solliciteren. Via onderstaande knop verlaat je deze site en ga je direct naar het sollicitatieformulier. Het Rijk hecht waarde aan een diverse en inclusieve organisatie. Werken in divers samengestelde teams maakt ons effectiever, innovatiever en het werk leuker. Eenieder wordt daarom uitgenodigd te solliciteren.
+Solliciteren op externe site
+Relevante vacatures
+MuleSoft Engineer
+Openbaar Ministerie
+Utrecht
+Hbo
+36 uur
+Schaal 11
+€4.132 - €6.275 (bruto)
+Bekijk de vacature
+Integratie Beheerder (MuleSoft)
+Openbaar Ministerie
+Utrecht
+Hbo
+36 uur
+Schaal 10
+€3.496 - €5.535 (bruto)
+Bekijk de vacature
+Senior Functioneel Beheerder - DevOps
+Openbaar Ministerie
+Utrecht
+Mbo
+36 uur
+Schaal 10
+€3.496 - €5.535 (bruto)
+Bekijk de vacature
+Scroll naar de top van de pagina
