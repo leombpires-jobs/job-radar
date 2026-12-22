@@ -1,0 +1,102 @@
+Alle foto’s bekijken
+ProRail
+Transport & Logistiek
+5.000 werknemers
+Platform DevOps engineer (Linux & Cloud Native)
+Baan
+•
+Utrecht, NL
+Geplaatst 22 dec. 2026
+Vacature delen
+Werkervaring
+3 tot 7 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 4.468 - € 6.258 per maand
+Opleidingsniveau
+HBO of WO
+Taalvereiste
+Nederlands (Vloeiend)
+Deadline
+3 januari 2027
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Vanuit Utrecht werkt de afdeling DSO (Donna Service Organisatie) aan de ontwikkeling en het beheer van Donna. Donna is een grote en complexe applicatie, van zowel NS als ProRail, waarmee de planning en organisatie op het spoor geregeld wordt voor 35 Nederlandse vervoerders. Dagelijks rijden er duizenden treinen over het Nederlandse spoorwegnet voor personen en goederenvervoer. Donna is onmisbaar: zonder Donna rijden er geen treinen.
+In het IT4IT-platformteam van de DSO is er ruimte voor een Platform DevOps engineer. De juiste technische match en mentaliteit is voor ons belangrijk, deze functie wordt ingeschaald op basis van jouw kennis en ervaring. Als Platform DevOps Engineer werk je in de machinekamer van onze IT. Het platformteam beheert en ontwikkelt het Linux- en OpenShift-platform én de ontwikkeltooling voor alle development teams. Zonder ons platform geen nieuwe code, en zonder onze applicatie (Donna) rijden er in Nederland geen treinen.
+32-36 uur
+3 - 7 jaar werkervaring
+Direct een vast contract. Wij hebben vertrouwen in jou.
+Een bruto maandsalaris tussen € 4.121,- en € 5.671,- schaal 7 of een bruto maandsalaris tussen € 4.468,- en € 6.258,- schaal 8, o.b.v. 36 uur per week.
+Daarbovenop 13,61% van jouw bruto salaris in de vorm van een Individueel KeuzeBudget (IKB). Dit budget is inclusief 8% vakantietoeslag en 3,25% decemberuitkering.
+Provisioning, configuratiebeheer, deployments en operations zijn bij ons vergaand geautomatiseerd via GitOps, Infrastructure as Code en CI/CD-pijplijnen. Repetitief handwerk hebben we een hekel aan: je schrijft betrouwbare, herbruikbare en geteste automatisering en helpt het platform verder te standaardiseren en als code te beheren.
+Wat ga je doen:
+Platform & Automatisering: Je beheert, optimaliseert en automatiseert RHEL-omgevingen met Ansible en Red Hat OpenShift-clusters met ArgoCD, Helm en Kustomize.
+Deployments & Lifecycles: Je bereidt deployments, upgrades en migraties voor en voert deze uit voor RHEL-servers, OpenShift-clusters, proxies (HAProxy, Nginx) en cruciale ondersteunende applicaties zoals Keycloak, HashiCorp Vault, ActiveMQ en Nextcloud.
+CI/CD & Dev-tooling: Je richt ontwikkelpijplijnen en tooling (Tekton, Jenkins en Git) in, onderhoudt en verbetert deze, zodat ontwikkelaars soepel en veilig software kunnen releasen.
+Observability & Incident Response: Je bewaakt en optimaliseert monitoring, logging en tracing op platform- en infrastructuurniveau met Prometheus, Grafana, Alertmanager, Loki, Tempo, Vector en Alloy. Je analyseert en lost verstoringen op om de stabiliteit en beschikbaarheid van het platform te waarborgen.
+Security & Compliance: Je denkt actief mee over securitymaatregelen, past deze toe en ziet toe op de naleving van compliance-eisen en best practices om de stabiliteit en beschikbaarheid van de Donna-omgeving te waarborgen.
+Start je als Junior? Dan word je stap voor stap meegenomen in deze stack door ervaren collega's. Start je als Medior? Dan draai je na een inwerkperiode direct zelfstandig mee in het beheer en de doorontwikkeling van bovenstaande componenten.
+Een goed pensioen bij Rail & OV: een sterk fonds dat vooroploopt in duurzaam beleggen. Zit je nu in een ander fonds? Houd er rekening mee dat Rail & OV op 1 januari 2026 al overstapte op het nieuwe pensioenstelsel.
+Een NS-Business Card met TreinVrij (en een NS-Businesscard Daluren voor directe gezinsleden). Of een kilometervergoeding van € 0,25/km onbelast bij maximaal 120 kilometer per dag.
+170 vakantie-uren én de optie om tot 185 extra vakantie-uren bij te kopen vanuit jouw IKB.
+De DSO kenmerkt zich door een open en warme sfeer, waarin persoonlijke kwaliteiten optimaal tot hun recht komen. De werkzaamheden worden aangestuurd door de Product Owner en Scrum Master (en op afstand de afdelingsmanager), maar in de praktijk werken we vooral als hecht team met hart en ziel samen. We dagen elkaar inhoudelijk uit en staan voor elkaar klaar.
+Voor deze functie breng je mee:
+DevOps-mindset & automatisering: Je denkt graag in automatisering (Infrastructure as Code) en voelt je thuis in een open Scrum/DevOps-cultuur. Als junior heb je affiniteit met automatisering en wil je je hierin verder ontwikkelen. Als medior heb je ervaring met het toepassen en verbeteren van geautomatiseerde beheerprocessen.
+Linux & scripting: Als junior ben je bekend met Linux en voel je je thuis in de command-line. Je kunt eenvoudige scripts lezen en schrijven in bijvoorbeeld Python of Bash. Als medior heb je aantoonbare professionele ervaring met Red Hat Enterprise Linux (RHEL) en het automatiseren van configuratiebeheer met Ansible.
+Netwerken & infrastructuur: Je begrijpt de basisprincipes van netwerken en webverkeer, zoals DNS, IP, poorten, reverse proxies en HTTP/TLS. Als junior heb je hierin basiskennis en ben je nieuwsgierig naar hoe systemen met elkaar communiceren. Als medior kun je netwerk- en infrastructuurvraagstukken zelfstandig analyseren en oplossen.
+Containers, Kubernetes & GitOps: Als junior heb je interesse in containertechnologie en versiebeheer met Git, bijvoorbeeld opgedaan met Docker of een eigen homelab. Als medior heb je praktijkervaring met Red Hat OpenShift of vergelijkbare Kubernetes-omgevingen en tooling zoals ArgoCD, Operators, Helm en Kustomize.
+CI/CD, Observability & platformdiensten: Als junior heb je basiskennis van CI/CD en monitoring en wil je je hierin verder ontwikkelen. Als medior heb je ervaring met het beheren van CI/CD-pijplijnen (Jenkins/Tekton) en monitoring- en loggingoplossingen (Grafana, Prometheus en Loki). Ervaring met componenten zoals HashiCorp Vault, Keycloak, ActiveMQ, HAProxy of Nginx is voor beide niveaus een pré.
+Word jij onze nieuwe collega? Dan hoort het aanvragen van een VOG tot de indiensttredingsprocedure. De kosten voor de VOG krijg je terug nadat je bent gestart.
+Volledige vacaturetekst bekijken
+ProRail
+Connecten
+Bij de naam ProRail denken veel mensen in eerste instantie alleen aan treinen. Toch zit het net even anders: we beheren, onderhouden, vernieuwen en verbeteren het Nederlandse spoorwegnet en bouwen en beheren stations. Belangrijk werk, want dagelijks vertrouwen miljoenen mensen op een goed en veilig spoor. Daarom doen we er bij ProRail alles aan om het spoor, de stations en…
+Meer lezen
+Transport & Logistiek
+Utrecht
+Actief in 1 land
+5.000 medewerkers
+60% mannen - 40% vrouwen
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Cloud Native Engineer
+PinkRoccade Healthcare
+Apeldoorn, NL
+Senior Platform Engineer – OpenShift & Cloud Native
+ilionx
+Maastricht Airport, NL
+security engineer Linux
+Politie Nederland
+Driebergen-Rijsenburg, NL
+Cloud-Native Platform Architect
+Conclusion
+Nieuwegein, NL
+senior Cloud Native Developer
+CGI
+Rotterdam, NL
+DevOps Engineer
+ANWB
+Den Haag, NL
+DevOps Engineer
+Vattenfall
+Amsterdam, NL
+DevOps engineer
+Solcon Internetdiensten B.V.
+Dronten, NL
+DevOps engineer
+Belastingdienst
+Apeldoorn, NL
+DevOps Engineer Utrecht
+Capgemini
+Utrecht, NL
+DevOps Engineer Akamai
+Schuberg Philis
+Schiphol-Rijk, NL
+DevOps Engineer
+ChipSoft
+Amsterdam, NL
