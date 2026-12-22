@@ -1,0 +1,129 @@
+Naar overzicht
+Infra Engineer
+Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie (Ministerie van BZK)
+Den Haag
+- route
+Wo
+36 uur
+Schaal 14 / €6.022 - €8.781 (bruto)
+Architectuur en infrastructuur, ICT, Development en testing
+Solliciteren
+Bewaar vacature: Infra Engineer
+Print
+Kenmerk: 6266, Plaatsingsdatum: 22 december 2026
+Solliciteer voor 7 januari 2027
+Infra Engineer
+Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie (Ministerie van BZK)
+Bewaar vacature: Infra Engineer
+Solliciteren
+voor 7 januari 2027
+Op deze pagina:
+Dit ga je doen
+Dit krijg je
+Dit bieden we nog meer
+Dit vragen wij
+Hier kom je te werken
+Bijzonderheden
+Over de functiegroep
+Stel gerust je vraag
+Dit ga je doen
+Wil jij bijdragen aan een soevereine cloud voor de Nederlandse overheid? Krijg je energie van complexe infrastructuurvraagstukken, open source technologie en het bouwen aan een innovatieve cloudomgeving? Ben jij een engineer die graag de technische diepte opzoekt en wil meebouwen aan de digitale onafhankelijkheid van Nederland? Bij Programma Digi Gilde, onderdeel van de Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie (ODI), werk je aan de technische basis van de soevereine overheidscloud.
+Als Infra Engineer binnen Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie (ODI) werk je aan de ontwikkeling en opschaling van een open source cloudplatform dat volledig onder controle staat van de overheid. Vanuit het Digi Gilde lever je een bijdrage aan het programma Cloud van de Nederlandse Digitaliseringsstrategie (NDS). Het programma Cloud werkt als onderdeel van de Nederlandse Digitale Dienst (NLDD) aan de realisatie van de volgende fase van de Soevereine Overheidscloud. Dit betekent dat de overheid zelf de regie en controle heeft over alle lagen van de cloud: van de firmware in het datacenter tot de workloads van afnemers.
+Je werkt met technologieën als Kubernetes, metal-stack, Gardener, SONiC, Cilium en Ceph. Het platform draait rechtstreeks op bare metal, zonder een hypervisorlaag, en wordt zoveel mogelijk geautomatiseerd met Git, Ansible, Helm en zelfontwikkelde software in Go.
+Alles is vastgelegd als code. Wijzigingen worden ingediend via merge requests en zorgvuldig gereviewd. Je duikt in complexe technische vraagstukken, lost problemen structureel op en zorgt ervoor dat oplossingen reproduceerbaar, schaalbaar en beheersbaar zijn.
+Open source vormt de basis van onze werkwijze. We bouwen voort op bestaande projecten en dragen verbeteringen waar mogelijk terug bij aan de community, bijvoorbeeld via issues en pull requests. Je werkt graag samen met andere ontwikkelaars en maintainers, deelt je werk actief en transparant en communiceert gemakkelijk in het Engels.
+Fundament bevindt zich momenteel in de overgang van proof-of-concept naar productie. De eerste versie is inmiddels met gebruikers getest en de voorbereidingen voor een productieomgeving met launching customers zijn gestart. Dit biedt jou de kans om vanaf deze fase actief mee te bouwen aan een platform dat de digitale onafhankelijkheid van de overheid versterkt.
+Een greep uit jouw werkzaamheden:
+ontwikkelen, beheren en verbeteren van de cloudinfrastructuur op basis van Kubernetes en open source technologie;
+automatiseren van infrastructuur en deployments met Git, Ansible, Helm en Go;
+analyseren en oplossen van complexe technische vraagstukken en structurele verbeteringen doorvoeren in code;
+bijdragen aan open source projecten door bugs op te lossen en verbeteringen terug te geven aan de community.
+Dit krijg je
+Schaal 14
+€6.022 - €8.781 (bruto)
+Arbeidsovereenkomst voor bepaalde tijd
+1 jaar
+36 uur
+Het salaris is gebaseerd op een werkweek van 36 uur.
+Dit bieden we nog meer
+Naast het salaris ontvang je een Individueel Keuzebudget (IKB). Het IKB bestaat uit geld (16,50% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorwaarden zelf samenstellen. Je kunt er bijvoorbeeld voor kiezen om een deel van je maandinkomen te laten uitbetalen wanneer jij dat wenst. Ook kun je dit budget omzetten in verlof en andersom of besteden aan fiscaal vriendelijke doelen. De Rijksoverheid hecht sterk aan persoonlijke groei en loopbaanontwikkeling en biedt daarvoor tal van mogelijkheden. Tot de secundaire arbeidsvoorwaarden behoren onder meer verschillende studiefaciliteiten, bedrijfsfitness, volledige vergoeding van je OV-reiskosten woon-werkverkeer en gedeeltelijk betaald ouderschapsverlof.
+Dit vragen wij
+Je krijgt energie van complexe netwerk- en infrastructuurvraagstukken en vindt het een uitdaging om een datacenterinfrastructuur vanaf de basis op te bouwen. Je combineert diepgaande kennis van Linux en netwerken met een sterke focus op automatisering. Je neemt graag verantwoordelijkheid, denkt in structurele oplossingen en vindt het leuk om samen met anderen aan een nieuwe infrastructuur te bouwen.
+Verder beschik je over:
+minimaal 5 tot 7 jaar relevante werkervaring in je vakgebied;
+ervaring met open source en de motivatie om in het openbaar te werken, waarbij je code en documentatie deelt met de community;
+ervaring met AI-assisted coding of de bereidheid om dit snel eigen te maken;
+de gewoonte om je werk, technische keuzes en oplossingen goed te documenteren, zodat collega's hierop kunnen voortbouwen;
+het vermogen om complexe technische onderwerpen begrijpelijk uit te leggen aan collega's buiten je eigen vakgebied;
+diepgaande kennis van datacenter-netwerken, zoals leaf-spine (CLOS), BGP, EVPN/VXLAN, VRF's en ECMP. Je bent in staat om complexe netwerkproblemen tot op packetniveau te analyseren en op te lossen;
+ervaring met internet-edge routing, eBGP, transitproviders, ASN's en RPKI. Kennis van full-table routing met FRR of BIRD is een pré;
+ervaring met SONiC, whitebox-switches en het automatiseren van netwerkconfiguraties met Ansible en RESTCONF;
+kennis van bare-metal provisioning en technologieën zoals PXE/iPXE, DHCP, IPMI/Redfish en BMC-beheer. Ervaring met metal-stack of vergelijkbare oplossingen is een pré;
+kennis van Linux-netwerken, firewalls, VPN, nftables, IPv4/IPv6 en netwerksegmentatie. Je weet hoe je een infrastructuur veilig en betrouwbaar inricht;
+ervaring met het bouwen en uitrollen van Linux-images. Daarnaast ben je bekend met onderwerpen als kernels, firmware, systemd, DNS en certificaatbeheer;
+een geautomatiseerde manier van werken met Git en Ansible, en bij voorkeur ook Go. Je vindt het vanzelfsprekend dat infrastructuur als code wordt beheerd en reproduceerbaar wordt uitgerold;
+een goede beheersing van de Nederlandse taal en voldoende kennis van het Engels om samen te werken met internationale open source communities.
+Dit is mooi meegenomen:
+ervaring met het vanaf de basis opbouwen van een datacenterlocatie, inclusief racks, bekabeling, netwerkcomponenten en verbindingen met transit- en internetproviders.
+kennis van DDoS-mitigatie, zoals scrubbing, RTBH en BGP FlowSpec, en ervaring met anycast.
+bijdragen aan open source projecten zoals metal-stack, SONiC of FRR.
+Je hoeft niet op ieder onderdeel een specialist te zijn. We zoeken vooral iemand met stevige kennis van datacenter-netwerken en Linux, die graag de technische diepte opzoekt en verantwoordelijkheid neemt. Iemand die enthousiast wordt van het bouwen aan een nieuwe, soevereine cloudinfrastructuur en het leuk vindt om samen met collega's technische uitdagingen aan te gaan.
+Hier kom je te werken
+Meer over Rijksorganisatie voor Organisatie Digitalisering en Innovatie
+Het Digi Gilde is onderdeel van Rijksorganisatie ODI. We werken dicht op beleid aan een betere digitale overheid. Met multidisciplinaire teams ontwikkelen we open source softwareproducten en prototypes. Daarbij zetten we een generieke digitale basis neer via platform engineering, met interne tools en systemen die ontwikkelaars helpen sneller te leveren. Onze teams bestaan uit product owners, designers, engineers en onderzoekers.
+De DevOps-manier van werken, waarbij ontwikkeling en beheer nauw samengaan, staat bij ons centraal. Het vertrekpunt is altijd een maatschappelijke of overheidsuitdaging. Dat doen we samen met beleidsmakers, juristen, bestuurders en andere experts. Met diverse (uitvoerende) organisaties bouwen we proefopstellingen om te zien wat wel en niet werkt. En wat werkt, bouwen we daarna verder uit. Zo dragen we bij aan uitvoerbaar beleid waarbij burgers, ondernemers en ambtenaren centraal staan.
+Nederlandse Digitale Dienst
+De Nederlandse Digitale Dienst is in 2026 gestart om IT-samenwerking binnen de hele overheid aan te jagen. We zijn een compacte organisatie met eigen technici in dienst. We doen drie dingen:
+- We bouwen mee. Samen met makers van andere overheidsorganisaties werken we aan een paar concrete doorbraaktrajecten. We zijn begonnen met Fundament, MijnOverheid Zakelijk en RegelRecht.
+- We zetten de standaard. Wat we in de praktijk leren, gebruiken we voor afspraken over hoe de overheid digitale systemen ontwerpt, ontwikkelt en inkoopt.
+- We leren door te doen. We testen onze producten en verwerken de lessen direct. Zo bouwen we ook de organisatie zelf.
+De dienst is jong. De definitieve opdracht en organisatievorm worden nog uitgewerkt, op basis van wat we nu leren. Je hebt dus invloed op het platform en ook op hoe we als dienst werken.
+Meer lezen? Kijk op digitaledienst.overheid.nl, in de documentatie van Fundament of direct in de code. Lees ook hoe het Fieldlab verliep.
+Over Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie (Ministerie van BZK)
+Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie (ODI) is onderdeel van het Ministerie van Binnenlandse Zaken en Koninkrijkrelaties. We zijn dé interim- en adviesclub van én voor de Rijksoverheid. Met 700 professionals werken we samen met onze opdrachtgevers aan complexe maatschappelijke opgaven met grote impact op de Nederlandse samenleving.
+Je vindt ons binnen alle ministeries maar ook bij interbestuurlijke partijen. Onze focus ligt op de digitale versnelling van de gehele overheid. Onze projecten lopen van beleidsvraagstukken tot concrete technologische toepassingen: digitale weerbaarheid, AI, netwerksamenwerking, ambtelijk en digitaal vakmanschap.
+Wij dragen bij aan een maatschappij waar mensen met elkaar kunnen leven, leren en werken. Dat is de ambitie die onze collega’s delen. Samen maken wij de overheid sterker, om het verschil te maken voor Nederland.
+Meer weten, bekijk onze website.
+Bijzonderheden
+Interesse? Graag ontvangen wij jouw cv en motivatie als word- of pdf-bestand via onderstaande sollicitatie button.
+Wat mag je van ons verwachten? Wanneer we een match zien nemen we contact met je op om een eerste sollicitatiegesprek in te plannen. De sollicitatieprocedure bestaat uit twee sollicitatiegesprekken gevolgd door een arbeidsvoorwaardengesprek. Een casus, opdracht, assessment en/of vaardigheidstest kan deel uitmaken van het sollicitatieproces, net als het opvragen van referenties en het inzetten van een (online) screening.
+Jouw werklocatie zal thuis en op kantoor zijn. Nogmaals, we nodigen je graag uit om te solliciteren. Heb je nog vragen, bel dan eerst even met Geert Johan Riemer (Software Engineer, 0617123185) en Dian Hoppen (Corporate Recruiter, 0650062738).
+Over de functiegroep Coördinerend Specialistisch Adviseur Bedrijfsvoering
+Door het Functiegebouw Rijk worden medewerkers en leidinggevenden geholpen bij het maken van resultaat- en ontwikkelafspraken in functioneringsgesprekken en krijgt men inzicht in de loopbaanmogelijkheden binnen de Rijksoverheid.
+Meer informatie op Functiegebouw Rijksoverheid
+Stel gerust je vraag
+Meer informatie over deze vacature
+Geert-Johan Riemer
+Geert-Johan.Riemer@rijksoverheid.nl
+Meer informatie over de sollicitatieprocedure
+Dian Hoppen
+Dian.Hoppen@rijksoverheid.nl
+Solliciteren
+Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie (Ministerie van BZK) nodigt je uit op hun site te solliciteren. Via onderstaande knop verlaat je deze site en ga je direct naar het sollicitatieformulier. Het Rijk hecht waarde aan een diverse en inclusieve organisatie. Werken in divers samengestelde teams maakt ons effectiever, innovatiever en het werk leuker. Eenieder wordt daarom uitgenodigd te solliciteren.
+Solliciteren op externe site
+Relevante vacatures
+Managed Kubernetes Engineer
+Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie (Ministerie van BZK)
+Den Haag
+Wo
+36 uur
+Schaal 13
+€5.353 - €7.956 (bruto)
+Bekijk de vacature
+Product Owner
+Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie (Ministerie van BZK)
+Den Haag
+Wo
+36 uur
+Schaal 12
+€4.818 - €7.094 (bruto)
+Bekijk de vacature
+Data Platform Engineer
+Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie (Ministerie van BZK)
+Den Haag
+Wo
+36 uur
+Schaal 12
+€4.818 - €7.094 (bruto)
+Bekijk de vacature
+Scroll naar de top van de pagina
