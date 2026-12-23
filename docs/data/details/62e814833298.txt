@@ -1,0 +1,123 @@
+Naar overzicht
+Solution Architect Containerplatformen ODC-Noord
+SSO-Noord
+Groningen
+- route
+Universitair Master
+32 - 36 uur
+Schaal 12 / €4.818 - €7.094 (bruto)
+ICT
+Solliciteren
+Bewaar vacature: Solution Architect Containerplatformen ODC-Noord
+Print
+Kenmerk: 85604, Plaatsingsdatum: 23 december 2026
+Solliciteer voor 11 januari 2027
+Solution Architect Containerplatformen ODC-Noord
+SSO-Noord
+Bewaar vacature: Solution Architect Containerplatformen ODC-Noord
+Solliciteren
+voor 11 januari 2027
+Op deze pagina:
+Dit ga je doen
+Dit krijg je
+Dit bieden we nog meer
+Dit vragen wij
+Hier kom je te werken
+Bijzonderheden
+Over de functiegroep
+Stel gerust je vraag
+Dit ga je doen
+Containerplatformen vormen de ruggengraat van de digitale dienstverlening van ODC-Noord, een van de Rijksdatacenters van Nederland. Als Solution Architect Containerplatformen bepaal je de technische kaders waarbinnen Kubernetes-platformen worden ingericht en zich verder ontwikkelen richting cloud-native werken. Je werkt aan veilige, schaalbare en continu beschikbare platformen die door meerdere overheidsorganisaties worden gebruikt. Daarbij werk je in een vaste driehoek met de Product Owner en de Tech Lead van het platformteam.
+Als Solution Architect Containerplatformen ontwikkel en bewaak je de architectuur van containerplatformen binnen ODC-Noord. Je bewaakt dat de platformarchitectuur toekomstbestendig is en ruimte biedt voor nieuwe technologische ontwikkelingen. Daarbij werk je intensief samen met platformteams en andere architecten, zodat technische keuzes consistent zijn en aansluiten bij de bredere IT-architectuur van het Rijksdatacenter.
+Je kijkt verder dan Kubernetes alleen en neemt het hele platformlandschap mee in je architectuur: van de onderliggende infrastructuur, netwerken en security tot de manier waarop applicatieteams het platform gebruiken. Je vertaalt enterprise- en domeinarchitectuur naar heldere principes, standaarden en richtlijnen, zodat de Tech Lead en het team daarbinnen zelf de beste technische oplossingen kunnen kiezen.
+Binnen ODC-Noord werken we onder andere aan oplossingen op basis van Hosted Control Planes. Technologieën zoals Kamaji, HyperShift en Gardener illustreren de ontwikkelingen binnen dit vakgebied. Jij onderzoekt wat dergelijke ontwikkelingen betekenen voor de toekomst van onze containerplatformen en geeft richting aan de verdere ontwikkeling van de platformarchitectuur.
+We werken agile, met een duidelijke rolverdeling. De Product Owner bepaalt de functionele kaders: wat het platform moet kunnen voor de afnemers. Jij als Architect bepaalt het technische kader: de principes, standaarden en langetermijnvisie waarbinnen het platform functioneert. De Tech Lead vertaalt wensen en kaders samen met het team naar de technische uitvoering. Jij bewaakt het kader, het team gaat over het hoe.
+In de praktijk betekent dit dat je:
+• de doelarchitectuur en langetermijnvisie voor containerplatformen opstelt en bewaakt
+• enterprise- en domeinarchitectuur vertaalt naar platformprincipes, standaarden en richtlijnen
+• platformteams adviseert over architectuurvraagstukken rondom containerisatie en cloud-native werken
+• technische ontwerpen toetst aan architectuurkaders en richtlijnen
+• kaders stelt voor lifecyclemanagement, standaardisatie en herbruikbaarheid van platformdiensten
+• beoordeelt wat nieuwe technologische ontwikkelingen betekenen voor de platformarchitectuur
+• met de Product Owner en Tech Lead afstemt over technische haalbaarheid, afhankelijkheden en de roadmap
+Dit krijg je
+Schaal 12
+€4.818 - €7.094 (bruto)
+Arbeidsovereenkomst voor onbepaalde tijd
+32 - 36 uur
+Het salaris is gebaseerd op een werkweek van 36 uur.
+Dit bieden we nog meer
+Wij vinden het belangrijk dat je jouw werk goed met jouw privéleven kunt combineren. Diverse verlofregelingen, zoals ouderschapsverlof, en flexibele werktijden dragen bij aan een goede balans. Daarnaast bieden we je ook andere aantrekkelijke arbeidsvoorwaarden, zoals:
+een Individueel Keuzebudget (IKB) van 16,5% van je bruto jaarsalaris, voor bijvoorbeeld de aflossing van je studieschuld, een (elektrische) fiets inclusief accessoires, verduurzaming van je woning, extra verlof of andere fiscaalvriendelijke doelen
+omruilen van belangrijke feestdagen zonder dat je daar een vrije dag voor hoeft op te nemen
+volledige vergoeding van je ov-reiskosten. Reis je met de auto? Dan geldt een kilometervergoeding
+een pensioenregeling bij ABP
+studiemogelijkheden voor je ontwikkeling
+de mogelijkheid om te sporten via bedrijfsfitness
+Dit vragen wij
+Je weet wat er technisch nodig is om containerplatformen betrouwbaar, veilig en schaalbaar in te richten. Je kijkt verder dan de oplossing van vandaag en overziet wat technische keuzes betekenen voor het hele platformlandschap. Daarbij weet je complexe architectuurvraagstukken terug te brengen tot heldere kaders die richting geven én ruimte bieden aan de technische expertise van platformteams.
+• Wo-werk- en/of denkniveau
+• Minimaal 5 jaar ervaring met infrastructuur, platform engineering of architectuur
+• Ervaring met cloudomgevingen en Kubernetes
+• Kennis van Infrastructure as Code (bijvoorbeeld Terraform of Ansible)
+• Inzicht in CI/CD, automatisering en DevOps
+• Ervaring met security- en complianceprincipes, zoals IAM en netwerksegmentatie
+• Kennis van Hosted Control Planes of vergelijkbare Kubernetes-architecturen is mooi
+Hier kom je te werken
+Meer over ODC-Noord
+ODC-Noord is de cloud service provider van en voor de Rijksoverheid en valt onder de Dienst Uitvoering Onderwijs. Vanuit Groningen leveren ruim 200 collega’s infrastructuur- en platformdiensten aan ministeries en overheidsorganisaties.
+De dienstverlening varieert van housing en hosting tot IaaS- en PaaS-oplossingen voor meer dan 50 afnemers binnen elf ministeries. De organisatie combineert technische diepgang met een sterke focus op samenwerking en continuïteit.
+Hoewel technologie de basis vormt, draait het in de praktijk om de kwaliteit van de mensen. Teams zijn betrokken, kennen elkaar goed en werken samen aan betrouwbare en veilige digitale dienstverlening.
+Over SSO-Noord
+SSO-Noord bundelt rijksbrede dienstverlening op het gebied van inkoop, IT en datacenters. Onder SSO-Noord vallen ODC-Noord (Overheidsdatacenter Noord) en IUC-Noord (Inkoop Uitvoeringscentrum Noord). Vanuit deze onderdelen ondersteunen we ruim veertig rijksorganisaties bij hun bedrijfsvoering.
+SSO-Noord is onderdeel van DUO (Dienst Uitvoering Onderwijs). We zorgen ervoor dat systemen van de overheid blijven draaien, data veilig wordt opgeslagen en rijksorganisaties professioneel en verantwoord inkopen.
+Werken bij SSO-Noord betekent werken in een organisatie waar veel kennis samenkomt en waar vakmanschap centraal staat. Je werkt met collega’s die trots zijn op hun vak, je krijgt ruimte om je te ontwikkelen en draagt bij aan dienstverlening waar dagelijks veel rijksorganisaties op vertrouwen. Een plek waar je werk ertoe doet en waar je graag wilt werken.
+Bijzonderheden
+We vinden gelijke kansen belangrijk. Daarom vragen we geen motivatiebrief. Alle kandidaten beantwoorden dezelfde vragen in het sollicitatieformulier. Zo beoordelen we iedereen op een eerlijke en vergelijkbare manier, op basis van CV en antwoorden.
+Voor deze functie is een Verklaring Omtrent het Gedrag (VOG) vereist. In de toekomst kan voor deze functie ook een Verklaring van Geen Bezwaar (VGB) worden gevraagd.
+Bij de Rijksoverheid beschrijft het Kwaliteitsraamwerk Informatievoorziening (KWIV) eenduidige kwaliteitsprofielen voor alle IV-professionals. KWIV bestaat uit een aantal kwaliteiten (KWIV)-profielen, waarbij per KWIV-profiel specifieke competenties, kennis en trainingen zijn geformuleerd. Elke IV-functie is te koppelen aan één (best passend) KWIV-profiel, dat beschrijft wat de IV-professional zou moeten kunnen en kennen. Het KWIV profiel van deze functie is Technische Architectuur. De inhoud van de functie wijkt niet af van wat er in de vacaturetekst is opgenomen.
+We ontvangen graag je reactie uiterlijk op 10 januari 2027. De gesprekken vinden plaats in week 3.
+Na de sluitingsdatum zijn de vacaturetekst en de gegevens van de contactpersonen online niet meer zichtbaar. Om te voorkomen dat je deze moet opvragen, vragen wij je de vacaturetekst te downloaden en te bewaren.
+Controleer regelmatig je ongewenste/spam e-mailmap. Het kan voorkomen dat mailwisseling vanuit DUO in deze map(pen) terechtkomt.
+Ben je een intermediair? Wij werven zelf of met onze vaste partners via het Rijksinkoopstelsel. Acquisitie is niet gewenst.
+Over de functiegroep Expert Iv
+Door het Functiegebouw Rijk worden medewerkers en leidinggevenden geholpen bij het maken van resultaat- en ontwikkelafspraken in functioneringsgesprekken en krijgt men inzicht in de loopbaanmogelijkheden binnen de Rijksoverheid.
+Meer informatie op Functiegebouw Rijksoverheid
+Stel gerust je vraag
+Meer informatie over deze vacature
+Radmer de Jong, manager
+radmer.dejong@odc-noord.nl
+06-23129135
+Meer informatie over de sollicitatieprocedure
+Ruth Collé, recruiter
+ruth.colle@duo.nl
+06-21461559
+Solliciteren
+SSO-Noord nodigt je uit op hun site te solliciteren. Via onderstaande knop verlaat je deze site en ga je direct naar het sollicitatieformulier. Het Rijk hecht waarde aan een diverse en inclusieve organisatie. Werken in divers samengestelde teams maakt ons effectiever, innovatiever en het werk leuker. Eenieder wordt daarom uitgenodigd te solliciteren.
+Solliciteren op externe site
+Relevante vacatures
+Solution Architect ICT-infrastructuur ODC-Noord
+Shared Service Organisatie (SSO)
+Groningen
+Wo
+32 - 36 uur
+Schaal 12
+€4.818 - €7.094 (bruto)
+Bekijk de vacature
+Accountregisseur IT & Clouddienstverlening
+SSO-Noord
+Groningen
+Wo
+32 - 36 uur
+Schaal 13
+€5.353 - €7.956 (bruto)
+Bekijk de vacature
+Information Security Officer ODC-Noord
+Shared Service Organisatie (SSO)
+Groningen
+Hbo
+32 - 36 uur
+Schaal 11
+€4.132 - €6.275 (bruto)
+Bekijk de vacature
+Scroll naar de top van de pagina

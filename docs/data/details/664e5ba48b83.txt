@@ -1,23 +1,22 @@
 Naar overzicht
-DevOps Engineer Operations
+Service Delivery Manager
 Justitiële informatiedienst (Justid)
 Almelo
 - route
-Hbo, Hbo oude stijl, Hbo bachelor
+Hbo, Hbo bachelor, Wo bachelor
 32 - 36 uur
-Schaal 11 / €4.132 - €6.275 (bruto)
+Schaal 10 / €3.496 - €5.535 (bruto)
 Documentatie en Informatievoorziening, ICT
 Solliciteren
-Bewaar vacature: DevOps Engineer Operations
+Bewaar vacature: Service Delivery Manager
 Print
-Kenmerk: EMPLY-467, Plaatsingsdatum: 10 november 2026
-Solliciteer voor 2 december 2026
-Nog 2 dagen
-DevOps Engineer Operations
+Kenmerk: EMPLY-490, Plaatsingsdatum: 23 december 2026
+Solliciteer voor 16 januari 2027
+Service Delivery Manager
 Justitiële informatiedienst (Justid)
-Bewaar vacature: DevOps Engineer Operations
+Bewaar vacature: Service Delivery Manager
 Solliciteren
-voor 2 december 2026
+voor 16 januari 2027
 Op deze pagina:
 Dit ga je doen
 Dit krijg je
@@ -28,24 +27,23 @@ Bijzonderheden
 Over de functiegroep
 Stel gerust je vraag
 Dit ga je doen
-Ben jij de schakel tussen gebruik en techniek? Team Detentie-Informatie zoekt een DevOps Engineer met nadruk op Operations. We werken multidisciplinair, automatiseren waar het kan en verbeteren continu op basis van feiten en monitoring.
+Ben jij sterk in het verbinden van mensen, processen en IT? Weet jij hoe je samen met collega’s zorgt voor een optimale dienstverlening en continu oog houdt voor kwaliteit en verbetering? Dan zijn wij op zoek naar jou!
 WAT GA JE DOEN?
-Justid zorgt elke dag voor cruciale informatie op het juiste moment. Zo werken we aan het veilig(er) maken en houden van onze samenleving. De applicaties van team Detentie-Informatie dragen direct bij aan deze visie.
-Als DevOps-team werken we agile en met CI/CD (Continuous integration & Continuous delivery), zodat we sneller de juiste applicaties uitrollen naar onze gebruikers. Dit doen we in driewekelijkse sprints.
-We zijn volop bezig met een migratie naar een Docker- en Kubernetes-omgeving. Jij neemt eigenaarschap over het betrouwbare beheer hiervan en leidt verbeterinitiatieven die de beschikbaarheid, performance en security van onze keten verhogen. Je neemt actief deel aan stand-ups, planningen, reviews en retrospectives en helpt het team aantoonbaar beter te worden.
+Als Service Delivery Manager ben je verantwoordelijk voor het vastleggen, actualiseren en evalueren van beheerafspraken en voor de rapportage hierover aan onze ketenpartners (opdrachtgevers en afnemers).
 Concreet betekent dat:
-Je bewaakt en verbetert de stabiliteit en performance van onze systemen door proactieve monitoring, analyse van afwijkingen en structurele verbeteringen;
-Je ontwerpt, bouwt en onderhoudt end-to-end monitoring en alerting met onder meer Elastic, Prometheus of Centreon;
-Je fungeert als technisch geweten en vraagbaak, begeleidt collega’s inhoudelijk, standaardiseert werkwijzen en initieert verbeteringen;
-Je analyseert en documenteert beheerprocessen en draagt actief bij aan knowlegde sharing binnen en buiten het team;
-Je speelt een belangrijk rol bij het live brengen van releases;
-Je ziet toe op naleving van organisatiebrede standaarden en eisen (onder meer security en compliance) en initieert verbeteracties.
-Je zorgt voor stabiele applicaties, helder ingerichte beheerprocessen en een team dat wijzigingen en incidenten steeds zelfstandiger afhandelt. Je neemt initiatief, achterhaalt de vraag achter de vraag en pakt eigenaarschap over de applicaties en platformen. Je bent flexibel wanneer prioriteiten veranderen, blijft resultaatgericht bij complexe technische problemen en zoekt actief de samenwerking op. Je investeert continu in je vakmanschap en maakt nieuwe technieken snel eigen.
+Opstellen, onderhouden en periodiek evalueren van beheerafspraken.
+Beantwoorden van binnenkomende vragen en/ of bewaken van de opvolging richting de actiehouders.
+Monitoren van prestaties van de dienstverlening aan de hand van KPI’s, rapportages en dashboards.
+Voeren van periodiek tactisch overleg met klanten en (interne en externe) stakeholders over verwachtingen, tevredenheid en servicekwaliteit van de dienstverlening.
+Coördineren van escalaties bij verstoringen of structurele problemen.
+Zorgdragen voor correcte aansluiting tussen de financiële afspraken met onze klanten met de financiële administratie van Justid.
+Onderhouden van contacten met diverse partijen, voeren van onderhandelingen, creëren van draagvlak voor trajecten en vormen van coalities om zo samen tot het juiste resultaat te komen.
+Adviseren van directie en management rondom bestuurlijke gremia over financiering en contracten.
 Let op als je gaat solliciteren:
 Wij stellen een aantal vragen om je beter te leren kennen. Je hoeft dus geen sollicitatiebrief te schrijven.
 Dit krijg je
-Schaal 11
-€4.132 - €6.275 (bruto)
+Schaal 10
+€3.496 - €5.535 (bruto)
 Arbeidsovereenkomst voor onbepaalde tijd
 32 - 36 uur
 Het salaris is gebaseerd op een werkweek van 36 uur.
@@ -62,22 +60,28 @@ Naast de prima secundaire arbeidsvoorwaarden bieden we ook:
 Professionele en inclusieve werkomgeving - Een gedreven en behulpzaam team met korte lijntjes naar leidinggevenden en/of directie. Een rode draad uit gesprekken met nieuwe collega's is dat iedereen zeer behulpzaam is om elkaar te helpen.
 Maatschappelijke opgave - Samen en in verbinding werken we met vele ketenpartners in het Justitie en Veiligheidsdomein aan een veilige en rechtvaardige samenleving.
 Dit vragen wij
-Wie ben je?
-Je bent intrinsiek gedreven om optimale dienstverlening te realiseren. Jij vangt signalen vroegtijdig op, schat de impact scherp in en neemt collega’s mee naar de juiste oplossing. Als technisch kartrekker geef je richting, neem je het initiatief in verbeteringen en borg je de kwaliteit en stabiliteit van onze diensten. Dat doe je met enthousiasme, betrokkenheid en een proactieve houding. Je voelt je dus verantwoordelijk voor een goede technische werking van Injus.
-Wat kun je?
-Hbo werk- en denkniveau.
-Je hebt aantoonbare ervaring met Kubernetes en Docker in productieomgevingen.
-Je hebt ervaring met het opzetten en doorontwikkelen van monitoring en observability (bijv. Elastic, Prometheus, Centreon)
-Je hebt ervaring met Linux.
-Ervaring met werken in een agile, multidisciplinair DevOps-team.
-Communicatief sterke teamspeler: geeft en ontvangt feedback, document helder en pakt eigenaarschap.
-Je volgt ontwikkelingen in de IT-wereld op de voet en vertaalt deze naar concrete verbeteringen in onze omgeving.
-Pré: je kunt Java-code doorgronden om incidenten te versnellen en changes beter te beoordelen; waar nodig draag je gericht bij aan kleine fixes in overleg met het ontwikkelteam.
+Wat lezen we op jouw CV?
+Je beschikt over hbo‑werk- en -denkniveau en bij voorkeur een relevante hbo-opleiding, bijvoorbeeld in de richting van IT, Informatica of Bedrijfskunde.
+Je hebt aantoonbare ervaring met servicemanagement en het aansturen van IT-dienstverlening.
+Je kent de ITIL-beheerprocessen.
+Je hebt ervaring met projectmatig en procesmatig werken, bij voorkeur in Agile-teams en multidisciplinaire omgevingen.
+Je werkt nauwkeurig, bent proactief en kijkt kritisch naar verbeteringen binnen het team Service delivery management (SDM).
+Je boekt resultaten, zelfstandig en samen met collega’s.
+Je neemt eigenaarschap over jouw taken en verantwoordelijkheden.
+Je bent stressbestendig en flexibel.
+Je levert een actieve bijdrage aan het verder professionaliseren van de dienstverlening richting onze klanten.
+Je ziet Service delivery management als een vak en investeert in je ontwikkeling.
+Je beheerst de Nederlands taal goed in woord en geschrift en hebt minimaal B1-niveau in zowel spreken als schrijven.
+Pré
+Je kent de werkwijze van een uitvoeringsorganisatie binnen de Rijksoverheid.
+Je hebt ervaring met werken volgens Agile.
+Je kent onze ketenpartners en hun opdrachten binnen de justitiële ketens: strafrecht, vreemdelingen en jeugd.
+Je kent onze producten en diensten en het Basisniveau dienstverlening (BND) van de Justitiële Informatiedienst.
+Waarmee maak jij het verschil?
+Je bent een bevlogen, proactieve en resultaatgerichte professional met een gezonde dosis ambitie en oog voor de mens. Je schakelt moeiteloos tussen inhoud en relatie, pakt eigenaarschap en behoudt overzicht in een complexe ketenomgeving.
 Hier kom je te werken
 Meer over jouw toekomstige plek in de organisatie
-De functie maakt deel uit van het team Detentie-informatie binnen de afdeling Persoonsinformatie. Dit team bestaat uit 12 collega’s: developers, testers, functioneel en technisch beheerders, een informatieanalist, een product owner en een productspecialist. Het is een divers team in leeftijd, kennis, interesses en persoonlijkheden. Iedereen is gedreven om kwaliteit te leveren en is sterk betrokken bij de eindgebruiker. Het team is stabiel, denkt graag mee en werkt met veel humor samen. Collega’s helpen elkaar en werken T-shaped. Het team werkt hybride vanuit Almelo en thuis; dinsdag is de vaste kantoordag.
-Het team realiseert op een agile scrum wijze de benodigde en gewilde doorontwikkeling van ons Informatieportaal Justitiabelen (Injus). Injus beschikt over actuele en historische informatie van volwassen- en jeugdgedetineerden, en onder Plaatsing in een inrichting voor jeugdigen (PIJ-) en terbeschikkingstelling (TBS-)gestelden van Dienst Justitiële Inrichtingen (DJI). Met Injus worden verschillende aangesloten partijen binnen de samenleving voorzien van relevante gegevens omtrent gedetineerden. Denk aan het informeren van de burgemeester als een gedetineerde vrijkomt.
-Het DevOps-team houdt zich bezig met het dagelijkse beheer, onderhoud, (door)ontwikkeling en gebruikersbeheer van Injus.
+De afdeling Informatiemanagement verbindt zich op strategisch niveau met de buitenwereld van de Justitiële Informatiedienst. De afdeling Informatiemanagement is verantwoordelijk voor het informatiemanagement, dat wil zeggen het vertalen van de informatiebehoeften die vanuit verschillende ketenprocessen binnen de justitiële ketens ontstaan. De afdeling professionaliseert de vraagkant van IV, richt zich op de strategische en sturende activiteiten en bouwt en onderhoudt een relevant netwerk waarin de Justitiële Informatiedienst opereert en participeert. De professionals van deze afdeling vormen ‘het gezicht’ van onze organisatie bij onze ketenpartners en spelen een bepalende rol in de interactie met de klant over het leveren van oplossingen in de vorm van producten en diensten.
 Over Justitiële informatiedienst (Justid)
 Meer dan ooit vraagt de samenleving om betrouwbare informatie en slimme (ICT) oplossingen om Nederland veilig en rechtvaardig te houden.
 De Justitiële informatiedienst (Justid) is dé specialist op het gebied van het ontvangen, verzamelen, verwerken, verrijken, bewaren en verspreiden van strikt vertrouwelijke digitale informatie. We zorgen dat onze partners in met name de strafrecht- migratie- en jeugdketen beschikken over cruciale informatie, op het juiste moment. Daartoe zetten we onze kennis in en werken we dagelijks met grote hoeveelheden data en slimme IT-oplossingen. Het zorgen voor een juiste informatiepositie is immers heel belangrijk. Denk aan informatie over een strafverleden, de geldigheid van een verblijfsvergunning of om slachtoffers van misdrijven te kunnen informeren.
@@ -95,15 +99,16 @@ We beginnen met een arbeidsovereenkomst voor een jaar. Bij ongewijzigde omstandi
 Voor deze functie is een Verklaring Omtrent Gedrag (VOG) nodig.
 Bij Justid is de voertaal Nederlands.
 Een social media onderzoek kan plaatsvinden.
-Om jou snel duidelijkheid te geven, starten we direct met gesprekken voeren. Hierdoor kan de vacature ook al vóór de sluitingsdatum sluiten. Reageer dus snel.
-Je bent bereid incidenteel buiten kantoortijden te werken.
+Een assessment of casus kan deel uitmaken van de procedure.
+Inschaling is op basis van jouw kennis en ervaring voor deze functie.
+Als je nog niet alle kennis in je bezit hebt, kun je in de aanloopschaal beloond worden.
 Acquisitie kunnen we niet op ingaan.
-Over de functiegroep Senior Medewerker Iv
+Over de functiegroep Adviseur Bedrijfsvoering
 Door het Functiegebouw Rijk worden medewerkers en leidinggevenden geholpen bij het maken van resultaat- en ontwikkelafspraken in functioneringsgesprekken en krijgt men inzicht in de loopbaanmogelijkheden binnen de Rijksoverheid.
 Meer informatie op Functiegebouw Rijksoverheid
 Stel gerust je vraag
 Meer informatie over deze vacature
-Michiel Kemper
+Bas Ruisendaal
 vacatures@justid.nl
 088-9989000
 Meer informatie over de sollicitatieprocedure
@@ -114,29 +119,29 @@ Solliciteren
 Justitiële informatiedienst (Justid) nodigt je uit op hun site te solliciteren. Via onderstaande knop verlaat je deze site en ga je direct naar het sollicitatieformulier. Het Rijk hecht waarde aan een diverse en inclusieve organisatie. Werken in divers samengestelde teams maakt ons effectiever, innovatiever en het werk leuker. Eenieder wordt daarom uitgenodigd te solliciteren.
 Solliciteren op externe site
 Relevante vacatures
-Servicedesk medewerker
-Justitiële informatiedienst (Justid)
-Den Haag & thuis
-Mbo
-32 - 36 uur
-Schaal 8
-€3.333 - €4.457 (bruto)
-Bekijk de vacature
-Teammanager verbindingen en Veiligheid
-Justitiële informatiedienst (Justid)
-Almelo & thuis
-Wo
-Hbo
-36 uur
-Schaal 12
-€4.818 - €7.094 (bruto)
-Bekijk de vacature
-Developer Angular en .NET (Den Haag en thuis)
+Jurist referentiegegevensbeheer
 Justitiële informatiedienst (Justid)
 Den Haag en thuis
+Wo
 Hbo
-32 - 36 uur
+24 - 32 uur
 Schaal 10
 €3.496 - €5.535 (bruto)
+Bekijk de vacature
+Senior Oracle developer
+Justitiële informatiedienst (Justid)
+Almelo & thuis
+Hbo
+32 - 36 uur
+Schaal 11
+€4.132 - €6.275 (bruto)
+Bekijk de vacature
+Teammanager Juridische zaken
+Justitiële informatiedienst (Justid)
+Almelo & Den Haag & thuis
+Wo
+32 - 36 uur
+Schaal 12
+€4.818 - €7.094 (bruto)
 Bekijk de vacature
 Scroll naar de top van de pagina
