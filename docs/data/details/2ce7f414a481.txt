@@ -1,0 +1,126 @@
+Alle foto’s bekijken
+NS
+Transport & Logistiek
+21.000 werknemers
+Technical Information Security Officer (TISO)
+Baan
+•
+Utrecht, NL
+Geplaatst 23 dec. 2026
+Vacature delen
+Werkervaring
+3 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 4.488 - € 7.515 per maand
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Nederlands (Vloeiend)
+Deadline
+31 januari 2027
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Als Technical Information Security Officer (TISO) bij NS ben je de technische securitypartner voor IT. Je vertaalt cyberrisico’s en NS-beleid naar concrete technische maatregelen: je schrijft de security baselines voor jouw domein, voert design reviews uit en adviseert over nieuwe kwetsbaarheden. Daarbij verbind je beleid, architectuur, dreigingen, kwetsbaarheden en technische implementatie, en beoordeel je samen met teams of risico’s aantoonbaar worden beheerst.
+Utrecht
+32 - 36 uur
+Daarom wil je als Technical Information Security Officer bij NS werken
+Jij legt de lat: de security baselines die jij schrijft worden de norm voor ontwerp, bouw en beheer binnen onze complexe IT-omgeving. Met jouw communicatievaardigheden en parate diepgaande technische kennis van complexe IT-landschappen zit dit wel snor.
+Jij bent de technische sparringpartner van Product Owners en architecten. Op basis van risk-assessment bepaal je welke cybersecurity maatregelen het meeste impact hebben, en jouw advies weegt mee in hun keuzes.
+Je werkt als consultant zelfstandig en afwisselend: vandaag een design review van een nieuwe cloudomgeving, morgen een impactanalyse van een net gepubliceerde kwetsbaarheid.
+Dit ga je doen als Technical Information Security Officer
+Het doel is dat (DevOps- en platform)teams in hoge mate zelfredzaam zijn en dat ze aantoonbaar kunnen maken dat Cyberrisico’s goed beheerst zijn. De teams zijn en blijven eigenaar van de implementatie. Jij bent eigenaar van de technische securitynorm en het securityadvies voor jouw domein, bijvoorbeeld Azure, AWS, Kubernetes of het datacenter. Concreet ben jij verantwoordelijk voor:
+Baselines: je schrijft en onderhoudt platform-agnostische security baselines die aansluiten op het NS-beleid, en vertaalt die samen met de platformteams naar platformspecifieke controls die waar mogelijk geautomatiseerd te toetsen zijn (bijvoorbeeld met Azure Policy).
+Design reviews en advies: je beoordeelt architecturen en ontwerpen van nieuwe en bestaande oplossingen, stelt waar nodig een threat model op en geeft een onderbouwd advies over de benodigde maatregelen. Ook beoordeel je aanvragen voor uitzonderingen op het beleid technisch en adviseer je over het restrisico.
+Advies op nieuwe kwetsbaarheden: binnen Enterprise Vulnerability Management (EVM) bepaal jij wat een nieuwe kwetsbaarheid betekent voor het NS-landschap. Je legt verbanden tussen vulnerability management, threat intelligence, pentestbevindingen en risicoacceptatie, stelt prioriteiten en adviseert de teams over de aanpak. Het oplossen ligt bij de teams; jij zorgt dat zij weten wat eerst moet en waarom.
+Veilige bouwblokken: je werkt met (security)architecten en software-ontwikkelaars aan generieke bouwblokken die NS-breed ingezet kunnen worden en standaard aan het cybersecurity-beleid voldoen.
+Kennis en zelfredzaamheid: je schrijft kennisartikelen en richtlijnen en coacht teams, zodat zij jouw baselines en adviezen zelf kunnen toepassen.
+Je geeft gevraagd en ongevraagd feedback aan NS Cyber Security (NSCS) over beleid dat niet aansluit bij de praktijk.
+Je kijkt naar applicaties en infrastructuur met de blik van een security consultant: je hoeft het niet zelf te bouwen, maar je begrijpt het technisch zo goed dat je een ontwerp of configuratie op waarde kunt schatten. Voor jouw domein kun je antwoord geven op de vragen: welke risico’s zijn het belangrijkst, welke controls zijn daarvoor noodzakelijk, hoe passen we die technisch toe en hoe maken we aantoonbaar dat het restrisico beheerst wordt.
+Hier ga je werken
+De afdeling Cybersecurity Operations (CSO) is verantwoordelijk voor cybersecurity binnen IT. Het Green Team is een expertiseteam dat de NS-dienstverlening en bedrijfsprocessen weerbaarder maakt tegen (cyber)dreigingen. Dit doen we door ervoor te zorgen dat platforms en applicaties vanaf het ontwerp veilig worden gebouwd: we schrijven baselines en standaarden, voeren design reviews en risicoanalyses uit, analyseren en prioriteren kwetsbaarheden en begeleiden het Secure Software Development programma.
+Verder ondersteunt CSO de business en IT bij het identificeren en beheersen van cyberrisico’s in de bedrijfsprocessen. Daarnaast dragen we actief bij aan beleidsvraagstukken in samenwerking met team NS Cyber Security (NSCS).
+Bij NS krijg je veel vrijheid. De mogelijkheden om je te ontwikkelen zijn groot. Als Technical Information Security Officer (TISO) ben je de technische securitypartner voor IT. Je bouwt nadrukkelijk aan de zelfredzaamheid van teams, zodat security structureel onderdeel wordt van ontwerp, ontwikkeling en beheer. Met jouw direct toepasbare, diepe technische security kennis en goede communicatieve vaardigheden zorg jij dat NS (DevOps- en platform)teams weten wat er van hen verwacht wordt bij het Cyberweerbaar maken van hun producten en diensten.
+Dit zijn de functie-eisen
+Een afgeronde WO / HBO-opleiding in het ICT-domein of een vergelijkbaar niveau van kennis en vaardigheden.
+Minimaal drie jaar ervaring in een technische securityrol, zoals security consultant of (technical) security officer.
+Stevige kennis van security en diepgaande technische kennis op een of meerdere platforms.
+Ervaring met het opstellen of toetsen van security baselines en hardeningstandaarden, bijvoorbeeld op basis van CIS Benchmarks.
+Ervaring met design reviews of security assessments, en met het vertalen daarvan naar een helder, risico
+Ervaring op het gebied van controls op basis van standaarden zoals ISO27001, NIS2, PCI DSS.
+Kennis van datacenteromgevingen (Windows, Unix/Linux) is een pre.
+Goede communicatievaardigheden: je legt een technisch advies even helder uit aan een engineer als aan een Product Owner, en je bent bereid de diepte in te gaan.
+Zelfstandig, praktisch, resultaat- en oplossingsgericht.
+Dit zijn de arbeidsvoorwaarden
+De mogelijkheden om je te ontwikkelen zijn groot. Voor deze functie onder meer:
+Een salaris van €4.488 tot €7.515 bruto per maand op basis van 36 uur.
+Een salaris tot max €7515,- bruto per maand (schaal 61) (o.b.v. 36 uur - inschaling is o.b.v. werkervaring).
+Een 36-urige werkweek. 36 uur is bij NS fulltime.
+144 uur wettelijk verlof (o.b.v. een fulltime dienstverband) + extra verlof afhankelijk van leeftijd (minimaal een week).
+Een fijne werk-privébalans met zo'n 5 weken vakantie per jaar.
+De mogelijkheid om 3 christelijke feestdagen om te ruilen voor 3 niet-christelijke feestdagen.
+3% eindejaarsuitkering en 8% vakantietoeslag.
+Een uitstekende pensioenregeling.
+Je treinreizen in de 2e klas zijn gratis; in de 1e klas reizen kan tegen een kleine eigen bijdrage.
+Je gezin reist gratis in de daluren.
+Korting op Europese treinreizen zodra je 1 jaar bij NS werkt.
+Professionele ontwikkelingsmogelijkheden.
+Een keuzeplan met o.a. fietsenplan, extra pensioenopbouw of extra vakantiedagen.
+Een achtergrondonderzoek, waaronder een VOG (Verklaring omtrent Gedrag), maakt onderdeel uit van de sollicitatieprocedure. Dit omvat ook het tekenen van een integriteitsverklaring en geheimhoudingsverklaring.
+De functie kan niet op interim basis worden vervuld.
+Volledige vacaturetekst bekijken
+Accepteer alle cookies om deze video af te spelen
+Open je cookievoorkeuren en kies ‘Alle cookies’.
+Cookievoorkeuren openen
+NS
+Connecten
+Bij NS zetten we vol in op duurzaamheid, innovatie én jong talent. Want een treinreis lijkt misschien simpel. Maar achter die reis zit een organisatie vol techniek, IT, data, commercie, operatie en nog veel meer. Frisse blikken zijn nodig om in te spelen op de vraagstukken van morgen. Daarom investeren we vanaf dag één in jouw ontwikkeling.
+Transport & Logistiek
+Utrecht
+Actief in 1 land
+21.000 medewerkers
+50% mannen - 50% vrouwen
+Gemiddeld 41 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Technical Information Security Officer (TISO)
+Twentse Kracht
+Enschede, NL
+Technical Information Security Officer
+ANWB
+Den Haag, NL
+Information security officer
+Gemeente Purmerend
+Purmerend, NL
+Information Security Officer
+Futureproof Group
+Utrecht, NL
+Information Security Officer
+Onexillium
+Utrecht, NL
+Information Security Officer
+Vrije Universiteit Amsterdam
+Amsterdam, NL
+Information Security Officer
+VDL Groep
+Eindhoven, NL
+Information Security Officer
+PGGM
+Den Haag, NL
+Information Security Officer
+Nmbrs
+Amsterdam, NL
+Information Security Officer
+Essent
+'s-Hertogenbosch, NL
+Information Security Officer
+CGI
+Rotterdam, NL
+Information Security Officer 3
+Enexis Groep B.V.
+'s-Hertogenbosch, NL
