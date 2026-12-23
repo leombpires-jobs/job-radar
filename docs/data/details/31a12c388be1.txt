@@ -1,0 +1,99 @@
+Alle foto’s bekijken
+APG
+Financieel & Banken
+4.000 werknemers
+Python Developer, Infrastructure Investments (Private Markets)
+Baan
+•
+Amsterdam, NL
+Geplaatst 22 dec. 2026
+Vacature delen
+Werkervaring
+5 tot 7 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO master
+Taalvereiste
+Engels (Vloeiend)
+Deadline
+13 januari 2027
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+APG Asset Management Amsterdam is looking for an experienced developer to help build and run the analytics platform behind our EUR 34bn global infrastructure portfolio. You will write production Python, set the engineering standard for a small team, and help us turn working MVPs into a robust platform that the investment team relies on every day.
+Amsterdam
+40-40 uur
+5-8 jaar werkervaring
+Master / WO
+The role
+You join the Research & Analytics team of APG's Infrastructure business and report to the Research & Analytics Infrastructure Lead. The team builds the platform that portfolio managers and researchers use to analyze and monitor private infrastructure investments. The platform combines financial, climate-risk, reputational-risk and ESG data, and includes APIs, calculation services, dashboards and LLM-based assistants.
+We're looking for an experienced software engineer who cares about code quality and wants to own a platform end to end. You'll work in a front-office investment environment, collaborating directly with portfolio managers and researchers to understand their needs and turn business problems into reliable technical solutions. This requires both strong engineering skills and the ability to navigate different perspectives, evolving requirements and shifting priorities.
+You don't need a finance background; we'll help you learn the domain. What we do expect is someone who brings engineering experience the team can learn from, communicates comfortably with non-technical colleagues and knows how to balance sound engineering practices with the practical needs of the investment team.
+Why join us?
+Ownership: you shape the platform's architecture and standards, not just tickets.
+A small team in a large business: the flexibility of a small R&A team, inside a global infrastructure business of around 70 people, where your work directly supports investment decisions on a EUR 34bn portfolio.
+Real LLM engineering: AI tools that are in use by the investment team, not proofs of concept.
+Unusual data: private datasets on assets ranging from EV charging and transport to renewable energy.
+What you would do
+Design, build and own the data pipelines, APIs and services behind the platform, from data ingestion to the tools portfolio managers use.
+Raise the engineering bar of the team through code review, mentoring, and the way we build, test and ship.
+Lead our migration to Databricks, and shape how we structure, deploy and monitor our services.
+Build tools that use LLMs as an engine: agents, retrieval and tool integrations, engineered to the same standard as the rest of the platform.
+Turn research prototypes into products the team can rely on and maintain.
+Mentor colleagues, and work with portfolio managers and researchers across the EU, US and Asia to understand what they need.
+What you bring
+Must have:
+A Master's degree in computer science or a quantitative field, or equivalent experience.
+5-7 years of experience building and maintaining production software, mostly in Python, including systems that other people depend on.
+A track record of writing code that other engineers can pick up, change and trust long after you wrote it. Comfortable working in a dynamic, business-facing environment, navigating ambiguity, adapting to changing priorities and balancing engineering quality with practical business needs.
+Experience with Git workflows, code review and CI/CD.
+Experience taking systems from a first version to production, and keeping them running there.
+You can walk others through your code and explain your decisions, and you welcome being challenged on them.
+You write things down clearly, and you explain technical trade-offs in plain language to people who are not engineers.
+Fluent English, written and spoken.
+Nice to have:
+Experience with financial or private-markets data.
+Databricks or Spark, and Azure DevOps.
+Experience building applications on LLMs (agent frameworks, retrieval, tool calling).
+FastAPI or another web-service framework.
+What we offer you
+We will offer you, depending on relevant knowledge and experience, a competitive salary and great employment conditions aimed at flexibility, such as:
+A guaranteed end of year bonus of 8.33%
+Attention to your vitality and personal development
+Possibility to work from home 2-3 days per week
+And obviously a well-managed pension
+Where you will work
+This position does fall within the scope of the APG CLA. The APG CLA will apply to the employment agreement.
+A pre-employment screening is part of the procedure. The procedure includes a technical case study and a code walkthrough.
+Volledige vacaturetekst bekijken
+Accepteer alle cookies om deze video af te spelen
+Open je cookievoorkeuren en kies ‘Alle cookies’.
+Cookievoorkeuren openen
+APG
+Connecten
+Nr.1 Meest aantrekkelijke werkgever financiële sector (Randstad onderzoek)
+Wij beheren voor onze pensioenfondsen een vermogen van ruim 500 miljard euro. Dat doen we wereldwijd. Als pensioenuitvoerder voor bijna 5 miljoen mensen, hebben we niet alleen oog voor financieel rendement maar ook voor onze bijdrage aan de samenleving. Want wat heb je straks aan een goed pensioen als de wereld om je heen onleefbaar is geworden? Bij APG draag je bij aan het inkomen van huidige én toekomstige generaties.
+Financieel & Banken
+Amsterdam
+Actief in 5 landen
+4.000 medewerkers
+60% mannen - 40% vrouwen
+Gemiddeld 45 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Python Developer
+Sogeti
+Utrecht, NL
+Python Developer
+Portbase
+Rotterdam, NL
+Senior Python developer
+HAL24K
+Amsterdam, NL
+Business Development Manager, Private Markets Investment Solutions
+Van Lanschot Kempen
+Amsterdam, NL

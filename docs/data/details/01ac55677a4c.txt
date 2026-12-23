@@ -1,0 +1,119 @@
+Naar overzicht
+Medior/Senior Test Automation Engineer (Java)
+Dienst Uitvoering Onderwijs (DUO)
+Den Haag
+- route
+Hbo bachelor
+32 - 36 uur
+Schaal 10, Schaal 11 / €3.496 - €6.275 (bruto)
+ICT
+Solliciteren
+Bewaar vacature: Medior/Senior Test Automation Engineer (Java)
+Print
+Kenmerk: 85592, Plaatsingsdatum: 22 december 2026
+Solliciteer voor 11 januari 2027
+Medior/Senior Test Automation Engineer (Java)
+Dienst Uitvoering Onderwijs (DUO)
+Bewaar vacature: Medior/Senior Test Automation Engineer (Java)
+Solliciteren
+voor 11 januari 2027
+Op deze pagina:
+Dit ga je doen
+Dit krijg je
+Dit bieden we nog meer
+Dit vragen wij
+Hier kom je te werken
+Bijzonderheden
+Over de functiegroep
+Stel gerust je vraag
+Dit ga je doen
+Elke dag gebruiken studenten en onderwijsinstellingen de systemen van Dienst Uitvoering Onderwijs (DUO). Achter die systemen draaien batchverwerkingen, API's en integraties die gewoon moeten werken. Fouten wil je dan niet pas aan het eind van de keten vinden, maar zo vroeg mogelijk. Als Test Automation Engineer help je om testen naar voren te halen in de ontwikkelcyclus, te beginnen bij testcode die toe is aan een flinke opknapbeurt.
+Jouw rol
+Bij DUO wil je fouten vinden voordat ze een release halen, en dat lukt alleen als testen geen losse fase aan het eind is. Daarom draaien tests hier mee in de ontwikkel- en releasepipeline op GitLab en Jenkins. Als Test Automation Engineer zorg je er samen met je collega’s in een multidisciplinair team voor dat die Shift Left-aanpak in de praktijk ook echt werkt.
+Veel van je tijd gaat naar de batchverwerking. In de FAT-testomgeving breid je de batchfunctionaliteit uit en automatiseer je die, zodat batchruns en de bijbehorende gegevensstromen automatisch worden uitgevoerd en gevalideerd. Daarnaast kijk je kritisch naar de testapplicaties en testcode die er al liggen. Soms is refactoren genoeg, soms is herschrijven de betere keuze. Uiteindelijk wil je een testframework dat betrouwbaar en reproduceerbaar is, en waar collega's makkelijk mee verder kunnen.
+Ook bij API's en integraties is vooruitkijken het uitgangspunt. Je zoekt uit welke endpoints en API-calls er zijn, welke afhankelijkheden meespelen en welke testdata je nodig hebt. Met dat overzicht zet je contracttests op en richt je automatische validatie van API-calls in, zodat een wijziging in het ene systeem niet ongemerkt iets breekt in een ander systeem. Met performance- en loadtests, waarbij je API-calls parallel uitvoert, zie je bovendien op tijd waar de prestaties tekortschieten.
+Verder breng je in kaart hoe goed de regressietests de systemen eigenlijk afdekken. Waar scenario's ontbreken, vul je ze aan, en nieuwe scenario's ontwerp je op basis van functionele analyses en beslisbomen. Met functionele tests controleer je tot slot of alles doet wat het moet doen. Zo ontstaat stap voor stap een testlandschap waarin batchverwerkingen, API-calls, integraties en functionele scenario's automatisch en zo vroeg mogelijk worden getest.
+Daarbij is er ruimte om je verder te ontwikkelen in testautomatisering, functioneel testen, Shift Left en complexe IT-systemen. Met je teamgenoten kun je sparren, en je hebt de mogelijkheid om hybride te werken.
+Binnen ons team is ruimte voor zowel een medior als een senior Test Automation Engineer. Als medior (schaal 10) werk je zelfstandig aan testautomatisering en krijg je volop ruimte om je vakinhoudelijk verder te ontwikkelen. Als senior (schaal 11) neem je ook het voortouw bij complexe testvraagstukken, geef je richting aan de verdere ontwikkeling van onze testautomatisering en help je collega’s hun expertise te vergroten. Jouw kennis en ervaring bepalen op welk niveau je instroomt en welke verantwoordelijkheden je krijgt.
+Dit krijg je
+Schaal 10, Schaal 11
+€3.496 - €6.275 (bruto)
+Arbeidsovereenkomst voor onbepaalde tijd
+32 - 36 uur
+Het salaris is gebaseerd op een werkweek van 36 uur.
+Dit bieden we nog meer
+Wij vinden het belangrijk dat je jouw werk goed met jouw privéleven kunt combineren. Diverse verlofregelingen, zoals ouderschapsverlof, en flexibele werktijden dragen bij aan een goede balans. Daarnaast bieden we je ook andere aantrekkelijke arbeidsvoorwaarden, zoals:
+een Individueel Keuzebudget (IKB) van 16,5% van je bruto jaarsalaris, voor bijvoorbeeld de aflossing van je studieschuld, een (elektrische) fiets inclusief accessoires, verduurzaming van je woning, extra verlof of andere fiscaalvriendelijke doelen
+omruilen van belangrijke feestdagen zonder dat je daar een vrije dag voor hoeft op te nemen
+volledige vergoeding van je ov-reiskosten. Reis je met de auto? Dan geldt een kilometervergoeding
+een pensioenregeling bij ABP
+studiemogelijkheden voor je ontwikkeling
+de mogelijkheid om te sporten via bedrijfsfitness
+Dit vragen wij
+Als testautomatiseerder heb je al geautomatiseerde tests gebouwd en onderhouden. Je wordt blij van testcode die na jouw werk betrouwbaarder en beter te onderhouden is dan ervoor. De software en documentatie zijn Nederlandstalig, dus je spreekt en schrijft goed Nederlands.
+Als Test Automation Engineer breng je verder mee:
+• Aantoonbare ervaring met testautomatisering, waaronder het verbeteren of herschrijven van testframeworks
+• Goede programmeerkennis van Java en ervaring met softwareontwikkeling
+• Ervaring met functioneel testontwerp en met API-, integratie- en regressietests
+• Kennis van contracttests en performance- of loadtests, of de vaardigheid om die zelfstandig op te zetten
+• Ervaring met testdata, databases en het analyseren van gegevensstromen
+• Beheersing van de Nederlandse taal in woord en geschrift
+• Solliciteer je op seniorniveau? Dan heb je daarnaast ervaring met het richting geven aan testautomatisering, het zelfstandig oplossen van complexe testvraagstukken en het vakinhoudelijk begeleiden van collega’s.
+Ervaring met TypeScript is mooi meegenomen.
+Hier kom je te werken
+Meer over OI TM02
+Binnen DUO ICT werken we elke dag aan betrouwbare en toekomstbestendige dienstverlening voor het onderwijs. We ontwikkelen en beheren systemen die aansluiten op de behoeften van onze collega’s binnen DUO en uiteindelijk bijdragen aan goed onderwijs in Nederland. Daarbij staan klantgericht werken en maatschappelijke waarde centraal.
+Je gaat aan de slag bij de afdeling ICT Onderwijsinstellingen (OI). Deze afdeling speelt een belangrijke rol in het waarborgen van de continuïteit van de bekostiging van onderwijsinstellingen. Dat is essentieel voor het functioneren van het onderwijsveld. Daarom investeren we continu in het onderhoud en de vernieuwing van onze systemen, zodat we ook in de toekomst het onderwijs betrouwbaar en efficiënt kunnen blijven bekostigen.
+ICT OI bestaat uit ongeveer 115 professionals die samen werken aan slimme, stabiele en duurzame oplossingen.
+Over Dienst Uitvoering Onderwijs (DUO)
+Bij de Dienst Uitvoering Onderwijs (DUO) werk jij aan momenten die ertoe doen. Denk aan het starten met een studie, slagen voor een examen of het behalen van een diploma dat telt. Grote kans dat je ons al kent van één van die stappen.
+Samen met duizenden collega’s zorgen we ervoor dat studenten, onderwijsinstellingen en inburgeraars op ons kunnen rekenen. We regelen studiefinanciering, organiseren examens en erkennen diploma’s. Ook helpen we onderwijsinstellingen bij het uitwisselen van gegevens, het werken met onze systemen en het regelen van de financiering van onderwijs.
+In ons werk denken we steeds vanuit de mensen die onze diensten gebruiken. We zorgen voor duidelijke informatie en betrouwbare dienstverlening, zodat mensen verder kunnen met hun studie, werk of toekomst.
+We werken voor mensen in heel Nederland. Daarom vinden we het belangrijk dat verschillende achtergronden en perspectieven samenkomen in onze organisatie. Zo begrijpen we beter wat mensen nodig hebben en kunnen we onze dienstverlening blijven verbeteren. Daarom staan alle vacatures ook open voor mensen uit het doelgroepregister van de Banenafspraak. Meer weten? Kijk hier voor meer informatie.
+Bijzonderheden
+• We vinden gelijke kansen belangrijk. Daarom vragen we geen motivatiebrief. Alle kandidaten beantwoorden dezelfde vragen in het sollicitatieformulier. Zo beoordelen we iedereen op een eerlijke en vergelijkbare manier, op basis van CV en antwoorden.
+• Bij de Rijksoverheid beschrijft het Kwaliteitsraamwerk Informatievoorziening (KWIV) eenduidige kwaliteitsprofielen voor alle IV-professionals. KWIV bestaat uit een aantal kwaliteiten (KWIV)-profielen, waarbij per KWIV-profiel specifieke competenties, kennis en trainingen zijn geformuleerd. Elke IV-functie is te koppelen aan één (best passend) KWIV-profiel, dat beschrijft wat de IV-professional zou moeten kunnen en kennen. Het KWIV profiel van deze functie is Testmanagement. De inhoud van de functie wijkt niet af van wat er in de vacaturetekst is opgenomen.
+• We ontvangen graag je reactie uiterlijk op t/m 10 januari 2027.
+• Controleer regelmatig je ongewenste/spam e-mailmap. Het kan voorkomen dat mailwisseling vanuit DUO in deze map(pen) terechtkomt.
+• Ben je een intermediair? Wij werven zelf of met onze vaste partners via het Rijksinkoopstelsel. Acquisitie is niet gewenst.
+Over de functiegroep Senior Medewerker Iv
+Door het Functiegebouw Rijk worden medewerkers en leidinggevenden geholpen bij het maken van resultaat- en ontwikkelafspraken in functioneringsgesprekken en krijgt men inzicht in de loopbaanmogelijkheden binnen de Rijksoverheid.
+Meer informatie op Functiegebouw Rijksoverheid
+Stel gerust je vraag
+Meer informatie over deze vacature
+Sharishma Gunputsing
+sharishma.gunputsing@duo.nl
+06 27499036
+Meer informatie over de sollicitatieprocedure
+Eeske van de Vendel
+eeske.vandevendel@duo.nl
+06 11834114
+Solliciteren
+Dienst Uitvoering Onderwijs (DUO) nodigt je uit op hun site te solliciteren. Via onderstaande knop verlaat je deze site en ga je direct naar het sollicitatieformulier. Het Rijk hecht waarde aan een diverse en inclusieve organisatie. Werken in divers samengestelde teams maakt ons effectiever, innovatiever en het werk leuker. Eenieder wordt daarom uitgenodigd te solliciteren.
+Solliciteren op externe site
+Relevante vacatures
+Front End ontwikkelaar
+Dienst Uitvoering Onderwijs (DUO)
+Den Haag
+Hbo
+32 - 36 uur
+Schaal 11
+€4.132 - €6.275 (bruto)
+Bekijk de vacature
+Test Automation Engineer
+Dienst Uitvoering Onderwijs (DUO)
+Groningen
+Hbo
+32 - 36 uur
+Schaal 10
+€3.496 - €5.535 (bruto)
+Bekijk de vacature
+Senior Tester (Data en DWH)
+Dienst Uitvoering Onderwijs (DUO)
+Groningen
+Hbo
+32 - 36 uur
+Schaal 11
+€4.132 - €6.275 (bruto)
+Bekijk de vacature
+Scroll naar de top van de pagina

@@ -1,0 +1,61 @@
+We zijn op zoek naar een senior fullstack java-developer die het leuk vindt om te werken binnen een hecht scrumteam. Je zorgt voor een goede en intensieve afstemming met de andere ontwikkelaars en staat in nauw contact met de andere teamleden, productowner, procesontwerper, architect en gebruikers. Je bouwt aan nieuwe functionaliteit, lost incidenten en problemen met de bestaande functionaliteit op en denkt mee en adviseert over ontwerp en architectuur van de applicatie. Je ondersteunt de testers waar nodig met het uitvoeren van tests en het onderhouden en uitbreiden van de testware.
+In sprints van 2 weken werken we nauw samen met de productowner aan nieuwe functionaliteit die we vervolgens naar productie brengen.
+Integratie Business Services (IBS) heeft als missie het voortbrengen en leveren van herkenbare IT-oplossingen voor de business van de Belastingdienst. Hierbij worden generieke en specifieke voorzieningen geïntegreerd tot compleet werkende IT-oplossingen. De afdeling IBS Vennootschapsbelasting en Dividendbelasting (VPB en DIV) zorgt voor architectuur, ontwikkeling, bouw, test, integratie, (gebruikers)documentatie en inzet van applicaties binnen de keten Vennootschapsbelasting (VpB) en Dividendbelasting. Wij zijn op zoek naar een ervaren, enthousiaste fullstack developer die aan de slag gaat met wetgeving in een scrumteam dat voorspelbaar, kwalitatief goede IT oplossingenmoet opleveren voor de VPB. Samen met de andere scrumteams zal een geintegreerde oplossing voor de gebruikers gerealiseerd moeten worden, zodat wetgeving tijdig kan worden uitgevoerd/ondersteund met IT oplossingen.
+Functie-eisen
+Harde Eisen:
+Programmeren-Java, Angular, DevOps, CI/CD pipelines
+DevOps/Programmeren -Openshift certificering (of te behalen op kosten van de leverancier)
+Professional Developer Scrum -Safe for teams of Leading Safe gecertificeerd (of te behalen op kosten van de leverancier)
+HBO werk en denk niveau
+DevOps, Containerisatie en CI/CD inrichting -5jr
+Ontwikelen in Angular en Java -5jr
+Wensen:
+Ervaring met een aantal testing frameworks en methodieken als Test Driven Development(TDD) , Bahavior Driven Development(BDD), Playwright, Cucumber, Rest Assured. Wiremock, etc.
+Ervaring met een aantal container technologiën als Kubernetes, Docker, Bash scripting, YAML, Podman, Kustomize, Tkn, ArgoCD, Helm, etc.
+Ervaring met 1 of meerdere cloud technologiën: Amazon Web Services(AWS), Microsoft Azure, Google Cloud Platform(GCP) etc.
+Ervaring met 1 of meerdere CI/CD pipeline tools: Jenkins., Azure DevOps, Bamboo, Tekton, etc.
+Je vindt 'learning on the job' geen issue om nieuwe technologie te leren.
+Deze opdracht staat ook open voor doorleen (leveranciers). ZZP is niet toegestaan. Ben je zzp’er en sta je open voor een projectcontract? We gaan graag met je in gesprek!
+Competenties
+Jij hebt een helicopterview, maar ook aandacht voor details. Als een agile-minded professional ben je een echte teamspeler. Je wil in elke sprint met het team een goed resultaat neerzetten. En je streeft continu naar verbetering. Je bent proactief, samenwerkingsgericht, flexibel, analytisch, communicatief vaardig en gericht op kennisdeling/ -overdracht/-borging. We zoeken een ‘T-shaped professional’ waarvan wordt verwacht dat jij ook de andere disciplines binnen het team kan en wil assisteren waar nodig.
+In het bezit van OCA/OCP Java-certificaten.
+Kennis er ervaring met de volgende technologieën en frameworks: Sonarcube, Jenkins, Quarkus, Tekton, Git, Bitbucket, Jira en Confluence
+Je hebt ervaring met DevOps werken en zet Ci/CD optimaal in om zoveel mogelijk geautomatiseerd, getest, zeer efficient, etc. de opgeleverde functionaliteit te releasen en naar productie te brengen
+Arbeidsvoorwaarden
+Deze opdracht staat open voor doorleenkandidaten. Wil je een kandidaat aanbieden? Neem contact op om toegang te krijgen tot ons leveranciersportaal.
+ZZP:
+ZZP is niet mogelijk voor deze uitvraag.
+Detachering:
+Via Randstad digital kun je aan de slag op detacheringsbasis bij het Ministerie van Financiën. Hier krijg je mooie voorwaarden als:
+Een uitstekend salaris;
+Een contract voor de duur van de opdracht, waarbij we graag toewerken naar een onbepaalde tijdscontract;
+Een dertiende maandsalaris of vergelijkbare bonusregeling;
+8% vakantiegeld;
+25 vakantiedagen per jaar o.b.v. 40 uur;
+Een aantrekkelijke Pensioen Plus regeling
+Bedrijfsinformatie
+Het programma Duurzaam in beheer heeft tot doel om de informatiehuishouding van de Belastingdienst op orde te brengen, door: bestaande (incl. fysieke) overheidsinformatie binnen kantoorautomatisering (zoals netwerkschijven, Connect People, Webex en iBabs duurzaam toegankelijk onder beheer te brengen. Voorwaardelijke IV-voorzieningen en middelen voor het bereiken van de voorgaande doelen invullen, zoals: een voorziening voor het toegankelijk maken, analyseren en verrijken van bestaande overheidsinformatie. Een voorziening voor het migreren van bestaande overheidsinformatie naar daarvoor bestemde informatiesystemen (GDA/Digidoc). Een risicogerichte aanpak voor het vernietigen van overheidsinformatie, die voldoende zekerheid biedt om de weerstand en uitstelgedrag weg te nemen. Voorzieningen beschikbaar te stellen en optimaal te configureren voor ondersteuning van de voorgaande doelen (bijv. indexering, inhoudelijke analyse, metadata verrijking, migratieservice). De Belastingdienst draagt bij aan een financieel gezond Nederland. Dat doen we door eerlijk en zorgvuldig belasting te heffen en te innen. Met deze missie zorgen we ervoor dat er in Nederland geld is voor onder meer zorg, onderwijs en openbaar vervoer. Onze visie helpt ons om onze taken uit te voeren in een steeds veranderende samenleving. De IV- organisatie van de Belastingdienst is verantwoordelijk voor en verzorgt de ICT- voorzieningen. Dit gebeurt deels door gebruik te maken van de expertise die intern aanwezig is, maar ook door het aantrekken van (kant-en-klaar) oplossingen en expertise uit de markt.
+Uiteraard staat deze vacature open voor iedereen die zich hierin herkent.
+solliciteer via Randstad Professional
+contact
+Pippa Goudsmit
+pippa.goudsmit@randstaddigital.nl
++31623772761
+Het sollicitatieproces
+Zo verloopt het solliciteren via Randstad Professional. Ontdek hoe we jou kunnen helpen om een baan te vinden.
+1 van 5
+Onze consultant Pippa Goudsmit bekijkt je profiel
+We kijken altijd verder met oog op jouw talent en ervaring
+2 van 5
+We geven je snel duidelijkheid
+Binnen 2 werkdagen weet je precies waar je staat en wat de vervolgstappen zijn
+3 van 5
+Persoonlijk advies
+Bij een match duiken we samen in jouw ambities, expertise en carrièremogelijkheden
+4 van 5
+Voorstellen bij topopdrachtgevers
+We stellen je voor bij de klant en begeleiden je naar de perfecte uitdaging
+5 van 5
+Een aanbod op maat
+Samen sluiten we de deal met een aantrekkelijk contract voor een interim-opdracht of vaste functie
+print verstuur via e-mail
