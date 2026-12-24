@@ -1,0 +1,122 @@
+Alle foto’s bekijken
+ANWB
+Vrije tijd, Reizen & Toerisme
+4.000 werknemers
+Senior SOC Analist
+Baan
+•
+Den Haag, NL
+Geplaatst 23 dec. 2026
+Vacature delen
+Werkervaring
+5 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 4.992 - € 8.083 per maand
+Opleidingsniveau
+HBO
+Taalvereiste
+Nederlands (Vloeiend)
+Deadline
+17 juni 2027
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Bij ANWB staat het vertrouwen van onze leden voorop. Als Senior SOC Analist speel jij een cruciale, zichtbare rol in het beschermen van de gegevens van miljoenen leden en medewerkers. Ben jij de verbindende factor tussen beleid en de dagelijkse praktijk die onze business helpt om veilig te innoveren en te opereren? Dan is dit jouw kans om impact te maken.
+Den Haag
+40 uur
+Tijdelijk dienstverband met uitzicht op vast
+Jouw rol
+Als SOC Analist draag je actief bij aan het beschermen van de digitale infrastructuur van ANWB. Je bent verantwoordelijk voor het tijdig signaleren, analyseren en opvolgen van beveiligingsincidenten en afwijkingen in de IT-omgeving. Vanuit jouw expertise zorg je voor continue monitoring, interpretatie van technische signalen en een snelle, gecontroleerde incidentrespons.
+Je levert een essentiële bijdrage aan het waarborgen van de beschikbaarheid, integriteit en vertrouwelijkheid van systemen en gegevens. Daarnaast werk je mee aan het versterken van de detectie- en responscapaciteit van de organisatie, het verbeteren van beveiligingsmaatregelen en het verhogen van het bewustzijn rondom cyberdreigingen. Daarmee ondersteun je de bredere doelstelling om de digitale weerbaarheid van ANWB duurzaam te versterken.
+Jouw belangrijkste verantwoordelijkheden:
+Detectie: Tijdige detectie van security-incidenten op basis van monitoring en alerting.
+Incident Response: Effectieve afhandeling van incidenten binnen gestelde responstijden en volledige, correcte registratie in ticketingsystemen.
+Escalatie: Beoordelen van impactclassificatie en indien nodig escaleren naar de volgende lijn of het CERT.
+Engineering: Reduceren van false positives door het tunen van SIEM-/EDR-regels en het periodiek reviewen van use cases, detectieregels en dashboards.
+Beschikbaarheid: Zorgen voor de beschikbaarheid en actualiteit van monitoring- en loggingvoorzieningen.
+Verbetering: Implementeren van verbetermaatregelen naar aanleiding van Post-Incident Reviews (PIRs).
+Intelligence: Input leveren voor SOC-rapportages door middel van threat intelligence en operationele services.
+Oefenen & Awareness: Deelname aan oefeningen of simulaties en bijdragen aan security awareness binnen de organisatie.
+Ons aanbod
+Bruto maandsalaris tussen €4.992,- en €8.083,- (o.b.v. 38 uur)
+Een eindejaarsuitkering (5,58%) en vakantiegeld (8%);
+Volop trainings-, opleidings- en ontwikkelingsmogelijkheden bij de ANWB Academie;
+Fit-budget van €750 per jaar voor persoonlijke ontwikkeling, vitaliteit en duurzame inzetbaarheid;
+Goede pensioenopbouw waarin ook je nabestaanden en arbeidsongeschiktheid volledig zijn meeverzekerd;
+Hybride werken (max. 50% thuis werken) én thuiswerkvergoeding van €2,45,- per dag;
+38 vrije dagen (25 vakantiedagen + 13 ADV) bij een 40-urige werkweek;
+Internetvergoeding van €35 per maand;
+Reiskostenvergoeding (Fiets of wandelend €0,23 per km, auto €0,20 per km tot 40 km woon-werk, OV 100%);
+Extra voordelen zoals ANWB-lidmaatschap, aanvullende (zorg)verzekeringen én korting op ANWB producten.
+Goed om te weten
+In 2027 verhuist ons hoofdkantoor in Den Haag naar de Juliana van Stolberglaan
+Midden in het Central Innovation District: tussen Den Haag Centraal en Laan van NOI. Deze verhuizing geldt alleen voor het hoofdkantoor in Den Haag; onze andere vestigingen, waaronder Harderwijk, Assen en Hoogeveen, blijven op hun huidige locatie.
+Ons team
+Je werkt in het Security Operations Center (SOC) van het CoE Information Security team. Vanuit deze functie bescherm je ANWB tegen een breed scala aan dreigingen zoals ransomware, phishing, DDoS-aanvallen en datalekken. Je monitort systemen, netwerken, applicaties en cloudomgevingen op afwijkend gedrag en vertaalt technische signalen naar operationele actie of beleidsmatige aanbevelingen.
+Je werkt hierbij met geavanceerde technologieën zoals SIEM-platforms, intrusion detection/prevention systems (IDS/IPS), threat intelligence feeds, endpoint detection & response (EDR) tools en forensische analyse-instrumenten. Je zorgt voor accurate registratie, classificatie en opvolging van security-incidenten en werkt nauw samen met onder andere IT-beheer, netwerkteams, compliance, risk, leveranciers en externe securitypartners.
+De functie vraagt om een hoog verantwoordelijkheidsgevoel, snel kunnen handelen onder druk en een goed ontwikkeld analytisch vermogen. Je beweegt je in een domein waar proactiviteit, professionaliteit en samenwerking essentieel zijn.
+Als achtergrond neem jij mee
+Wij zoeken een ervaren Senior SOC Analist met ervaring in zowel IT-operations als adviserende rollen. Je bent in staat om zelfstandig opdrachten op te pakken binnen bestaande kaders, deelt graag je kennis met minder ervaren collega's en bent leergierig en ontwikkelgericht.
+Jouw achtergrond en skills:
+Opleiding: Minimaal hbo werk- en denkniveau, bij voorkeur in de richting van informatica, cybersecurity of securitymanagement.
+Ervaring: Minimaal 5 jaar relevante werkervaring. Je hebt ervaring met het coördineren van incidentrespons, analyseren van dreigingen en optimaliseren van detectieregels binnen een team of domein.
+Tech Stack: Kennis en ervaring met Microsoft Unified SOC (Microsoft Sentinel, Microsoft Defender, incident handling en KQL). Kennis van cloudomgevingen zoals AWS en Azure is een pré.
+Vakkennis: Kennis van moderne aanvalstechnieken en security frameworks zoals MITRE ATT&CK en MITRE D3FEND.
+Frameworks & Wetgeving: Kennis van informatiebeveiliging, dreigingsanalyse en relevante wet- en regelgeving zoals AVG, NIS2 en ISO 27001/27002.
+Tooling: Kennis van en ervaring met vulnerability management tooling en -processen en het opvolgen van kwetsbaarheden, gecombineerd met affiniteit met monitoring, logging en incidentdetectie.
+Vaardigheden & Coaching: Goede communicatieve vaardigheden en ervaring met het coachen van junior medewerkers in het team.
+Flexibiliteit & Locatie: Bereidheid tot het draaien van 24/7 stand-by diensten en woonachtig in Nederland.
+Taal: Uitstekende beheersing van de Nederlandse taal in woord en geschrift (This position requires an excellent control of the Dutch language in writing and speech, minimum B2).
+Volledige vacaturetekst bekijken
+ANWB
+Connecten
+Nederland zorgeloos en met plezier op weg helpen in een duurzame samenleving, daar staan we voor! Als trainee, starter of in je bijbaan maak je met jouw frisse blik blijvende impact op onze organisatie. Onze ambitie is groot: we willen het startpunt zijn voor alle Nederlanders om van huis en onderweg te gaan en de wereld te ontdekken! Maar dat kunnen we alleen bereiken door samen te groeien. Help je mee?
+Vrije tijd, Reizen & Toerisme
+Den Haag
+Actief in 1 land
+4.000 medewerkers
+50% mannen - 50% vrouwen
+Gemiddeld 42 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior SOC analist L3
+IVO Rechtspraak
+Utrecht, NL
+Senior SOC Analist
+SLTN Inter Access
+Hilversum, NL
+Senior SOC analist L3
+De Rechtspraak
+Utrecht, NL
+Senior SOC Analist
+Enexis Groep B.V.
+Weert, NL
+Senior SOC Analyst
+Capgemini
+Utrecht, NL
+Senior SOC Analyst
+Sogeti
+Utrecht, NL
+SOC-analist
+Fellowmind
+Zwolle, NL
+Senior SOC Specialist
+Deloitte
+Amsterdam, NL
+SOC Consultant
+KPN New Business
+Hilversum, NL
+SOC Consultant
+KPN
+Hilversum, NL
+SOC Lead
+ANWB
+Den Haag, NL
+Team Lead SOC
+Radboud Universiteit
+Nijmegen, NL

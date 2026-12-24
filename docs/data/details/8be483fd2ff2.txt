@@ -1,0 +1,149 @@
+Alle foto’s bekijken
+Portbase
+Transport & Logistiek
+120 werknemers
+Software Developer, Java/DevOps - Team Hinterland
+Baan
+•
+Rotterdam, NL
+Geplaatst 23 dec. 2026
+Vacature delen
+Werkervaring
+3 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+About Us
+Software Developer, Java/DevOps - Team Hinterland
+Hybrid
+Rotterdam, Netherlands
+Portbase is the digital engine and the tip of the spear of maritime supply chain logistics in the Netherlands.
+Every year, over 30,000 seagoing vessels and 100,000 inland vessels rely on our Port Community System (PCS). Behind the scenes, thousands of logistics parties — customs, terminals, shipping lines, and 6,000+ companies — interact seamlessly because of the systems we build.
+This is mission-critical, high-volume, high-impact technology that keeps goods moving efficiently, sustainably, and securely through one of the world’s busiest logistics hubs.
+If you want to work on systems where every minute counts and where your code directly shapes the future of European trade, Portbase is where you make that impact.
+What you’ll do in Team Hinterland
+Team Hinterland serves more than 1,500 customers across road transport, inland shipping, and rail. You’ll work closely with a Business Manager, Product Owner, Business Analyst, Tech Lead, and other talented Software Engineers to build and evolve the services that connect inland logistics with the port.
+As a Software Engineer with a DevOps mindset, you take ownership beyond writing code. You help ensure that the services you build remain reliable, scalable, observable, and maintainable in production. Together with your team, you continuously improve both functionality and technical performance.
+You will:
+Work on event-driven, cloud-native software that handles large volumes of real-time logistics data
+Help design and develop APIs that are critical to the national supply chain
+Take end-to-end ownership of your software, from design and development to deployment, monitoring, and continuous improvement
+Analyze and optimize application and database performance, including PostgreSQL queries and data access patterns
+Proactively identify performance bottlenecks, technical risks, and opportunities to improve system reliability and scalability
+Release improvements frequently and monitor the behavior of production systems
+Contribute to automated testing, observability, and operational improvements that prevent incidents before they impact customers
+Collaborate in refinement, pair programming, and continuous improvement
+Participate in collaborative problem-solving and user-centered design sessions, translating business challenges into practical technical solutions
+Contribute to systems that are essential for the reliability of European transport
+A Day in the Life
+Start your morning by reviewing system health, monitoring dashboards, and relevant alerts before aligning with your team on priorities
+Develop features in Java within our event-driven architecture
+Investigate and optimize PostgreSQL queries or application performance when needed
+Deploy and test your work in cloud environments (AWS)
+Collaborate with colleagues in refinement sessions and reviews
+Work with your team to investigate technical issues, understand root causes, and implement sustainable improvements
+Support Customer Service with technical insights when needed
+Release changes to production and monitor high-traffic behavior
+Contribute to improving automated tests, monitoring, and deployment processes
+Enjoy a daily team walk along the Maas or lunch in the city
+End the day knowing your work keeps the supply chain running smoothly
+Core Qualifications
+Bachelor’s or Master’s level of thinking and 3+ years of professional Java development experience
+A DevOps mindset: you take responsibility for the quality, reliability, and maintainability of your software throughout its lifecycle
+Experience working in a collaborative, user-centered environment, preferably using Design Thinking or similar problem-solving approaches
+Web development experience, with Angular knowledge or willingness to learn
+Interest in Maritime Logistics / Supply Chain (domain experience is a plus)
+Technical Skills
+Strong understanding of Domain-Driven Design (DDD) and modern open-source frameworks
+Experience with cloud-native application development
+Strong technical database knowledge, including PostgreSQL, indexing, and SQL query optimization
+Familiarity with TDD, unit testing, and CI/CD pipelines
+Knowledge of API design and testing practices
+Ability to analyze logs, metrics, and application behavior to troubleshoot production issues
+Understanding of software performance, scalability, and reliability principles
+Experience with high-traffic or mission-critical systems is an advantage
+In addition to the technical foundation above, we expect you to bring knowledge or experience in at least one of the following areas. Experience across multiple areas is a strong advantage, but we value complementary expertise within our engineering team rather than expecting everyone to master every discipline.
+Designing or contributing to event-driven architectures (EDA), including event sourcing, messaging, or asynchronous communication
+Hands-on experience with event-driven technologies such as Kafka, Axon Framework (AxonIQ), Akka, or Flux
+Practical experience with AWS infrastructure and Infrastructure as Code (IaC), particularly Terraform
+Designing, executing, or analyzing load tests, performance tests, and/or end-to-end tests
+Implementing observability in large-scale production environments using technologies such as Grafana, OpenTelemetry, Sentry, New Relic, CloudWatch, or OpenSearch
+Theoretical knowledge of algorithms, data structures, and computational complexity, with an understanding of their impact on software performance
+Ways of Working
+An Agile mindset: collaborative, flexible, and eager to learn
+A hands-on approach and a proactive attitude toward improving systems and processes
+A strong sense of ownership: you don't consider a feature finished simply because it has been deployed; you care about how it performs in production
+A proactive, analytical mindset: you investigate root causes, challenge assumptions, and focus on preventing recurring problems
+Comfortable working across development and operational responsibilities, collaborating with colleagues to improve the entire software lifecycle
+Able to communicate effectively in English, both verbally and in writing
+What we offer
+Hybrid working options from a state-of-the-art office next to Blaak Station and the Markthal
+Extensive growth and development opportunities (Portbase Academy, knowledge sessions, performance development)
+A culture centered around teamwork, innovation, and responsibility
+26 vacation days, with options to buy more, plus diversity hours
+Excellent secondary benefits, holiday allowance, and a 13th month
+The opportunity to make a visible impact in a logistics chain that powers European trade
+The opportunity to work on complex technical challenges involving high-volume data processing, distributed systems, and performance optimization
+Real ownership of production systems, with room to improve architecture, reliability, and engineering practices
+Make an impact where technology meets global logistics
+If you enjoy building software as much as making it reliable, scalable, and efficient, this is your opportunity to make a difference.
+If you’re ready to build high-volume, high-impact systems that keep the Dutch and European logistics chain moving, we’d love to hear from you.
+Please note that we are not considering freelancers or temporary candidates for this position.
+Volledige vacaturetekst bekijken
+Portbase
+Connecten
+Wil jij bijdragen om de Nederlandse havens de slimste van Europa te maken?
+Portbase maakt supply chains via Nederland sterker en slimmer. We verbinden marktspelers en kennen hun belangen. Samen verbeteren we de concurrentiepositie van de Nederlandse havens en maken deze de slimste van Europa.
+Transport & Logistiek
+Rotterdam
+Actief in 1 land
+120 medewerkers
+70% mannen - 30% vrouwen
+Gemiddeld 46 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Software Developer, Java - Team Hinterland
+Portbase
+Rotterdam, NL
+Senior Software Developer Java
+Conspect Consulting & ICT
+Almere, NL
+Java DevOps Engineer
+Belastingdienst
+Apeldoorn, NL
+Software Developer
+Boskalis
+Papendrecht, NL
+Software Developer
+Sogeti
+Utrecht, NL
+Software Developer
+CGI
+Rotterdam, NL
+Software Developer
+Coulisse
+Enter, NL
+Java Software Developer
+Capgemini
+Groningen, NL
+Ervaren Software Developer
+Avantage
+Rotterdam, NL
+Software Developer CE
+Fellowmind
+Zwolle, NL
+Junior Software Developer
+Mendix
+Rotterdam, NL
+.NET Software Developer
+ilionx
+Utrecht, NL

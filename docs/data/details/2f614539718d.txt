@@ -1,0 +1,111 @@
+Politie Nederland
+Overheid
+10.000 werknemers
+senior backend developer
+Baan
+•
+Utrecht, NL
+Geplaatst 23 dec. 2026
+Vacature delen
+Werkervaring
+5 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 4.601 - € 6.752 per maand
+Opleidingsniveau
+HBO
+Taalvereiste
+Nederlands (Vloeiend)
+Deadline
+17 januari 2027
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Wil jij als senior backend developer werken aan technologie die er écht toe doet? In deze rol bouw je mee aan Helios, een essentiële maatwerkapplicatie voor de politieorganisatie. Helios ondersteunt het verzamelen en analyseren van politiedata.
+Organisatieonderdeel: Politiedienstencentrum
+Vakgebied(en): ICT
+Wat ga je doen?
+De informatie uit Helios wordt breed ingezet om inzichten te creëren die helpen bij het maken van belangrijke beslissingen; van minister tot wijkagent. Hierdoor kan de politie effectiever werken aan de aanpak van criminaliteit. Helios speelt daarmee een belangrijke rol in het toekomstbestendig maken van de informatievoorziening van de politie.
+Met jouw werk lever je zowel een technische als een maatschappelijke bijdrage. Je helpt ervoor te zorgen dat de organisatie met de tijd mee kan bewegen en data steeds slimmer kan inzetten. Je gaat werken in een divers, jong en betrokken DevOps-team waarin kennis delen, samenwerken en elkaar helpen centraal staan. De combinatie van maatschappelijke relevantie, technische uitdaging en een sterk teamgevoel maakt dat veel externe developers in dit team ervoor hebben gekozen om in vaste dienst te komen.
+Jij wordt samen met je team verantwoordelijk voor de doorontwikkeling (dev) en het beheer (ops) van de applicatie Helios. Het team bestaat uit een product owner (PO), tester, informatieanalisten, frontenders en backend developers. Als DevOps-team zijn jullie gezamenlijk verantwoordelijk voor de applicatie, van ontwerp tot productie en beheer. Je werkt aan nieuwe functionaliteiten, verbetert bestaande componenten en zorgt ervoor dat Helios betrouwbaar, veilig, schaalbaar en toekomstbestendig blijft. Daarbij denk je actief mee over technische oplossingen en architectuurkeuzes.
+Concreet ga je onder andere:
+nieuwe backend-functionaliteiten ontwerpen en ontwikkelen;
+bestaande services verbeteren en refactoren;
+meedenken over architectuur en technische keuzes;
+zorgen dat het platform betrouwbaar, schaalbaar en onderhoudbaar blijft;
+samenwerken met analisten en frontenders om data toegankelijk te maken;
+bijdragen aan demo’s waarin jullie de voortgang van een release laten zien.
+Bij toerbeurt draai je een week mee in de piketregeling, waarbij je ook buiten kantoortijden bereikbaar bent. Mocht er een probleem optreden, dan zorg je samen met je collega’s dat de applicatie stabiel blijft en snel weer optimaal functioneert.
+Waar ga je werken?
+Het Productiehuis is een organisatieonderdeel binnen de Dienst IV van de politie waarin ongeveer 120 DevOps-teams werken volgens de Agile/Scrum-methodiek. Binnen het Productiehuis zijn zeven productielijnen ingericht. Jij gaat werken in de productielijn Business Intelligence, waar applicaties worden ontwikkeld die helpen om data om te zetten in bruikbare informatie.
+Helios is daarin een essentiële applicatie, het maakt het mogelijk om data uit verschillende bronnen te verzamelen, analyseren en beschikbaar te maken voor collega’s die dagelijks werken aan veiligheid en opsporing. De applicatie wordt ontwikkeld in nauwe samenwerking met gebruikers, waardoor nieuwe functionaliteiten goed aansluiten op de praktijk en snel waarde toevoegen. Daarnaast is er veel ruimte voor autonomie en bepaalt het team samen met de product owner binnen geldende kaders hoe je het werk organiseert en optimaliseert.
+Je werkt deels vanuit huis en minimaal 1 à 2 dagen per week op de moderne werklocatie Utrecht Papendorp. Dit is een goed bereikbare locatie.
+Wie ben jij?
+Je bent een backend ontwikkelaar met een frisse blik en ziet verandering als een uitdaging. Je hebt de drive om onze dienstverlening continu te verbeteren en denkt graag mee over hoe systemen slimmer, robuuster en toekomstbestendiger kunnen worden ingericht. Je hebt een ondernemende houding en een creatieve inslag. Je bent in staat om zelfstandig een complexe omgeving te doorgronden en te beheren, en wil met jouw werk echt iets bijdragen aan het politiewerk en aan de maatschappelijke opdracht van de organisatie.
+Daarnaast heb je ervaring met Agile, Scrum en DevOps werken. Je organiseert je werk gestructureerd, deelt graag kennis met collega’s en durft kritische vragen te stellen wanneer dat nodig is om tot de beste oplossing te komen. Verder heb je:
+hbo (bachelor) werk- en denkniveau*;
+minimaal 5 jaar recente werkervaring met het Django (rest) framework;
+minimaal 5 jaar recente werkervaring met Kubernetes, Docker;
+minimaal 5 jaar recente werkervaring met SQL (liefst PostgreSQL).
+ervaring met meerdere van de volgende onderwerpen: Elasticsearch, GraphQL, RabbitMQ / AMQP, Neo4J, Celery, Pytest, Linux, Python, Rest-Api, Unit testen en GIT.
+Wat wij bieden
+De standplaats is Utrecht. Er is ruimte voor 1 fte. Het betreft een functie voor minimaal 32 uur per week. Omdat goede mensen belangrijk zijn binnen de politie investeren we in jouw toekomst. We bieden uitgebreide ontwikkelingsmogelijkheden en een vaste aanstelling, waarbij een proeftijd van één jaar van toepassing is. Verder kun je het volgende van ons verwachten:
+een bruto maandsalaris van minimaal € 4.601,- en maximaal € 6.752,- (schaal 11 Bbp) op basis van een 36-urige werkweek;
+een Individueel Keuzebudget (IKB) dat uit twee delen bestaat:
+Een bruto deel van 17,86% van je salaris. Met dit budget kun je een deel van je arbeidsvoorwaarden zelf samenstellen. Denk bijvoorbeeld aan het uitbetalen van je budget, het kopen van vakantie-uren of ontwikkelactiviteiten zoals een opleiding.
+Een netto deel van € 539 per jaar. Dit budget kun je bijvoorbeeld gebruiken voor duurzaamheidsdoelen, vakbondscontributie, vitaliteit of het aflossen van je studieschuld bij DUO.
+een uitstekende pensioenopbouw bij ABP en betaald ouderschapsverlof.
+De formele functie binnen het functiegebouw van de politie is bedrijfsvoeringspecialist C, werkterrein ICT.
+Wat verder belangrijk is
+Een betrouwbaarheids- en omgevingsonderzoek maakt deel uit van de selectieprocedure.
+Goed politiewerk heeft verschillende inzichten nodig. Met welke unieke blik kom jij ons versterken?
+* Je hebt een diploma op hbo (bachelor) niveau of je bent daaraan gelijkgesteld via EVC. Of je hebt minimaal twee jaar werkervaring op het gevraagde niveau. Dit toon je aan met een erkende functieomschrijving of een formeel vastgestelde vacaturetekst of een ander formeel bewijsstuk. Het bewijsstuk heeft aantoonbaar betrekking op een functie die je daadwerkelijk hebt uitgevoerd en moet herleidbaar zijn tot jouw persoon. Denk aan een werkgeversverklaring waarin het werk- en denkniveau staat opgenomen of een uittreksel uit het HR-systeem waarop je functie en het dienstverband zichtbaar zijn.
+Volledige vacaturetekst bekijken
+Politie Nederland
+Connecten
+Binnen de politieorganisatie kun je op verschillende manieren bijdragen aan een veilige samenleving. Op straat of achter de schermen; elke collega draagt bij aan het politiewerk. Agenten mogen ingrijpen en verdachten hun vrijheid ontnemen als dat nodig is. Je houdt toezicht op straat en bent daar waar jouw hulp nodig is. Je kunt ook kiezen voor een functie in de bedrijfsvoering, bijvoorbeeld in de administratie, ICT of beleid. Of voor een functie bij de financiële of digitale recherche.
+Overheid
+Rotterdam
+10.000 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior Backend Developer
+ON THAT ASS
+Rosmalen, NL
+Senior Backend Developer
+VWE Automotive
+Heerhugowaard, NL
+Senior Backend Developer [C#]
+Wolfpack IT
+Eindhoven, NL
+Senior Backend developer
+Sanitairwinkel
+Rosmalen, NL
+Backend developer
+Belastingdienst
+Utrecht, NL
+Backend Developer
+DHL eCommerce
+Utrecht, NL
+Backend Developer
+Creative Clicks
+Amsterdam, NL
+Backend Developer (Django)
+DeWarmte
+Utrecht, NL
+Backend developer MetadataHub (m/v/x)
+NPO
+Hilversum, NL
+Backend Developer
+IGNE B.V.
+Utrecht, NL
+Backend Developer
+Planetpod
+De Bilt, NL
+Backend Developer
+Skopei - We simplify sharing
+Rijswijk, NL

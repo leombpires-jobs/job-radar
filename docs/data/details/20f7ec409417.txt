@@ -1,0 +1,113 @@
+Politie Nederland
+Overheid
+10.000 werknemers
+medior backend developer MEOS
+Baan
+•
+Utrecht, NL
+Geplaatst 23 dec. 2026
+Vacature delen
+Werkervaring
+3 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 3.809 - € 6.000 per maand
+Opleidingsniveau
+HBO
+Taalvereiste
+Nederlands (Vloeiend)
+Deadline
+18 januari 2027
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Als medior backend developer MEOS maak je code die verschil maakt op straat! Als backend ontwikkelaar bij de politie bouw je aan innovatieve oplossingen die direct bijdragen op straat. Dankzij jouw expertise in Java zijn agenten minder tijd kwijt aan administratie en hebben zij meer tijd voor wat écht telt: een veilig Nederland.
+Wat ga je doen?
+Je gaat aan de slag binnen het programma MEOS (Mobiel Effectiever op Straat). Zo’n 40.000 politieagenten gebruiken dagelijks onze MEOS-app om politiewerk direct op straat digitaal af te handelen. De app is slechts het topje van de ijsberg; daarachter schuilt een complex ecosysteem van backend-systemen, load-balancers, proxies en meer. En jij zorgt ervoor dat dit allemaal stabiel en veilig blijft draaien.
+De ontwikkelaar die wij zoeken zal samen met het team aan de slag gaan met alle (ontwikkel) werkzaamheden waar het team voor staat. Daarnaast neemt de ontwikkelaar verantwoordelijkheid voor de (code) kwaliteit en (geautomatiseerd) testen. Je onderneemt initiatieven op deze gebieden en bent in staat mensen op verschillende posities mee te nemen en te overtuigen van jouw ideeën.
+Jouw werkzaamheden op een rij:
+Het aanhaken bij activiteiten die de ontwikkelteams tijdens een sprint uitvoeren;
+Ontwikkelen en onderhouden van backend applicaties op het MEOS platform op basis van JEE in een Oracle PaaS omgeving;
+Ontwikkelen van de tools waarmee je werkt om zo efficiënt mogelijk te kunnen werken;
+Refinen van stories met het team;
+Pair programming en code reviews;
+Als Medior ontwikkelaar help je mee met het up to speed krijgen van junior ontwikkelaars in het team – je helpt elkaar;
+Met jouw ervaring ben je van verschillende markten thuis, dit betekent dat je soms ook testwerkzaamheden en/of applicatiebeheerwerkzaamheden oppakt.
+Waar ga je werken?
+Je komt te werken binnen het Productiehuis, onderdeel van de Dienst ICT van het Politiedienstencentrum. Met zo’n 1600 collega’s ondersteunen we de Politie op het gebied van applicatieontwikkeling en -beheer. Hier worden essentiële softwareoplossingen gebouwd en onderhouden – systemen waarop de politie elke dag vertrouwt, of het nu gaat om handhaving op straat of dreigingen als terrorisme en cybercriminaliteit.
+Binnen het Productiehuis werk je in de Productielijn Handhaving, specifiek in het System Team van MEOS. Dit team richt zich op de backend van de MEOS-applicatie en bestaat uit ongeveer 10 professionals: backend developers, testers, technisch applicatiebeheerders, een architect, een functioneel beheerder en een Scrum Master. We zijn een zelfstandig werkend team, met een open sfeer, een gezonde dosis humor en een gedeelde passie voor ons vak.
+Wie ben jij?
+Jij bent een IT-professional met hart voor techniek én voor de mensen die erop vertrouwen. Je bent analytisch, nieuwsgierig en werkt nauwkeurig. Je blijft rustig onder druk, weet prioriteiten te stellen en vindt het belangrijk om samen te werken. Je durft initiatief te nemen, vraagt tijdig om hulp en vindt het leuk om anderen te helpen of kennis te delen.
+Verder breng je mee:
+hbo bachelor werk- en denkniveau*, bij voorkeur in een ICT-richting;
+werkervaring op het gebied van samenwerken, eigenaarschap en professionele houding;
+meer dan 3 jaar werkervaring met Java;
+ervaring met backend en frontend softwareontwikkeling;
+ervaring met een Agile werkwijze, zoals Scrum en DevOps;
+bij voorkeur ervaring met applicaties in verschillende life cycle-stadia.
+Je krijgt te maken met o.a:
+Java Enterprise Edition;
+DevOps en Agile (Kanban, Jira, Confluence);
+Geautomatiseerd testen;
+OTAP-omgevingen en CI/CD tooling (Bitbucket, Jenkins, XL Deploy);
+Containerisatie en cloud (AMOS, OpenShift, ArgoCD, GitOps);
+Web-technologieën (html, css, type-/javascript, angular).
+Wat wij bieden
+De standplaats is Utrecht. Er is ruimte voor 1 fte. Het betreft een functie voor 36 uur per week. We werken hybride: je bent één à twee dagen per week op locatie in Utrecht aanwezig.
+Omdat goede mensen belangrijk zijn binnen de politie investeren we in jouw toekomst. We bieden uitgebreide ontwikkelingsmogelijkheden en een aanstelling in tijdelijke dienst voor een proeftijd van een jaar. Bij voldoende functioneren zetten we na een jaar de aanstelling om in een vaste aanstelling. Verder kun je van ons verwachten:
+een bruto maandsalaris van minimaal € 3.809,- en maximaal € 6.000,- (schaal 10 Bbp) op basis van een 36-urige werkweek;
+een Individueel Keuzebudget (IKB) dat uit twee delen bestaat: Een bruto deel van 19,01% van je salaris. Met dit budget kun je een deel van je arbeidsvoorwaarden zelf samenstellen. Denk bijvoorbeeld aan het uitbetalen van je budget, het kopen van extra vakantie-uren of ontwikkelactiviteiten zoals een opleiding. Een netto deel van € 538,61 per jaar. Dit budget kun je bijvoorbeeld gebruiken voor duurzaamheidsdoelen, vakbondscontributie, vitaliteit of het aflossen van je studieschuld bij DUO.
+een uitstekende pensioenopbouw bij ABP en betaald ouderschapsverlof.
+De formele functie binnen het functiegebouw van de politie is bedrijfsvoeringspecialist B.
+Wat verder belangrijk is
+Een veiligheidsonderzoek BO+ is onderdeel van de selectieprocedure.
+* Je hebt een diploma op hbo (bachelor)-niveau of je bent daaraan gelijkgesteld via EVC. Of je hebt minimaal twee jaar werkervaring op het gevraagde niveau. Dit toon je aan met een erkende functieomschrijving of een formeel vastgestelde vacaturetekst of een ander formeel bewijsstuk. Het bewijsstuk heeft aantoonbaar betrekking op een functie die je daadwerkelijk hebt uitgevoerd en moet herleidbaar zijn tot jouw persoon. Denk aan een werkgeversverklaring waarin het werk- en denkniveau staat opgenomen of een uittreksel uit het HR-systeem waarop je functie en het dienstverband zichtbaar zijn.
+Volledige vacaturetekst bekijken
+Politie Nederland
+Connecten
+Binnen de politieorganisatie kun je op verschillende manieren bijdragen aan een veilige samenleving. Op straat of achter de schermen; elke collega draagt bij aan het politiewerk. Agenten mogen ingrijpen en verdachten hun vrijheid ontnemen als dat nodig is. Je houdt toezicht op straat en bent daar waar jouw hulp nodig is. Je kunt ook kiezen voor een functie in de bedrijfsvoering, bijvoorbeeld in de administratie, ICT of beleid. Of voor een functie bij de financiële of digitale recherche.
+Overheid
+Rotterdam
+10.000 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Medior Backend Developer [C#]
+Wolfpack IT
+Eindhoven, NL
+Backend Developer
+IGNE B.V.
+Utrecht, NL
+Backend Developer
+Creative Clicks
+Amsterdam, NL
+Backend Developer
+Planetpod
+De Bilt, NL
+Backend Developer (Django)
+DeWarmte
+Utrecht, NL
+Backend Developer
+Skopei - We simplify sharing
+Rijswijk, NL
+Backend developer MetadataHub (m/v/x)
+NPO
+Hilversum, NL
+Backend developer
+Belastingdienst
+Apeldoorn, NL
+Backend Developer
+DHL eCommerce
+Utrecht, NL
+Medior Backend Engineer
+SendCloud
+Eindhoven, NL
+Senior Backend Developer
+ON THAT ASS
+Rosmalen, NL
+senior backend developer
+Politie Nederland
+Utrecht, NL
