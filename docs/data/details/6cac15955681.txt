@@ -1,0 +1,126 @@
+Naar overzicht
+Information Security Officer - Toegang en Wallet
+Logius (Ministerie van BZK)
+Den Haag
+- route
+Wo bachelor, Wo, Hbo
+36 uur
+Schaal 12 / €4.818 - €7.094 (bruto)
+Informatiebeveiliging en audit
+Solliciteren
+Bewaar vacature: Information Security Officer - Toegang en Wallet
+Print
+Kenmerk: 6289, Plaatsingsdatum: 24 december 2026
+Solliciteer voor 11 januari 2027
+Information Security Officer - Toegang en Wallet
+Logius (Ministerie van BZK)
+Bewaar vacature: Information Security Officer - Toegang en Wallet
+Solliciteren
+voor 11 januari 2027
+Op deze pagina:
+Dit ga je doen
+Dit krijg je
+Dit bieden we nog meer
+Dit vragen wij
+Hier kom je te werken
+Bijzonderheden
+Over de functiegroep
+Stel gerust je vraag
+Dit ga je doen
+Houd jij als Information Security Officer voorzieningen veilig waarmee burgers en bedrijven toegang krijgen tot de digitale overheid, van DigiD Zakelijk tot het Centraal Misbruik Register?
+Miljoenen Nederlanders gebruiken digitale overheidsdiensten. Zij moeten erop kunnen vertrouwen dat de toegang veilig is, dat hun gegevens beschermd zijn en dat misbruik wordt aangepakt. Hoe zorg je ervoor dat beveiliging vanaf het eerste ontwerp is meegenomen, en ook na ingebruikname op orde blijft?
+Daar kom jij in beeld. Als Information Security Officer (informatiebeveiligingsspecialist) ben jij degene die doorvraagt waar anderen aannemen dat het wel goed zit. Jij ziet de risico's, bepaalt mee wat er moet gebeuren en laat pas los als een maatregel aantoonbaar werkt. Zo zorg jij ervoor dat veiligheid geen sluitpost is, maar een vast onderdeel van alles wat we bouwen.
+Je werkt voor de Agile Release Train (ART) Toegangsvoorzieningen en Wallet. Als Information Security Officer heb je hier een breed werkveld: van fraudebestrijding tot veilige toegang voor bedrijven, en van bestaande systemen tot voorzieningen die nog moeten landen. Zo werk je onder andere aan:
+Het Centraal Misbruik Register, een systeem om fraude en misbruik te bestrijden;
+DigiD Zakelijk voor de Belastingdienst;
+Het register waarmee andere partijen op onze voorzieningen aansluiten;
+Nieuwe voorzieningen die bij Logius landen, waarbij jouw risicoanalyse het startpunt is.
+Binnen de ART werk je voor meerdere scrumteams en schakelt daarbij actief met o.a. Product Owners en DevOps Engineers. Met de andere informatiebeveiligers binnen de ART én Logius deel je kennis, verbeter je processen en vang je elkaars afwezigheid op.
+Niet elk onderdeel is even ver met informatiebeveiliging. Op de ene plek stuur je bij, op de andere zit je nog midden in de implementatie. Je komt dus niet in een volledig gespreid bedje terecht. Juist daarom is er veel ruimte voor jouw initiatief. Je wacht niet tot een pentest een probleem blootlegt, maar denkt al mee als de architectuurplaat op tafel ligt. Welke risico's brengt een nieuwe voorziening mee? Welke maatregel heeft voorrang? Soms zijn het kleine stappen, maar de impact ervan kan groot zijn.
+Wat ga je doen als Information Security Officer?
+ISMS: je bouwt en onderhoudt het managementsysteem voor informatiebeveiliging. Dit is je kerntaak;
+Risicoanalyses: je voert analyses uit voor bestaande en nieuwe voorzieningen binnen de ART, en rapporteert je bevindingen en de benodigde maatregelen;
+BIO en Logius-eisen: je geeft invulling aan de eisen uit de Baseline Informatiebeveiliging Overheid (BIO) 2.0 en die van Logius zelf;
+Maatregelen: je voert beveiligingsmaatregelen uit en stuurt op de implementatie van de overige maatregelen, waaronder de inrichting van tooling;
+Security in het ontwerp: je toetst nieuwe applicaties en realiseert met de scrumteams oplossingen, van architectuurplaat tot ingebruikname;
+Audits en pentesten: je organiseert pentesten en begeleidt audits;
+Vooruitkijken: je volgt nieuwe technieken, tools en wetgeving, en adviseert wat Logius daarmee moet doen.
+Je plant en documenteert je werk in Jira en Confluence en automatiseert waar dat kan. Ook systemen voor vulnerability management, intrusion detection, loganalyse en firewalling kunnen onder jouw verantwoordelijkheid vallen.
+Dit krijg je
+Schaal 12
+€4.818 - €7.094 (bruto)
+Arbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd
+Vaste dienst voorafgegaan door een jaarcontract
+36 uur
+Het salaris is gebaseerd op een werkweek van 36 uur.
+Dit bieden we nog meer
+Naast het salaris ontvang je een Individueel Keuzebudget (IKB). Het IKB bestaat uit geld (16,50% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorwaarden zelf samenstellen. Je kunt er bijvoorbeeld voor kiezen om een deel van je maandinkomen te laten uitbetalen wanneer jij dat wenst. Ook kun je dit budget omzetten in verlof en andersom of besteden aan fiscaal vriendelijke doelen. De Rijksoverheid hecht sterk aan persoonlijke groei en loopbaanontwikkeling en biedt daarvoor tal van mogelijkheden. Tot de secundaire arbeidsvoorwaarden behoren onder meer verschillende studiefaciliteiten, bedrijfsfitness, volledige vergoeding van je OV-reiskosten woon-werkverkeer en gedeeltelijk betaald ouderschapsverlof.
+Dit vragen wij
+Je bent een kritische Information Security Officer die risico's helder uitlegt en beveiligingseisen weet te vertalen naar de praktijk van ontwikkelteams. Daarnaast beschik je over:
+Hbo-werk- en denkniveau, bij voorkeur aangetoond middels een relevant diploma;
+Kennis van en ervaring met het implementeren van een ISMS;
+Een CISSP-certificering, of de bereidheid om deze via ons te halen;
+Bekendheid met begrippen als Kubernetes, GitLab, CI/CD-pipelines, proxyservers en loadbalancers. Je hoeft niet alles te beheersen, zolang je interesse er ligt en je erin durft te duiken.
+Het is mooi meegenomen als je ook CISM, CISA of CRISC hebt, of bekend bent met Golang, Elastic, Prometheus en Grafana.
+Competenties
+Kritisch zijn; dat is voor deze functie je beste eigenschap. Nooit aannemen, altijd hard bewijs willen zien;
+Je bent communicatief vaardig en schakelt op meerdere niveaus. De ene keer met jouw directe collega's. Een andere keer met de directeur. Je bent duidelijk en doortastend;
+Je bent proactief en denkt in oplossingen. Als je iets niet weet, dan neem je initiatief om erachter te komen hoe het kan of moet;
+Je kunt goed samenwerken en schakelen met bijvoorbeeld de Product Owner en de DevOps-engineers. Je kan hen adviseren en richting geven in het realiseren van oplossingen;
+Je beweegt je soepel in de organisatie en brengt risico's op een duidelijke wijze over op anderen.
+De Rijksoverheid streeft ernaar een werkgever te zijn waar iedere medewerker, ongeacht leeftijd, sekse, geaardheid, etnische afkomst en arbeidsbeperking voor wil werken. Werken aan maatschappelijke vraagstukken in divers samengestelde teams maakt ons effectiever en innovatiever. Bij Logius is daarom iedereen welkom!
+Hier kom je te werken
+Meer over Directie Productiehuis
+Het Productiehuis binnen Logius zorgt voor het beheer en de doorontwikkeling van alle voorzieningen en de infrastructuur van Logius volgens de Scaled Agile Framework (SAFe)-methodiek. In het Productiehuis zijn zes Agile Release Trains (ARTs): authenticatie en machtigen, gegevens en berichten, berichtenverkeer, gegevensgebruik, platform & connectiviteit en toegang en wallet. Samen met de andere directies realiseren we het afgestemde portfolio waar beheer een substantieel onderdeel van is. Samenwerking binnen Logius is daarom essentieel. Denk bijvoorbeeld aan samenwerking tussen architecten, tussen productmanagers en tussen inkoop en portfolio- en relatiemanagement. Binnen de ART werk je veel samen met de door-ontwikkelteams en de applicatieleverancier. Zo creëren we samen een dienstverlening met maximale toegevoegde waarde.
+Over Logius (Ministerie van BZK)
+Logius is misschien (nog) niet de naam die een belletje doet rinkelen, maar onze producten doen dat wel. DigiD en MijnOverheid zijn e-diensten die vrijwel iedereen in Nederland gebruikt. Ze worden door ons als dienst digitale overheid, onderdeel van het ministerie van Binnenlandse Zaken en Koninkrijksrelaties, ontwikkeld en beheerd. We ontwikkelen nog heel wat andere producten en diensten voor de digitale overheid en beheren complexe digitale overheidsstandaarden. We zijn actief betrokken bij belangrijke afsprakenstelsels, zoals eHerkenning. Meer weten over onze producten? Neem een kijkje op logius.nl!
+Logius werkt in het hart van de digitale overheid. En daar zijn we met zijn allen behoorlijk trots op. Iedere dag opnieuw zorgen we ervoor dat onze digitale dienstverlening partijen met elkaar in verbinding brengt; de overheid, burgers en bedrijven. We werken met ICT, maar alles draait uiteindelijk om mensen. We denken na over nieuwe kansen die het digitale tijdperk biedt. Dat doen we door in gesprek te blijven met opdrachtgevers, afnemers en ook met burgers en bedrijven. En vooral door als team Logius te leren van elkaar, kansen te zien en goede initiatieven een podium te geven. Waarom zijn we koploper in het ontwikkelen van digitale producten? Omdat Logius collega’s gedreven zijn en alle kans krijgen om te groeien. Omdat we samenwerken. Wij werken voor Nederland.
+Logius (Ministerie van BZK)
+Bijzonderheden
+Inschaling vindt plaats op basis van je opleiding, kennis en werkervaring;
+Een positief VOG is een vereiste voor deze vacature;
+Referenties kunnen worden opgevraagd als onderdeel van het sollicitatieproces, maar dit doen we altijd in overleg met jou;
+Logius is continu in ontwikkeling, ook nu. We verbeteren onze manier van samenwerken en richten onze organisatie toekomstbestendiger in. Voor de meeste functies heeft dit geen impact op het werk zelf, al kan de plek van teams in de organisatie veranderen. We vinden het belangrijk om hier eerlijk over te zijn. Je solliciteert bij een organisatie die continu professionaliseert én waar jouw expertise hard nodig blijft. Heb je vragen over de organisatieontwikkelingen binnen Logius? Wij beantwoorden deze graag tijdens het sollicitatiegesprek.
+Over de functiegroep Expert Iv
+Door het Functiegebouw Rijk worden medewerkers en leidinggevenden geholpen bij het maken van resultaat- en ontwikkelafspraken in functioneringsgesprekken en krijgt men inzicht in de loopbaanmogelijkheden binnen de Rijksoverheid.
+Meer informatie op Functiegebouw Rijksoverheid
+Stel gerust je vraag
+Meer informatie over deze vacature
+Richard Slot
+richard.slot@logius.nl
++31 654757919
+Meer informatie over de sollicitatieprocedure
+Lorenzo Schenk
+lorenzo.schenk@logius.nl
++31 629184377
+Solliciteren
+Logius (Ministerie van BZK) nodigt je uit op hun site te solliciteren. Via onderstaande knop verlaat je deze site en ga je direct naar het sollicitatieformulier. Het Rijk hecht waarde aan een diverse en inclusieve organisatie. Werken in divers samengestelde teams maakt ons effectiever, innovatiever en het werk leuker. Eenieder wordt daarom uitgenodigd te solliciteren.
+Solliciteren op externe site
+Relevante vacatures
+Senior Platform Engineer - Logius Private Cloud (LPC)
+Logius (Ministerie van BZK)
+Den Haag
+Wo
+Hbo
+36 uur
+Schaal 12
+€4.818 - €7.094 (bruto)
+Bekijk de vacature
+Medior Platform Engineer - Logius Private Cloud (LPC)
+Logius (Ministerie van BZK)
+Den Haag
+Hbo
+Wo
+36 uur
+Schaal 10, Schaal 11
+€3.496 - €6.275 (bruto)
+Bekijk de vacature
+Domeinarchitect
+Logius (Ministerie van BZK)
+Den Haag
+Wo
+32 - 36 uur
+Schaal 13
+€5.353 - €7.956 (bruto)
+Bekijk de vacature
+Scroll naar de top van de pagina

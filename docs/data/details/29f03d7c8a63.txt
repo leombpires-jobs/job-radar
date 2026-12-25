@@ -1,0 +1,120 @@
+Axelera AI
+ICT
+300 werknemers
+Field Application Engineer AI-Infrastructure (EMEA)
+Baan
+•
+Eindhoven, NL
+Geplaatst 24 dec. 2026
+Vacature delen
+Werkervaring
+5 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO master
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+As Field Application Engineer – AI Infrastructure, you will be the technical counterpart for customers in EMEA and their go-to expert on how to size, deploy and optimize LLM serving on Axelera AI hardware.
+Full time
+Remote
+Sales & Business Development
+About Us
+Axelera AI is creating the next-generation AI platform to support anyone who wants to help advancing humanity and improve the world around us.
+We have built a world-class team of 250+ employees, including 60+ PhDs with more than 40,000 citations, working remotely from 20 different countries and with offices in Belgium, France, Switzerland, Italy and the UK, headquartered at the High Tech Campus in Eindhoven, Netherlands.
+We have also launched our Metis™ AI Platform, which achieves a 3-5x increase in efficiency and performance.
+Position Overview
+Do you know how AI models really run in production, from attention and KV caches to vLLM, Kubernetes and the rack? Do you enjoy sitting across the table from the infrastructure team of an AI factory or sovereign cloud and answering their hardest technical questions? If so, join us at Axelera AI!
+With Europa™ and Titania architectures, and our Axelera AI server platforms, we are bringing energy-efficient AI inference to data centers, neoclouds, sovereign AI factories and enterprise on-premise deployments.
+The Field Application Team works closely with Business Development, Product Management and Axelera’s R&D teams (runtime, compiler and our vLLM integration). Your primary role is to guide customers through technical due diligence, evaluation, benchmarking and deployment: answering detailed technical questionnaires, running joint benchmarks, and turning customer workloads into concrete capacity, performance and accuracy numbers they can build a business plan on.
+Location
+Hybrid/Remote - Europe (incl. UK); Albania (remote); Amsterdam (hybrid); Athens (on-site); Austria (remote); Belgium (remote); Bristol (on-site); Bulgaria (remote); Croatia (remote); Czechia (remote); Denmark (remote); Eindhoven (hybrid); England (remote); Estonia (remote); EU (remote); Finland (remote); Florence (on-site); France (remote); Germany (remote); Greece (remote); Hungary (remote); Ireland (remote); Italy (remote); Latvia (remote); Leuven (on-site); Lithuania (remote); Luxembourg (remote); Milan (on-site); Moldova (remote); Munich (on-site); Netherlands (hybrid); Northern Ireland (remote); Norway (remote); Paris (on-site); Poland (remote); Portugal (remote); Romania (remote); Scotland (remote); Serbia (remote); Slovakia (remote); Slovenia (remote); Spain (remote); Sweden (remote); Switzerland (remote); UK (remote); Ukraine (remote); Wales (remote); Zurich (on-site)
+We offer a flexible working arrangement, with options to:
+Work from one of our Axelera AI offices (Leuven in Belgium, Amsterdam and Eindhoven in the Netherlands, Zurich in Switzerland, Florence and Milan in Italy or Bristol in the United Kingdom) if you're already based in the vicinity.
+Work fully remotely from any European country (incl. the UK) you are already in.
+Relocate with us and work from Italy (Florence or Milan) or the Netherlands (Amsterdam or Eindhoven).
+Kindly note that priority will be given to candidates who are [interested in being] based in Belgium or Italy.
+Key responsibilities:
+Act as the technical lead for AI infrastructure customers and partners in EMEA (AI factories, neoclouds, sovereign and enterprise data centers, server OEMs), from the first technical call to production deployment.
+Own customer technical questionnaires and the technical sections of RFIs and RFPs: architecture, memory capacity and bandwidth, throughput and latency, power and thermal limits, multi-tenancy and isolation, model support and roadmap. Coordinate with R&D where needed and keep answers accurate and consistent.
+Present and defend benchmark results with precision: per-user versus aggregate throughput, time-to-first-token versus inter-token latency, batch size, concurrency, prompt and context length, and the power cap under which numbers were measured.
+Plan and run joint benchmarks and proofs of concept on Axelera AI servers and remote-access systems, including concurrency sweeps, long-context RAG and multi-turn agentic workloads, using standard tools and customer trace-replay harnesses.
+Help customers deploy and tune LLM serving on Axelera AI hardware through our vLLM integration in containerized and Kubernetes environments: tensor and pipeline parallelism, batching, KV-cache sizing, prefix caching and speculative decoding (e.g. MTP, n-gram, draft models).
+Advise on model selection and porting, quantization trade-offs (FP8, INT8, INT4, weight-only versus weight-and-activation) and KV-cache precision, and validate accuracy with standard and customer-specific evaluations.
+Build sizing and TCO models with customers: tokens per second per server and per rack, concurrent users per system, energy per token, and memory needed for weights plus KV cache at target context length and concurrency.
+Translate customer requirements into clear, prioritized input for Product Management and R&D (model support, serving features, KV-cache and API capabilities, reliability and security).
+Create reusable reference architectures, deployment guides, sizing tools and FAQ material, and train Business Development, Sales and partner engineers on AI infrastructure topics.
+Support events and trade shows with LLM serving demos and in-depth technical discussions.
+Track customer interactions and follow-ups in our CRM and support tooling.
+Qualifications:
+MS or PhD in Computer Science, Electrical Engineering or equivalent work experience.
+5+ years of experience in AI infrastructure, ML systems or HPC, including at least 3 years of hands-on work on LLM inference or serving, ideally in a customer-facing role (solutions architect, FAE or ML engineer at an accelerator, cloud or AI infrastructure company).
+Deep understanding of transformer and LLM architectures: attention variants (MHA, GQA, MLA, sliding-window), Mixture-of-Experts, hybrid and linear-attention models, and how each maps onto compute, memory capacity and memory bandwidth.
+Strong knowledge of inference performance optimization: prefill versus decode behaviour, KV-cache management (paged attention, prefix caching, offloading, quantized KV), continuous batching, speculative decoding and parallelism strategies.
+Hands-on experience with accuracy optimization and measurement: post-training quantization (e.g. GPTQ, AWQ, SmoothQuant, FP8), calibration, and evaluating accuracy loss with frameworks such as lm-evaluation-harness.
+Practical experience with at least one modern serving stack such as vLLM, SGLang, TensorRT-LLM, TGI or llama.cpp, together with PyTorch and Hugging Face.
+Solid AI infrastructure knowledge: accelerator servers (PCIe, host memory, NUMA), Linux, containers and Kubernetes, data center networking, and rack-level power and cooling constraints.
+Proficiency in Python; C/C++ is a plus.
+Excellent communication and presentation skills, with the ability to explain complex trade-offs clearly and honestly to both infrastructure architects and executives, in writing and in person.
+Fluency in English.
+Ability to travel within EMEA (expect 30%+ travel).
+Nice to have:
+Experience with RAG pipelines, agentic and tool-calling workloads, and OpenAI-compatible serving APIs.
+Knowledge of multi-tenant security and isolation in shared AI infrastructure.
+Experience with CUDA or other accelerator programming, kernel-level profiling, or contributions to open-source inference projects.
+Familiarity with European sovereign AI initiatives and open-weight model ecosystems.
+French, German, Italian or Spanish language skills.
+What we offer
+This is your chance to shape and be part of a dynamic, fast-growing, international organization. We offer an attractive compensation package, including a pension plan, extensive employee insurances and the option to get company shares.
+An open culture that supports creativity and continual innovation is awaiting you. Collaborative ownership and freedom with responsibility is characteristic for the way we act and work as a team.
+Volledige vacaturetekst bekijken
+Axelera AI
+Connecten
+Axelera AI develops AI-native hardware and software platforms for accelerating artificial intelligence, with products spanning embedded, edge and server deployments. Its technology focuses on efficient AI inference silicon and software for computer vision, generative AI and high-performance computing use cases.
+ICT
+Eindhoven
+Actief in 15 landen
+300 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Field Application Engineer AI-Infrastructure (EMEA)
+Axelera AI
+Eindhoven, NL
+Enterprise Applications Engineer
+Nebius
+Amsterdam, NL
+AI infrastructure transformation Engineer
+parsionate
+Amsterdam, NL
+AI infrastructure transformation Engineer
+Accenture
+Amsterdam, NL
+Technical Application Engineer
+VDL Groep
+Dirksland, NL
+Application Engineer
+Remeha
+Delft, NL
+Application Engineer
+A-ware Food Group
+Senior Enterprise Applications Engineer
+Mixpanel
+San Francisco, US
+Data & AI Infrastructure Platform Engineer
+ABN AMRO
+Amstelveen, NL
+IT Infrastructure Manager
+Tecforce
+Den Helder, NL
+Field Agronomist / Teeltadviseur Aardappelen
+Aviko B.V.
+Dronten, NL
+Application Engineer Flight Test Support (m/v/x)
+NLR
+Amsterdam, NL
