@@ -1,0 +1,127 @@
+Alle foto’s bekijken
+Luchtverkeersleiding Nederland
+Lucht- & Ruimtevaart
+1.300 werknemers
+Senior network security engineer
+Baan
+•
+Schiphol-Oost, NL
+Geplaatst 25 dec. 2026
+Vacature delen
+Werkervaring
+5 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 4.047 - € 8.737 per maand
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Nederlands (Vloeiend)
+Deadline
+18 januari 2027
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Bouw mee aan het veilige netwerk achter de Nederlandse luchtverkeersleiding als Senior network security engineer. Zet jouw kennis van Palo Alto, routing en automation in om ons firewallbeheer slimmer, beter en toekomstbestendiger te maken.
+Locatie: Schiphol-Oost
+Niveau: hbo, wo
+Uren per week: 32 uur
+Wat ga je doen als Senior network security engineer?
+Bij LVNL werk je niet aan een standaard IT-omgeving. Het netwerk achter de Nederlandse luchtverkeersleiding moet veilig en continu beschikbaar zijn. Als senior netwerk security engineer verbeter je dit platform, los je complexe vraagstukken op en help je ons firewallbeheer verder te standaardiseren en automatiseren. Je krijgt ruimte om technische keuzes te beïnvloeden en zichtbaar resultaat neer te zetten in een missiekritieke omgeving.
+Je werkt in een team van 4 engineers aan het ontwerp, de bouw en het beheer van het netwerk-securityplatform. De komende jaren ligt de nadruk op standaardisatie, automatisering en de verdere ontwikkeling van een productgerichte werkwijze.
+Je beheert en verbetert firewall policies, netwerksegmentatie en threat prevention.
+Je ontwerpt en bouwt veilige koppelingen met externe partijen en oplossingen voor toegang op afstand. Daarbij werk je met switching, routing, NAT, VPN en certificaten.
+Je automatiseert firewallaanvragen en firewallwijzigingen. Denk aan het valideren, goedkeuren, uitrollen en beheren van rules, objects en policies via API’s, Python, Ansible of vergelijkbare tooling. Je werkt aan serviceprovider- en routingvraagstukken met technieken zoals BGP en OSPF.
+Je lost complexe derdelijns storingen en security-incidenten op en werkt daarbij samen met het SOC.
+Je stuurt lifecycle management aan voor securitycomponenten, waaronder upgrades, vervanging en capaciteitsplanning.
+Je bewaakt samen met het team de technische kwaliteit via design reviews en pair engineering. Je deelt kennis en helpt collega’s groeien.
+Wat maakt deze functie bijzonder?
+Je werkt aan infrastructuur die direct bijdraagt aan veilige en betrouwbare luchtverkeersleiding in Nederland.
+Je combineert diepgaande netwerk-securitykennis met automation. Je beheert dus niet alleen, maar verbetert ook hoe firewallchanges tot stand komen.
+Je krijgt invloed op technische standaarden, architectuurkeuzes en de ontwikkeling van het team.
+Hier ga je werken als Senior network security engineer
+Systems & Infrastructure (S&I) beheert en ontwikkelt de luchtverkeersleidingssystemen en Corporate IT van Luchtverkeersleiding Nederland (LVNL). Binnen S&I is Network Infrastructure verantwoordelijk voor de netwerken van LVNL. De afdeling maakt de beweging van project gestuurd naar productgericht werken en levert diensten op gestandaardiseerde platformen.
+Je sluit aan bij het Network Security team met 3 andere engineers. Voor ontwerpen en de langetermijnontwikkeling werk je nauw samen met de netwerk- en securityarchitecten. Van jou verwachten we senioriteit in de techniek én in de samenwerking: je neemt richtinggevende besluiten, maakt afwegingen begrijpelijk en helpt het team verder wanneer een vraagstuk vastloopt.
+Dit breng je mee
+Je houdt het overzicht wanneer een storing of incident de druk opvoert. Je maakt risico’s en technische keuzes concreet, betrekt de juiste mensen en neemt een besluit wanneer dat nodig is. In reviews geef je duidelijke feedback en je helpt collega’s om zelfstandig verder te komen.
+Aantoonbaar hbo- of wo-werk- en -denkniveau, bijvoorbeeld in informatica, cybersecurity of elektrotechniek.
+Ruime ervaring met netwerk security in complexe of missiekritieke omgevingen en ervaring als inhoudelijk senior.
+Diepgaande praktijkervaring met Palo Alto Networks-oplossingen, waaronder PAN-OS en Panorama. Ervaring met GlobalProtect is een pré.
+Gedegen kennis van IP-routing en serviceprovidernetwerken, inclusief technologieën en protocollen zoals BGP, OSPF en MPLS.
+Gedegen kennis firewallbeheer, Zero Trust-architecturen en NAC-oplossingen, inclusief netwerktoegangsbeleid, segmentatie en device-authenticatie.
+Gedegen kennis van security-oplossingen zoals web application firewalls (WAF's), reverse proxies, forward proxies, data diodes en IDS/IPS.
+Gedegen kennis van encryptie- en beveiligingsprotocollen, waaronder TLS, IPsec VPN en PKI-certificaten.
+Ervaring met firewall automation: je hebt rules, objects, policies of firewallaanvragen geautomatiseerd met bijvoorbeeld Python, Ansible, Terraform en/of PAN-OS/REST API’s.
+Aantoonbare ervaring met complexe incidentafhandeling, derdelijns ondersteuning en samenwerking met een Security Operations Center (SOC).
+Mooi meegenomen
+Een PCNSE- /NGFW-certificering of vergelijkbare aantoonbare Palo Alto-expertise.
+Ervaring met CI/CD, GitOps, policy as code, config-driftcontrole of geautomatiseerde validatie van firewallchanges.
+Ervaring in de luchtvaart, vitale infrastructuur of een andere omgeving waar beschikbaarheid en veiligheid zwaar wegen.
+Dit bieden we jou
+Je komt te werken in een professionele en vakkundige organisatie, binnen een bedrijf in een unieke en boeiende omgeving.
+Een functie van 32 - 38 uur op de afdeling IT Infra-Network Infrastructure;
+Een aanvangssalaris (op basis van 38 uur) vanaf € 4.047,- met een maximale uitloop tot € 8.737,- (senior) bruto per maand (inschaling vindt plaats afhankelijk van ervaring en opleiding) (F-9 t/m F-11);
+28 vakantiedagen met de mogelijkheid om extra verlof bij te kopen;
+Een eindejaarsuitkering, vakantiegeld en reiskostenvergoeding;
+Wij werken minimaal drie dagen per week op kantoor;
+Pensioenfonds voor overheid en onderwijs (ABP);
+Tegemoetkoming in de ziektekostenverzekering;
+Een actieve personeels- en jongerenvereniging;
+Een fitnessruimte die 24/7 open is en een bedrijfsrestaurant.
+Omdat je in deze functie werkt in een omgeving waarin veiligheid en betrouwbaarheid van groot belang zijn, vragen wij bij indiensttreding een Verklaring van Geen Bezwaar te overleggen (VGB). Indiensttreding bij LVNL is alleen mogelijk nadat de VGB is afgegeven.
+Volledige vacaturetekst bekijken
+Accepteer alle cookies om deze video af te spelen
+Open je cookievoorkeuren en kies ‘Alle cookies’.
+Cookievoorkeuren openen
+Luchtverkeersleiding Nederland
+Connecten
+Wie aan luchtvaart denkt, kijkt al snel omhoog. Toch speelt luchtvaart zich niet alleen af tussen de wolken, maar ook op de grond. Daar werken wij al meer dan honderd jaar onafgebroken aan een veilig luchtruim. Een belangrijke en verantwoordelijke taak. Zeker nu. Want we staan voor een aantal mooie uitdagingen. Van een veilig en verantwoord gebruik van ons luchtruim,…
+Meer lezen
+Lucht- & Ruimtevaart
+Schiphol
+Actief in 1 land
+1.300 medewerkers
+60% mannen - 40% vrouwen
+Gemiddeld 35 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Network Security Engineer
+Nebius
+Amsterdam, NL
+OT Network & Security Engineer
+Royal Swinkels
+Lieshout, NL
+Network Security Specialist
+Liberty Global
+Amsterdam, NL
+Security Engineer
+PinkRoccade Healthcare
+Apeldoorn, NL
+Security engineer
+Quooker
+Ridderkerk, NL
+Security Engineer
+bunq
+Amsterdam, NL
+Security Engineer
+SLTN Inter Access
+Hilversum, NL
+Security Engineer
+de Volksbank
+'s-Hertogenbosch, NL
+Security Engineer
+Capgemini
+Zwolle, NL
+Security Engineer
+Schuberg Philis
+Schiphol-Rijk, NL
+Security Engineer
+DHL eCommerce
+Utrecht, NL
+Security Engineer
+ANWB
+Den Haag, NL
