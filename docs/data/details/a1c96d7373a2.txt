@@ -1,0 +1,102 @@
+Uber
+Automotive
+100.000 werknemers
+Staff Software Engineer - Developer Platform
+Baan
+•
+Amsterdam, NL
+Geplaatst 26 dec. 2026
+Vacature delen
+Werkervaring
+10 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Uber’s Developer Platform (Dev Plat) Amsterdam team is seeking a Staff Engineer to lead the next generation of our engineering infrastructure. Our mission is to accelerate feature velocity for all Uber builders across every phase of the software development lifecycle (ideation → planning → development → validation → launch) by building cost-efficient, reliable, and AI-ready developer infra.
+As a Staff Engineer, you will be the technical anchor for our Agentic SDLC and uPlan initiatives. You will balance the immediate need for speed to enable urgent business outcomes with the design of robust, long-term architectures that prevent technical debt. You will own the developer’s problem—not just their request—delivering solutions that developers need today while securing the infrastructure they will require tomorrow. At this level, you will operate across multiple teams, define technical strategies for zero-setup cloud development environments, and integrate AI-native workflows that fundamentally change how Uber builds software.
+About the Team
+The Dev Plat AMS team focuses on pioneering the Agentic SDLC and Agentic Dev Environment (Devpod). We are building the tooling and infrastructure to support an AI-native engineering culture.
+uPlan (Agentic Software Factory): We aim to reduce engineering toil by shrinking the PRD/ERD/LRR cycle time from ~100 days to less than a week. We are building a comprehensive knowledge graph linking features, artifacts, code, and live services to provide agents (Claude, Cursor, Codex) with the full context needed to reason about intent and automate the development lifecycle safely.
+Devpod (Agentic Dev Environment): We provide a seamless, instant development environment whether local or in the cloud. Our goal is for 100% of Uber development to happen in isolated, safe, zero-setup environments. We focus on high availability (99.98%), performance, security, and internal audit compliance, paving the way for convergence across data and engineering functions.
+What You Will Do
+Drive Technical Strategy & Architecture: Lead the architectural vision for the Agentic SDLC platform including Design agentic workflows across backend, data, and mobile.
+Build AI-Native Tooling: Develop Model Context Protocol (MCP) tools and integrations for AI agents (Claude, Cursor, Codex) to seamlessly search, create, and update engineering artifacts (ERDs, PRDs) and code.
+Enforce Reliability and Quality: Treat reliability, security, and quality as table stakes. Define, measure, and track user-perceived Service Level Indicators (SLIs) and Objectives (SLOs). Ensure every platform incident is directly traceable to an SLO violation.
+Lead Complex Integrations: Shift security and privacy reviews left by integrating uPlan with Uber's EngSec LLM Engine (ELLE).
+Solve Unfunded Gaps: Take ownership of critical friction points, such as designing a secure and robust local development experience (addressing supply chain vulnerabilities) and overcoming adoption hurdles for iOS and Android environments in the cloud.
+Mentorship and Technical Culture: Elevate the engineering standards of the AMS office. Mentor Senior and Mid-level engineers, communicate risks proactively, and foster a culture of deep developer empathy.
+On-Call Responsibilities: Participate in the team’s on-call rotation, respond to production incidents, and drive improvements that strengthen platform reliability and reduce operational toil.
+Basic Qualifications
+Experience: 10+ years of software engineering experience building large-scale distributed systems, developer tools, or cloud infrastructure.
+Architecture & Design: Proven track record of designing highly available, highly reliable platforms (99.99% reliability targets) operating at global scale.
+Engineering Excellence: Deep understanding of SLIs/SLOs, telemetry, and observability-driven development.
+Technical Leadership: Experience leading cross-functional, multi-team engineering initiatives from inception to global rollout.
+Preferred Qualifications
+AI/LLM Integration: Hands-on experience integrating Large Language Models (LLMs), building RAG pipelines, or developing tools for AI coding assistants (e.g., Cursor, GitHub Copilot, Claude).
+Developer Productivity/DevEx: Deep expertise in the software development lifecycle, CI/CD pipelines, change management, and building developer-facing platforms.
+Cloud Infrastructure & CDEs: Strong background in Cloud Development Environments (CDEs), ephemeral dev containers, and resource utilization optimization across cloud providers (GCP, OCI).
+Mobile/Data Knowledge: Familiarity with the unique build and emulator challenges of iOS/Android development, or experience bridging engineering environments with Data Science platforms.
+Open Source: Experience contributing to or evaluating open-source CDE/Dev. Env./MicroVM solutions.
+Technical Skills
+Languages: Proficiency in Go, Java, or Python.
+Infrastructure & Containers: Docker, Kubernetes, DevContainers, Container orchestration.
+Cloud Platforms: GCP (C4D instances), OCI (Oracle Cloud Infrastructure).
+Observability: Prometheus, Grafana, Jaeger, or similar tooling for defining and monitoring strict SLOs.
+AI Tooling: Model Context Protocol (MCP), LangChain, internal LLM orchestration engines.
+System Architecture: Knowledge Graph design, distributed state management, secure and isolated sandboxing for remote compute.
+You may be eligible for bonuses, equity, and other compensation, as well as a range of benefits.
+Offices remain key to collaboration and Uber's culture. Unless approved for full remote work, employees must spend at least 50% of their time in-office. Some roles, like those at greenlight hubs, require full-time in-office presence.
+Volledige vacaturetekst bekijken
+Uber
+Connecten
+At Uber, we ignite opportunity by setting the world in motion. We take on big problems to help drivers, riders, delivery partners, and eaters get moving in more than 600 cities around the world.
+Automotive
+Amsterdam
+100.000 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Staff Software Engineer - Continuous Integration, Developer Platform
+Uber
+Amsterdam, NL
+Staff Software Engineer - Backend
+Databricks
+Amsterdam, NL
+Staff Software Engineer (Agentic Search) - Index
+Nebius
+Amsterdam, NL
+Staff Software Engineer - Money Movement
+Adyen
+Amsterdam, NL
+Staff Software Engineer, Autonomous Freight Systems
+Flexport
+San Francisco, US
+Senior/Staff Software Engineer - Heterogeneous Computing
+Axelera AI
+Eindhoven, NL
+R&D Engineer/Developer
+NXP Semiconductors
+Nijmegen, NL
+Software Engineer
+Croonwolter&dros
+Apeldoorn, NL
+software engineer
+TCPM Ingenieurs & Adviseurs
+Apeldoorn, NL
+Software Engineer
+Itility
+Eindhoven, NL
+Software Engineer
+Batenburg Techniek N.V.
+Schiedam, NL
+Software Engineer
+Teero
+Amsterdam, NL

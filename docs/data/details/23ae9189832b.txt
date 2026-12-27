@@ -1,0 +1,104 @@
+RET
+Transport & Logistiek
+2.321 werknemers
+Data Analist
+Baan
+•
+Rotterdam, NL
+Geplaatst 26 dec. 2026
+Vacature delen
+Werkervaring
+3 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 4.012 - € 5.882 per maand
+Opleidingsniveau
+WO master
+Taalvereiste
+Nederlands (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Binnen onze afdeling Assetmanagement zijn wij op zoek naar een collega voor ons team Data.
+Locatie: Rotterdam
+Assetmanagement (AM) zorgt ervoor dat de voertuigen en infrastructuur van de RET veilig, betrouwbaar en beschikbaar blijven. We bepalen welk onderhoud nodig is en werken daarbij nauw samen met andere afdelingen binnen Techniek.
+Binnen het team Data & Analyse werk je samen met enthousiaste collega's die zich dagelijks bezighouden met het ontsluiten, analyseren en toepasbaar maken van data. Met jouw inzichten help je Assetmanagement om beter onderbouwde beslissingen te nemen over het beheer en onderhoud van onze assets.
+Als Data Analist verzamel, bewerk en analyseer je grote hoeveelheden data en vertaal je deze naar waardevolle inzichten voor de organisatie. Je brengt trends, patronen en prestaties van onze assets in kaart, ontwikkelt dashboards en rapportages en zorgt ervoor dat stakeholders beschikken over betrouwbare stuurinformatie. Daarnaast draag je actief bij aan het verbeteren van de datakwaliteit en de verdere professionalisering van gegevensbeheer binnen Assetmanagement. Je rol gaat daarbij verder dan het analyseren van een bestaande data-set, in veel gevallen sta je zelf aan de basis van het data model en denk je mee over de totale data-pijplijn. Je begrijpt hoe data van bronsysteem tot dashboard wordt ontsloten, getransformeerd en opgeslagen, en bouwt zelf de queries en scripts die daarvoor nodig zijn. Daarmee ben je een volwaardige sparringpartner voor onze data engineers.
+Wat deze functie extra interessant maakt, is de combinatie van data-analyse, data engineering en innovatie. Je bent nauw betrokken bij diverse vernieuwende projecten die bijdragen aan de toekomst van het openbaar vervoer. Deze projecten maken deel uit van ons Programma Voorspelbaar Onderhoud, waarmee we de stap zetten van periodiek naar conditie-afhankelijk en voorspellend onderhoud van voertuigen en infrastructuur. Zo werken we aan een project waarbij met behulp van AI en videoanalyse de staat van het spoor wordt beoordeeld op basis van inspectiebeelden. Ook ontwikkelen we een monitoringsplatform voor onze infrastructuur, waarmee we toewerken naar een digitale weergave van de RET-infrastructuur: een Digital Twin. Hiermee kunnen we onze assets steeds beter monitoren, voorspellen en beheren. Je krijgt een actieve rol in deze innovatieve trajecten, van het vertalen van een onderhoudsvraag naar een datavraag en het beoordelen van sensor- en meetdata tot het ontwikkelen van voorspellende modellen en het borgen van de uitkomsten in de onderhoudsorganisatie.
+Jouw verantwoordelijkheden:
+Je verzamelt, analyseert en interpreteert data uit voertuigen en infrastructuur en vertaalt deze naar bruikbare inzichten.
+Je ontsluit, combineert en transformeert data uit verschillende bronsystemen, zoals SAP en sensor- en meetsystemen op voertuigen en infrastructuur, met onder andere SQL en Python.
+Je denkt actief mee over de inrichting van datamodellen en de data-pijplijn en bent daarin een gelijkwaardige gesprekspartner voor onze data engineers.
+Je ontwikkelt en onderhoudt dashboards, rapportages en stuurinformatie voor assetmanagers en andere stakeholders.
+Je adviseert bij vraagstukken rondom onderhoud, prestaties en beschikbaarheid van onze assets op basis van data-analyses.
+Je ontwikkelt analyses en voorspellende modellen op basis van sensor-, meet- en storingsdata, als basis voor conditie-afhankelijk en voorspellend onderhoud.
+Je draagt bij aan het verbeteren van datakwaliteit en het verder professionaliseren van datagedreven werken binnen Assetmanagement.
+Je speelt een belangrijke rol in de innovatieve projecten van het programma Voorspelbaar Onderhoud, onder meer op het gebied van AI, videoanalyse, monitoring en de ontwikkeling van een Digital Twin van de RET-infrastructuur.
+Je werkt nauw samen met assetmanagers, engineers, data engineers, leveranciers en andere dataspecialisten om data optimaal te benutten voor betere besluitvorming.
+Jouw profiel:
+Jij bent analytisch en technisch sterk en weet complexe informatie terug te brengen tot heldere inzichten. Je bent nieuwsgierig, werkt nauwkeurig en ziet verbanden die anderen missen. Daarbij ben je in staat om resultaten op een begrijpelijke manier te presenteren aan verschillende doelgroepen. Je neemt initiatief, denkt in oplossingen en begrijpt hoe data kan bijdragen aan organisatiedoelstellingen. Ook werk je graag samen met collega's uit verschillende disciplines en weet je stakeholders mee te nemen in jouw analyses en adviezen. Je hebt een stevige technische basis: je programmeert vlot in SQL en Python en hebt inzicht in data-engineeringwerkzaamheden, zoals het bouwen van datapijplijnen en het modelleren van data. Daardoor praat je op inhoud mee met data engineers en pak je waar nodig zelf onderdelen op. Tegelijk ben je breed georiënteerd: je hebt affiniteit met techniek en onderhoud, schakelt makkelijk tussen projecten en vakgebieden en vervult graag een spilfunctie in de projecten van het Programma Voorspelbaar Onderhoud.
+Verder heb jij:
+wo-werk- en denkniveau richting data science, informatica, econometrie, wiskunde, informatiekunde, of een technische richting
+minimaal 3 jaar relevante werkervaring in een datafunctie, bijvoorbeeld als data analist, analytics engineer of data engineer, bij voorkeur in een technische omgeving
+Ervaring met data-analyse, dataverwerking en rapportages.
+Ervaring met een datavisualisatietool en kennis van databasestructuren en datamodellering.
+Kennis van relevante software, programmeertalen en analysemethoden.
+Aantoonbare programmeerervaring in SQL en Python voor het ontsluiten, bewerken en analyseren van grote datasets.
+Inzicht in de volledige data-pijplijn, van bronsysteem via ETL/ELT-processen (batch en streaming) en datawarehouse tot dashboard, zodat je op inhoud kunt meedenken met data engineers.
+Ons aanbod:
+Bij de RET investeren we in jouw werkplezier en toekomst. Je kunt rekenen op:
+Je verdient tussen € 4.012,- en € 5.882,- bruto per maand op basis van een 36-urige werkweek. Hoeveel je precies verdient, hangt af van je kennis en ervaring.
+Daarnaast krijg je ook 8% vakantiegeld en 8,33% eindejaarsuitkering. Ook kennen wij aantrekkelijke extra’s, zoals een jaarlijkse Rotterdam-uitkering en indien van toepassing een aanbrengbonus.
+Je start met een jaarcontract en gaat x uur per week werken (4x9 mogelijk). Ben jij tevreden en wij ook? Dan wordt je jaarcontract omgezet naar een contract voor onbepaalde tijd.
+Een goede pensioenregeling (circa 67% werkgeversbijdrage), een extra levensloopuitkering van 1,5% en bijdragen aan je zorgverzekering en zorgkosten.
+Binnen ons vervoersgebied reis je gratis en onbeperkt met het openbaar vervoer. Gezinsleden kunnen tegen een kleine bijdrage ook onbeperkt meereizen. Voor reizen buiten het vervoersgebied vergoeden wij de volledige OV-kosten of ontvang je een kilometervergoeding bij gebruik van de auto.
+Volledige vacaturetekst bekijken
+RET
+Connecten
+De RET N.V. is het dynamische openbaarvervoerbedrijf van de stadsregio Rotterdam. Ons bedrijf weerspiegelt de aard van de stad, is levendig, zakelijk en eerlijk. We steken graag de handen uit de mouwen en richten onze blik op de toekomst. De RET is al bijna 150 jaar een begrip in de stad en regio Rotterdam. Sinds juli 2007 verzorgen we het…
+Meer lezen
+Transport & Logistiek
+Rotterdam
+2.321 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Data Analist
+Digital Power
+Amsterdam, NL
+Data Analist
+Ebicus
+Haarlem, NL
+Data Analist
+Twentse Kracht
+Enschede, NL
+Data Analist
+JEX
+Rotterdam, NL
+Data Analist I 's-Hertogenbosch
+Pon
+'s-Hertogenbosch, NL
+Data Analist
+Sogeti
+Utrecht, NL
+Data Analist
+Ormer ICT
+Schiedam, NL
+Data Analist
+ANWB
+Den Haag, NL
+Data Analist
+Capgemini
+Utrecht, NL
+Strategisch Data analist
+Erasmus MC
+Rotterdam, NL
+Senior Data Analist
+DataGrow
+Utrecht, NL
+Data-analist Waterkwaliteit
+Brabant Water N.V
+'s-Hertogenbosch, NL

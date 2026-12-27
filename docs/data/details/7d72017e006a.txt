@@ -1,0 +1,104 @@
+Uber
+Automotive
+100.000 werknemers
+Senior Software Engineer - Platform Security
+Baan
+•
+Amsterdam, NL
+Geplaatst 26 dec. 2026
+Vacature delen
+Werkervaring
+5 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+About the Role
+We are hiring senior engineers in Amsterdam to build the next generation of Uber's secrets management platform. The Secrets Management team owns the systems that store, deliver, rotate, and revoke the secrets used by Uber's production services: API keys, database credentials, tokens, and other credentials that services and workloads need to reach data stores, cloud resources, and each other. Thousands of services across Uber's global production infrastructure depend on this platform.
+As Uber scales for increasingly complex service ecosystems and AI workloads, we are investing in a secrets platform that is reliable, automated, developer-friendly, and deeply integrated into the infrastructure layer: secrets that rotate without manual work, reach workloads safely on every compute platform, and are replaced by short-lived credentials wherever possible.
+This is a platform and distributed systems role where security is the domain, not necessarily the prerequisite. We welcome engineers from infrastructure, backend, reliability, or developer platform backgrounds who are interested in learning security and applying their experience to a critical area of every modern business. This role offers the opportunity to gain valuable insight into how a secrets platform supports the security, resilience, and scale of a global public company.
+We are looking for engineers who want broad ownership, technical depth, and the opportunity to help grow a strategic engineering site in Amsterdam.
+What You Will Do
+Design, build, and operate the secrets management platform that stores, delivers, rotates, and revokes secrets for services across Uber's production infrastructure.
+Own highly available distributed systems used by thousands of services at global scale.
+Participate in the team’s on-call rotation, responding to production incidents and driving improvements to the platform’s reliability, monitoring, and operational readiness.
+Shape long-term technical direction for secrets management: secret storage, automated rotation, secure delivery to workloads, leak detection, and the move from static secrets to short-lived credentials.
+Build developer-friendly products and primitives that make safe handling of secrets easy to adopt across Uber.
+Drive secure-by-default capabilities, such as automatic rotation and safe rollout of secret changes, that help engineering teams move faster and safer.
+Partner with infrastructure, AI/ML, product engineering, and security teams to modernize how production services and AI workloads obtain and use secrets.
+Provide technical leadership, mentorship, and architectural guidance to other engineers.
+Help grow the Amsterdam engineering site through ownership, thought leadership, and cross-functional collaboration.
+Basic Qualifications
+Strong software engineering experience building and running production systems at scale.
+Experience designing, building, and operating distributed systems, backend services, infrastructure platforms, or developer platforms.
+Strong programming skills in one or more general-purpose languages such as Go, Java, C++, Python, or similar.
+Experience owning technical projects from design through delivery and long-term operation.
+Strong understanding of system design, reliability, scalability, and operational excellence.
+Ability to work across teams, influence technical direction, and communicate complex ideas clearly.
+Interest in building foundational platforms that are reliable, secure, and easy for engineers to use.
+Preferred Qualifications
+Interest in shaping infrastructure for emerging AI and machine learning workloads.
+Experience building infrastructure platforms for large-scale production environments.
+Experience with Kubernetes, cloud infrastructure, or delivering configuration and credentials to workloads at runtime.
+Experience with secrets management systems such as HashiCorp Vault or cloud secret managers, or with credential rotation and lifecycle automation.
+Experience designing platforms with strong reliability, availability, and incident response requirements.
+Experience building developer-facing tools, APIs, libraries, or self-service platforms.
+Demonstrated ability to lead ambiguous, multi-team technical initiatives.
+Track record of mentoring engineers and raising the technical bar for a team or site.
+Ready to Ride?
+This isn't the kind of place where you follow a playbook — it's where you help write one. If you're driven by impact, energized by challenge, and ready to shape how the world moves — we'd love to hear from you.
+You may be eligible for bonuses, equity, and other compensation, as well as a range of benefits.
+Offices remain key to collaboration and Uber's culture. Unless approved for full remote work, employees must spend at least 50% of their time in-office. Some roles, like those at greenlight hubs, require full-time in-office presence.
+Volledige vacaturetekst bekijken
+Uber
+Connecten
+At Uber, we ignite opportunity by setting the world in motion. We take on big problems to help drivers, riders, delivery partners, and eaters get moving in more than 600 cities around the world.
+Automotive
+Amsterdam
+100.000 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior Software Engineer: Platform
+Flexport
+Amsterdam, NL
+Senior Software Engineer
+SuitSupply
+Amsterdam, NL
+Senior Software Engineer
+ASSA ABLOY Entrance Systems Nederland
+Veldhoven, NL
+Senior Software Engineer
+CBYTE Digital
+'s-Hertogenbosch, NL
+Senior software engineer
+Demcon
+Groningen, NL
+Senior Software Engineer RiskShield
+de Volksbank
+Utrecht, NL
+Senior Software Engineer (Serverless)
+Nebius
+Amsterdam, NL
+Senior Software Engineer
+Klimaatroute
+Amsterdam, NL
+Senior Software Engineer
+Atlassian
+Amsterdam, NL
+Senior Software Engineer
+Allseas
+Delft, NL
+Senior Software Engineer
+Elsevier
+Amsterdam, NL
+Senior Software Engineer
+ML6
+Eindhoven, NL

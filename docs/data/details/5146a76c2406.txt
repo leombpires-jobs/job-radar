@@ -1,0 +1,117 @@
+Alle foto’s bekijken
+The Sharing Group
+Overig
+180 werknemers
+Platform Engineer
+Baan
+•
+Amsterdam, NL
+Geplaatst 9 nov. 2026
+Vacature delen
+Werkervaring
+2 tot 4 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 3.800 - € 4.800 per maand
+Opleidingsniveau
+HBO of WO
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Job description
+Leafcloud is a sovereign cloud provider based in the Netherlands. We run real European infrastructure on open standards — OpenStack, Ceph, Kubernetes (Gardener) — for customers who care where their data lives and how their compute is powered.
+We are also unusual in how we run our infrastructure. Our Leaf Sites are distributed compute installations placed inside buildings that need heat: data centres that warm offices, hotels, and apartments instead of sending hot air into the sky. The result is genuinely lower-carbon cloud — not a marketing claim, an architectural choice.
+We’re a small team in a serious moment. We’re rebuilding our second OpenStack core, adding Leaf Sites, launching managed databases, and laying the groundwork for sovereign AI inference. There’s real ownership available to people who want to shape what European cloud looks like.
+About the role
+This role is the second engineer on Leafcloud’s platform-products team. You’ll pair with the Senior Platform Engineer (and the CTO) on building our managed database service, the customer-facing Kubernetes experience, and the customer portal.
+We’re explicitly hiring for one of two complementary profiles:
+Profile A — Backend-leaning. You’re Kubernetes-native, comfortable in Go, and at home with operator patterns and control-plane work. You’d own CloudNativePG configurations, Gardener Shoot lifecycle automation, and backend glue across platform components.
+Profile B — Fullstack with frontend strength. You’re React/TypeScript first, comfortable in Kubernetes from the user side, and can write backend glue when needed. You’d own the customer portal layer, provisioning flows, account/billing UX, and the API clients between frontend and platform.
+What you’ll do
+Common to both profiles:
+Pair with the Senior Platform Engineer on platform-product delivery
+Build, ship, operate — this is a delivery role, not an architecture role
+Participate in platform-product on-call alongside your team
+Author runbooks for the systems you build
+Profile A specifically:
+CloudNativePG operator configurations and Helm charts for DBaaS
+Customer-facing Gardener Shoot lifecycle automation
+Backend API surfaces and inter-service glue
+Strong Go and/or Python
+Profile B specifically:
+Customer portal extension or build-out (React/TypeScript)
+Provisioning flows and lifecycle UX for DBaaS and Kubernetes
+Account, billing, quota dashboards
+Frontend-side observability and error tracking
+Job requirements
+Required, both profiles:
+2–4 years in production engineering — you’ve shipped and operated something real
+Working Kubernetes experience: kubectl, Helm, manifests, RBAC
+Comfortable in code review and pair programming with senior engineers
+Required for Profile A:
+Strong Go and/or Python
+Familiarity with at least one of: GitOps (Flux/ArgoCD), operator pattern, Postgres operations
+Required for Profile B:
+3+ years React / TypeScript in production
+Has shipped customer-facing UI in a B2B / infra / dev-tools context
+Strong UX instincts; pays attention to flows that actually work for users
+Strongly preferred (either profile):
+Gardener exposure
+CloudNativePG or another operator-pattern database (Profile A)
+OpenStack ecosystem UI (Skyline, Horizon plugins) or Exosphere (Profile B)
+Multi-tenant SaaS experience
+Volledige vacaturetekst bekijken
+The Sharing Group
+Connecten
+At The Sharing Group we share goals, technology and knowledge. We are a group of colleagues, brands, members and investors with a shared interest. Making more impact on society with less impact on the environment.
+The Sharing Group is impact driven. We operate in different markets with a strong focus on Tech, Energy and Mobility. Our foothold is in the Netherlands and we are gradually expanding across Europe. Brands part of The Sharing Group are, f.e.: Mijndomein, MyWheels and EnergyZero.
+Overig
+Amsterdam
+Actief in 1 land
+180 medewerkers
+60% mannen - 40% vrouwen
+Gemiddeld 34 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Platform Engineer
+Cegeka
+Groningen, NL
+Platform Engineer
+Five Degrees
+Deventer, NL
+Platform Engineer
+LINKIT
+Utrecht, NL
+EDA Platform Engineer
+Itility
+Eindhoven, NL
+Platform Engineer Hyperscalers
+Capgemini
+Utrecht, NL
+Platform Engineer
+NS
+Utrecht, NL
+Platform Engineer
+Takeaway.com
+Enschede, NL
+Platform Engineer
+Allseas
+Delft, NL
+Platform Engineer
+Catawiki
+Amsterdam, NL
+Platform Engineer
+i-linked
+Rotterdam, NL
+AWX Platform Engineer
+Liberty Global
+Amsterdam, NL
+Platform Engineer
+Enexis Groep B.V.
+'s-Hertogenbosch, NL

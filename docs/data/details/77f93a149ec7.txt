@@ -1,0 +1,99 @@
+Uber
+Automotive
+100.000 werknemers
+Senior Software Engineer (Android)
+Baan
+•
+Amsterdam, NL
+Geplaatst 26 dec. 2026
+Vacature delen
+Werkervaring
+5 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+About the role and team
+The Hybrid Mobile Experience (HMXP) team owns the technology that delivers hybrid experiences across Uber's mobile apps. We own web views in Uber's apps and the bridge between web code and native: how web content loads, how it talks to the app, and how it safely uses native capabilities. Our work lets product teams ship to millions of users without waiting on a client release, and it underpins Uber Rides, Uber Eats and Uber's other lines of business.
+This is a platform role: you'd be building the road, not driving the car. You'll work at the seam between native and web, treating web view performance, security and reliability as problems worth solving well. As a senior engineer, you will set technical direction for how hybrid development works across Uber's Android apps, and you'll guide teams across the company through large migrations and adoption efforts.
+If you're energized by making a hundred other engineers more effective, and you're comfortable learning a complex, inherited codebase quickly, this is a role where your work compounds across the company.
+What you'll do
+Architect and own the Android frameworks that embed web views in Uber's apps and expose native capabilities to web code through a secure, well-defined bridge, with a focus on performance, security and resilience at global scale.
+Lead large, org-wide efforts from design doc through rollout, including migrating features off legacy web view implementations and the move to Compose-based architectures. Partner with the Rider, Eats and Driver teams to get there.
+Define and drive standards for observability, testing and reliability across hybrid integrations, so teams can see and fix problems in their own features.
+Build developer tooling that lowers the cost for product teams to adopt our platforms and migrate to them.
+Align stakeholders across mobile, web and backend teams on technical tradeoffs, and set the long-term technical direction for hybrid mobile delivery.
+Mentor engineers, raise the bar for design and code quality, and reduce technical debt across the platform.
+Participate in an on-call rotation to help resolve high-impact production incidents.
+Basic qualifications
+Bachelor's degree in Computer Science, Engineering or a related field, or equivalent practical experience.
+5+ years of professional software engineering experience, with extensive hands-on Android development in Kotlin and/or Java.
+Strong experience with Jetpack Compose and Kotlin coroutines/Flow, including concurrency and threading in complex mobile apps.
+Experience shipping to apps with very large user bases, with a focus on performance, stability and quality.
+Strong software engineering fundamentals, including system design and architecture, and experience designing mobile components that integrate with large-scale distributed backend systems.
+Proven experience leading technical projects end to end, from inception through global rollout and operation, including work that spans multiple teams or organizations.
+Experience building shared frameworks, libraries or platforms that improve other engineers' velocity.
+Preferred qualifications
+Agentic tooling: experience building or adopting agentic developer tooling, such as agent skills, MCP servers, or automated migration and code-generation workflows, and using AI coding agents in your own engineering workflow. You can show it measurably lowering the cost for other teams to adopt a platform or migrate off legacy code.
+Web view and hybrid experience: deep familiarity with Android WebView or Chromium internals, native-web bridges (such as exposing native APIs to JavaScript), and the performance and security considerations of embedding web content in a native app.
+Server-driven UI: experience with SDUI or other declarative, server-defined rendering frameworks.
+Platform mindset: experience driving adoption of internal platforms and tools, including partnering with customer teams and writing migration guides.
+Reliability and observability: experience with app health work (crashes, ANRs, startup and runtime performance) and with defining monitoring and alerting standards.
+Independent ownership: a record of driving ambiguous, complex projects to completion with minimal guidance.
+Cross-platform collaboration: experience working with iOS and web engineers, and with experimentation in an A/B testing environment.
+Engineering culture: experience mentoring engineers and championing best practices across a team or organization.
+You may be eligible for bonuses, equity, and other compensation, as well as a range of benefits.
+Offices remain key to collaboration and Uber's culture. Unless approved for full remote work, employees must spend at least 50% of their time in-office. Some roles, like those at greenlight hubs, require full-time in-office presence.
+Volledige vacaturetekst bekijken
+Uber
+Connecten
+At Uber, we ignite opportunity by setting the world in motion. We take on big problems to help drivers, riders, delivery partners, and eaters get moving in more than 600 cities around the world.
+Automotive
+Amsterdam
+100.000 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Software Engineer - Android, IKEA App [Amsterdam]
+IKEA
+Amsterdam, NL
+Open Source Software Engineer - Android-AOSP
+Fairphone
+Amsterdam, NL
+Senior Software Engineer (C++)
+Nebius
+Amsterdam, NL
+Senior Software Engineer
+Atlassian
+Amsterdam, NL
+Senior Software Engineer
+Allseas
+Delft, NL
+Senior Software Engineer
+Klimaatroute
+Amsterdam, NL
+Senior Software Engineer
+ML6
+Amsterdam, NL
+Senior Software Engineer RiskShield
+de Volksbank
+Utrecht, NL
+Senior Software Engineer
+CBYTE Digital
+'s-Hertogenbosch, NL
+Senior Software Engineer
+Elsevier
+Amsterdam, NL
+Senior Software Engineer
+SuitSupply
+Amsterdam, NL
+Senior Software Engineer
+ASSA ABLOY Entrance Systems Nederland
+Veldhoven, NL
