@@ -1,0 +1,100 @@
+Schuberg Philis
+ICT
+300 werknemers
+Kubernetes Platform Engineer
+Baan
+•
+Rotterdam, NL
+Geplaatst 27 dec. 2026
+Vacature delen
+Werkervaring
+5 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Nederlands (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Kubernetes Platform Engineer
+Bouw een cloud-agnostisch platform voor missie kritische omgevingen
+Contractor
+Rotterdam
+32-40 uur
+Over de rol
+Bij Schuberg Philis bouwen we aan een technisch platform waarop verschillende applicaties en systemen veilig, betrouwbaar en schaalbaar kunnen draaien. Het bijzondere aan dit platform is dat het niet afhankelijk mag zijn van één specifieke cloudprovider of infrastructuuromgeving. Wat vandaag op public cloud draait, moet morgen ook op andere infrastructuur kunnen functioneren.
+We zoeken een Kubernetes Platform Engineer die mee gaat helpen met het ontwerpen, bouwen en doorontwikkelen van een cloud-agnostisch platform. Je denkt mee over de architectuur, maakt technische keuzes en zorgt ervoor dat applicaties op een consistente en veilige manier kunnen worden uitgerold. Je werkt in een omgeving waarin technologie, architectuur en softwareontwikkeling nauw met elkaar verbonden zijn. Het platform is volop in ontwikkeling, waardoor je stevige invloed hebt op hoe de technische omgeving eruit komt te zien
+Wat ga je doen?
+Als Kubernetes Platform Engineer ben je betrokken bij de volledige ontwikkeling van het platform.
+Je houdt je onder andere bezig met:
+Platform engineering: ontwerpen, bouwen en doorontwikkelen van een Kubernetes-gebaseerd platform waarop verschillende applicaties kunnen draaien.
+Cloud-agnostische architectuur: zorgen dat het platform niet afhankelijk is van één specifieke cloudprovider en op verschillende infrastructuren kan functioneren.
+Kubernetes engineering: bouwen en configureren van Kubernetes-omgevingen, inclusief de bijbehorende infrastructuur componenten.
+Infrastructure as Code: automatiseren van infrastructuur en deployments met onder andere Terraform.
+GitOps en automation: implementeren en onderhouden van deployment processen met tools zoals Flux
+Security by design: security vanaf het begin meenemen in de architectuur en ontwikkeling van het platform.
+Platform enablement: zorgen dat software engineers en externe partijen hun applicaties betrouwbaar op het platform kunnen laten landen.
+Architectuur en technische keuzes: meedenken over schaalbaarheid, beschikbaarheid, portabiliteit en de verdere ontwikkeling van het platform.
+Daarnaast werk je aan een platform dat zich in de toekomst mogelijk verder uitbreidt naar gedistribueerde omgevingen en edge computing.
+Dit is jouw profiel
+We zoeken een ervaren Platform Engineer die begrijpt hoe je een compleet platform om Kubernetes heen kan bouwen.
+Jij hebt de volgende kennis en ervaring:
+Ruimte hands-on ervaring met Kubernetes (on-prem, AKS en/of EKS)
+Ervaring met het ontwerpen en bouwen van containerplatformen
+Goede kennis van Linux en containertechnologie
+Ervaring met Infrastructure as Code, bij voorkeur Terraform
+Ervaring met GitOps, bijvoorbeeld Flux of ArgoCD
+Kennis van cloudinfrastructuur, bijvoorbeeld Azure of AWS
+Ervaring met security, networking en automation binnen Kubernetes omgevingen
+Affiniteit met open-source technologie en het CNCF-ecosysteem
+Begrip van platformarchitectuur en de principes achter cloud-agnostische oplossingen
+Vloeiend in de Nederlandse taal, in woord en schrift
+We vinden het belangrijk dat je begrijpt dat Kubernetes buiten een managed cloudomgeving andere uitdagingen met zich meebrengt. Heb je voornamelijk ervaring met AKS of EKS, maar wil je leren hoe je Kubernetes op andere infrastructuren bouwt en beheert? Dan kan dit een interessante uitdaging zijn. Dit is een rol voor engineers die graag complexe uitdagingen oplossen en willen bouwen aan iets dat nog volop in ontwikkeling is.
+Volledige vacaturetekst bekijken
+Schuberg Philis
+Connecten
+We help our customers achieve their digital transformation by creating sustainable velocity in their business. As the premium auditable IT outsourcing company, we believe in complete transparency and ensure adherence to regulatory controls, while being flexible in helping customers realize their business ambitions.
+Our customers include Jumbo, Eneco Energy Trade, Enexis, Business Lease Group, Air France-KLM, BKWI, Loodswezen, Hartwig Medical Foundation, ING, Rabobank International Direct Banking, Argenta, ABN AMRO, MoneYou, LeasePlan Bank, NIBC, BNP Paribas, ASR Nederland and Achmea Investment Management.
+ICT
+Schiphol-Rijk
+300 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior Kubernetes Platform Engineer
+Jumbo Supermarkten
+Veghel, NL
+Kubernetes Enablement Platform Engineer
+NN Group
+Den Haag, NL
+Platform Engineer
+Hot ITem
+Amsterdam, NL
+Platform Engineer
+Cegeka
+Zoetermeer, NL
+Platform Engineer
+Sogeti
+Utrecht, NL
+Platform Engineer
+LINKIT
+Utrecht, NL
+Platform Engineer
+The Sharing Group
+Amsterdam, NL
+Platform Engineer
+i-linked
+Rotterdam, NL
+Platform Engineer
+ilionx
+Amersfoort, NL
+AWX Platform Engineer
+Liberty Global
+Amsterdam, NL
+Platform Engineer
+Catawiki
+Amsterdam, NL
