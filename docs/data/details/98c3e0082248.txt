@@ -1,0 +1,116 @@
+Naar overzicht
+Platform Engineer - Gegevens en Berichten
+Logius (Ministerie van BZK)
+Den Haag
+- route
+Wo bachelor, Hbo, Wo
+36 uur
+Schaal 11, Schaal 12 / €4.132 - €7.094 (bruto)
+Architectuur en infrastructuur
+Solliciteren
+Bewaar vacature: Platform Engineer - Gegevens en Berichten
+Print
+Kenmerk: 6290, Plaatsingsdatum: 28 december 2026
+Solliciteer voor 18 januari 2027
+Platform Engineer - Gegevens en Berichten
+Logius (Ministerie van BZK)
+Bewaar vacature: Platform Engineer - Gegevens en Berichten
+Solliciteren
+voor 18 januari 2027
+Op deze pagina:
+Dit ga je doen
+Dit krijg je
+Dit bieden we nog meer
+Dit vragen wij
+Hier kom je te werken
+Bijzonderheden
+Over de functiegroep
+Stel gerust je vraag
+Dit ga je doen
+Bouw jij als ervaren Platform Engineer mee aan het fundament onder de digitale overheid?
+Hoe zorg je ervoor dat DevOps-teams snel nieuwe digitale diensten kunnen ontwikkelen, terwijl miljoenen mensen en bedrijven veilig zaken blijven doen met de overheid? Contact met de overheid verloopt steeds vaker digitaal, via services als DigiD en MijnOverheid. Daarvoor is een platform nodig dat stabiel, veilig en prettig in gebruik is.
+Om die ambitie kracht bij te zetten kom jij als ervaren Platform Engineer in beeld.
+Je werkt in Den Haag in STEAM, het system team van de Agile Release Train (ART) Gegevens en Berichten. Met ons platform nemen we ontwikkelteams zorgen over hosting, middleware en informatiebeveiliging uit handen, zodat zij zich op hun kerntaken kunnen richten. STEAM bestaat uit interne en externe collega's en werkt volgens SAFe, in sprints van twee weken. Je begint met een dagstart: wie heeft hulp nodig, en waar loop je zelf tegenaan? Daarna werk je bijvoorbeeld een tool bij of bespreek je met een solution architect en een DevOps-engineer hoe hun nieuwe applicatie goed op het platform landt. Ook infra-architecten, businessconsultants en leveranciers spreek je regelmatig.
+Je komt niet in een volledig gespreid bedje terecht: STEAM groeit nog toe naar een professioneel system team. Juist daarom is er ruimte voor jouw kennis en initiatief. We willen met GitOps full stack continuous delivery realiseren en op basis van metrics toewerken naar systemen die zichzelf herstellen. Je lost dus niet alleen incidenten op, maar helpt ze vooral te voorkomen. Waar kan een handmatige stap verdwijnen? Welke metric waarschuwt ons voordat een gebruiker iets merkt?
+We geven elkaar open feedback en zien die als een manier om te leren. En niet geheel onbelangrijk: op donderdagmiddag is er een goedbezochte borrel, waar je ook collega's van andere afdelingen ontmoet. Zin om ons te ondersteunen bij deze uitdaging? Reageer dan snel!
+Wat ga je als Platform Engineer doen?
+Platform beheren en doorontwikkelen: je houdt ons Linux-platform operationeel, werkt tooling bij en voert upgrades uit naar nieuwere versies van Red Hat Enterprise Linux (RHEL);
+Automatiseren: je automatiseert infrastructuur en configuratie met Terraform, Ansible en Git;
+GitOps en continuous delivery: je bouwt met CI/CD en geautomatiseerde tests mee aan een werkwijze waarmee DevOps-teams zelfstandig en veilig kunnen uitrollen;
+Observability: je maakt met metrics zichtbaar hoe systemen presteren en gebruikt die inzichten om verstoringen te voorkomen;
+Applicaties laten landen: je bespreekt wensen met klanten en maakt duidelijk wat nodig is om hun applicatie op het platform te laten draaien;
+Kwaliteit en vernieuwing: je test en reviewt werk van collega's en onderzoekt welke nieuwe technieken ons verder helpen;
+Incidenten en stand-by: je lost samen met je team incidenten op en draait mee in de 24/7-stand-bydiensten.
+Dit krijg je
+Schaal 11, Schaal 12
+€4.132 - €7.094 (bruto)
+Arbeidsovereenkomst voor bepaalde tijd met uitzicht op onbepaalde tijd
+Vaste dienst voorafgegaan door een jaarcontract
+36 uur
+Het salaris is gebaseerd op een werkweek van 36 uur.
+Dit bieden we nog meer
+Naast het salaris ontvang je een Individueel Keuzebudget (IKB). Het IKB bestaat uit geld (16,50% van je bruto jaarsalaris) en tijd. Met het IKB maak jij de keuzes die bij jou passen en kun je een deel van je arbeidsvoorwaarden zelf samenstellen. Je kunt er bijvoorbeeld voor kiezen om een deel van je maandinkomen te laten uitbetalen wanneer jij dat wenst. Ook kun je dit budget omzetten in verlof en andersom of besteden aan fiscaal vriendelijke doelen. De Rijksoverheid hecht sterk aan persoonlijke groei en loopbaanontwikkeling en biedt daarvoor tal van mogelijkheden. Tot de secundaire arbeidsvoorwaarden behoren onder meer verschillende studiefaciliteiten, bedrijfsfitness, volledige vergoeding van je OV-reiskosten woon-werkverkeer en gedeeltelijk betaald ouderschapsverlof.
+Dit vragen wij
+Je bent een Platform Engineer die graag automatiseert, verder kijkt dan het eigen ticket en techniek helder uitlegt aan klanten en collega's. Daarnaast beschik je over:
+Hbo werk- en denkniveau, bij voorkeur aangetoond middels een relevant diploma;
+Minimaal 5 jaar ervaring met platform engineering in cloudomgevingen, of een aantoonbaar vergelijkbaar kennis- en ervaringsniveau;
+Ervaring met Terraform, Ansible en Git en aantoonbare ervaring met het toepassen van GitOps in de praktijk;
+Ervaring met Linux en ervaring met upgrades naar hogere RHEL-versies;
+Ervaring met geautomatiseerd testen en CI/CD-tools;
+Verder is het mooi meegenomen als je beschikt over kennis van één of meerdere zaken zoals security, IAM, encryptie en PKI.
+De Rijksoverheid streeft ernaar een werkgever te zijn waar iedere medewerker, ongeacht leeftijd, sekse, geaardheid, etnische afkomst en arbeidsbeperking voor wil werken. Werken aan maatschappelijke vraagstukken in divers samengestelde teams maakt ons effectiever en innovatiever. Bij Logius is daarom iedereen welkom!
+Hier kom je te werken
+Meer over Directie Productiehuis
+De directie Productiehuis zorgt voor het beheer en de doorontwikkeling van alle voorzieningen en de infrastructuur van Logius volgens de Scaled Agile Framework (SAFe)-methodiek. In het Productiehuis zijn zes agile release trains: Authenticatie en machtigen, Gegevens en berichten, Berichtenverkeer, Gegevensgebruik, Platform en connectiviteit en Toegangsvoorzieningen en wallet. Samen met de andere directies realiseren we het afgestemde portfolio. Samenwerking binnen Logius is daarom essentieel. Denk bijvoorbeeld aan samenwerking tussen architecten, platform engineers, tussen productmanagers en tussen inkoop en portfolio- en relatiemanagement. Zo creëren we samen een dienstverlening met maximale toegevoegde waarde.
+Over Logius (Ministerie van BZK)
+Logius is misschien (nog) niet de naam die een belletje doet rinkelen, maar onze producten doen dat wel. DigiD en MijnOverheid zijn e-diensten die vrijwel iedereen in Nederland gebruikt. Ze worden door ons als dienst digitale overheid, onderdeel van het ministerie van Binnenlandse Zaken en Koninkrijksrelaties, ontwikkeld en beheerd. We ontwikkelen nog heel wat andere producten en diensten voor de digitale overheid en beheren complexe digitale overheidsstandaarden. We zijn actief betrokken bij belangrijke afsprakenstelsels, zoals eHerkenning. Meer weten over onze producten? Neem een kijkje op logius.nl!
+Logius werkt in het hart van de digitale overheid. En daar zijn we met zijn allen behoorlijk trots op. Iedere dag opnieuw zorgen we ervoor dat onze digitale dienstverlening partijen met elkaar in verbinding brengt; de overheid, burgers en bedrijven. We werken met ICT, maar alles draait uiteindelijk om mensen. We denken na over nieuwe kansen die het digitale tijdperk biedt. Dat doen we door in gesprek te blijven met opdrachtgevers, afnemers en ook met burgers en bedrijven. En vooral door als team Logius te leren van elkaar, kansen te zien en goede initiatieven een podium te geven. Waarom zijn we koploper in het ontwikkelen van digitale producten? Omdat Logius collega’s gedreven zijn en alle kans krijgen om te groeien. Omdat we samenwerken. Wij werken voor Nederland.
+Logius (Ministerie van BZK)
+Bijzonderheden
+Inschaling (schaal 10: €4.132 - €6.275 / schaal 11: €4.818 - €7.094) vindt plaats op basis van je opleiding, kennis en werkervaring;
+Een positief VOG is een vereiste voor deze vacature;
+Referenties kunnen worden opgevraagd als onderdeel van het sollicitatieproces, maar dit doen we altijd in overleg met jou;
+Logius is continu in ontwikkeling, ook nu. We verbeteren onze manier van samenwerken en richten onze organisatie toekomstbestendiger in. Voor de meeste functies heeft dit geen impact op het werk zelf, al kan de plek van teams in de organisatie veranderen. We vinden het belangrijk om hier eerlijk over te zijn. Je solliciteert bij een organisatie die continu professionaliseert én waar jouw expertise hard nodig blijft. Heb je vragen over de organisatieontwikkelingen binnen Logius? Wij beantwoorden deze graag tijdens het sollicitatiegesprek.
+Over de functiegroep Expert Iv
+Door het Functiegebouw Rijk worden medewerkers en leidinggevenden geholpen bij het maken van resultaat- en ontwikkelafspraken in functioneringsgesprekken en krijgt men inzicht in de loopbaanmogelijkheden binnen de Rijksoverheid.
+Meer informatie op Functiegebouw Rijksoverheid
+Stel gerust je vraag
+Meer informatie over deze vacature
+Kimberley van der Weijden
+kimberley.weijden@logius.nl
+0611915553
+Meer informatie over de sollicitatieprocedure
+Lorenzo Schenk
+lorenzo.schenk@logius.nl
++31 629184377
+Solliciteren
+Logius (Ministerie van BZK) nodigt je uit op hun site te solliciteren. Via onderstaande knop verlaat je deze site en ga je direct naar het sollicitatieformulier. Het Rijk hecht waarde aan een diverse en inclusieve organisatie. Werken in divers samengestelde teams maakt ons effectiever, innovatiever en het werk leuker. Eenieder wordt daarom uitgenodigd te solliciteren.
+Solliciteren op externe site
+Relevante vacatures
+Medior Platform Engineer - Logius Private Cloud (LPC)
+Logius (Ministerie van BZK)
+Den Haag
+Hbo
+Wo
+36 uur
+Schaal 10, Schaal 11
+€3.496 - €6.275 (bruto)
+Bekijk de vacature
+Information Security Officer - Toegang en Wallet
+Logius (Ministerie van BZK)
+Den Haag
+Hbo
+Wo
+36 uur
+Schaal 12
+€4.818 - €7.094 (bruto)
+Bekijk de vacature
+Domeinarchitect
+Logius (Ministerie van BZK)
+Den Haag
+Wo
+32 - 36 uur
+Schaal 13
+€5.353 - €7.956 (bruto)
+Bekijk de vacature
+Scroll naar de top van de pagina
