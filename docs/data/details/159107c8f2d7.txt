@@ -1,0 +1,137 @@
+Alle foto’s bekijken
+NS
+Transport & Logistiek
+21.000 werknemers
+BI Specialist HR Insights (Dutch Speaking Only)
+Baan
+•
+Utrecht, NL
+Geplaatst 29 dec. 2026
+Vacature delen
+Werkervaring
+3 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 3.743 - € 6.491 per maand
+Opleidingsniveau
+HBO of WO
+Taalvereiste
+Nederlands (Vloeiend)
+Deadline
+10 januari 2027
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Als BI Specialist HR Insights (Dutch Speaking Only) vertaal je HR-vragen naar datamodellen en dashboards, die je met Power BI en SQL bouwt op het NS-dataplatform. Je brengt de dataproducten in productie. Zo help je HR, managers en andere stakeholders datagedreven te beslissen.
+Utrecht
+Een 36-urige werkweek en de mogelijkheid tot thuiswerken en flexibele werktijden in overleg.
+Daarom wil je als BI Specialist HR Insights bij NS werken
+Je ontwikkelt meer dan dashboards. Je bouwt complete, herbruikbare Power BI-oplossingen binnen een volwassen dataplatform. Je gebruikt datamodellen in Snowflake, als basis voor semantische modellen en dashboards in Power BI. Met CI/CD bewaak je de kwaliteit door wijzigingen te testen en gecontroleerd naar productie te brengen via CI/CD.
+Je werk heeft impact op heel NS. Jouw dataproducten ondersteunen HR-Specialisten en Managers en andere stakeholders bij datagedreven beslissingen over de inzetbaarheid en ontwikkeling van duizenden collega's.
+Je werkt samen met andere dataspecialisten. Binnen een multidisciplinair Scrumteam met BI-specialisten, Data Engineers, een Product Owner en een Scrummaster werk je aan betrouwbare en toekomstbestendige dataoplossingen.
+Wat deze functie bijzonder maakt, is dat je dataproducten van begin tot eind ontwikkelt. Je stelt kritische vragen om samen met de business scherp te krijgen welke inzichten nodig zijn. Die behoefte vertaal je naar een oplossing die je zelf bouwt, in productie brengt en verder ontwikkelt. Zo lever je inzichten die binnen heel NS worden gebruikt. Jeroen
+Dit ga je doen als BI Specialist HR Insights
+Team HR Insights ontwikkelt dataproducten die HR en management helpen beslissingen te nemen over personeelsplanning, verzuim, inzetbaarheid en ontwikkeling. Als BI-specialist vertaal je hun vragen naar betrouwbare, schaalbare en gebruiksvriendelijke Power BI-oplossingen.
+Je bent verantwoordelijk voor de rapportages én de techniek erachter: van het voorbereiden van brondata en het bouwen van datamodellen tot het testen, publiceren en beheren van oplossingen.
+Je achterhaalt wat gebruikers nodig hebben en stemt technische keuzes af met andere dataspecialisten. Concreet ga je:
+Power BI-oplossingen ontwikkelen en optimaliseren. Je bouwt interactieve rapportages en dashboards in Power BI Desktop en Power BI Service, met aandacht voor performance, betrouwbaarheid en gebruiksgemak.
+Semantische datamodellen ontwerpen. Je ontwikkelt en optimaliseert tabular- en stermodellen, schrijft geavanceerde DAX-measures en zorgt dat gegevens op een consistente en herbruikbare manier beschikbaar zijn.
+Data voorbereiden en modelleren. Je gebruikt SQL en Power Query (M) om gegevens uit verschillende bronnen, waaronder ons clouddatawarehouse Snowflake, geschikt te maken voor BI-toepassingen.
+Dataproducten gecontroleerd naar productie brengen. Je werkt met versiebeheer, code reviews, testen en CI/CD. Je ontwikkelt oplossingen binnen gescheiden ontwikkel-, test-, acceptatie- en productieomgevingen.
+Technische vraagstukken oplossen. Je onderzoekt performanceproblemen, optimaliseert datamodellen en DAX-berekeningen en verbetert bestaande informatieproducten.
+Samenwerken met HR en andere stakeholders. Je vertaalt informatiebehoeften naar technische oplossingen, ontwikkelt prototypes en begeleidt gebruikers bij de acceptatie en toepassing van nieuwe dataproducten.
+Zorgen voor veilige en betrouwbare HR-data. Je houdt rekening met datakwaliteit, documentatie, data lineage, toegangsbeheer en privacymaatregelen zoals row-level security (RLS).
+Jouw werkweek
+Benieuwd hoe jouw werkweek eruit kan zien als BI-specialist bij NS? Wij geven je een voorbeeld van jouw toekomstige agenda.
+Herken jij jezelf hierin?
+Je hebt ervaring met het zelfstandig ontwikkelen van Power BI-oplossingen binnen een professionele dataomgeving.
+Je hebt bijvoorbeeld zelf een semantisch datamodel ontworpen, DAX-measures ontwikkeld en een rapportage via verschillende ontwikkel- en testfasen naar productie gebracht.
+Je begrijpt hoe SQL, datamodellering en Power BI samenkomen in een betrouwbare BI-oplossing. Daarbij ben je gewend om samen te werken met andere dataspecialisten en rekening te houden met performance, kwaliteit en beheerbaarheid.
+Voor het HR Insights team zoeken we namelijk iemand die niet alleen inzichten uit data haalt, maar vooral de technische BI-oplossingen ontwikkelt waarmee anderen die inzichten kunnen verkrijgen.
+Hier ga je werken
+Je werkt bij Data, Innovatie & Analyse (DIA), het datahart van NS. Ruim 300 collega’s werken aan datagedreven oplossingen voor heel NS. De datateams delen één dataplatform en besteden aandacht aan architectuur, versiebeheer en testen.
+In Team HR Insights werk je volgens Agile/Scrum samen met dataspecialisten. Je krijgt ruimte om technische verbeteringen voor te stellen, bijvoorbeeld als een datamodel sneller of beter beheerbaar kan worden.
+Dit zijn de functie-eisen
+Je bent een ervaren BI-professional die zelfstandig technische oplossingen kan ontwikkelen en verantwoordelijkheid neemt voor de kwaliteit van het eindproduct.
+Dit breng je mee:
+Je hebt hbo- of wo-werk- en denkniveau en ruime professionele ervaring met BI-ontwikkeling in een datawarehouseomgeving, bij voorkeur circa vijf jaar.
+Je werkt aantoonbaar met Power BI Desktop, Power BI Service, SQL, DAX en Power Query (M).
+Je hebt zelfstandig semantische datamodellen ontwikkeld en geoptimaliseerd, waaronder tabular- en stermodellen.
+Je hebt BI-oplossingen ontwikkeld, getest en naar productie gebracht. Je bent bekend met versiebeheer, code reviews, CI/CD en gescheiden ontwikkel-, test-, acceptatie- en productieomgevingen.
+Je neemt verantwoordelijkheid voor de kwaliteit van je werk: je maakt problemen bespreekbaar en neemt het initiatief om dataproducten te verbeteren.
+Je legt collega’s en stakeholders uit waarom je bepaalde keuzes maakt bij datamodellering, prestaties en beveiliging.
+Je werkt samen in een Agile/Scrum- of DevOpsomgeving en stemt verbeteringen af met dataspecialisten en gebruikers.
+Mooi meegenomen:
+Je hebt ervaring met Snowflake.
+Je hebt ervaring met HR-data of HR-informatieproducten.
+Je hebt kennis van privacy- en beveiligingsmaatregelen, zoals row-level security, data masking en AVG/GDPR-principes.
+We kijken niet alleen naar het aantal jaren ervaring, maar vooral naar de complexiteit van de BI-oplossingen die je hebt ontwikkeld en jouw eigen verantwoordelijkheid daarin.
+Bij NS vinden we het belangrijk dat we elkaar durven aanspreken en ons kunnen uitspreken. We zoeken collega's met lef, die openstaan voor verandering en hun expertise inzetten om samen betere resultaten te behalen.
+Dit zijn de arbeidsvoorwaarden
+Bij NS krijg je veel vrijheid en volop mogelijkheden om je te ontwikkelen. Voor deze functie bieden we onder meer:
+Een salaris tussen € 3.743,- en € 6.491,- bruto per maand (schaal 60, op basis van een 36-urige werkweek), afhankelijk van je kennis en ervaring.
+144 uur wettelijk verlof (o.b.v. een fulltime dienstverband) + extra verlof afhankelijk van leeftijd (minimaal een week).
+De mogelijkheid om 3 christelijke feestdagen om te ruilen voor 3 niet-christelijke feestdagen.
+3% eindejaarsuitkering, 8% vakantietoeslag en een uitstekende pensioenregeling.
+Je treinreizen in de 2e klas zijn gratis; in de 1e klas reizen kan tegen een kleine eigen bijdrage.
+Je gezin reist gratis in de daluren.
+Korting op Europese treinreizen zodra je 1 jaar bij NS werkt.
+Professionele ontwikkelingsmogelijkheden.
+Een keuzeplan met o.a. fietsenplan, extra pensioenopbouw of extra vakantiedagen.
+Goed om te weten:
+Een achtergrondonderzoek, met o.a. VOG (Verklaring omtrent Gedrag), maakt deel uit van de sollicitatieprocedure. Denk hierbij ook aan het tekenen van een integriteitsverklaring en geheimhoudingsverklaring.
+Volledige vacaturetekst bekijken
+Accepteer alle cookies om deze video af te spelen
+Open je cookievoorkeuren en kies ‘Alle cookies’.
+Cookievoorkeuren openen
+NS
+Connecten
+Bij NS zetten we vol in op duurzaamheid, innovatie én jong talent. Want een treinreis lijkt misschien simpel. Maar achter die reis zit een organisatie vol techniek, IT, data, commercie, operatie en nog veel meer. Frisse blikken zijn nodig om in te spelen op de vraagstukken van morgen. Daarom investeren we vanaf dag één in jouw ontwikkeling.
+Transport & Logistiek
+Utrecht
+Actief in 1 land
+21.000 medewerkers
+50% mannen - 50% vrouwen
+Gemiddeld 41 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+BI Specialist
+Rexel Nederland B.V.
+Deventer, NL
+BI Specialist
+Improven
+Utrecht, NL
+Workforce Productmanager (Dutch speaking only)
+Intergamma
+Leusden, NL
+Business Controller (Dutch Speaking)
+Maqqie
+Rotterdam, NL
+Associate Generalist (Dutch Speaking)
+McKinsey & Company
+Amsterdam, NL
+Dienstenmanager CSOC (Dutch speaking)
+KPN New Business
+Hilversum, NL
+Dienstenmanager CSOC (Dutch speaking)
+KPN
+Hilversum, NL
+Datawarehouse BI-specialist
+VolkerRail
+Vianen, NL
+Datawarehouse BI-Specialist
+Ormer ICT
+Schiedam, NL
+Corporate Recruiter (Dutch speaking) 32-40 uur
+AUTO1 Group
+Amsterdam, NL
+Service Designer - Dutch speaking
+Picnic
+Amsterdam, NL
+CRM Specialist (Dutch Speaking)
+Euronext
+Amsterdam, NL

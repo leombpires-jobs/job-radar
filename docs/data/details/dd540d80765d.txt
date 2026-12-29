@@ -1,0 +1,103 @@
+Alle foto’s bekijken
+Pon
+Retail
+16.000 werknemers
+Data Architect
+Baan
+•
+Amsterdam, NL
+Geplaatst 26 nov. 2026
+Vacature delen
+Werkervaring
+10 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO master
+Taalvereiste
+Nederlands (Vloeiend)
+Deadline
+26 februari 2027
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Schakel door met Pon.Bike
+Pon.Bike is het toonaangevende fietsenbedrijf ter wereld, met iconische merken zoals Cannondale, Gazelle, Cervélo, Santa Cruz en Kalkhoff. Om onze ambitie te ondersteunen om het meest datagedreven fietsenbedrijf ter wereld te worden, zijn we onze Digital & Technology functie fundamenteel aan het hervormen.
+We bewegen weg van een landschap van gefragmenteerde, lokale projecten en geïsoleerde IT-activiteiten naar een hoogwaardige wereldwijde technologiefunctie. Het gaat om het bouwen van de "One Pon.Bike" ruggengraat die onze merken in staat stelt wereldwijd op te schalen.
+Amsterdam
+De Rol: Data Architect
+Als Data Architect ben jij de strategische "stedenbouwkundige" voor het wereldwijde data-ecosysteem van Pon.Bike, verantwoordelijk voor het enterprise-brede systeemontwerp in plaats van de dagelijkse bouw van individuele pipelines. Op de schaal van meerdere merken en ERP-landschappen ontwerp je onze Hub-and-Spoke Snowflake architectuur, canonieke datamodellen en geformaliseerde Data Contracts, waarbij je actief AI-gedreven engineering- en modelleringstools inzet om architectuurontwerpen, prototypes en documentatie te versnellen.
+Belangrijkste Verantwoordelijkheden
+Ontwerpen en onderhouden van de beoogde Hub & Spoke data-architectuur van Pon.Bike over meerdere werkmaatschappijen, regio's en ERP-landschappen heen.
+Definiëren van enterprise canonieke datamodellen (Customer, Dealer, Product/Parts, Supplier) en implementeren van programmatische Data Contracts met geautomatiseerde validatieregels in CI/CD pipelines.
+Ontwerpen van de ERP-abstractielaag (ter ontkoppeling van downstream analytics tijdens complexe SAP ECC naar S/4HANA-migraties) en vaststellen van enterprise semantische modelleringstandaarden met dbt Enterprise.
+Architectuur voor AI én versnellen met AI: definiëren van architectuurkaders voor vector databases, contextlagen en Agentic AI op betrouwbare data, terwijl je AI-codeer- en modelleringstools gebruikt om schema's, contracten en referentiearchitecturen razendsnel te prototypen.
+Leiden van technische design-governance richting domein-spokes en vertegenwoordigen van Data Architectuur binnen de Data Council.
+Wie ben jij
+Je bent een sterk analytische systeemdenker en verbindende beïnvloeder die boven het niveau van individuele pipeline-bouw uitstijgt—en in staat is gedistribueerde technische teams en domeinarchitecten te leiden naar gedeelde enterprise-standaarden op basis van heldere redeneringen en ontwerpexpertise.
+Kwalificaties
+10+ jaar ervaring in data engineering, canonieke datamodellering en enterprise data architectuur binnen een complexe, multi-brand of multi-entity organisatie.
+Gevorderde kennis van Snowflake Hub & Spoke architecturen, multi-region cloudinfrastructuur (Azure/AWS) en enterprise integratiepatronen.
+Expertise in enterprise modelleringsmethodieken (dimensioneel/Kimball, Data Vault, canonieke domeinmodellen) en semantische lagen (dbt Enterprise).
+Aantoonbare ervaring met het ontwerpen van ERP-abstractielagen binnen complexe ERP-landschappen (met name SAP ECC en S/4HANA).
+Praktische vaardigheid met AI-versnelde engineering-workflows (zoals AI-ondersteunde SQL/dbt-modellering, codegeneratie en geautomatiseerde documentatie) naast architectuurkennis van RAG, vector databases en Agentic AI.
+Wat wij bieden
+Bij Pon.Bike bieden we een omgeving waar professionele groei en passie voor onze producten hand in hand gaan.
+Impact vanaf Dag Één: Je bouwt het raamwerk voor een wereldwijde digitale transformatie.
+Wereldwijde Omgeving: Werk in een zeer internationale setting.
+Professionele Ontwikkeling: Toegang tot de Pon Academy en leiderschapsprogramma's.
+De Beste Tools: Een competitief salaris, secundaire arbeidsvoorwaarden en een flexibele hybride werkomgeving.
+Volledige vacaturetekst bekijken
+Accepteer alle cookies om deze video af te spelen
+Open je cookievoorkeuren en kies ‘Alle cookies’.
+Cookievoorkeuren openen
+Pon
+Connecten
+Mobiliteit brengt je verder. Daar zijn we bij Pon van overtuigd. In 1895 begonnen we als kleinschalig familiebedrijf. Ondertussen zijn we wereldleider in mobiliteitsoplossingen. Met ruim 16.000 ondernemende collega’s zetten we elke dag opnieuw miljoenen mensen en goederen in beweging.
+Retail
+Amsterdam
+Actief in 27 landen
+16.000 medewerkers
+80% mannen - 20% vrouwen
+Gemiddeld 36 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Data Architect
+Axians
+Zaltbommel, NL
+Data Architect
+ilionx
+Utrecht, NL
+Data Architect
+Sogeti
+Utrecht, NL
+Data Architect
+Mediq
+Utrecht, NL
+Data Architect
+Capgemini
+Utrecht, NL
+Data Architect
+CGI
+Rotterdam, NL
+Data Architect
+Ministerie van Defensie
+Breda, NL
+Data Architect
+Anchormen
+Amsterdam, NL
+Data Architect
+InSpark
+Amstelveen, NL
+Data Architect
+Forvis Mazars
+Amsterdam, NL
+(Senior) Data Architect
+Accenture
+Amsterdam, NL
+(Senior) Data Architect
+parsionate
+Amsterdam, NL

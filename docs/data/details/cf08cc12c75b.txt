@@ -1,0 +1,105 @@
+Alle foto’s bekijken
+Accenture
+Management Consulting
+786.000 werknemers
+Agentic AI Quality Engineer
+Baan
+•
+Amsterdam, NL
+Geplaatst 4 dec. 2026
+Vacature delen
+Werkervaring
+3 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO
+Taalvereiste
+Engels (Vloeiend)
+Deadline
+15 september 2027
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Job Description
+Lead with expertise, drive innovation.
+At Accenture the Netherlands, we're seeking an Agentic AI Quality Engineer who brings deep expertise, strategic thinking, and a passion for innovation to help solve complex challenges and deliver exceptional results.
+What you'll do:
+Quality & Performance Evaluation
+Automate evaluation of multi-turn conversations and long-horizon tasks using metrics for reasoning accuracy, evidence grounding, plan execution, latency, token usage, and recovery.
+Apply schema validation, tracing, and calibrated LLM-as-a-Judge frameworks to detect inaccurate tool calls, loops, and misuse.
+Safety & Compliance Guardrails
+Implement filters and golden datasets to test harmful content, policy violations, hallucinations, bias, and brand drift.
+Use human-in-the-loop review for high-risk edge cases.
+Adversarial Security & Red Teaming
+Run red-team, prompt-injection, jailbreak, privacy, and PII-leak tests across agent workflows.
+Analyze failures in model logic and API integrations to identify root causes and controls.
+MLOps & Production Monitoring
+Embed test harnesses in CI/CD and monitor production telemetry for regressions, behavioral drift, and recovery.
+Maintain evaluation data lineage, versioning, curation, and golden responses.
+Consulting & Collaboration
+Translate business risks into measurable quality criteria, practical controls, and release recommendations.
+Align stakeholders on user journeys, edge cases, thresholds, mitigations, testability, observability, governance, and evaluation strategy.
+Communicate findings and residual risks for go/no-go decisions; coach teams and share reusable assets and standards.
+What Success Looks Like (KPIs)
+Safety: Zero critical production incidents.
+Automation: High coverage of non-deterministic agent paths.
+Speed: Rapid regression detection and remediation after model updates.
+Industry Context & Methodology Alignment
+Treat non-determinism as a core characteristic. Robust testing verifies correct reasoning, grounded evidence, scoped actions, and safe, compliant decisions.
+Drive continuous optimization by embedding evaluation in CI/CD, using tunable judges, aligned scorers, automated dataset updates, and dashboards.
+How We Reinvent
+This role falls under Digital Core, where Accenture helps clients modernize their technology foundations and accelerate business transformation through cloud, data, software engineering, and AI.
+You will join multidisciplinary teams consisting of quality engineers, software engineers, architects, AI specialists, platform engineers, and business consultants. Together, teams help organizations reinvent how software is designed, built, tested, deployed, and operated through the power of AI.
+Accenture's culture of shared success and continuous learning ensures that every team member contributes to—and benefits from—this reinvention journey.
+Volledige vacaturetekst bekijken
+Accenture
+Connecten
+Build future‑ready skills with Accenture the Netherlands. Reinvention is at the heart of what we do: helping organizations across industries transform through technology and human ingenuity to create 360° value—benefiting people, communities, and the environment. Grow a dynamic career in strategy, technology, operations, and creative services, supported by continuous learning and investment in Generative AI. Learn, lead, and reinvent with Accenture. #WeAreReinventors
+Management Consulting
+Amsterdam
+Actief in 120 landen
+786.000 medewerkers
+60% mannen - 40% vrouwen
+Gemiddeld 30 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Agentic AI Quality Engineer
+parsionate
+Amsterdam, NL
+AI Engineer (Agentic AI)
+Lefebvre Sdu
+Den Haag, NL
+Junior Agentic AI Engineer
+Itility
+Eindhoven, NL
+Senior Data & AI Engineer – Agentic AI
+Philips
+Eindhoven, NL
+AI Quality Engineer
+Sogeti
+Utrecht, NL
+AI Quality Engineer
+Capgemini
+Utrecht, NL
+Agentic AI Solution Architect
+Cegeka
+Veenendaal, NL
+Senior Manager, Agentic AI & Integrations
+Versuni (formerly Philips Domestic Appliances)
+Amsterdam, NL
+Senior Sales Executive Agentic AI
+Aiden
+Utrecht, NL
+MSc Internship: agentic AI for ansys mechanical and mapdl workflows
+Demcon
+Enschede, NL
+Quality engineer
+Five Degrees
+Gouda, NL
+Quality Engineer
+VDL Groep
+Valkenswaard, NL
