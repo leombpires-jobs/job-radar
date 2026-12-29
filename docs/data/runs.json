@@ -925,5 +925,17 @@
   "gone": 72,
   "back": 14,
   "baseline": 0
+ },
+ {
+  "run_at": "2026-12-29T10:29:48+00:00",
+  "duration_s": 0,
+  "problems": [
+   "OTTO Work Force (50 km): empty - from your computer 2026-12-29 10:26: no job links found - page layout may have changed"
+  ],
+  "active": 7261,
+  "new": 45,
+  "gone": 58,
+  "back": 68,
+  "baseline": 0
  }
 ]
