@@ -1,0 +1,98 @@
+Schuberg Philis
+ICT
+300 werknemers
+Platform Engineer - Backup & Recovery
+Baan
+•
+Schiphol-Rijk, NL
+Geplaatst 22 nov. 2026
+Vacature delen
+Werkervaring
+3 tot 7 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO
+Taalvereiste
+Nederlands (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Please note: At this point we are only considering applications from candidates currently based in the Netherlands.
+Are you passionate about data protection and security in a rapidly evolving digital landscape? At Schuberg Philis, we recognize that the world is shifting from traditional backup to data security and resilience. We’re looking for a Platform Engineer – Backup & Recovery to strengthen our Data Management-as-a-Service (DMS) team and help us accelerate through this transformation.
+Take ownership of our DMS platform for managing data protection needs.
+About the Team
+The DMS team is responsible for ensuring business continuity and peace of mind for more than 20 of our customers by delivering highly available, secure, and robust data recovery platforms. Our shared platform is fully segregated and consumed by customer teams via a self-service model, securing critical data and guaranteeing recoverability across both private and public cloud environments.
+You'll join a dedicated group of passionate data security experts working within our larger Services Team. You’ll also work closely with our sbp.cloud team, who operate our self-built sovereign cloud solutions. Here, you will dive into complex customer environments and support customer teams by providing strategic advice for optimal solutions, collaborate in RFIs/RFPs, and conduct in-depth data management assessments. With our plan-build-run approach, you take end-to-end ownership.
+Your Role
+As a Platform Engineer - Backup & Recovery, you will take full responsibility for the lifecycle of both existing and future environments, platforms, and solutions. Your focus: continuously improving platform features, driving innovation, and enhancing user experience. Working closely with technology vendors and our customer teams, you’ll ensure all data protection and resiliency standards are not only met, but exceeded, all while applying standardized guardrails, driving automation and best-in-class practices.
+Our DMS platform is run on a segregated, dedicated private cloud infrastructure managed in-house for maximum resilience, spanning multiple availability zones. We integrate a wide array of storage targets, including public cloud services and S3-compatible platforms built on Pure FlashBlade//S and NetApp StorageGRID in our own datacenters, plus a long-term archiving tier.
+Serving over 4,000 data protection endpoints ranging from Oracle, MS-SQL, SAP, Sybase, PaaS, and container platforms to VMs on various public/private clouds, our environments generate more than 25,000 recovery points daily, maximizing data integrity and uptime for critical applications.
+Your passion for data protection and automation should simplify day-2 operations and drive cost-effectiveness, leaving room for implementing new security features and streamlining new customer deployments and facilitating new projects. This allows you to guide our customers in understanding their data protection needs and implementing solutions. Your expertise will help offer strategic insights into RFP’s and RFI’s, making informed decisions rooted in customer requirements and your technical proficiency.
+What You’ll Do:
+Own and manage complex data recovery platforms (primarily leveraging Commvault), aligning with our plan-build-run methodology.
+Ensure platform availability, aiming for 100% uptime and maximum customer satisfaction.
+Support and evolve diverse storage back-end which includes public cloud and on-prem S3-compatible solutions.
+Work closely with the product teams of our technology vendors, driving them to continuously improve and enhance their products.
+Help customers protect workloads on VMware VCF, OpenStack, AWS, Azure, Kubernetes, and more.
+Deliver consumable, customer-centric features and capabilities end-to-end.
+Automate repetitive processes, continually optimizing platform operations and deployments.
+Provide hands-on advisory and technical support, contribute to RFI/RFP processes, and assist in scoping and designing new solutions.
+Who Are You?
+First and foremost, you have a genuine passion for data protection, security, and resilience.
+You enjoy teamwork and thrive on challenges and like collaborating with both peers and customers.
+You bring relevant experience as an engineer in data management/protection environments, with hands-on expertise in Commvault (strongly preferred) and/or Rubrik.
+You’re comfortable in highly secure, complex environments.
+Proficient in Linux and/or Windows ecosystems.
+Experienced across private (VMware/OpenStack) and public cloud platforms (Azure, AWS).
+Skilled in Infrastructure as Code: Terraform, Ansible and/or Chef and have experience with scripting and automation (Python, Bash, PowerShell, etc.)
+Solid understanding of multi-tenant architectures and security concepts.
+Volledige vacaturetekst bekijken
+Schuberg Philis
+Connecten
+We help our customers achieve their digital transformation by creating sustainable velocity in their business. As the premium auditable IT outsourcing company, we believe in complete transparency and ensure adherence to regulatory controls, while being flexible in helping customers realize their business ambitions.
+Our customers include Jumbo, Eneco Energy Trade, Enexis, Business Lease Group, Air France-KLM, BKWI, Loodswezen, Hartwig Medical Foundation, ING, Rabobank International Direct Banking, Argenta, ABN AMRO, MoneYou, LeasePlan Bank, NIBC, BNP Paribas, ASR Nederland and Achmea Investment Management.
+ICT
+Schiphol-Rijk
+300 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Platform Engineer - Data Resilience and Recovery Platform
+Schuberg Philis
+Schiphol-Rijk, NL
+Platform Engineer
+Cegeka
+Groningen, NL
+Platform Engineer
+LINKIT
+Utrecht, NL
+Platform Engineer
+Sogeti
+Utrecht, NL
+EDA Platform Engineer
+Itility
+Eindhoven, NL
+AWX Platform Engineer
+Liberty Global
+Amsterdam, NL
+Platform Engineer Hyperscalers
+Capgemini
+Utrecht, NL
+Platform Engineer
+i-linked
+Rotterdam, NL
+Platform Engineer
+Catawiki
+Amsterdam, NL
+Platform Engineer
+Five Degrees
+Deventer, NL
+Platform Engineer
+The Sharing Group
+Amsterdam, NL
+Platform Engineer
+Hot ITem
+Amsterdam, NL

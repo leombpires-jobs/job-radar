@@ -1,0 +1,107 @@
+Alle foto’s bekijken
+Monumental
+Bouw
+25 werknemers
+Software Engineer, Machine Vision
+Baan
+•
+Amsterdam, NL
+Geplaatst 22 nov. 2026
+Vacature delen
+Werkervaring
+3 tot 7 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Monumental is automating on-site construction with robotics and software. Our mission is to make construction primarily software-defined and work towards a future where beautiful, bespoke buildings are built within a single day with minimal labour.
+We’re a growing team of mostly engineers and technicians. It’s still the early days of building the company, and this is a unique opportunity to be an early employee in a high-growth, high-ambition startup environment. From Day 1, you’ll be able to work with an experienced founding team backed by top-tier investors.
+We’re based in Amsterdam and collaborate 5 days a week at the office.
+About You and This Role
+We’re looking for software engineers with deep knowledge of software engineering and modern machine vision to join our team. Help us bring our robots to life and join our mission to bring automation to the construction industry to create affordable, beautiful, high-quality housing for everyone.
+At Monumental, we’re building an operating system to make on-site construction possible with robotics. Our software stack allows us to do everything from 3D reconstruction through photogrammetry of a construction site, design of 3D structures that will be built, supply chain, path planning, and inverse/forward kinematics of our robots.
+Some of the types of challenges you might be working on:
+Developing algorithms for localization, mapping, calibration, and state estimation using state-of-the-art techniques such as visual-inertial SLAM or through fiducial markers, allowing us to drive our autonomous vehicles in the ever-changing environment of a construction site
+Designing machine vision systems that can judge the quality of bricks, mortar, or other construction objects and that can run in production
+Working with our software team to build a production-level system that ingests sensor data, runs your algorithms, and interfaces with our software stack
+Measuring the performance of our sensing system and improving it, including characterising the sources of various inaccuracies and deficiencies that we might encounter
+Implementing robust, production-level code that can bring your algorithms to life. You own your projects from start to finish and don’t approach problems like a researcher who hands them over to a separate software engineering team
+What you'll be responsible for
+Design and implementation of machine vision algorithms, both prototype quality for early experiments and production quality for real-world use
+When your prototypes work, being able to convert them into robust production quality code. You have proven software engineering experience beyond just doing things in a Jupyter notebook
+Design and implement novel localization algorithms, e.g. visual-inertial SLAM or localization through fiducial markers, and ensure we use the right sensors and logic to figure out where we are in world-space, using sensor fusion when required
+Implement state-of-the-art machine vision algorithms for object detection, object localization, or quality control purposes
+Implement and optimize 3D reconstruction and photogrammetry pipelines and workflows
+Design and build tools that allow debugging, analysis, and performance evaluation of your algorithms
+Bring software engineering best practices to our team. You should be able to write production-level code that will stand on its own
+Root cause analysis and general debugging skills whenever things fail
+Take full ownership of a project, going from idea to prototype to finished project
+What we’re looking for
+Deep understanding and experience with multiple hardware sensor systems such as LiDARs, IMUs, and depth cameras
+Experience in developing, implementing, and testing mapping, localization, and state estimation algorithms, such as VI-SLAM, VIO, ICP, and Kalman filters
+Ideally, some experience with real-time, deep learning-based computer vision, e.g. with multi-object tracking systems
+Proven experience in software engineering, in e.g. C, C++, Python, Rust, or comparable languages
+Software engineering skills and best practices. You use git for version control, know how to do unit tests, and how to automate deployment of your code
+A strong bias for action and output. We’re not a research organization and emphasize shipping frequently and fast iteration loops
+A strong sense of ownership and motivation
+Why Monumental
+Joining Monumental means being at the forefront of a movement aimed at making significant strides in the construction industry. Here, your work has the potential to impact not just the company but the future of how we build.
+If you don’t meet all the qualifications here but are excited about Monumental and feel you’d still be able to help us solve difficult problems, we are open to generalists with a demonstrated ability to focus on outcomes and get things done and are comfortable with you learning things as you go along.
+Volledige vacaturetekst bekijken
+Monumental
+Connecten
+Monumentals mission is to make construction primarily software-defined and work towards a future where beautiful, bespoke buildings are built within a single day with minimal labor.
+Were automating construction with AI-driven robots capable of building walls autonomously.
+Our bricklaying robots are being deployed on construction sites all over the Netherlands.
+Our team spans a wide spectrum of expertise (mechanical, electrical, software, machine vision and machine shop).
+Bouw
+Amsterdam
+Actief in 1 land
+25 medewerkers
+80% mannen - 20% vrouwen
+Gemiddeld 28 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior Machine Vision Engineer
+Lely
+Maassluis, NL
+Software Engineer
+Itility
+Eindhoven, NL
+Software Engineer
+Teero
+Amsterdam, NL
+software engineer
+TCPM Ingenieurs & Adviseurs
+Apeldoorn, NL
+Software Engineer
+Batenburg Techniek N.V.
+Schiedam, NL
+Software Engineer
+Croonwolter&dros
+Amsterdam, NL
+Software Engineer
+Info Support Nederland
+Veenendaal, NL
+software engineer
+Demcon
+Enschede, NL
+Software Engineer
+Atlassian
+Amsterdam, NL
+Software engineer
+jem-id
+Software Engineer
+CGI
+Rotterdam, NL
+Software Engineer
+Essent
+Amsterdam, NL

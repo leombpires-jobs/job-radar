@@ -1,0 +1,74 @@
+Schuberg Philis
+ICT
+300 werknemers
+Senior Kubernetes Engineer
+Baan
+•
+Schiphol-Rijk, NL
+Geplaatst 22 nov. 2026
+Vacature delen
+Werkervaring
+2 tot 5 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO
+Taalvereiste
+Nederlands (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Maak het verschil in mission-critical Kubernetes-omgevingen.
+Bij Schuberg Philis zijn we gespecialiseerd in mission-critical IT. We werken nauw samen met onze klanten om ervoor te zorgen dat hun meest vitale systemen veilig en soepel blijven draaien. Onze engineers zijn T-shaped professionals: mensen met diepe expertise én brede vaardigheden, die samenwerken om 100% klanttevredenheid te realiseren.
+Als Senior Kubernetes Engineer werk je nauw samen met zowel je eigen team als engineers van de klant. Je bent verantwoordelijk voor het beheren, monitoren en onderhouden van alle Kubernetes-clusters van de klant die draaien op Amazon EKS binnen DTAP-omgevingen (Development, Testing, Acceptance en Production).
+Je zorgt voor de stabiliteit, veiligheid en schaalbaarheid van deze clusters, stimuleert automatisering, ondersteunt incidentrespons en draagt bij aan de continue verbetering van infrastructuur en processen.
+De verantwoordelijkheden kunnen variëren afhankelijk van het project en de focus van het team, maar kunnen onder andere omvatten:
+Intensief samenwerken met je team en de engineeringteams van de klant om Kubernetes-initiatieven soepel te laten verlopen.
+Beheer, onderhoud en troubleshooting van Kubernetes-clusters op Amazon EKS binnen alle DTAP-omgevingen.
+Implementeren, monitoren en onderhouden van de gezondheid, prestaties en betrouwbaarheid van clusters, waarbij je proactief problemen signaleert en oplost om downtime te minimaliseren.
+Uitvoeren van wijzigingsbeheer voor Kubernetes-clusters, zoals upgrades, schaling en configuratiewijzigingen, conform interne richtlijnen en best practices.
+Ontwikkelen, onderhouden en optimaliseren van monitoring-, alerting- en loggingoplossingen voor de Kubernetes-infrastructuur met behulp van industriestandaardtools.
+Automatiseren van terugkerende beheertaken en operationele processen via scripting of Infrastructure-as-Code (IaC).
+Opstellen en onderhouden van uitgebreide documentatie over clusterconfiguraties, architecturen, processen en wijzigingsgeschiedenis.
+Toepassen van security best practices en zorgen dat clusters voldoen aan interne standaarden en externe regelgeving.
+Wat je meebrengt?
+Minimaal 2 jaar hands-on ervaring met het beheren van de volledige lifecycle van Kubernetes-clusters, waaronder provisioning, upgrades, verticale en horizontale autoscaling, high availability-oplossingen, containernetwerken, beveiligingsmaatregelen en disaster recovery.
+Aantoonbare ervaring met het beheren van Kubernetes in productieomgevingen binnen publieke cloudplatformen, bij voorkeur AWS.
+Je hebt ervaring met het werken in AWS-productieomgevingen, waaronder IAM en RBAC, VPC- en subnetarchitecturen, multi-account AWS-landschappen en observability-oplossingen voor monitoring en inzicht in prestaties.
+Sterke kennis van Infrastructure as Code (IaC), Git, GitOps-werkwijzen en self-hosted CI/CD-pipelines.
+Nice to have:
+Ervaring met tools zoals Karpenter, Cilium, Kyverno of External Secrets Operator (ESO)
+Ervaring met het ontwikkelen van custom Kubernetes Operators.
+Praktische ervaring met observability-tools zoals Datadog of Grafana.
+Vaardigheid in programmeren en scripten met Bash, Go of Python.
+Volledige vacaturetekst bekijken
+Schuberg Philis
+Connecten
+We help our customers achieve their digital transformation by creating sustainable velocity in their business. As the premium auditable IT outsourcing company, we believe in complete transparency and ensure adherence to regulatory controls, while being flexible in helping customers realize their business ambitions.
+Our customers include Jumbo, Eneco Energy Trade, Enexis, Business Lease Group, Air France-KLM, BKWI, Loodswezen, Hartwig Medical Foundation, ING, Rabobank International Direct Banking, Argenta, ABN AMRO, MoneYou, LeasePlan Bank, NIBC, BNP Paribas, ASR Nederland and Achmea Investment Management.
+ICT
+Schiphol-Rijk
+300 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Kubernetes Engineer
+123inkt.nl
+Nederhorst Den Berg, NL
+Senior Kubernetes Engineer
+Schuberg Philis
+Schiphol-Rijk, NL
+Senior Cloud Kubernetes Engineer
+Capgemini
+Utrecht, NL
+Senior Cloud Platform (Kubernetes) Engineer
+Kamer van Koophandel
+Utrecht, NL
+Kubernetes Enablement Platform Engineer
+NN Group
+Den Haag, NL
+Senior Kubernetes Platform Engineer
+Jumbo Supermarkten
+Veghel, NL
