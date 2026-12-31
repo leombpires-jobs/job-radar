@@ -1,0 +1,99 @@
+Nebius
+ICT
+1.782 werknemers
+System Engineer (Compute Node)
+Baan
+•
+Amsterdam, NL
+Geplaatst 13 nov. 2026
+Vacature delen
+Werkervaring
+2 tot 5 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+About Nebius:
+Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.
+Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.
+Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&D.
+System Engineer (Compute Node)
+Amsterdam, Netherlands; Remote - Europe
+The role
+The Compute Node team builds services for managing Virtual Machines running on GPU servers, integrating with disk management, virtual and InfiniBand networks. The team is also responsible for developing the Virtual Machine Scheduler that operates across clusters with thousands of servers and tens of thousands of GPUs, spanning multiple data centers in several regions.
+We expect you to have:
+1. Containerization & Orchestration
+Experience with Kubernetes not only for deployment but for development is highly valued.
+2. Virtualization
+KubeVirt and QEMU/KVM familiarity is a high plus.
+3. Linux & System-level Understanding
+Solid knowledge of internal OS architecture, performance considerations, process isolation and resource management.
+Knowledge of POSIX, sysfs, system calls, and file systems.
+Familiarity with server architecture, PCIe devices, NICs, and kernel drivers.
+4. Hardware Acceleration
+Experience or strong interest in working with GPUs, DPUs, or ARM architectures is desirable.
+Familiarity with the NVIDIA DOCA Software Framework will be an advantage.
+5. Go, C++ Proficiency
+Knowledge of at least one of these languages, ready to learn or work with the others as needed.
+Strong grasp of concurrency, debugging, and profiling techniques.
+Benefits & Perks:
+Competitive compensation
+Career growth and learning opportunities
+Flexibility and ownership
+Collaborative and innovative culture
+Opportunity to work on impactful AI projects
+International environment and talented teams
+Applicants must be authorized to work in the country in which they apply and will be required to provide proof of employment eligibility as a condition of hire.
+Volledige vacaturetekst bekijken
+Nebius
+Connecten
+Nebius provides AI cloud infrastructure, offering a full-stack cloud platform for AI developers, enterprises, and research institutes to build and deploy generative AI applications and train and run machine learning models in a secure, high-performance, and cost-optimized environment.
+ICT
+Amsterdam
+1.782 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+System Engineer (Compute Node)
+Nebius
+Amsterdam, NL
+System Engineer
+A-ware Food Group
+Houten, NL
+System engineer
+AFAS
+Leusden, NL
+System engineer DataPower
+Belastingdienst
+Apeldoorn, NL
+5G System Engineer
+ESA
+Noordwijk, NL
+IT System Engineer
+Allseas
+Delft, NL
+software system engineer
+Demcon
+Eindhoven, NL
+Cloud System Engineer
+Basalt
+Leiden, NL
+Senior ML System Engineer
+Atlassian
+Amsterdam, NL
+Senior System Engineer (DaaS)
+SLTN Inter Access
+Hilversum, NL
+System Engineer
+Futureproof Group
+Bodegraven, NL
+System Engineer
+Interconnect Services B.V.
+'s-Hertogenbosch, NL

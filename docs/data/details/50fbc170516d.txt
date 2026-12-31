@@ -1,0 +1,147 @@
+Squla
+Educatie
+40 werknemers
+Senior Full Stack Engineer
+Baan
+•
+Amsterdam, NL
+Geplaatst 30 dec. 2026
+Vacature delen
+Werkervaring
+5 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 5.000 - € 6.100 per maand
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+📍 Amsterdam - Hybrid (minimum 50% at the office)
+💰 €5,000 - €6,100 per month, depending on experience, excluding 8% holiday allowance
+⏱️ 32-40 hours per week
+🌍 Futurewhiz is a B Corp
+❗️Please note: we can’t offer visa sponsorship for this role, so you’ll need a valid work permit for the Netherlands or the EU.
+Behind every child using Squla, there’s a parent, a teacher, or a partner making it happen. Our Partners Team builds the experiences that connect them all: from shops, checkouts, and subscription flows to the parent environment and tools for schools and partners.
+Because Squla grows alongside each child, this team focuses on making the journey effortless, helping families pick the right plan, get up and running, and track progress, while empowering teachers and partners to do what they do best.
+We’re looking for a Senior Full Stack Engineer who thrives on shipping, measuring, and helping the whole team learn faster from every release.
+🚀 Our mission
+At Futurewhiz, we have one mission that unites us all:
+Empowering every child to grow by shaping the future of personalized learning for the next generation.
+At Futurewhiz we build digital learning products that help children and young people grow. As a B Corp, we combine commercial growth with social impact.
+🏰 About Futurewhiz, Squla and StudyGo
+With Squla and StudyGo we help children and teenagers aged 3 to 18 learn and grow in a way that suits them.
+With Squla we help more than half a million primary school children learn every day, through games, quizzes and interactive exercises that fit the Dutch curriculum.
+StudyGo (formerly WRTS) is the learning platform for secondary school students. Every year more than 650,000 students use StudyGo to prepare for tests and exams.
+🔨 What will you do?
+As Senior Full Stack Engineer, you build the features that help families choose, buy and use Squla.
+You join a cross-functional team with a product manager, a designer, a tech lead, engineers and growth and retention marketers. You work from goals, not tickets: you shape solutions with product, design and marketing, ship them end to end and learn from the data. You build agentic-first: coding agents do the well-scoped work, and you spend your time on design, review and the product.
+As you grow, you get room to take on more technical and team responsibility.
+🌟 Your role and impact
+Build and improve the team's systems: shops and checkout, subscriptions and payments on Chargebee (including instalments and gift subscriptions), and the parent and teacher environments.
+Ship experiments fast: feature flags, A/B tests, targeted offers and shop routing, with tracking in place from day one.
+Keep money flows correct. A billing bug hits families directly, so you build in reconciliation, monitoring and alerts.
+Move older parts step by step into the new Squla codebase.
+Build security and privacy in from the start. We handle data of children, parents and teachers.
+Take the lead on technical topics, from design to delivery, and bring others along.
+Review code, coach other engineers and give feedback that helps them grow.
+Work agentic-first: delegate implementation, tests and refactors to coding agents, run work in parallel and review the output against a high bar.
+Help the team get more out of agents, with shared instructions, tooling and review guardrails.
+🎮 Our stack
+Python back-end (FastAPI, older Flask apps)
+React and TypeScript front-end, older Vue apps being replaced
+AWS (ECS, SQS, S3, CloudFront), GitHub Actions
+Chargebee, WordPress, Amplitude, Customer.io, Bugsnag, Better Stack
+🔥 Who are you?
+You are a senior engineer who likes working end to end, from the database to the checkout page, and who makes the people around you better. You ship fast, but you don't ship fragile.
+In addition:
+You have solid experience as a senior engineer, building and running product features in production.
+You have strong back-end skills in Python: API design, data modelling, testing.
+You have strong front-end skills in React and TypeScript.
+You have worked on systems where correctness matters, such as payments, billing or subscriptions.
+You have experience with experimentation: feature flags, A/B tests, event tracking and funnels.
+You have hands-on cloud experience (AWS preferred), including CI/CD, monitoring and incidents.
+You have coached or mentored other engineers, and you enjoy giving feedback and helping people grow.
+You have led technical initiatives involving several people, and you explain trade-offs clearly to non-technical colleagues.
+You already build with coding agents every day: you delegate well-scoped work, run several tasks in parallel and review what comes back critically.
+You speak and write fluent English.
+Nice to have
+Experience with Chargebee or a similar billing platform.
+Growth or conversion work in a subscription product.
+Incremental migration of legacy systems.
+Products for parents, teachers or children.
+Experience leading or managing engineers.
+Experience setting up agentic workflows for a team.
+💰 What do we offer?
+24 vacation days + 3 assigned days off + 1 skipping school day
+Collective pension and health insurance
+A €600 annual learning budget for your professional development
+Unlimited access to external coaches through Inuka Coaching
+Unlimited access to Goodhabitz training programs for professional and personal growth
+Additionally:
+Lifetime access to StudyGo and Squla accounts
+Office next to BijlmerArenastation (with the possibility of getting a Swapfiets or an OV business card if you live over 7km from the office)
+A MacBook for work
+Payroll Giving option to contribute to a good cause
+Healthy daily lunches, fresh fruit, snacks, and genuinely good coffee to keep you fueled
+A Culture Crew that organizes fun activities like outings, pub quizzes, ski trips, and laser tag
+😻 Who are we?
+We’re a passionate and diverse team, brought together by a shared mission: helping children thrive in their learning journey, and empowering them to grow through personalised education.
+Our culture is welcoming and authentic—we believe the best work happens when people can be themselves. Whether you’re into book clubs, monthly socials, movie nights, cake-baking contests, Mario Kart showdowns, or ski trips, you’ll find a community that feels like home. Here at Futurewhiz, there’s something for everyone, and we can’t wait to welcome you!
+🤖 Our use of AI
+At Futurewhiz, AI is part of how we work. We use AI to work faster, discover new possibilities and support children, parents, teachers, authors and editors even better.
+For this role, being AI-native means more than using ChatGPT now and then. It means you build with coding agents by default, review the results critically, handle sensitive information with care and take responsibility for the quality of what you ship.
+Will you be our new Senior Full Stack Engineer?
+We'd love to hear from you, even if you don't meet every requirement but are enthusiastic.
+Visa sponsorship is not available for this role. Only candidates with a valid work permit for the Netherlands/EU are eligible.
+Volledige vacaturetekst bekijken
+Squla
+Connecten
+Squla gelooft dat alle kinderen leren leuk vinden. En dat als leermiddelen aansluiten bij de leef- en belevingswereld van kinderen, er grote stappen in leerresultaten mogelijk zijn. Squla is een aanvulling, om elk kind op zijn eigen niveau en in zijn eigen tempo te stimuleren. Volledig in lijn met de onderwijsdoelen door de overheid gesteld. De drie-eenheid leerkracht, ouder en kind is essentieel voor het beste resultaat, dit is wat Squla faciliteert.
+Educatie
+Amsterdam
+40 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior Full stack Engineer
+ANWB
+Den Haag, NL
+Senior Full-Stack Engineer
+Virtual Vaults
+Rotterdam, NL
+Full-stack engineer
+SOUS
+Amsterdam, NL
+Senior Full Stack Engineer - Supply Chain
+HEMA
+Amsterdam, NL
+iOS Full-Stack Engineer
+Van Lanschot Kempen
+Amsterdam, NL
+Senior Full Stack Developer
+Manometric
+Den Haag, NL
+Senior Full-Stack Developer
+Bitcare
+Delft, NL
+Senior AI Full Stack Engineer
+TomTom
+Amsterdam, NL
+Senior Full-Stack Software Engineer - Webfuse
+Surfly
+Amsterdam, NL
+Senior Full Stack Software Engineer
+Mobility Concept
+Haarlem, NL
+Medior/ Senior Full Stack Developer
+Enbition.nl
+Den Haag, NL
+Afstudeerstage Full-stack Engineer
+SINCERIUS
+Amsterdam, NL
