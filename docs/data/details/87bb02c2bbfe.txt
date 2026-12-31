@@ -1,0 +1,106 @@
+Alle foto’s bekijken
+ASML
+Engineering
+42.000 werknemers
+Senior IT Applications Engineer - Eng. Simulation - HPC & Optimization
+Baan
+•
+Veldhoven, NL
+Geplaatst 31 dec. 2026
+Vacature delen
+Werkervaring
+5 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Salaris
+€ 90.750 - € 113.500 per jaar
+Opleidingsniveau
+HBO of WO master
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Introduction to the job
+ASML engineers rely on advanced simulation, High Performance Computing (HPC) and specialized software to design and validate some of the world's most complex machines.
+The Software & Optimization team makes these engineering workflows faster, more scalable, reliable and easier to use. Its scope brings together software development, computational optimization, automation and continuous improvement of engineering simulation services.
+In the 'IT & Data R&D HW Simulation Engineering' Domain, the 'Senior IT Applications Engineer - Eng. Simulation - HPC & Optimization' is responsible for enabling and optimizing high-performance simulation workloads used across ASML’s Development and Engineering. The role focuses on simulation software performance, scalability, and robustness on HPC platforms, ensuring end-to-end simulation workflows effectively support ASML’s product development roadmap. By improving compute efficiency, reducing lead time, and stabilizing critical simulation environments, the role directly contributes to faster product development process, reduce cost and improve performance of scanner.
+In this role, you will have no direct report. You will report into the Team Lead Eng. Simulation.
+Location: Veldhoven, Netherlands
+Team: IT
+Work experience: 4-9 years
+Educational background: Other technical backgrounds
+Travel: 10%
+Workplace type: Hybrid
+Fulltime/parttime: Full time
+Responsibilities
+Improve code performance, memory usage, and scalability of large physics-based simulation software for multi-node CPU and GPU cluster. Boost end-user productivity, reduce cost per simulation run and increases return on hardware investments. Able to grasp and articulate business value of large scale simulation engineering.
+Develop a scalable middle-ware stack for cloud-native workflow, such as high throughput job, AI training, inference. Apply good software engineering and DevOps mindset. Work in cross-functional team with diverse backgrounds, multi-time zone.
+Resolve operational IT incidents such as job crash, file set failure, legacy script fragility. Identify root cause and solution, promptly communication with end-user. Act as a technical interface to external vendor support (both software and hardware). Improve productivity of end-user and ensure business continuity.
+Contribute to standardized HPC environments by simplifying tools landscape, access, providing user training and clear documentation. Support benchmarking and evaluation of new Compute and software technologies to assist strategic life-cycle management.
+Education and experience
+Master / PhD
+5+ years in this related area
+Skills
+This role requires extensive experience with: Linux OS, HPC, Slurm/PBS; Bash, Powershell, OpenMP, MPI, hardware architectures.
+Programming skills: C, C++, Make/Makefile, C#, Python, Git
+Scientific software: MATLAB, Julia, one of ML Frameworks such as Pytorch, Tensorflow, Keras
+Knowledge of one of Finite-Element Analysis software products: Ansys, Radioss, COMSOL, Hyperworks
+Knowledge one of flow modeling software products: StarCCM+, Fluent, OpenFOAM
+Highly-desired skills
+HPC profilers such as vtune, nsight, TAO, etc and mesh visualization gmesh, Paraview, ViewIt
+Parallel frameworks CUDA, Kokkos
+Knowledge of one of Litho software products: Hyperlith, Ansys Lumerical, Brion’s software Tachyon, D4C, EPEM
+Knowledge one of molecular simulations products: LAMMPS, SPARTA, VASP etc.
+Knowledge of one of LLM deployment products: vLLM, ChainLang, TensorRT etc
+Proven experience in converting expert knowledge into end-user training materials
+Public speaking such as required for classroom training
+Data analytics and parallel algorithms development
+Other
+For this position, the indicative annual base salary ranges between 90,750 euro and 113,500 euro. This range includes vacation allowance and 13th-month payment and excludes profit sharing. The salary range listed represents the typical hiring range for this position. The full compensation band for the role extends beyond this range, depending on experience, skills and alignment with the role. This salary indication is provided for transparency only; no rights can be derived.
+This position requires access to controlled technology, as defined in the United States Export Administration Regulations (15 C.F.R. § 730, et seq.). Qualified candidates must be legally authorized to access such controlled technology prior to beginning work. Business demands may require ASML to proceed with candidates who are immediately eligible to access controlled technology.
+Volledige vacaturetekst bekijken
+ASML
+Connecten
+We're moving technology forward
+In fact, we’re probably a part of the electronic device you’re using right now. Our lithography technology is fundamental to mass producing semiconductor chips. With it, the world’s top chipmakers are creating microchips that are more powerful, faster and energy efficient.
+Engineering
+Veldhoven
+Actief in 16 landen
+42.000 medewerkers
+70% mannen - 30% vrouwen
+Gemiddeld 38 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior IT Applications Engineer - Define & Integrate PLM&Mech - SCM/CICD and Test
+ASML
+Veldhoven, NL
+Enterprise Applications Engineer
+Nebius
+Amsterdam, NL
+Senior HPC DevOps Engineer
+NXP Semiconductors
+Eindhoven, NL
+Technical Application Engineer
+VDL Groep
+Dirksland, NL
+Senior Enterprise Applications Engineer
+Mixpanel
+San Francisco, US
+Process Engineer - Simulation
+Damen Shipyards Group
+Vlissingen, NL
+Application Engineer
+Remeha
+Delft, NL
+Application Engineer
+A-ware Food Group
+Product & Application Engineer
+Orcatech
+Roermond, NL
+HPC Systems Engineer
+Marin
+Wageningen, NL
