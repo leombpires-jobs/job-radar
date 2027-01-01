@@ -1,0 +1,110 @@
+Nebius
+ICT
+1.782 werknemers
+Staff Machine Learning Engineer, LLM Inference Optimization
+Baan
+•
+Amsterdam, NL
+Geplaatst 23 okt. 2026
+Vacature delen
+Werkervaring
+5 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO master
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Staff Machine Learning Engineer, LLM Inference Optimization: Nebius Token Factory is building production-grade inference for open-source, customer, and internally optimized models. This role owns the path from model artifact to fast, reliable, cost-efficient endpoint. The work sits at the intersection of model internals, inference engines, serving architecture, benchmarking, and production deployment.
+Amsterdam, Netherlands
+Berlin, Germany
+London, United Kingdom
+Poland
+Prague, Czech Republic
+Zurich, Switzerland
+About Nebius:
+Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.
+Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.
+What You Will Do
+Own a platform-level optimization pillar such as quantization, speculative decoding, KV-cache optimization, engine selection, or long-context serving.
+Create reusable evaluation, benchmarking, and rollout frameworks across multiple model families.
+Provide technical direction to MLEs, Applied Scientists, GPU kernel engineers, and infrastructure engineers on shared performance goals.
+Optimize LLM and VLM endpoints for latency, throughput, memory efficiency, GPU utilization, quality, and cost per token.
+Deploy, configure, benchmark, and extend inference engines such as vLLM, SGLang, TensorRT-LLM, Triton Inference Server, NVIDIA Dynamo, or similar systems.
+Build and productionize model-compression workflows, including quantization, quantization-aware training, distillation, low-bit serving, and accuracy recovery.
+Implement or integrate speculative decoding, draft-model approaches, KV-cache optimization, prefix caching, chunked prefill, continuous batching, and disaggregated prefill/decode serving.
+Build reproducible benchmark harnesses for TTFT, TPOT, tokens per second per GPU, p95/p99 latency, GPU memory, reliability, and cost per token.
+Partner with GPU kernel engineers and platform engineers to diagnose bottlenecks across model code, kernels, runtime, scheduler, gateway, and cluster layers.
+Write clear design docs, performance reports, rollout plans, and customer-facing technical explanations.
+Required Qualifications
+Strong Python and PyTorch engineering skills.
+Hands-on experience deploying or optimizing LLM, VLM, or high-throughput transformer inference systems.
+Practical knowledge of at least one modern inference stack such as vLLM, SGLang, TensorRT-LLM, Triton Inference Server, NVIDIA Dynamo, Ray Serve, KServe, or equivalent internal systems.
+Strong understanding of transformer inference bottlenecks, including KV cache, attention, memory bandwidth, batching, parallelism, and long-context serving.
+Ability to reason quantitatively about latency, throughput, quality, utilization, and cost tradeoffs.
+Strong communication skills and ability to collaborate with research, kernel, infrastructure, product, and customer teams.
+Preferred Qualifications
+Experience with quantization-aware training, post-training quantization, FP8, INT8, INT4, NVFP4, MXFP4, AWQ, GPTQ, SmoothQuant, or related techniques.
+Experience with distillation, speculative decoding, EAGLE, Medusa, multi-token prediction, or other inference acceleration methods.
+Experience with agentic workloads, including tool calling, structured outputs, streaming APIs, high concurrency, and multi-step orchestration.
+CUDA or Triton familiarity, even if the role is not primarily a kernel-engineering role.
+Open-source contributions to vLLM, SGLang, TensorRT-LLM, FlashInfer, LMCache, PyTorch, Triton, Ray, KServe, or related projects.
+Benefits & Perks:
+Competitive compensation
+Career growth and learning opportunities
+Flexibility and ownership
+Collaborative and innovative culture
+Opportunity to work on impactful AI projects
+International environment and talented teams
+Applicants must be authorized to work in the country in which they apply and will be required to provide proof of employment eligibility as a condition of hire.
+Volledige vacaturetekst bekijken
+Nebius
+Connecten
+Nebius provides AI cloud infrastructure, offering a full-stack cloud platform for AI developers, enterprises, and research institutes to build and deploy generative AI applications and train and run machine learning models in a secure, high-performance, and cost-optimized environment.
+ICT
+Amsterdam
+1.782 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior Machine Learning Engineer, LLM Inference Optimization
+Nebius
+Amsterdam, NL
+Machine learning Engineer
+Sterksen
+Den Haag, NL
+Machine Learning Engineer
+Capgemini
+Utrecht, NL
+Machine Learning Engineer (m/v/x)
+NPO
+Hilversum, NL
+Machine Learning Engineer
+Vantage AI
+Nieuwegein, NL
+Machine Learning Engineer
+Sogeti
+Utrecht, NL
+Machine learning Engineer
+Sia Partners
+Rotterdam, NL
+Machine Learning Engineer
+ANWB
+Den Haag, NL
+Machine Learning Engineer
+de Volksbank
+Utrecht, NL
+AI Machine Learning Engineer
+LINKIT
+Utrecht, NL
+Senior Machine Learning Engineer – LLMs
+Prosus
+Amsterdam, NL
+Machine Learning Engineer (Humanoid Robotics)
+Humanoid Application Center
+Schiedam, NL

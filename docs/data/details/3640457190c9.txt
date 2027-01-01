@@ -1,0 +1,101 @@
+Databricks
+ICT
+700 werknemers
+Lead Solutions Architect - Generative AI (EMEA Emerging DNB)
+Baan
+•
+Amsterdam, NL
+Geplaatst 19 okt. 2026
+Vacature delen
+Werkervaring
+7 tot 15 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO master
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Databricks is looking for a Lead Solutions Architect - Generative AI (EMEA Emerging DNB) to support our EMEA Emerging Digital Natives and Startups business unit — one of the fastest-moving, most technically ambitious patches in EMEA. Our customers are digital-native and cloud-native companies who build on the frontier: they adopt GenAI early, scale fast, and expect their technical partners to be as sharp as their own engineers.
+Amsterdam, Netherlands
+Location: Netherlands (Remote/Hybrid) - will require travel across Europe
+Based in the United Kingdom and able to work across EMEA time zones, with willingness to travel to customer sites within the region as needed.
+You will be the go-to expert our Account Teams and customers turn to when a GenAI or LLM use case needs to move from an ambitious idea to a production-grade reality across our high-growth accounts.
+This is a highly technical, customer-facing individual contributor role for someone who lives at the frontier of applied GenAI. You will shape architectures, prove out the hard problems, challenge and influence customer roadmaps, and raise the GenAI capability of the entire EMEA Emerging DNB field organisation.
+What You'll Do
+Serve as the deep technical authority on Generative AI, LLMs, and applied machine learning for the EMEA Emerging DNB business unit, supporting the most strategic and complex customer engagements across our digital-native and born-in-the-cloud accounts.
+Partner with our EMEA Emerging DNB Solutions Architects, Solutions Engineers, and Account teams to scope, design, and de-risk GenAI use cases — from retrieval-augmented generation and agentic systems to fine-tuning and evaluation.
+Build hands-on proofs of concept and reference implementations that operationalise large-scale LLM and deep learning workloads on Databricks (Mosaic AI, MLflow, Model Serving, Vector Search, Unity Catalog governance), tuned to the fast iteration cycles Emerging DNB customers expect.
+Lead fine-tuning and model-customisation engagements on open LLMs (e.g., Llama-family models), including judge-based and label-efficient evaluation approaches for domains where quality and safety are paramount.
+Act as a bridge to Product and Engineering — channel field and customer feedback into the roadmap and represent the roadmap back to the field.
+Enable and mentor the broader EMEA Emerging DNB Field Engineering team through workshops, reference architectures, and internal enablement, multiplying GenAI expertise across our ~70-person SA/SE organisation.
+Represent Databricks externally as a technical thought leader — conference talks (e.g., Data + AI Summit), blogs, and customer executive briefings.
+What We're Looking For
+Strong understanding of the LLM landscape, including leading proprietary and open-source models and providers, with the ability to differentiate their capabilities, trade-offs, and suitability for different use cases, and to articulate a clear, informed point of view (POV) to customers.
+Deep expertise in the modern GenAI stack: LLM application patterns (RAG, agents, tool use), fine-tuning and model customization, prompt and evaluation engineering, and LLM guardrails/safety.
+Strong foundations in machine learning and deep learning, including distributed training, GPU workloads, and the full MLOps lifecycle (tracking, registry, serving, monitoring).
+Proficiency in Python and the ML ecosystem (PyTorch/Transformers, MLflow, Spark), and comfort building production-quality reference implementations.
+Experience with the Databricks platform — or the ability to ramp on it quickly — including Mosaic AI, Model Serving, Vector Search, and Unity Catalog. Cloud experience across AWS, Azure, or GCP.
+Excellent communication and consultative skills: able to earn the trust of both hands-on engineers and senior technical executives, and to explain complex GenAI trade-offs clearly.
+A track record of technical leadership and mentorship — someone who elevates the people around them.
+Comfort operating at the pace of digital-native and high-growth customers, where speed, iteration, and technical credibility win the deal.
+Background helping digital-native customers build data and ML solutions (e.g., prior experience at a data/ML platform or consulting vendor) is a strong plus.
+Nice to Have
+Public technical presence: conference speaking, published talks, blogs, or open-source contributions in the ML/GenAI space.
+Domain depth in a regulated or high-stakes industry (healthcare/life sciences, financial services) where model quality, evaluation, and safety are critical.
+Experience partnering with Product and Engineering teams to influence roadmap.
+Why This Role
+You will work on the hardest and most exciting GenAI problems our EMEA Emerging DNB customers have — companies building the future in real time — with the platform and the people to actually solve them, not just advise. You'll shape how one of EMEA's highest-growth business units adopts Generative AI, influence the direction of the product, and build a public profile as a recognised expert in the field. This is the role for a builder and a teacher, who wants their expertise to have outsized impact.
+Compliance
+If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.
+Volledige vacaturetekst bekijken
+Databricks
+Connecten
+Founded by the original creators of Apache Spark™, Databricks provides a Unified Analytics Platform for data science teams to collaborate with data engineering and lines of business to build data products. Users achieve faster time-to-value with Databricks by creating analytic workflows that go from ETL and interactive exploration to production. The company also makes it easier for its users to…
+Meer lezen
+ICT
+Amsterdam
+700 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Lead Solutions Architect - Generative AI (EMEA Emerging DNB)
+Databricks
+Amsterdam, NL
+Lead Solution Architect
+Essent
+'s-Hertogenbosch, NL
+Solution Architect Dynatrace
+Conclusion
+Nieuwegein, NL
+Solution Architect
+ilionx
+Utrecht, NL
+Solution Architect
+Dura Vermeer
+Rotterdam, NL
+Solution Architect
+LINKIT
+Utrecht, NL
+Solution Architect
+Happy Horizon
+Utrecht, NL
+Solution Architect
+Cimsolutions BV
+Vianen, NL
+Solution Architect
+Sterksen
+Utrecht, NL
+Solution Architect
+NEXXT
+Wognum, NL
+Solution Architect
+CGI
+Rotterdam, NL
+Solution Architect F&O
+Cegeka
+'s-Hertogenbosch, NL

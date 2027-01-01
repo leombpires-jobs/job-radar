@@ -1,0 +1,118 @@
+Five Degrees
+ICT
+125 werknemers
+Platform Engineer
+Baan
+•
+Deventer, NL
+Geplaatst 1 nov. 2026
+Vacature delen
+Werkervaring
+2 tot 5 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Nederlands (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Wil jij bouwen aan de technologie achter flexibel beroepsonderwijs voor meer dan 300.000 mbo-studenten? Als Platform Engineer bij Topicus Eduarte in Deventer speel jij een sleutelrol in de overstap naar Kubernetes op Azure. Je automatiseert, innoveert met AI en neemt je collega's mee. Klaar om met jouw technische kennis impact te maken op het mbo? Lees verder!
+32 - 40
+We vragen
+Ervaring met Kubernetes en Azure
+Kennis van Infrastructure as Code
+Gedreven om te innoveren
+We bieden
+Hybride werken
+Investeren in jouw vakmanschap
+Jouw werk en ideeën hebben direct invloed op eindgebruikers
+Daarom Topicus
+Bijdragen aan beter onderwijs
+TopiConf, Hackathon, Game Nights en andere events!
+Innovatie in jouw vakgebied
+De impact die je gaat maken als Platform Engineer
+Eduarte biedt een studentinformatiesysteem voor meer dan 300.000 mbo-studenten. Mbo-instellingen vertrouwen dagelijks op onze software om hun onderwijs te organiseren. Dat vraagt om een infrastructuur die veilig, stabiel en schaalbaar is. Als Platform Engineer zorg jij ervoor dat ons platform klaar is voor de toekomst.
+We staan midden in een grote technische verandering. Onze ontwikkelomgeving draait inmiddels op Azure Kubernetes Service (AKS), maar het grootste deel van de infrastructuur moet nog worden omgebouwd. Hier krijg jij een belangrijke rol in. Je helpt de overstap naar Kubernetes vorm te geven, automatiseert processen met GitOps en Infrastructure as Code en zorgt met observability voor beter inzicht in de prestaties van ons platform.
+Je werkt in het infra-team van Eduarte, onderdeel van Topicus Onderwijs in Deventer. Samen met je collega's beheer en vernieuw je de infrastructuur achter onze onderwijssoftware. Je schakelt regelmatig met de Service Desk en development-teams om technische vraagstukken op te lossen en verbeteringen door te voeren.
+Ook op het gebied van AI liggen er kansen. Bij Topicus werken we AI-first, maar binnen het infra-team staan we nog aan het begin. Jij onderzoekt hoe tools zoals Claude Code en GitHub Copilot kunnen helpen bij het schrijven van Terraform en Helm, het verbeteren van pipelines en het analyseren van incidenten. Wat goed werkt, deel je met je collega's. Zo help je AI een vast onderdeel van ons dagelijkse werk te maken.
+De impact die jij gaat maken is:
+Je helpt onze infrastructuur over te zetten naar Kubernetes op Azure, zodat het platform achter Eduarte makkelijker te beheren en op te schalen is;
+Je automatiseert het inrichten van infrastructuur en het uitrollen van software met Terraform, GitOps en GitHub Actions, waardoor minder handmatig werk nodig is;
+Je maakt AI praktisch toepasbaar binnen het infra-team, bijvoorbeeld bij het schrijven van configuraties en analyseren van incidenten, en helpt collega's deze mogelijkheden te benutten.
+Wat je gaat doen als Platform Engineer
+Als Platform Engineer bij Topicus Eduarte krijg je de ruimte om écht te bouwen aan een toekomstbestendig platform. Je combineert engineering met operations en schakelt tussen technische vernieuwing en het draaiend houden van onze infrastructuur. De ene dag werk je aan onze Kubernetes-omgeving, de andere dag los je incidenten op en help je klanten en collega's verder. Ondertussen blijf je jezelf uitdagen: wat kan slimmer, sneller of beter?
+Daarnaast houd jij je bezig:
+Het ombouwen van onze bestaande infrastructuur naar Kubernetes op AKS, waarbij je werkt met ArgoCD, Helm, Cilium en Kyverno;
+Het inrichten en beheren van onze Azure-omgeving met Terraform en Ansible, inclusief netwerken, identiteiten en secrets;
+Het automatiseren van deployments en processen met GitHub Actions en GitOps, zodat handmatig werk steeds verder afneemt;
+Het verbeteren van de observability van ons platform met Prometheus, Grafana en Loki, zodat we inzicht houden in de prestaties en gezondheid van onze infrastructuur;
+Het meedraaien in één à twee operationele shifts per week, waarin je incidenten oplost, klantvragen beantwoordt en zorgt dat het platform goed blijft functioneren;
+Het ondersteunen van de Service Desk en development-teams als eerste aanspreekpunt voor platform- en infrastructuurvraagstukken;
+Het aanjagen van technische innovatie en het inzetten van AI binnen platformengineering. Je experimenteert met nieuwe mogelijkheden, deelt jouw inzichten en neemt collega's mee in deze ontwikkeling.
+Wat breng jij mee als Platform Engineer
+Jij bent een engineer die energie krijgt van technische uitdagingen en graag dingen slimmer aanpakt. Je hebt een stevige basis in cloud- en platformengineering en vindt het leuk om nieuwe technologieën te ontdekken. Je denkt vooruit, neemt initiatief en deelt jouw kennis graag met collega's. Daarbij verlies je nooit uit het oog voor wie je het doet: de mensen die dagelijks op onze software vertrouwen.
+Daarnaast breng je het volgende aan kennis en ervaring mee:
+Ervaring als Platform Engineer, Cloud Engineer of in een vergelijkbare infrastructuurrol;
+Ervaring met Kubernetes, bij voorkeur AKS, en tools zoals Helm en ArgoCD;
+Kennis van Microsoft Azure, waaronder networking, Entra ID en Key Vault;
+Ervaring met Infrastructure as Code, zoals Terraform en Ansible, en CI/CD met GitHub Actions;
+Een goede basis in Linux. Kennis van Bash en PowerShell is mooi meegenomen;
+Ervaring met incidentmanagement en troubleshooting, waarbij je graag meedenkt met klanten en collega's;
+Ervaring met AI-tools zoals Claude Code of GitHub Copilot en een duidelijke visie op hoe AI platformengineering kan verbeteren. Je neemt hierin het voortouw en weet collega's mee te krijgen in nieuwe ontwikkelingen.
+Benefits bij Topicus
+Ontwikkeling & Groei
+Jij stuurt je eigen groei, met tools zoals de Topicus University om zelf passende, relevante trainingen te kiezen. Kennisdelen zit in ons DNA, via lunchlezingen, kennissessies of gewoon bij het koffieapparaat.
+Werk- en privé balans
+We streven naar een gezonde balans tussen werk en privé. Je krijgt daarom de vrijheid om je eigen werktijden te bepalen om thuis- en op kantoor werken goed met elkaar in balans te brengen. Uiteraard wel in overleg met je team, want je moet wel samen de klus klaren!
+Kleine development teams, grote impact
+Je werkt in compacte, multidisciplinaire teams waar de lijnen kort zijn en jouw bijdrage telt. Tegelijk ben je onderdeel van een grote organisatie vol kennis en innovatiekracht.
+Volledige vacaturetekst bekijken
+Five Degrees
+Connecten
+five°degrees is a digital core banking technology provider with offices in The Netherlands, Iceland, Portugal and Serbia and founded in 2010. We combine state-of-the-art technology and sound banking knowledge to create a future-proof digital core banking platform for tomorrow’s bank.
+ICT
+Amsterdam
+125 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Platform Engineer
+NS
+Utrecht, NL
+Platform Engineer
+i-linked
+Rotterdam, NL
+Platform Engineer
+ilionx
+Amersfoort, NL
+Platform Engineer
+Catawiki
+Amsterdam, NL
+EDA Platform Engineer
+Itility
+Eindhoven, NL
+Platform Engineer
+LINKIT
+Utrecht, NL
+Platform Engineer
+Sogeti
+Utrecht, NL
+Platform Engineer
+Enexis Groep B.V.
+'s-Hertogenbosch, NL
+Platform Engineer Hyperscalers
+Capgemini
+Utrecht, NL
+Platform Engineer
+Hot ITem
+Amsterdam, NL
+Platform Engineer
+Cimsolutions BV
+Vianen, NL
+Platform Engineer
+Allseas
+Delft, NL
