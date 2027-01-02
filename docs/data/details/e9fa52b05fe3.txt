@@ -1,0 +1,119 @@
+Nebius
+ICT
+1.782 werknemers
+L3 Support Engineer (SOPs and Runbooks)
+Baan
+•
+Amsterdam, NL
+Geplaatst 16 okt. 2026
+Vacature delen
+Werkervaring
+5 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+About Nebius:
+Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.
+Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.
+Amsterdam, Netherlands
+The role
+As an L3 Support Engineer (SOPs and Runbooks), you own the L3 knowledge system: the documentation standard, the SOP and runbook library, the error catalog and the review cycle that keeps them true. You are an engineer who writes, not a writer who has learned some engineering. You sit in on L3 investigations, capture what was found and turn it into procedures L1 and L2 technicians can follow safely. You do not carry the ticket queue; your week is documentation. Our principle: a problem is not solved until the runbook or SOP is updated.
+Our L3 Support Line is the datacenter center of expertise for servers, GPU platforms, firmware (BIOS and BMC) and deep Linux diagnostics across Europe and the US, and it is growing.
+Your responsibilities will include:
+Own the L3 knowledge system (Primary Focus)
+Own the documentation standard used by all L3 teams: templates, quality bar, ownership, approval workflow and review cycles.
+Build and maintain the SOP, runbook, troubleshooting guide and error-code library for GPU platforms, server hardware, firmware, out-of-band management and Linux diagnostics.
+Prioritize by incident frequency, impact, risk and recurring L1/L2 escalations, and keep the library findable and linked.
+Run reviews after platform changes, firmware releases and incidents; manage draft, approved, deprecated and archived states.
+Turn investigations into procedures
+Join L3 and RnD investigations to capture symptoms, root causes, evidence, resolutions and preventive actions.
+Write repeatable procedures with prerequisites, warnings, decision points, expected output, rollback and escalation conditions.
+Resolve missing or conflicting information with the engineers involved before publishing.
+Write and test for L1, L2 and L3
+Layer the content so L1 gets exact steps and safeguards while L3 can reach the deeper diagnostic detail.
+Validate procedures end to end, have L1 and L2 technicians run them without coaching, and fix what makes them hesitate.
+When escalations recur, check whether the documentation is wrong, hidden, unclear or incomplete.
+Platform readiness and hands-on
+Produce the documentation package for each new hardware platform before it enters production support.
+Travel to datacenters to observe procedures as they are really run and capture knowledge after incidents.
+We expect you to have:
+Strong hands-on experience with datacenter servers and Linux troubleshooting.
+Working knowledge of server hardware, BIOS/BMC firmware and out-of-band management (IPMI, Redfish or similar).
+A record of writing runbooks, SOPs or troubleshooting guides that operations teams actually used.
+Strong working knowledge of Atlassian Confluence; this is a must.
+Clear, structured written English for readers at different technical levels.
+The judgment to separate verified fact from assumption and push back on unclear input.
+Fluent English (written and spoken) and willingness to travel.
+It will be an added bonus if you have:
+Familiarity with GPU server platforms and tooling (for example: nvidia-smi, dcgmi, Linux log correlation).
+Experience with ipmitool and Redfish workflows and firmware lifecycle.
+Scripting skills (bash and basic Python) for log collection.
+Experience with documentation-as-code or Git-based workflows.
+Exposure to OCP-based platforms and ODM ecosystems.
+What success looks like
+L1 and L2 resolve more issues safely without escalation.
+Recurring incidents produce measurable improvements to the knowledge base.
+New platforms enter production with complete documentation.
+Operational knowledge no longer depends on one engineer or an undocumented conversation.
+Benefits & Perks:
+Competitive compensation
+Career growth and learning opportunities
+Flexibility and ownership
+Collaborative and innovative culture
+Opportunity to work on impactful AI projects
+International environment and talented teams
+Applicants must be authorized to work in the country in which they apply and will be required to provide proof of employment eligibility as a condition of hire.
+Volledige vacaturetekst bekijken
+Nebius
+Connecten
+Nebius provides AI cloud infrastructure, offering a full-stack cloud platform for AI developers, enterprises, and research institutes to build and deploy generative AI applications and train and run machine learning models in a secure, high-performance, and cost-optimized environment.
+ICT
+Amsterdam
+1.782 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Support Engineer
+Interconnect Services B.V.
+'s-Hertogenbosch, NL
+Systems Support Engineer
+Travix International
+Amsterdam, NL
+Sr. Designated Support Engineer, Apache Spark™
+Databricks
+Amsterdam, NL
+Integration Support Engineer
+Flexport
+San Francisco, US
+Production Support Engineer
+Novartis
+Baarle-Nassau, NL
+Senior End User Support Engineer
+Arcadis
+Amsterdam, NL
+Technical Support Engineer
+Smartlockr
+Amsterdam, NL
+Technical Support Engineer
+NetApp
+Schiphol, NL
+Boomi Support Engineer
+Emixa
+Breda, NL
+Project Support Engineer
+Royal IHC
+Kinderdijk, NL
+Application Support Engineer
+Nétive VMS
+Rijswijk, NL
+Technisch Support Engineer
+DeWarmte
+Den Haag, NL

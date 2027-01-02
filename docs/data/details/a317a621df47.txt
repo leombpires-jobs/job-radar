@@ -1,0 +1,104 @@
+Nebius
+ICT
+1.782 werknemers
+Senior ML Engineer (Agentic Search)
+Baan
+•
+Amsterdam, NL
+Geplaatst 16 okt. 2026
+Vacature delen
+Werkervaring
+5 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+About Nebius:
+Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.
+Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.
+Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&D.
+We are seeking a Senior ML Engineer (Agentic Search) to join a fast-growing team building an agent-native search platform for AI systems, the emerging web access layer for AI.
+Amsterdam, Netherlands; London, United Kingdom; Remote - Europe; Zurich, Switzerland
+You will develop and deploy machine learning models that power retrieval, ranking, and indexing at scale, helping AI systems access fresh, reliable information in real time.
+This is a high-impact role working on a production system used 24x7, tackling challenges comparable to large-scale web search.
+Your responsibilities:
+Design, train, and deploy ML models for retrieval, reranking, and search relevance in production
+Build and optimise embedding-based indexing and large-scale retrieval systems
+Develop models supporting crawling, data selection, and content understanding
+Define and improve quality metrics for agent-native search and build evaluation pipelines
+Work on systems operating at very large scale, including high-throughput query workloads
+Collaborate closely with engineering teams to integrate ML models into production services
+Analyse performance trade-offs across latency, quality, and cost
+Experiment with and apply state-of-the-art techniques in search, retrieval, and LLM-integrated systems
+Contribute to product and architectural decisions in a fast-moving environment
+Must-haves:
+5+ years of experience in software engineering or applied machine learning
+Strong programming skills in Python, Go, or C++
+Proven experience deploying ML models in production systems
+Hands-on experience with retrieval, ranking, recommendation, or similar ML problems
+Strong understanding of machine learning and modern deep learning techniques
+Experience working with large-scale data systems and high-throughput environments
+Ability to design evaluation frameworks and define meaningful model metrics
+Product-oriented mindset with a focus on impact and iteration
+Strong problem-solving skills and ability to work in a distributed team
+Nice-to-haves:
+Experience with search systems or large-scale information retrieval
+Familiarity with embeddings, transformers, and modern NLP systems
+Experience working on LLM-powered or agent-based systems
+Contributions to open-source projects, technical publications, or conference talks
+Participation in competitive ML (e.g. Kaggle) or similar signals of strong technical ability
+Benefits & Perks:
+Competitive compensation
+Career growth and learning opportunities
+Flexibility and ownership
+Collaborative and innovative culture
+Opportunity to work on impactful AI projects
+International environment and talented teams
+Applicants must be authorized to work in the country in which they apply and will be required to provide proof of employment eligibility as a condition of hire.
+Volledige vacaturetekst bekijken
+Nebius
+Connecten
+Nebius provides AI cloud infrastructure, offering a full-stack cloud platform for AI developers, enterprises, and research institutes to build and deploy generative AI applications and train and run machine learning models in a secure, high-performance, and cost-optimized environment.
+ICT
+Amsterdam
+1.782 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior ML Engineer (AI Research)
+Nebius
+Amsterdam, NL
+Agentic SDLC Engineer
+Capgemini
+Utrecht, NL
+Medior Agentic Developer
+Delta-N
+Den Haag, NL
+Agentic Cloud Engineer
+Sogeti
+Utrecht, NL
+Senior ML System Engineer
+Atlassian
+Amsterdam, NL
+Junior Agentic AI Engineer
+Itility
+Eindhoven, NL
+Agentic AI Quality Engineer
+Accenture
+Amsterdam, NL
+Agentic AI Quality Engineer
+parsionate
+Amsterdam, NL
+Staff AI Engineer - Agentic Shopping
+Picnic
+Amsterdam, NL
+Agentic Engineer (Medior)
+Therapieland
+Amsterdam, NL

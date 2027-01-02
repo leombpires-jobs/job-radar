@@ -1,0 +1,111 @@
+Catawiki
+Overig
+745 werknemers
+Lead Security Engineer
+Baan
+•
+Amsterdam, NL
+Geplaatst 8 okt. 2026
+Vacature delen
+Werkervaring
+5 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+We’re a one-of-a-kind marketplace for buying and selling special objects. Each week, more than 100,000 unique items are auctioned, all carefully curated by our passionate in-house experts.
+Having sold over 25 million unique objects, our mission is to become the world’s most popular destination for special objects. As a growing, diverse and sustainable scale-up, we proudly live by three core values. If these values resonate with you, we’d love to explore how you can join us.
+Taking ownership and driving impact
+Being open to change and feedback
+Being passionate about our mission and our customers.
+About the role and team
+As our Lead Security Engineer, you’ll provide hands-on technical leadership in our small Security team within Platform Engineering. You’ll shape the security engineering roadmap and own the delivery of complex security initiatives, working with Product and Platform Engineering to protect our marketplace, our customers and their data.
+Netherlands
+Our platform runs on Google Cloud and Kubernetes. You’ll focus on application and cloud security, secure software delivery and risks in internal and AI-enabled systems. You’ll combine deep technical work with influence across engineering, turning security risks into controls and practices that teams can use in their everyday workflows.
+This is an individual contributor role. As the team evolves, there may be an opportunity to move into people management, based on demonstrated readiness and business needs.
+What you will do
+Shape the security engineering roadmap and lead complex initiatives from assessment and design through implementation, rollout and ongoing operation.
+Design and build security controls and automation across applications, cloud infrastructure, identity and access, CI/CD and infrastructure as code.
+Lead threat modelling and secure code and design reviews. Work with engineering teams early to identify risks and agree practical changes before systems reach production.
+Investigate vulnerabilities and recurring security weaknesses. Prioritise findings based on exposure and business impact, work with system owners on remediation and build reusable controls that prevent recurrence.
+Improve security checks in engineering workflows, including dependency and secret scanning. Reduce false positives and make findings easier for developers to understand and resolve.
+Contribute to security incident investigations and response. Improve detection and response tooling and use lessons from incidents to strengthen preventive controls.
+Mentor security engineers and help product engineers build security skills through technical guidance, documentation and practical training.
+Work with Legal, IT and Trust & Safety on technical security controls, policies and audit evidence where responsibilities overlap.
+Measure the effectiveness and adoption of the controls you deliver. Communicate progress, technical decisions and remaining risks clearly to engineering and business stakeholders.
+Who you are
+You have substantial hands-on security engineering experience in a software or cloud environment and a track record of delivering security improvements across multiple teams.
+You have strong knowledge of application and cloud security, including identity and access management, secrets management and secure software development.
+You have led threat modelling, secure code and design reviews and complex remediation work, turning findings into solutions that engineers adopt.
+You can develop or automate in Ruby, Python, Go or a similar language and are comfortable reviewing backend code. You have built and operated security tooling or controls in production.
+You have integrated security into CI/CD, cloud infrastructure or infrastructure as code and can make sound trade-offs between risk reduction and engineering effort.
+You have contributed to security incident investigations or responses and can work effectively with others under pressure.
+You have led technical initiatives and mentored engineers. You’re interested in developing your leadership skills, including potentially taking on people management in the future.
+You influence through technical credibility and collaboration, explain risks clearly to different audiences and take responsibility for seeing complex work through to completion.
+Helpful experience
+Experience with Google Cloud, Kubernetes and Terraform or similar infrastructure tooling.
+Experience in a marketplace, e-commerce or another software product business, including account and API security.
+Experience securing AI-enabled applications, agents or data pipelines, or using AI to improve security engineering workflows.
+Why You'll Love Working with Us
+Create a visible impact by working at scale in a global organisation serving millions of customers across 80+ categories. In our flat structure, every role has a broad scope and directly impacts both our customers and the business.
+Learn and grow through our Learning & Development initiatives, including clear development plans and mentorship programmes to support your career progression.
+A culture of connection defines us. We’re a passionate, diverse team of 800+ Catawikians representing 60+ nationalities. We foster an inclusive and queer-friendly environment where everyone is encouraged to bring their full self to work.
+Celebrate life’s moments with us. You’ll receive a €100 Catavoucher when you join, a €50 Catavoucher on your birthday, and an extra day off each year to “Pursue Your Passion”. We also offer additional leave for key work anniversaries and important life events. Benefits may vary by location.
+Our Offices and Way of Working
+Our vibrant offices in Amsterdam and Lisbon are designed to inspire collaboration. Most Catawikians operate in a hybrid setup, combining office-based and remote work, with a minimum of two days per week in the office, unless a role is explicitly stated as fully remote or fully office-based.
+Volledige vacaturetekst bekijken
+Catawiki
+Connecten
+Catawiki is the leading online marketplace to buy and sell special objects. Over 75,000 objects are offered in auction every week - each reviewed and selected by one of Catawiki’s hundreds of in-house experts specialised in Art, Design, Jewellery, Fashion, Classic Cars, Collectables and much more. Catawiki is headquartered in Amsterdam with over 750 employees across the world. Fulfil your passion on catawiki.com or download the app.
+Overig
+Amsterdam
+Actief in 7 landen
+745 medewerkers
+60% mannen - 40% vrouwen
+Gemiddeld 31 jaar oud
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Lead Security Engineer
+Croonwolter&dros
+Eindhoven, NL
+Security Engineer
+ANWB
+Den Haag, NL
+Security Engineer
+Axians
+Capelle aan den IJssel, NL
+Security Engineer
+Capgemini
+Groningen, NL
+Security Engineer
+Zeeman
+Alphen aan den Rijn, NL
+Security Engineer
+SLTN Inter Access
+Hilversum, NL
+Security Engineer
+Schuberg Philis
+Schiphol-Rijk, NL
+Security Engineer
+Baker Tilly
+Utrecht, NL
+Security Engineer
+de Volksbank
+'s-Hertogenbosch, NL
+Security Engineer
+PinkRoccade Healthcare
+Apeldoorn, NL
+Security Engineer
+DHL eCommerce
+Utrecht, NL
+Security Engineer
+Picnic
+Amsterdam, NL

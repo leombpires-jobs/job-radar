@@ -1,0 +1,109 @@
+Flexport
+Transport & Logistiek
+450 werknemers
+Staff Engineer, Platform
+Baan
+•
+Amsterdam, NL
+Geplaatst 8 okt. 2026
+Vacature delen
+Werkervaring
+10 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+Staff Engineer, Platform — Amsterdam, Netherlands
+At Flexport, we believe global trade can move the human race forward. That’s why it’s our mission to make global commerce so easy there will be more of it. We’re shaping the future of a $10T industry with solutions powered by innovative technology and exceptional people. Today, companies of all sizes—from emerging brands to Fortune 500s—use Flexport technology to move more than $19B of merchandise across 112 countries a year.
+Staff Software Engineer: Platform
+Every engineer at Flexport ships code that moves real freight across 112 countries. The faster and safer they can do that, the faster the world's supply chains move. The PSI (Platform, Security & Infrastructure) team makes this possible: we build the paved path and tooling that hundreds of engineers around the world rely on every day to ship.
+This is not a role where you wait for tickets. You'll talk to engineers, dogfood our platform, and find the friction that's slowing us down, and then design and ship the tools to remove that.
+What You'll Do
+You'll own and evolve the developer platform that powers Flexport engineering. That means:
+Making the best paved paths and self-serve tooling possible that makes the right thing the easy thing, protected by guardrails but not locked gates.
+Creating and supporting developers with CI/CD pipelines (Buildkit, Github Actions), build tooling (Gradle, Bazel, npm/pnpm/bun, Go and Cargo) and artifact repositories (Artifactory, ECR, github).
+Owning and improving the backend and frontend developer experience.
+Acting as the steward of our GraphQL and gRPC ecosystem and make sure our middleware, federation and schema sharing, CLIs, codegen and servers and clients work smooth as butter.
+Evolving and integrating our IAM solutions and primitives so that everything is easy and secure by default.
+Making sure engineers can easily use and understand our container orchestration (Kubernetes, ECS) and observability stack (Openmetrics, Datadog) that engineers rely on to run, understand and debug their services.
+Doing user research with developers: shadowing engineers, running interviews, and tracking DevX metrics so that what you build is grounded on data and not assumptions.
+Crossing organizational boundaries to align with product teams and ship changes that impact the whole engineering org.
+You Should Have
+10+ years of software engineering experience, with significant time spent building developer platforms, internal tooling, or core infrastructure that other engineers depend on.
+Deep full-stack instincts: you're equally comfortable in a backend service, a frontend build pipeline, a Kubernetes manifest, and a CI configuration.
+Strong product instincts applied to internal users: you treat engineers as customers, identify what's actually worth building, and measure whether it worked.
+Expertise and hands on experience with at least one of each: a CI/CD system (Github Actions pref), a container orchestrator (Kubernetes pref.), build tooling preferably for more than one language, backend-for-frontend (Graphql pref.), service-to-service communication (gRPC preferred), Metrics and artifact storage.
+An appetite to take a shovel to that brown field: you thrive on fixing what’s broken and building bridges to what’s next. You don’t just throw migrations over the wall, you either execute them yourself or make sure they feel effortless.
+An independent mindset: you thrive in ambiguity, find the highest-leverage problems yourself, and don't wait to be told what to do.
+Excellent communication: you can run a developer interview, write a clear design doc, and align stakeholders across teams to land platform-wide changes.
+A generally helpful attitude. Everyone should know you within no-time as the person who gets stuff unblocked, points them in the right direction and makes their work easier. The 90’s can keep their BOFH.
+A drive for impact: you are not satisfying until every engineer is productive and confident thanks to your team.
+Nice to Have
+Experience in data-driven DevX development using metrics such as DORA.
+Experience with AWS.
+Experience in Identity and Access Management (IAM) at scale such as JWTs, OIDC and fine-grained authorization.
+Experience with Terraform.
+How We Work
+We come to the office 3 times a week to hang out, whiteboard, and ship together.
+We have the latest hardware and software, including frontier AI models on day one.
+We're agile, but not dogmatic. Teams decide how they work best.
+Why This Role Is Special
+Massive leverage: every improvement you ship is multiplied across hundreds of engineers and thousands of deploys a day.
+Full ownership: from developer research to production rollout to measuring impact, it's yours.
+You shape the paved path: the conventions you set and decisions you make become how Flexport engineering builds for years to come.
+What's in it for you:
+An opportunity to contribute to one of the fastest-growing companies, where you’ll have the chance to create a global impact while being a thriving multinational environment.
+Daily catered lunches incl. vegetarian options, breakfast, snacks and soft drinks available in our office on daily basis.
+Commute expenses: Flexport will cover home-office commuting costs for employees living outside of Amsterdam.
+25 working days as vacation days based on full time employment.
+Health insurance: Flexport offers a collective health insurance plan including a basic package and any available additional packages. Your monthly premium is fully paid by Flexport.
+A defined pension contribution scheme.
+Equity program: every team member becomes a shareholder, aligning our success with yours. As a private company in a multi-trillion dollar industry, you have a direct stake in our collective growth and success.
+Employee Assistance Program through Aetna Resources for Living: Flexport provides an employer-sponsored program at no cost to you and your household members.
+Parental leave benefit: Flexport is here to support you and your families in one of the most important times in life – the birth of a child! Our parental leave program allows both mothers and partners to take time off from work for pregnancy, childbirth, and to bond with your new child.
+Volledige vacaturetekst bekijken
+Flexport
+Connecten
+Flexport's mission is to fix the user experience in global trade and bring the world free trade through technology. All of us at Flexport share a vision for a world where any two businesses can trade with each other without regard for geographic distance, logistical complexity, or regulatory challenges.
+We are a licensed customs brokerage and freight forwarder built around an…
+Meer lezen
+Transport & Logistiek
+Amsterdam
+450 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Staff Engineer - Banking Products
+Adyen
+Amsterdam, NL
+Senior Software Engineer: Platform
+Flexport
+Amsterdam, NL
+Staff Platform Engineer
+SendCloud
+Eindhoven, NL
+Staff Engineer E-commerce
+Jumbo Supermarkten
+Veghel, NL
+Senior Software Engineer - Platform Security
+Uber
+Amsterdam, NL
+Staff Engineer - Cloud (GCP) & Observability
+Rituals
+Amsterdam, NL
+Staff Engineer - Product Design Lead
+Axelera AI
+Eindhoven, NL
+OpenShift Engineer – Platform team
+Openbaar Ministerie
+Utrecht, NL
+PE Volume Staff Engineer
+ASML
+Veldhoven, NL

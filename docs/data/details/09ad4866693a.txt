@@ -1,0 +1,116 @@
+Flexport
+Transport & Logistiek
+450 werknemers
+Senior Security Engineer, Detection & Response
+Baan
+•
+Amsterdam, NL
+Geplaatst 15 okt. 2026
+Vacature delen
+Werkervaring
+5 tot 8 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+About Flexport
+There is no MSSP and no tier-1 queue here. Detection & Response engineers own their detections end to end: you write them, you tune them, and your team is paged when they fire. The security team is spread across the globe with a follow-the-sun pager rotation so nobody is paged at 3am local.
+The adversaries are real. The business is growing fast and the threat surface is growing with it. Defining the necessary telemetry is part of the job.
+Senior Security Engineer, Detection & Response
+Amsterdam, Netherlands
+What You'll Do
+Detection engineering
+Build and tune detections across endpoint, identity, SaaS, and cloud, treating them as software: version-controlled, peer-reviewed, and shipped through the same CI/CD practices the rest of engineering uses.
+Track detection quality as measured quantities: coverage against MITRE ATT&CK, precision, time-to-detect. We don’t build-and-forget here.
+Response & automation
+Own EMEA-hours incident response: triage, contain, remediate, and write the retrospective that turns the incident into a systemic fix.
+Build automation that removes toil from investigations, and partner closely with the US-based team so context carries across time zones instead of getting lost at handoff.
+Telemetry & partnership
+Define telemetry requirements for new systems before they ship, working with infrastructure and product teams to close visibility gaps rather than discovering them during an incident.
+Threat hunt proactively across the estate, converting hypotheses into either new detections or documented coverage.
+You Should Have
+Typically 5–8 years of experience in detection engineering, incident response, or threat hunting, with real hands-on time writing and tuning detections. We care more about what you've built than the exact number.
+Proficiency in at least one programming language (Python, Go, or similar) and comfort writing production-grade detection and automation code.
+Experience with a modern SIEM or detection pipeline (Panther, Elastic, Splunk, or similar). What matters is that you've shipped and tuned detection logic in production.
+Practical incident response experience: you've led or played a major role in triaging and closing out real security incidents.
+Nice to Have
+Experience treating detections as code with CI/CD, peer review, and staged rollout.
+Experience defining telemetry contracts for systems before they ship.
+A track record of critically evaluating and verifying AI-assisted work — testing, source-checking, validation — rather than trusting agent output by default.
+Familiarity with EU data-residency and cross-border data-handling considerations.
+Experience with fraud or financial-crime detection patterns.
+How We Work
+In Amsterdam we come to the office 3 times a week to hang out, whiteboard, and ship together.
+We stay closely aligned with our coworkers on other continents.
+We have the latest hardware and software, including frontier AI models on day one.
+We're agile, but not dogmatic. Teams decide how they work best.
+Why This Role Is Special
+You own your detections end to end. No MSSP, no tier-1 queue, and real authority over incident response rather than a night-shift triage seat.
+The consequences here are physical, not abstract: a containment decision can stop a customs filing or freight actually moving.
+You'll inherit a real, established estate with legacy telemetry gaps to close — genuinely underexplored surface area, not a well-mined problem.
+We sponsor visas for the right candidate.
+What's in it for you
+An opportunity to contribute to one of the fastest-growing companies, where you'll have the chance to create a global impact while being part of a thriving multinational environment
+Daily catered lunches incl. vegetarian options, breakfast, snacks and soft drinks available in our office on a daily basis
+Commute expenses: Flexport will cover home-office commuting costs for employees living outside of Amsterdam
+25 working days as vacation days based on full-time employment
+Health insurance: Flexport offers a collective health insurance plan including a basic package and any available additional packages. Your monthly premium is fully paid by Flexport.
+A defined pension contribution scheme
+Equity program: every team member becomes a shareholder, aligning our success with yours. As a private company in a multi-trillion dollar industry, you have a direct stake in our collective growth and success.
+Employee Assistance Program through Aetna Resources for Living: Flexport provides an employer-sponsored program at no cost to you and your household members
+Parental leave benefit: Flexport is here to support you and your family during one of the most important times in life — the birth of a child. Our parental leave program allows both mothers and partners to take time off from work for pregnancy, childbirth, and to bond with your new child.
+Volledige vacaturetekst bekijken
+Flexport
+Connecten
+Flexport's mission is to fix the user experience in global trade and bring the world free trade through technology. All of us at Flexport share a vision for a world where any two businesses can trade with each other without regard for geographic distance, logistical complexity, or regulatory challenges.
+We are a licensed customs brokerage and freight forwarder built around an…
+Meer lezen
+Transport & Logistiek
+Amsterdam
+450 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Senior Security Engineer, Detection & Response
+Flexport
+Bellevue, US
+Detection & Response Engineer
+Nebius
+Amsterdam, NL
+Senior Security Engineer
+TicketSwap
+Amsterdam, NL
+Senior Security Engineer
+Vistra
+Amsterdam, NL
+Senior Security Engineer
+Mixpanel
+San Francisco, US
+(Senior) Security Engineer
+Deloitte
+Amsterdam, NL
+Senior security engineer
+Heijmans
+Rosmalen, NL
+Security Engineer – Detection Engineering (MDR)
+Schuberg Philis
+Schiphol-Rijk, NL
+Senior Security Engineer (SOC / Detection)
+Info Support Nederland
+Veenendaal, NL
+Senior Security Engineer, AI Security
+Dropbox
+San Francisco, US
+Security Engineer
+Capgemini
+Leeuwarden, NL
+Security Engineer
+ANWB
+Den Haag, NL

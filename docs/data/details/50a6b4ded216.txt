@@ -1,0 +1,108 @@
+Nebius
+ICT
+1.782 werknemers
+ML Infrastructure Engineer
+Baan
+•
+Op afstand
+Geplaatst 16 okt. 2026
+Vacature delen
+Werkervaring
+5 tot 10 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+About Nebius:
+Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.
+Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.
+Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&D.
+ML Infrastructure Engineer
+Amsterdam, Netherlands
+Remote - Europe
+Remote - United States
+The role
+We are seeking a highly skilled ML/AI Engineer to join our team to lead and support benchmarking of GPU platforms for machine learning and AI workloads. You will play a critical role in evaluating the performance of GPU-based hardware for various deep learning and AI frameworks, enabling data-driven decisions for platform optimisation and next-generation hardware development.
+Your responsibilities will include:
+Work closely with hardware, development teams to profile and analyse GPU performance at the system and kernel level.
+Evaluate and compare GPU performance across different platforms, architectures, and software stacks (e.g., CUDA, ROCm).
+Debug and optimise ML workloads to run efficiently on GPU hardware, identifying and resolving performance bottlenecks.
+Perform acceptance testing for new GPU clusters, ensuring hardware and software meet performance, stability, and compatibility requirements for AI workloads.
+Perform experiments across diverse GPU system configurations to assess the impact of varying interconnect strategies and system-level optimisations on performance and scalability.
+Develop tools and dashboards to visualise performance metrics, bottlenecks, and trends.
+Contribute to internal tooling, frameworks, and best practices
+We expect you to have:
+A profound understanding of theoretical foundations of machine learning
+Deep understanding of performance aspects of large neural networks training and inference (data/tensor/context/expert parallelism, offloading, custom kernels, hardware features, attention optimisations, dynamic batching etc.)
+Deep experience with modern deep learning frameworks (PyTorch, JAX, Megatron-LM, Tensort-LLM)
+Good understanding of the GPU stack: CUDA, NCCL, drivers, and relevant libraries
+Familiarity with containerized environments (e.g., Docker, Kubernetes).
+Strong communication and ability to work independently
+Ways to stand out from the crowd:
+Familiarity with modern LLM inference frameworks (vLLM, SGLang, TensorRT)
+Experience in Python and performance profiling tools (e.g., Nsight, nvprof, perf).
+Familiarity with cloud ML platforms like AWS, GCP, Azure ML
+Contributions to open-source ML benchmarking tools
+Benefits & Perks:
+Competitive compensation
+Career growth and learning opportunities
+Flexibility and ownership
+Collaborative and innovative culture
+Opportunity to work on impactful AI projects
+International environment and talented teams
+What's it like to work at Nebius:
+Fast moving - Bold thinking - Constant growth - Meaningful impact - Trust and real ownership - Opportunity to shape the future of AI
+Applicants must be authorized to work in the country in which they apply and will be required to provide proof of employment eligibility as a condition of hire.
+Volledige vacaturetekst bekijken
+Nebius
+Connecten
+Nebius provides AI cloud infrastructure, offering a full-stack cloud platform for AI developers, enterprises, and research institutes to build and deploy generative AI applications and train and run machine learning models in a secure, high-performance, and cost-optimized environment.
+ICT
+Amsterdam
+1.782 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+IT Infrastructure Engineer
+Yamaha Motor Europe N.V.
+Schiphol-Rijk, NL
+Infrastructure Engineer
+CGI
+Rotterdam, NL
+Senior Infrastructure Engineer
+Belsimpel
+Groningen, NL
+Cloud & infrastructure engineer
+Quooker
+Ridderkerk, NL
+Senior ML System Engineer
+Atlassian
+Amsterdam, NL
+Senior Infrastructure Engineer, Intelligent Platforms (all genders)
+HelloFresh
+Bleiswijk, NL
+Infrastructure Engineer Managed Services
+Info Support Nederland
+Veenendaal, NL
+IT Infrastructure Manager
+Tecforce
+Den Haag, NL
+Senior ML Engineer (AI Research)
+Nebius
+Amsterdam, NL
+AI infrastructure transformation Engineer
+Accenture
+Amsterdam, NL
+AI infrastructure transformation Engineer
+parsionate
+Amsterdam, NL
+IT Infrastructuur Engineer
+Itility
+Eindhoven, NL

@@ -1,0 +1,126 @@
+Nebius
+ICT
+1.782 werknemers
+Microsoft 365 Engineer
+Baan
+•
+Op afstand
+Geplaatst 16 okt. 2026
+Vacature delen
+Werkervaring
+3 tot 25 jaar
+Full-time / part-time
+Full-time
+Functie
+ICT
+Opleidingsniveau
+HBO of WO bachelor
+Taalvereiste
+Engels (Vloeiend)
+Bouw aan je carrière op Magnet.me
+Maak een profiel aan en ontvang slimme aanbevelingen op basis van je gelikete vacatures.
+Profiel aanmaken
+The Microsoft 365 Engineer role is remote in Europe.
+About Nebius:
+Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.
+Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI.
+Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&D.
+About the role
+You own the company's identity provider: who signs in, from where, with which factors, into which applications — and how that access is granted, reviewed, and revoked.
+Microsoft Entra ID is the primary identity plane and the center of gravity for the role. Google Workspace, Cloud Identity, and Google Cloud IAM form a secondary domain. Microsoft 365 is in scope for tenant, licensing, and access administration.You are the escalation point for identity incidents from operations, security, service desk, and application teams — expected to resolve them, not route them onward.
+What you'll own
+Microsoft Entra ID and Microsoft 365
+Users, dynamic and assigned groups, administrative units, directory roles, service principals, workload identities.
+Conditional Access design and rollout: named locations, client app and platform conditions, session controls, sign-in frequency, break-glass exclusions, report-only staging.
+Authentication methods policy and phishing-resistant factors.
+Application onboarding over SAML 2.0 (NameID, claims mapping, signing certificate rollover, encrypted assertions) and OIDC / OAuth 2.0 (authorization code with PKCE, client credentials, device code).
+App registrations: redirect URIs, permissions, admin consent workflow, secret and certificate lifecycle.
+SCIM 2.0 provisioning: attribute mappings, scoping filters, expression transformations, quarantined jobs, drift reconciliation.
+Tenant consent settings, OAuth grant review, remediation of over-permissioned and stale applications; defensible controls for SaaS without SSO or SCIM support.
+Joiner-mover-leaver as an automated pipeline: provisioning, group-based licensing, revocation with session and refresh token invalidation.
+Least privilege for admin access: scoped role assignments, RBAC, PIM, access reviews, entitlement management access packages.
+Service account and workload identity governance: ownership, credential rotation, permission scoping, decommissioning.
+Microsoft 365 tenant settings, licensing, admin roles; access and permission issues in Exchange Online, SharePoint Online, Power Platform.
+Diagnostics from sign-in, audit, and provisioning logs, with diagnostic settings routed to Log Analytics and KQL queries.
+Cross-tenant access settings and B2B external collaboration.
+Automation
+PowerShell tooling on the Microsoft Graph PowerShell SDK and Graph REST API: lifecycle, licensing, access reporting, recertification.
+Google-side automation through the Admin SDK Directory API, Cloud Identity API, and gcloud.
+Scheduled and event-driven workflows in Azure Automation Runbooks, Azure Logic Apps, or Power Automate.
+Unattended execution on managed identities and narrowly scoped app registrations, with credential rotation, structured logging, error handling, and retries.
+Automation treated as production code: version control, peer review, documented rollback.
+What you'll bring
+We care about what you can do, not which products appear on your CV. Concretely, you can:
+Decode a SAML assertion or JWT and pinpoint the failure — audience mismatch, NameID format, expired signing certificate, missing claim — without escalating to the vendor.
+Diagnose a failing SCIM job and tell scoping from attribute mapping, transformation expressions, or target schema.
+Replace a manual lifecycle process with automation that logs, retries, and can be handed to someone else to run.
+Experience we expect
+3+ years administering Microsoft Entra ID in production as a primary responsibility.
+Microsoft 365 tenant: settings, licensing, admin roles, Service Health
+Exchange Online: mailbox permissions, groups, mail flow, SPF/DKIM/DMARC
+Microsoft Defender: threat policies, quarantine, message trace
+Power Platform: environments, DLP connector policies, maker access
+PowerShell: Exchange Online module, Microsoft Graph SDK
+Enterprise applications, app registrations, consent and permission models, automated provisioning.
+Azure Automation Runbooks, Azure Logic Apps, Power Automate, or comparable platforms.
+Least privilege, secure administration, change management, and the discipline to leave configurations documented.
+Written and spoken English at B2 or higher.
+Nice to haves
+SC-300, MS-102, or SC-401 — or equivalent demonstrable expertise.
+Microsoft Entra ID Governance: entitlement management, lifecycle workflows, Privileged Identity Management.
+Microsoft Purview (DLP, retention, eDiscovery), Microsoft Defender for Cloud Apps, or Microsoft Sentinel.
+Google Cloud IAM: projects, roles and policies, service accounts, API access, OAuth credentials.
+Google Cloud workload identity federation, custom roles, organization policy constraints.
+Git, CI/CD practices, Pester, Bicep, or Terraform.
+Access evidence for SOC 2, ISO 27001, or comparable audit cycles.
+Benefits & Perks:
+Competitive compensation
+Career growth and learning opportunities
+Flexibility and ownership
+Collaborative and innovative culture
+Opportunity to work on impactful AI projects
+International environment and talented teams
+Applicants must be authorized to work in the country in which they apply and will be required to provide proof of employment eligibility as a condition of hire.
+Volledige vacaturetekst bekijken
+Nebius
+Connecten
+Nebius provides AI cloud infrastructure, offering a full-stack cloud platform for AI developers, enterprises, and research institutes to build and deploy generative AI applications and train and run machine learning models in a secure, high-performance, and cost-optimized environment.
+ICT
+Amsterdam
+1.782 medewerkers
+Solliciteren op website
+Liken
+Anderen bekeken ook
+Microsoft Engineer
+PROXSYS
+Gorinchem, NL
+Microsoft 365 Engineer
+Nebius
+Amsterdam, NL
+Senior Microsoft 365 Engineer
+NN Group
+Den Haag, NL
+Microsoft 365 Purview Specialist
+NS
+Utrecht, NL
+Microsoft 365 Platform Engineer
+ABN AMRO
+Amstelveen, NL
+Microsoft Data Engineer
+BearingPoint
+Amsterdam, NL
+Microsoft Security Engineer
+NEXXT
+Wognum, NL
+Microsoft 365 Consultant
+ilionx
+Maastricht Airport, NL
+Microsoft 365 Consultant
+Cegeka
+Veenendaal, NL
+Microsoft 365 Consultant
+e-office
+Houten, NL
+Consultant Microsoft 365
+QS solutions
+Amersfoort, NL

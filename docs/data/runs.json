@@ -1,17 +1,5 @@
 [
  {
-  "run_at": "2026-11-30T00:09:13+00:00",
-  "duration_s": 0,
-  "problems": [
-   "Tempo-Team (50 km): drop - only 15 jobs, usually ~309 - not marking anything gone"
-  ],
-  "active": 2504,
-  "new": 3,
-  "gone": 20,
-  "back": 111,
-  "baseline": 332
- },
- {
   "run_at": "2026-11-30T02:10:32+00:00",
   "duration_s": 1533,
   "problems": [
@@ -1015,6 +1003,18 @@
   "new": 23,
   "gone": 145,
   "back": 10,
+  "baseline": 0
+ },
+ {
+  "run_at": "2027-01-02T11:24:55+00:00",
+  "duration_s": 2806,
+  "problems": [
+   "Adecco (50 km): fail - TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.adecco.com/nl-nl/vacatures?jobLocation=Zwolle%2C+Netherlands&radius=50&pg=9\", waiting until \"domcontentloaded\"\n"
+  ],
+  "active": 7074,
+  "new": 1,
+  "gone": 3,
+  "back": 98,
   "baseline": 0
  }
 ]
