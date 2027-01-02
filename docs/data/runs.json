@@ -1,15 +1,5 @@
 [
  {
-  "run_at": "2026-11-29T05:12:45+00:00",
-  "duration_s": 1439,
-  "problems": [],
-  "active": 2078,
-  "new": 2,
-  "gone": 213,
-  "back": 3,
-  "baseline": 0
- },
- {
   "run_at": "2026-11-30T00:09:13+00:00",
   "duration_s": 0,
   "problems": [
@@ -1015,6 +1005,16 @@
   "new": 6,
   "gone": 17,
   "back": 6,
+  "baseline": 0
+ },
+ {
+  "run_at": "2027-01-02T10:27:50+00:00",
+  "duration_s": 0,
+  "problems": [],
+  "active": 6978,
+  "new": 23,
+  "gone": 145,
+  "back": 10,
   "baseline": 0
  }
 ]
